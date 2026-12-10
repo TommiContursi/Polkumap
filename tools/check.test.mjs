@@ -19,7 +19,7 @@ ${other ? `<link rel="alternate" hreflang="${otherLang}" href="${B}${other}">` :
 <link rel="alternate" hreflang="x-default" href="${B}/about/">
 <script type="application/ld+json">{"featureList":[]}</script>
 <script src="/_p/pages.js" defer></script></head>
-<body>${h1}<a href="/">Open the map</a>
+<body>${h1}<a href="/">Open the map</a>${other ? `<a href="${other}" hreflang="${otherLang}">${otherLang}</a>` : ''}
 <section data-figures><b>${lang === 'fi' ? '1 900' : '1,900'}</b> lakes, <b>10</b></section>
 <img src="/_p/shot.webp" width="10" height="10" alt="A map">${body}</body></html>`;
 }
@@ -81,6 +81,10 @@ test('an event handler, a javascript: link or a link to a page that isn\'t built
   assert.ok(rules(site({ '/about/index.html': { body: '<button onclick="go()">Go</button>' } })).includes('inline'));
   assert.ok(rules(site({ '/about/index.html': { body: '<a href="javascript:go()">Go</a>' } })).includes('inline'));
   assert.ok(rules(site({ '/about/index.html': { body: '<a href="/route/abc">A route</a>' } })).includes('open-link'));
+});
+
+test('a language link to another page than the translation fails switch', () => {
+  assert.ok(rules(site({ '/fi/index.html': { body: '<a href="/fi/" hreflang="en">In English</a>' } })).includes('switch'));
 });
 
 test('the size a phone picks reads rem and min-width', () => {

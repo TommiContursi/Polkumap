@@ -10,6 +10,7 @@
 //   inline     no inline script or event handler, no javascript: link (a JSON or JSON-LD data block is fine): the map's CSP allows none
 //   numbers    every number in a section marked data-figures is in data/facts.json, the same in every language
 //   json-ld    every JSON or JSON-LD block parses, Poju's device has its steps, and the front page has a featureList that is data/features.json's
+//   switch     a language link (an <a> with hreflang) goes to the page's own translation in that language
 //   open-link  every link into the map is "/" with the entry-link format, and every other link on the site goes to a built page
 //   paths      nothing is built outside the pages' prefix, the pages' own folders or the map's reserved paths
 //   image      no picture a page loads is over 200 kB
@@ -66,6 +67,8 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
       const href = attr(t, 'href') || '';
       if (PRIVATE.test(href)) fail('private', file, `links to ${href}`);
       if (/^javascript:/i.test(href.trim())) fail('inline', file, `a javascript: link`);
+      const to = attr(t, 'hreflang');
+      if (to && base + href !== p.alts.get(to)) fail('switch', file, `the ${to} link goes to ${href}, not this page in ${to}`);
       if (!href.startsWith('/') || href.startsWith('//')) continue;
       const path = href.split(/[?#]/)[0];
       if (path === '/') { if (!/^\/(\?[a-z]+=[^&#\s]*(&[a-z]+=[^&#\s]*)*)?(#[\w.\/-]*)?$/.test(href)) fail('open-link', file, `${href} isn't the entry-link format`); }
