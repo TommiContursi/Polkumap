@@ -325,8 +325,9 @@
         clearTimeout(t);
         t = setTimeout(() => { if (!d.querySelector(':focus-visible')) { d.open = false; byHover = false; } }, 300);
       });
-      // the first click on a dropdown the hover opened keeps it open; the next one closes it
-      d.querySelector('summary').addEventListener('click', (e) => { if (byHover) { e.preventDefault(); byHover = false; } });
+      // the first mouse click (detail > 0; a key's click has 0) on a dropdown the hover opened keeps it open; the next closes it
+      d.querySelector('summary').addEventListener('click', (e) => { if (byHover && d.open && e.detail) { e.preventDefault(); byHover = false; } });
+      d.addEventListener('toggle', () => { if (!d.open) byHover = false; });
     }
     doc.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') { for (const m of all()) if (m.open) { m.open = false; m.querySelector('summary').focus(); } }
