@@ -21,6 +21,7 @@ import { gzipSync } from 'node:zlib';
 const PREFIX = '/_p/';
 const RESERVED = ['js', 'css', 'img', 'data', 'fonts', 'profiles', 'sw.js', 'index.html', 'sitemap.xml', 'robots.txt',
   'llms.txt', 'tdmrep.json', 'manifest.webmanifest', 'LICENSE', '_headers', '_redirects', 'changelog'];
+const PRIVATE = /github\.com\/TommiContursi\/Polku(?![\w-])|\.github\.io/i; // the private repository, and pages outside polkumap.com
 const IMAGE_MAX = 200 * 1024;
 const BUDGET = 100 * 1024;
 const PHONE = { width: 412, dpr: 1.75, rem: 16 }; // Lighthouse's phone
@@ -62,11 +63,11 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
 
     for (const t of tags(html, 'a')) {
       const href = attr(t, 'href') || '';
-      if (/github\.com\/TommiContursi\/Polku(?![\w-])|\.github\.io/i.test(href)) fail('private', file, `links to ${href}`);
+      if (PRIVATE.test(href)) fail('private', file, `links to ${href}`);
       if (/^\/(?!_p\/)[^/]*$|^\/[?#]/.test(href) && href !== '/' && !/^\/(\?[a-z]+=[^&#\s]*(&[a-z]+=[^&#\s]*)*)?(#[\w.\/-]*)?$/.test(href)) fail('open-link', file, `${href} isn't the entry-link format`);
     }
     for (const u of loads(html)) {
-      if (/github\.com\/TommiContursi\/Polku(?![\w-])|\.github\.io/i.test(u)) fail('private', file, `loads ${u}`);
+      if (PRIVATE.test(u)) fail('private', file, `loads ${u}`);
       else if (!u.startsWith(PREFIX)) fail('private', file, `loads ${u}, not from ${PREFIX}`);
       else if (!files.includes(u.split(/[?#]/)[0])) fail('private', file, `loads ${u}, which isn't built`);
     }

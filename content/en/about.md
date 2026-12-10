@@ -25,7 +25,7 @@ counts:
     - fact: "sports"
       text: "sports: mountain biking, gravel, road, hiking, trail running, running, paddling and swimming"
     - fact: "lakes"
-      text: "lakes with Syke’s soundings (about): a paddling route goes round the shallows"
+      text: "or so lakes with Syke’s soundings: a paddling route goes round the shallows"
     - fact: "fi_routing_mb"
       size: "wide"
       unit: "MB"

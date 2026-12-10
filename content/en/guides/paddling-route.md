@@ -46,7 +46,7 @@ steps:
       pins:
         - [36.7, 24.8, "The hour strip is when you leave. Drag it and the weather is worked out again for the whole route."]
         - [43.5, 75.7, "The conditions in words: in this wind the route suits experienced paddlers."]
-        - [47.5, 95, "A headwind for 93 % of the way. The way back can be another story."]
+        - [47.5, 95, "A headwind for 93% of the way. The way back can be another story."]
     - shot: "saa-kartta.webp"
       name: "See the rain and wind on the map"
       line: "The map’s timeline shows moving wind, rain and temperature {timeline_h} hours ahead."
@@ -87,11 +87,11 @@ device:
         - ["Carry", "0 m"]
     - step: "askel-3"
       state: "failed"
-      say: "Phew, wind 9.6 m/s and gusts of 13.5. A headwind for 93 % of the way: this one is for the experienced."
+      say: "Phew, wind 9.6 m/s and gusts of 13.5. A headwind for 93% of the way: this one is for the experienced."
       read:
         - ["Wind", "9.6 m/s S"]
         - ["Gusts", "13.5 m/s"]
-        - ["Headwind", "93 %"]
+        - ["Headwind", "93%"]
     - step: "askel-4"
       state: "review"
       say: "The rain radar and the wind move on the map hour by hour. Leave when the weather is on your side."

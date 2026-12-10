@@ -46,7 +46,7 @@
         <div class="feature{{ if $phone }} feature-phone{{ end }}">
           <div class="shot{{ if eq .kind "crop" }} shot-crop{{ end }}{{ if $phone }} shot-phone{{ end }}">
             {{- partial "shot.html" (dict "src" .shot "alt" $w.name "widths" (cond $phone (slice 300 480 600) (slice 480 640 960 1440)) "sizes" (cond $phone "17rem" "(max-width: 900px) calc(100vw - 3rem), 42rem")) }}
-            {{- with .scene }}{{ partial "poju-scene.html" (dict "kind" . "face" (cond (eq . "bike") "right" "left") "placement" . "label" (T (printf "watch%s" (title .)))) }}{{ end -}}
+            {{- with .scene }}{{ partial "poju-scene.html" (dict "kind" . "placement" .) }}{{ end -}}
           </div>
           <div><h3>{{ $w.name }}</h3><p>{{ partial "facts.html" (dict "s" $w.line) }}{{ with $w.link }} <a href="{{ (site.GetPage .page).RelPermalink }}">{{ .text }}</a>{{ end }}</p>
             <ul class="ticks">{{ range $w.items }}<li>{{ partial "facts.html" (dict "s" .) }}</li>{{ end }}</ul></div>

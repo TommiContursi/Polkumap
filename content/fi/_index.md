@@ -25,7 +25,7 @@ counts:
     - fact: "sports"
       text: "lajia: maastopyöräily, gravel, maantie, vaellus, polkujuoksu, juoksu, melonta ja uinti"
     - fact: "lakes"
-      text: "järveä Syken syvyysluotauksin (noin): melontareitti kiertää matalikot"
+      text: "järven verran Syken syvyysluotauksia: melontareitti kiertää matalikot"
     - fact: "fi_routing_mb"
       size: "wide"
       unit: "MB"

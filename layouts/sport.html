@@ -10,7 +10,7 @@
           <div class="actions">{{ partial "open-map.html" }}</div>
         </div>
         <figure class="hero-shot"><div class="screen">{{ partial "shot.html" (dict "src" $p.hero.shot "alt" $p.hero.alt "first" true "sizes" "(max-width: 900px) calc(100vw - 3.6rem), 43rem") }}</div>
-          {{- with $p.scene }}{{ partial "poju-scene.html" (dict "kind" . "face" (cond (eq . "bike") "right" "left") "placement" "hero" "label" (T (printf "watch%s" (title .)))) }}{{ end -}}
+          {{- with $p.scene }}{{ partial "poju-scene.html" (dict "kind" . "placement" "hero") }}{{ end -}}
         </figure>
       </div>
     </section>

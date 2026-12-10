@@ -43,7 +43,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 - **Words come from the content files,** one per page per language; the templates have no words of their own, and the
   interface strings are in `i18n/`.
 - **A desktop screenshot never shows the planner at the bottom:** use `.shot-crop`, which keeps the map's top.
-- **Lakka is for the one action and the winning number.**
+- **Lakka is for the one action, the winning number and the marks that point the way:** a guide's step numbers and pins, the device's light.
 - **Poju appears where he helps:** in a page's hero, beside the picture he acts out, and on a guide as the field guide in
   the corner, which folds away. He is a still picture until someone reaches for him; without his sprite the page reads the
   same.
