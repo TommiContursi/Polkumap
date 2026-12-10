@@ -28,6 +28,7 @@ ${noFeatures ? '' : '<script type="application/ld+json">{"featureList":[]}</scri
 const pages = {
   '/about/index.html': { lang: 'en', url: '/about/', other: '/fi/', otherLang: 'fi' },
   '/fi/index.html': { lang: 'fi', url: '/fi/', other: '/about/', otherLang: 'en' },
+  '/changelog/index.html': { lang: 'en', url: '/changelog/', body: '<div class="prose" data-slot="whats-new"></div>' },
 };
 const sitemap = (entries) => `<urlset>${entries.map(([loc, alts]) => `<url><loc>${B}${loc}</loc>${alts.map(([l, h]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${B}${h}"/>`).join('')}</url>`).join('')}</urlset>`;
 
@@ -127,4 +128,11 @@ test('the size a phone picks reads rem and min-width', () => {
   const t = '<img srcset="a.webp 480w, b.webp 960w" sizes="(min-width: 60rem) 40rem, (max-width: 30rem) 50vw, 100vw">';
   assert.equal(pick(t, { width: 400, dpr: 1, rem: 16 }), 'a.webp'); // max-width 30rem = 480px applies: 200px
   assert.equal(pick(t, { width: 1000, dpr: 1, rem: 16 }), 'b.webp'); // min-width applies: 640px
+});
+
+test('What\'s new without its one empty slot, or a slot on another page, fails slot', () => {
+  assert.ok(rules(site({ '/changelog/index.html': { body: '' } })).includes('slot'));
+  assert.ok(rules(site({ '/changelog/index.html': { body: '<div data-slot="whats-new"></div><div data-slot="whats-new"></div>' } })).includes('slot'));
+  assert.ok(rules(site({ '/changelog/index.html': { body: '<div data-slot="whats-new"><h2>2026-12-10</h2></div>' } })).includes('slot'));
+  assert.ok(rules(site({ '/about/index.html': { body: '<div data-slot="whats-new"></div>' } })).includes('slot'));
 });

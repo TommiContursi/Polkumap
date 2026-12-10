@@ -1,0 +1,16 @@
+{{- /* What's new (/changelog/): its heading on the green, then one empty slot that the map's build fills with Polku's
+       release notes on every deploy of the map, so they never wait for a release here. tools/check.mjs's slot rule
+       keeps it the only one. */ -}}
+{{ define "main" }}
+{{- $p := .Params }}
+    <section class="band band-green" aria-labelledby="h1">
+      <div class="shell">
+        <p class="crumbs">{{ $p.kind }}</p>
+        {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="shell prose dated" data-slot="whats-new"></div>
+    </section>
+{{ end }}
