@@ -53,17 +53,17 @@
    "en": "Routing on land",
    "fi": "Reititys maalla",
    "sources": [
-    {"name": "BRouter", "url": "https://brouter.de", "note": {"en": "on your device or Polku’s own server, from Polku’s weekly copy of its routing data, or on brouter.de’s own server", "fi": "laitteellasi tai Polun omalla palvelimella Polun viikoittaisesta kopiosta sen reititysaineistoa, tai brouter.de:n omalla palvelimella"}},
+    {"name": "BRouter", "url": "https://brouter.de", "note": {"en": "on your device or Polku’s own server, from Polku’s weekly copy of its routing data, or on brouter.de’s own server", "fi": "laitteellasi tai Polun omalla palvelimella, Polun viikoittain päivittämällä kopiolla sen reititysaineistosta, tai brouter.de:n omalla palvelimella"}},
     {"name": "Sonny’s LiDAR elevation models", "fi": "Sonnyn LiDAR-korkeusmallit", "licence": "CC BY 4.0", "note": {"en": "heights in the routing data", "fi": "korkeudet reititysaineistossa"}},
     {"name": "CIAT’s SRTM", "fi": "CIAT:n SRTM", "note": {"en": "heights in the routing data", "fi": "korkeudet reititysaineistossa"}},
-    {"name": "Valhalla, on FOSSGIS servers", "fi": "Valhalla FOSSGIS:n palvelimilla", "url": "https://www.fossgis.de", "note": {"en": "as a fallback", "fi": "varalla"}}
+    {"name": "Valhalla, on FOSSGIS servers", "fi": "Valhalla FOSSGIS:n palvelimilla", "url": "https://www.fossgis.de", "note": {"en": "as a fallback", "fi": "varareitittimenä"}}
    ]
   },
   {
    "en": "Search",
    "fi": "Haku",
    "sources": [
-    {"name": "Photon", "url": "https://photon.komoot.io", "note": {"en": "its OpenStreetMap dump for Finland in Polku’s own index, and Photon itself where the index’s answer isn’t complete", "fi": "sen OpenStreetMap-aineisto Suomesta Polun omassa hakemistossa, ja Photon itse, kun hakemiston vastaus ei ole täydellinen"}},
+    {"name": "Photon", "url": "https://photon.komoot.io", "note": {"en": "Polku’s own index is built weekly from its OpenStreetMap dump for Finland, and Photon is asked where the index’s answer isn’t complete", "fi": "Polun oma hakemisto kootaan viikoittain sen Suomen OpenStreetMap-aineistosta, ja Photonilta kysytään, kun hakemiston vastaus ei ole täydellinen"}},
     {"name": "The National Land Survey of Finland’s Geographic Names Register", "fi": "Maanmittauslaitoksen paikannimirekisteri", "url": "https://www.maanmittauslaitos.fi/en/maps-and-spatial-data/datasets-and-interfaces/product-descriptions/geographic-names", "licence": "CC BY 4.0"},
     {"name": "GeoNames’ towns", "fi": "GeoNamesin kaupungit", "url": "https://www.geonames.org", "licence": "CC BY 4.0"}
    ]
@@ -136,7 +136,7 @@
    "sources": [
     {"name": "MapLibre GL JS", "url": "https://maplibre.org"},
     {"name": "maplibre-contour", "url": "https://github.com/onthegomap/maplibre-contour"},
-    {"name": "Noto Sans, for the labels", "fi": "Noto Sans, kartan nimien kirjasin", "licence": "SIL Open Font License"},
+    {"name": "Noto Sans (the labels’ typeface)", "fi": "Noto Sans (kartan nimien kirjasin)", "licence": "SIL Open Font License"},
     {"name": "OpenFreeMap’s icons", "fi": "OpenFreeMapin kuvakkeet", "url": "https://openfreemap.org"}
    ]
   }
