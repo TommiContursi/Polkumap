@@ -59,9 +59,11 @@ h1 span,h2 span{color:var(--lakka)}
 summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}
 .nav{display:flex;align-items:center;gap:.15rem}
 .nav-drop{position:relative}
-.nav-drop>summary,.nav-top,.nav .lang{display:inline-flex;align-items:center;gap:.4rem;min-height:2.75rem;padding:.4rem .75rem;border-radius:.6rem;color:var(--on-green-2);font-weight:700;font-size:.95rem;text-decoration:none;transition:background-color .15s ease,color .15s ease}
-.nav-drop>summary:hover,.nav-top:hover,.nav .lang:hover,.nav-drop[open]>summary{color:var(--tuohi);background:var(--kuusi-3)}
-.nav-drop>summary.is-here,.nav-top[aria-current]{color:var(--tuohi);text-decoration:underline;text-decoration-color:var(--lakka);text-decoration-thickness:2px;text-underline-offset:.45em}
+.nav-drop>summary,.nav-top,.nav .lang{position:relative;display:inline-flex;align-items:center;gap:.4rem;min-height:2.75rem;padding:.4rem .75rem;border-radius:.6rem;color:var(--on-green-2);font-weight:700;font-size:.95rem;text-decoration:none;transition:background-color .15s ease,color .15s ease}
+/* Hover fills the link; the page being read (or its group) has a lakka bar at its foot instead, so the two never look alike. */
+.nav-drop>summary:hover,.nav-top:hover,.nav .lang:hover,.nav-drop[open]>summary{color:var(--tuohi);background:rgb(253 244 231/.12)}
+.nav-drop>summary.is-here,.nav-top[aria-current]{color:var(--tuohi)}
+.nav-drop>summary.is-here::after,.nav-top[aria-current]::after{content:"";position:absolute;left:.75rem;right:.75rem;bottom:.3rem;height:3px;border-radius:2px;background:var(--lakka)}
 .chevron{width:.7rem;height:.7rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s var(--ease)}[open]>summary .chevron{transform:rotate(180deg)}
 .nav-pop{position:absolute;top:calc(100% + .45rem);left:0;min-width:16rem;margin:0;padding:.4rem;list-style:none;background:var(--paper);color:var(--ink);border:1px solid var(--edge);border-radius:.9rem;box-shadow:0 1.2rem 2.4rem -1rem rgba(0,0,0,.35);transform-origin:top left;transition:opacity .16s var(--ease),transform .16s var(--ease)}
 @starting-style{.nav-drop[open] .nav-pop{opacity:0;transform:scale(.97) translateY(-.25rem)}}
@@ -85,10 +87,10 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .sheet-group p{margin:0 0 .35rem;font-size:.8rem;font-weight:700;color:var(--on-green-2)}
 .sheet-group ul{margin:0;padding:0;list-style:none}
 .sheet-tiles ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem}
-.sheet-group a{display:flex;align-items:center;min-height:2.9rem;padding:.4rem 0;text-decoration:none;font-weight:700;font-size:1.06rem;color:var(--tuohi)}
+.sheet-group a{position:relative;display:flex;align-items:center;min-height:2.9rem;padding:.4rem 0;text-decoration:none;font-weight:700;font-size:1.06rem;color:var(--tuohi)}
 .sheet-tiles a{padding:.45rem .75rem;border:1px solid var(--green-edge);border-radius:.7rem;background:var(--kuusi)}
-.sheet-group a[aria-current]{color:var(--lakka);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.35em}
-.sheet-tiles a[aria-current]{color:var(--tuohi);border-color:var(--lakka);box-shadow:inset 0 0 0 1px var(--lakka)}
+.sheet-group a[aria-current]::before{content:"";position:absolute;left:-.8rem;top:.75rem;bottom:.75rem;width:3px;border-radius:2px;background:var(--lakka)}
+.sheet-tiles a[aria-current]{border-color:var(--lakka);box-shadow:inset 0 0 0 1px var(--lakka)}.sheet-tiles a[aria-current]::before{content:none}
 .sheet-lang{display:flex;flex-wrap:wrap;gap:0 1.4rem;margin:.9rem 0 0;padding-top:.7rem;border-top:1px solid #ffffff1a}
 .sheet-lang .lang{min-height:2.75rem;font-size:1.06rem;color:var(--tuohi);text-decoration-color:var(--lakka)}
 [data-kbd] *{transition:none!important} /* opened from the keyboard: no motion */
