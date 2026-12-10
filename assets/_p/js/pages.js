@@ -233,9 +233,11 @@
     }
     const first = () => { if (P && inView && !played && !reduce.matches) { played = true; play(); } };
 
+    reduce.addEventListener('change', () => { if (reduce.matches && P) end(); });
     box.querySelector('.bench-run').hidden = false;
     say.textContent = ds.hint;
-    run.addEventListener('click', () => load().then(() => { if (!P) return; played = true; if (frame) stop(); else play(); }));
+    // played before the load, so the first click isn't undone by the autoplay
+    run.addEventListener('click', () => { played = true; load().then(() => { if (!P) return; if (frame) stop(); else play(); }); });
     time.addEventListener('input', () => { if (!P) return; played = true; stop(); draw(+time.value); if (t >= P.end) end(); });
     for (const b of box.querySelectorAll('[data-place]')) b.addEventListener('click', () => {
       if (P) stop();
