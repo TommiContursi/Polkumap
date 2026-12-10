@@ -310,6 +310,13 @@
      back on the button), on a tap outside and when focus leaves, and marks one opened from the keyboard so it doesn't move. */
   function menus(doc) {
     const all = () => doc.querySelectorAll('details[data-menu]');
+    // A mouse opens the bar's dropdowns by hovering (closing a moment after it leaves); touch and keyboard still tap or press Enter.
+    for (const d of doc.querySelectorAll('.nav-drop')) {
+      let t;
+      d.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { clearTimeout(t); d.open = true; } });
+      d.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') t = setTimeout(() => { d.open = false; }, 250); });
+      d.querySelector('summary').addEventListener('click', (e) => { if (e.pointerType === 'mouse' && d.open) e.preventDefault(); });
+    }
     doc.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') { for (const m of all()) if (m.open) { m.open = false; m.querySelector('summary').focus(); } }
       else if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('details[data-menu]>summary')) e.target.parentElement.dataset.kbd = '';
