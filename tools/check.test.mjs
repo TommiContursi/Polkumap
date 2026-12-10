@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
-import { check } from './check.mjs';
+import { check, pick } from './check.mjs';
 
 const B = 'https://polkumap.com';
 const facts = { _note: '', lakes: { value: 1900 }, days: { value: 10 } };
@@ -17,6 +17,7 @@ function page({ lang, url, other, otherLang, h1 = '<h1>Polku</h1>', body = '' })
 <link rel="alternate" hreflang="${lang}" href="${B}${url}">
 ${other ? `<link rel="alternate" hreflang="${otherLang}" href="${B}${other}">` : ''}
 <link rel="alternate" hreflang="x-default" href="${B}/about/">
+<script type="application/ld+json">{"featureList":[]}</script>
 <script src="/_p/pages.js" defer></script></head>
 <body>${h1}<a href="/">Open the map</a>
 <section data-figures><b>${lang === 'fi' ? '1 900' : '1,900'}</b> lakes, <b>10</b></section>
@@ -74,4 +75,16 @@ test('all five faults together fail all five rules', () => {
 
 test('a guide whose device has no steps fails json-ld', () => {
   assert.ok(rules(site({ '/about/index.html': { body: '<aside data-device></aside>' } })).includes('json-ld'));
+});
+
+test('an event handler, a javascript: link or a link to a page that isn\'t built fails', () => {
+  assert.ok(rules(site({ '/about/index.html': { body: '<button onclick="go()">Go</button>' } })).includes('inline'));
+  assert.ok(rules(site({ '/about/index.html': { body: '<a href="javascript:go()">Go</a>' } })).includes('inline'));
+  assert.ok(rules(site({ '/about/index.html': { body: '<a href="/route/abc">A route</a>' } })).includes('open-link'));
+});
+
+test('the size a phone picks reads rem and min-width', () => {
+  const t = '<img srcset="a.webp 480w, b.webp 960w" sizes="(min-width: 60rem) 40rem, (max-width: 30rem) 50vw, 100vw">';
+  assert.equal(pick(t, { width: 400, dpr: 1, rem: 16 }), 'a.webp'); // max-width 30rem = 480px applies: 200px
+  assert.equal(pick(t, { width: 1000, dpr: 1, rem: 16 }), 'b.webp'); // min-width applies: 640px
 });

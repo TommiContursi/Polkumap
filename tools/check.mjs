@@ -7,21 +7,22 @@
 //   hreflang   a page names itself and each translation, each of them exists and names it back, and x-default is there
 //   sitemap    /_p/sitemap.xml lists every page with the same pairs as the page
 //   private    no link to the private repository or github.io, and every file a page loads comes from the pages' prefix
-//   inline     no inline script (a JSON or JSON-LD data block is fine): the map's CSP allows none
+//   inline     no inline script or event handler, no javascript: link (a JSON or JSON-LD data block is fine): the map's CSP allows none
 //   numbers    every number in a section marked data-figures is in data/facts.json, the same in every language
-//   json-ld    every JSON or JSON-LD block parses, Poju's device has its steps, and the front page's featureList is data/features.json's
-//   open-link  every link into the map is "/" with the entry-link format, nothing else
+//   json-ld    every JSON or JSON-LD block parses, Poju's device has its steps, and the front page has a featureList that is data/features.json's
+//   open-link  every link into the map is "/" with the entry-link format, and every other link on the site goes to a built page
 //   paths      nothing is built outside the pages' prefix, the pages' own folders or the map's reserved paths
 //   image      no picture a page loads is over 200 kB
 //   weight     what a page loads on a phone before Poju plays stays under 100 kB, compressed as it's served
-import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
+import { readFileSync, readdirSync, statSync, existsSync, realpathSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { gzipSync } from 'node:zlib';
 
 const PREFIX = '/_p/';
 const RESERVED = ['js', 'css', 'img', 'data', 'fonts', 'profiles', 'sw.js', 'index.html', 'sitemap.xml', 'robots.txt',
   'llms.txt', 'tdmrep.json', 'manifest.webmanifest', 'LICENSE', '_headers', '_redirects', 'changelog'];
-const PRIVATE = /github\.com\/TommiContursi\/Polku(?![\w-])|\.github\.io/i; // the private repository, and pages outside polkumap.com
+const PRIVATE = /github(?:usercontent)?\.com\/TommiContursi\/Polku(?![\w-])|\.github\.io/i; // the private repository, and pages outside polkumap.com
 const IMAGE_MAX = 200 * 1024;
 const BUDGET = 100 * 1024;
 const PHONE = { width: 412, dpr: 1.75, rem: 16 }; // Lighthouse's phone
@@ -64,13 +65,18 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
     for (const t of tags(html, 'a')) {
       const href = attr(t, 'href') || '';
       if (PRIVATE.test(href)) fail('private', file, `links to ${href}`);
-      if (/^\/(?!_p\/)[^/]*$|^\/[?#]/.test(href) && href !== '/' && !/^\/(\?[a-z]+=[^&#\s]*(&[a-z]+=[^&#\s]*)*)?(#[\w.\/-]*)?$/.test(href)) fail('open-link', file, `${href} isn't the entry-link format`);
+      if (/^javascript:/i.test(href.trim())) fail('inline', file, `a javascript: link`);
+      if (!href.startsWith('/') || href.startsWith('//')) continue;
+      const path = href.split(/[?#]/)[0];
+      if (path === '/') { if (!/^\/(\?[a-z]+=[^&#\s]*(&[a-z]+=[^&#\s]*)*)?(#[\w.\/-]*)?$/.test(href)) fail('open-link', file, `${href} isn't the entry-link format`); }
+      else if (!pages.has(base + path) && !files.includes(path)) fail('open-link', file, `${href} isn't built`);
     }
     for (const u of loads(html)) {
       if (PRIVATE.test(u)) fail('private', file, `loads ${u}`);
       else if (!u.startsWith(PREFIX)) fail('private', file, `loads ${u}, not from ${PREFIX}`);
       else if (!files.includes(u.split(/[?#]/)[0])) fail('private', file, `loads ${u}, which isn't built`);
     }
+    for (const t of html.match(/<[a-z][^>]*>/gi) || []) if (/\son[a-z]+\s*=/i.test(t.replace(/"[^"]*"|'[^']*'/g, '""'))) fail('inline', file, `an event handler: ${t.slice(0, 60)}`);
     for (const s of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)) {
       const type = attr(`<script${s[1]}>`, 'type');
       if (!attr(`<script${s[1]}>`, 'src') && !['application/json', 'application/ld+json'].includes(type)) fail('inline', file, 'an inline script');
@@ -85,6 +91,7 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
     }
 
     if (html.includes('data-device') && !/<script type="application\/json" id="opas">/.test(html)) fail('json-ld', file, 'Poju\'s device has no steps (#opas)');
+    if (html.includes('data-figures') && !html.includes('"featureList"')) fail('json-ld', file, 'the front page has no featureList');
 
     const shown = figures(html, p.lang);
     const known = new Set(Object.entries(facts).filter(([k]) => !k.startsWith('_')).map(([, f]) => f.value));
@@ -164,17 +171,19 @@ function loads(html) {
   for (const t of tags(html, 'img')) out.push(attr(t, 'src'), ...srcset(t).map((c) => c.u));
   for (const t of tags(html, 'source')) out.push(...srcset(t).map((c) => c.u));
   for (const t of tags(html, 'script')) out.push(attr(t, 'src'));
-  for (const t of tags(html, 'link')) if (['stylesheet', 'icon', 'preload', 'modulepreload', 'manifest'].includes(attr(t, 'rel'))) out.push(attr(t, 'href'));
+  for (const t of tags(html, 'link')) if (rels(t, ['stylesheet', 'icon', 'preload', 'modulepreload', 'manifest'])) out.push(attr(t, 'href'));
+  for (const name of ['iframe', 'video', 'audio', 'source', 'embed']) for (const t of tags(html, name)) out.push(attr(t, 'src'));
   for (const t of html.match(/<[a-z]+\b[^>]*\sdata-(?:src|still|atlas)=[^>]*>/gi) || []) for (const a of ['data-src', 'data-still', 'data-atlas']) out.push(attr(t, a));
   for (const m of html.matchAll(/url\(["']?([^"')]+)["']?\)/g)) if (!m[1].startsWith('data:')) out.push(m[1]);
   return out.filter(Boolean);
 }
 const images = (html) => tags(html, 'img').flatMap((t) => [attr(t, 'src'), ...srcset(t).map((c) => c.u)]).filter(Boolean);
 /** What a phone loads before anyone touches Poju: scripts, stylesheets, preloads, eager images at the width it picks, Poju's still. */
+const rels = (t, wanted) => (attr(t, 'rel') || '').split(/\s+/).some((r) => wanted.includes(r));
 function eager(html) {
   const out = [];
   for (const t of tags(html, 'script')) out.push(attr(t, 'src'));
-  for (const t of tags(html, 'link')) if (['stylesheet', 'icon', 'preload'].includes(attr(t, 'rel'))) out.push(attr(t, 'href'));
+  for (const t of tags(html, 'link')) if (rels(t, ['stylesheet', 'icon', 'preload'])) out.push(attr(t, 'href'));
   for (const t of tags(html, 'img')) if (attr(t, 'loading') !== 'lazy') out.push(pick(t));
   for (const t of tags(html, 'canvas')) out.push(attr(t, 'data-still'));
   for (const m of html.matchAll(/url\(["']?([^"')]+\.svg)["']?\)/g)) out.push(m[1]);
@@ -186,9 +195,9 @@ export function pick(t, phone = PHONE) {
   if (!set.length) return attr(t, 'src');
   let slot = phone.width;
   for (const part of (attr(t, 'sizes') || '100vw').split(/,(?![^(]*\))/).map((s) => s.trim())) {
-    const m = part.match(/^\(max-width:\s*(\d+)px\)\s+(.+)$/);
-    if (m && phone.width > Number(m[1])) continue;
-    slot = length(m ? m[2] : part, phone);
+    const m = part.match(/^\((max|min)-width:\s*([\d.]+(?:px|rem|em))\)\s+(.+)$/);
+    if (m && (m[1] === 'max' ? phone.width > length(m[2], phone) : phone.width < length(m[2], phone))) continue;
+    slot = length(m ? m[3] : part, phone);
     break;
   }
   const want = slot * phone.dpr;
@@ -209,7 +218,7 @@ function length(expr, phone) {
   }, 0);
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href) {
   const site = process.argv.slice(2).find((a) => !a.startsWith('--')) || 'public';
   const found = check(site);
   for (const f of found) console.log(`${f.rule}: ${f.file}: ${f.msg}`);

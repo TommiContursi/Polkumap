@@ -32,7 +32,7 @@
       current = id;
       msg.textContent = steps[id].msg;
       canvas.poju?.clearLook();
-      read.replaceChildren(...steps[id].read.map(([k, v]) => { const d = doc.createElement('div'), dt = doc.createElement('dt'), dd = doc.createElement('dd'); dt.textContent = k; dd.textContent = v; d.append(dt, dd); return d; }));
+      read.replaceChildren(...(steps[id].read || []).map(([k, v]) => { const d = doc.createElement('div'), dt = doc.createElement('dt'), dd = doc.createElement('dd'); dt.textContent = k; dd.textContent = v; d.append(dt, dd); return d; }));
       for (const li of track.children) li.classList.toggle('on', li.dataset.id === id);
       act(steps[id].state);
     }
@@ -72,7 +72,12 @@
       if (seen.length && win.performance.now() > pinnedUntil) show(seen[seen.length - 1]);
     }, { rootMargin: '-45% 0px -45% 0px' });
     for (const el of doc.querySelectorAll('[data-step]')) io.observe(el);
-    show(Object.keys(steps)[0]);
+    // the last part may never reach the middle of a tall screen: at the page's end it's the current step
+    const ids = Object.keys(steps), end = () => {
+      if (win.innerHeight + win.scrollY >= doc.documentElement.scrollHeight - 4 && win.performance.now() > pinnedUntil) show(ids[ids.length - 1]);
+    };
+    win.addEventListener('scroll', end, { passive: true });
+    show(ids[0]);
   }
 
   function scenes(doc, win) {
@@ -184,7 +189,7 @@
           p.play(canvas.dataset.play || 'waving');
           if (visible.get(canvas) === false) p.pause();
         }
-      }).catch(() => { delete canvas.poju; });
+      }).catch(() => { p.destroy?.(); delete canvas.poju; });
     }
     // the hero's Poju wakes when a pointer comes over the picture or a finger touches it
     for (const canvas of canvases) {
@@ -209,8 +214,7 @@
 
   if (root.document) {
     const doc = root.document;
-    const wake = poju(doc, root);
-    device(doc, root, wake);
-    scenes(doc, root);
+    scenes(doc, root); // first, so a guide's device can't keep the scenes from playing
+    device(doc, root, poju(doc, root));
   }
 })(typeof globalThis !== 'undefined' ? globalThis : this);
