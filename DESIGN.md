@@ -17,6 +17,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 
 | Part | Classes | Used for |
 |---|---|---|
+| Masthead | `.masthead`, `.wordmark`, `.nav` (`.nav-drop` with `.nav-pop`, `.nav-top`), `.menu` (`.menu-button`, `.sheet`, `.sheet-tiles`), `.lang` with `.flag` | the bar at the top of every page |
 | Band | `.band`, `.band-green` (Kuusi with contour lines), `.band-paper` | every section |
 | Section head | `.head` (h2 beside its `.lede`) | a section's opening |
 | Hero | `.hero`, `.hero-shot`, `.screen`, `.phone`, `.crumbs` (the page's kind) | a page's first band |
@@ -38,6 +39,13 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 
 ## Rules
 
+- **The masthead holds Open the map at every width** and stays at the top while the screen has room for it. Its menu's
+  groups and pages are in `hugo.toml` (`menus.main`), only pages that are built; a group with `params.tiles` shows its pages
+  as tiles in the phone's menu. On a big screen a group of one page is a plain link and a bigger group a dropdown; on a phone
+  one Menu opens the sheet. The menus are `<details>`, so they work without JavaScript.
+- **The language link goes to the same page in the other language,** with the language's flag beside its name, never the flag
+  alone; `tools/check.mjs` fails a language link that goes anywhere else. A language names its flag in its params (`flag`, a
+  file in `assets/_p/img/`).
 - **Numbers come from data.** A page names a number as `{key}` from `data/facts.json`; `tools/check.mjs` fails a section
   marked `data-figures` that shows any other number, or other numbers than its other languages.
 - **Words come from the content files,** one per page per language; the templates have no words of their own, and the

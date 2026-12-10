@@ -48,14 +48,51 @@ h1 span,h2 span{color:var(--lakka)}
 .button-lakka{background:var(--lakka);color:var(--ink);border:1px solid #d9a21a}.button-lakka:hover{background:var(--lakka-2)}
 .button-line{border:1px solid #8cc0ae;color:var(--tuohi)}.button-line:hover{background:var(--kuusi-3)}
 .button-small{min-height:2.5rem;padding:.45rem .85rem;font-size:.94rem}
-/* Masthead and footer */
-.masthead{background:var(--kuusi);color:var(--tuohi);border-bottom:1px solid #ffffff1a}
+/* Masthead: the logo, the menu and Open the map. It stays at the top while there's room for it (not at 200 % zoom or on a phone on
+   its side). The menu is <details>: on a big screen its groups are dropdowns in the bar, on a phone one Menu opens the sheet. */
+.masthead{position:relative;z-index:25;background:var(--kuusi);color:var(--tuohi);border-bottom:1px solid #ffffff1a}
+@media(min-height:30em){.masthead{position:sticky;top:0}html{scroll-padding-top:5rem}}
 .masthead :focus-visible{outline-color:var(--lakka)}
-.masthead-inner{display:flex;align-items:center;gap:1.2rem;min-height:4.5rem}
+.masthead-inner{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;min-height:4.25rem}
 .wordmark{display:inline-flex;align-items:center;gap:.6rem;margin-right:auto;text-decoration:none;font:800 2.15rem/.85 var(--face-display);letter-spacing:-.08em}
 .wordmark img{width:2.4rem;height:2.4rem;border:1px solid #75a797;border-radius:.7rem}
-.nav{display:flex;gap:1.1rem;font-weight:700;font-size:.95rem}
-.nav a,.nav-lang{color:var(--on-green-2);text-decoration:none;font-weight:700;font-size:.95rem}.nav a:hover,.nav-lang:hover,.nav a[aria-current="page"]{color:var(--tuohi);text-decoration:underline}
+summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}
+.nav{display:flex;align-items:center;gap:.15rem}
+.nav-drop{position:relative}
+.nav-drop>summary,.nav-top,.nav .lang{display:inline-flex;align-items:center;gap:.4rem;min-height:2.75rem;padding:.4rem .75rem;border-radius:.6rem;color:var(--on-green-2);font-weight:700;font-size:.95rem;text-decoration:none;transition:background-color .15s ease,color .15s ease}
+.nav-drop>summary:hover,.nav-top:hover,.nav .lang:hover,.nav-drop[open]>summary{color:var(--tuohi);background:var(--kuusi-3)}
+.nav-drop>summary.is-here,.nav-top[aria-current]{color:var(--tuohi);text-decoration:underline;text-decoration-color:var(--lakka);text-decoration-thickness:2px;text-underline-offset:.45em}
+.chevron{width:.7rem;height:.7rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s var(--ease)}[open]>summary .chevron{transform:rotate(180deg)}
+.nav-pop{position:absolute;top:calc(100% + .45rem);left:0;min-width:16rem;margin:0;padding:.4rem;list-style:none;background:var(--paper);color:var(--ink);border:1px solid var(--edge);border-radius:.9rem;box-shadow:0 1.2rem 2.4rem -1rem rgba(0,0,0,.35);transform-origin:top left;transition:opacity .16s var(--ease),transform .16s var(--ease)}
+@starting-style{.nav-drop[open] .nav-pop{opacity:0;transform:scale(.97) translateY(-.25rem)}}
+.nav-pop a{display:block;padding:.6rem .8rem;border-radius:.55rem;text-decoration:none;font-weight:700}
+.nav-pop a:hover{background:var(--tuohi)}
+.nav-pop a[aria-current]{background:var(--tuohi);box-shadow:inset 3px 0 0 var(--kuusi);color:var(--kuusi)}
+.nav-pop :focus-visible{outline-color:var(--kuusi)}
+.lang{display:inline-flex;align-items:center;gap:.45rem}
+.flag{width:1.3rem;height:.87rem;object-fit:cover;border-radius:.15rem;box-shadow:0 0 0 1px #ffffff40}
+.masthead .button-small{min-height:2.75rem;white-space:nowrap}
+.menu{display:none}
+.menu-button{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-width:2.75rem;min-height:2.75rem;padding:.4rem .7rem;border:1px solid var(--green-edge);border-radius:.7rem;font-weight:700;font-size:.95rem;transition:transform .16s var(--ease),background-color .15s ease}
+.menu-button:active{transform:scale(.97)}
+.menu[open]>.menu-button{background:var(--kuusi-3)}
+.burger{width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.burger line{transform-box:fill-box;transform-origin:center;transition:transform .2s var(--ease),opacity .15s var(--ease)}
+[open]>summary .burger line:nth-child(1){transform:translateY(5px) rotate(45deg)}[open]>summary .burger line:nth-child(2){opacity:0}[open]>summary .burger line:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.sheet{position:absolute;top:100%;left:0;right:0;max-height:calc(100dvh - 6rem);overflow:auto;overscroll-behavior:contain;background:var(--kuusi-2);border-bottom:1px solid #ffffff22;box-shadow:0 1.4rem 2rem -1rem rgba(0,0,0,.5);padding-block:.6rem 1.4rem;transition:opacity .2s var(--ease),transform .2s var(--ease)}
+@starting-style{.menu[open] .sheet{opacity:0;transform:translateY(-.6rem)}}
+.sheet-group{padding-block:.9rem .2rem}.sheet-group+.sheet-group{border-top:1px solid #ffffff1a}
+.sheet-group p{margin:0 0 .35rem;font-size:.8rem;font-weight:700;color:var(--on-green-2)}
+.sheet-group ul{margin:0;padding:0;list-style:none}
+.sheet-tiles ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem}
+.sheet-group a{display:flex;align-items:center;min-height:2.9rem;padding:.4rem 0;text-decoration:none;font-weight:700;font-size:1.06rem;color:var(--tuohi)}
+.sheet-tiles a{padding:.45rem .75rem;border:1px solid var(--green-edge);border-radius:.7rem;background:var(--kuusi)}
+.sheet-group a[aria-current]{color:var(--lakka);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.35em}
+.sheet-tiles a[aria-current]{color:var(--tuohi);border-color:var(--lakka);box-shadow:inset 0 0 0 1px var(--lakka)}
+.sheet-lang{display:flex;flex-wrap:wrap;gap:0 1.4rem;margin:.9rem 0 0;padding-top:.7rem;border-top:1px solid #ffffff1a}
+.sheet-lang .lang{min-height:2.75rem;font-size:1.06rem;color:var(--tuohi);text-decoration-color:var(--lakka)}
+[data-kbd] *{transition:none!important} /* opened from the keyboard: no motion */
+@media(max-width:70em){.nav{display:none}.menu{display:block}}
 .footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding-block:1rem 1.4rem;border-top:1px solid var(--edge);color:var(--muted);font-size:.88rem}
 
 /* A page's hero: words and a picture side by side on the green */
@@ -134,9 +171,8 @@ h1 span,h2 span{color:var(--lakka)}
   .tally,.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:640px){
-  .masthead .button-small{display:none}
-  .masthead-inner{flex-wrap:wrap;gap:.4rem 1.2rem;padding-block:.7rem}
-  .nav{order:3;flex-basis:100%;gap:1.3rem}.nav a{padding-block:.6rem}
+  .masthead-inner{min-height:3.75rem;gap:.5rem .6rem}
+  .wordmark{font-size:1.8rem;gap:.45rem}.wordmark img{width:2.1rem;height:2.1rem;border-radius:.6rem}
   .tally .t-big{grid-row:auto}
   .cards{grid-template-columns:1fr}
   .device{left:.5rem;right:.5rem;bottom:.5rem;width:auto;border-radius:1rem}
@@ -147,7 +183,9 @@ h1 span,h2 span{color:var(--lakka)}
   body:has(.device){padding-bottom:6.5rem}
   .pin{width:1.75rem;height:1.75rem;font-size:.82rem}
 }
-@media(prefers-reduced-motion:reduce){.button,.poju,.pin,.device-track li{transition:none}}
+@media(prefers-reduced-motion:reduce){.button,.poju,.pin,.device-track li{transition:none}.masthead *{transition:none!important}}
+@media(max-width:359px){.wordmark span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+@media(max-width:419px){.menu-word{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.menu-button{padding-inline:.6rem}}
 
 /* A contextual clip is its own control. It layers on the illustration without resizing either column. */
 .poju-scene{display:block;width:min(100%,11rem);margin:.65rem 0 0;padding:0;border:0;border-radius:.75rem;background:none;opacity:1}

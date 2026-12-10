@@ -220,9 +220,29 @@
     return wake;
   }
 
+  /* The menus are <details name="menu">, so they open and close without this, one at a time. It closes them on Esc (focus
+     back on the button), on a tap outside and when focus leaves, and marks one opened from the keyboard so it doesn't move. */
+  function menus(doc) {
+    const all = () => doc.querySelectorAll('details[data-menu]');
+    doc.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') { for (const m of all()) if (m.open) { m.open = false; m.querySelector('summary').focus(); } }
+      else if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('details[data-menu]>summary')) e.target.parentElement.dataset.kbd = '';
+    });
+    doc.addEventListener('pointerdown', (e) => {
+      const s = e.target.closest('details[data-menu]>summary');
+      if (s) delete s.parentElement.dataset.kbd;
+      for (const m of all()) if (m.open && !m.contains(e.target)) m.open = false;
+    });
+    doc.addEventListener('focusout', (e) => {
+      const m = e.target.closest?.('details[data-menu]');
+      if (m?.open && e.relatedTarget && !m.contains(e.relatedTarget)) m.open = false;
+    });
+  }
+
   if (root.document) {
     const doc = root.document;
     scenes(doc, root); // first, so a guide's device can't keep the scenes from playing
     device(doc, root, poju(doc, root));
+    menus(doc);
   }
 })(typeof globalThis !== 'undefined' ? globalThis : this);

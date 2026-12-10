@@ -1,0 +1,3 @@
+{{- /* The same page in each other language, its flag (the language's params.flag) beside the language's name: a flag
+       alone is a country, not a language. */ -}}
+{{- range .Translations }}<a class="lang" href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}">{{ with .Language.Params.flag }}<img class="flag" src="{{ (resources.Get . | fingerprint).RelPermalink }}" width="21" height="14" alt="">{{ end }}{{ .Language.Params.switchLabel }}</a>{{ end -}}
