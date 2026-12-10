@@ -17,6 +17,4 @@ Part of AGENTS.md, with its authority: AGENTS.md says when to read it.
   removes the old one.
 - **Motion** builds on Emil Kowalski's rules, with /animate where motion
   matters to the design. Every movement has a still that says the same thing,
-  shown when motion is reduced. A PR that adds or changes motion offers
-  /review-animations in its Needs you (only the user can start it), and the
-  work goes on meanwhile.
+  shown when motion is reduced.

@@ -11,6 +11,7 @@ those roles to the label strings used in this repository.
 | `ready-for-human`          | `ready-for-human` | Requires human implementation            |
 | `wontfix`                  | `wontfix`         | Will not be actioned                     |
 
-The issue forms add `needs-triage` to every new report. `ready-for-agent`
+The issue forms add `needs-triage` to every new report once that label
+exists. `ready-for-agent`
 lets an agent take the issue, after its claim (AGENTS.md, "Claims and
 Hand-overs").

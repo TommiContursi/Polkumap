@@ -64,6 +64,11 @@ comments are public the moment they are pushed.
 - **The smallest change that fully solves the task.** No option, wrapper or
   setting nobody asked for. Comments say why, in one line, where the code
   can't show it.
+- **Where a skill differs from this file, this file wins:** the user decides
+  scope and order, progress goes in Hand-overs, a skill's review step runs
+  only where docs/agents/pull-requests.md asks for one, a skill this
+  repository doesn't have (such as `tdd`) is skipped, and only the user
+  merges.
 
 ## Pull requests
 
