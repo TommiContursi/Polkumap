@@ -1,0 +1,45 @@
+---
+title: "Polku – one map for everything outdoors"
+description: "A free map and route planner for cycling, running, hiking, paddling and swimming. The weather for when you’re on the route. No account."
+translationKey: "front"
+layout: "front"
+h1: "One map for everything outdoors"
+lede: "Polku brings together trail maps, route planning and the weather. Ride, run, hike, paddle or swim, or all of them on one route. Free, with no account."
+seeFeatures: "What Polku does"
+hero:
+  shot: "uphill.webp"
+  alt: "Polku’s map: trails and climbs coloured by gradient over the terrain map."
+  phone: "phone-roundtrip.webp"
+counts:
+  heading: "All of it on one map"
+  lede: "Polku brings together open data you’d otherwise look for in ten places. Counted from Polku’s code and data."
+  note: "Counted on 2026-12-09."
+  items:
+    - fact: "map_layers"
+      size: "big"
+      text: "map layers: trail details, lighting, fairways, depths, traffic, property lines …"
+    - fact: "base_maps"
+      text: "base maps, from the National Land Survey’s terrain map to aerial photos and Norway’s sea chart"
+    - fact: "weather_layers"
+      text: "weather layers: rain, clouds, thunder, wind, temperature, snow and the weather at places"
+    - fact: "sports"
+      text: "sports: mountain biking, gravel, road, hiking, trail running, running, paddling and swimming"
+    - fact: "lakes"
+      text: "lakes with Syke’s soundings (about): a paddling route goes round the shallows"
+    - fact: "fi_routing_mb"
+      size: "wide"
+      unit: "MB"
+      text: "all of Finland’s routing data on your phone, routed with no connection (terrain {fi_terrain_gb} GB, the National Land Survey’s map {fi_mml_gb} GB)"
+    - fact: "forecast_days"
+      size: "wide"
+      unit: "days"
+      text: "of forecast for your route, and a {timeline_h}-hour timeline on the map"
+features:
+  heading: "What Polku does"
+  lede: "All of it works in the browser, on a phone or a computer. Nothing to install, no account."
+privacy:
+  heading: "No account. No cookies"
+  lede: "Your routes and settings stay on your device. Polku runs on open data: OpenStreetMap, the National Land Survey of Finland, the Finnish Meteorological Institute, the Finnish Transport Infrastructure Agency and Syke."
+end:
+  heading: "Where to next?"
+---

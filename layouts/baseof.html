@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="{{ .Language.Lang }}">
+<head>
+{{ partial "head.html" . }}
+{{- block "data" . }}{{ end }}
+</head>
+<body>
+  <a class="skip" href="#content">{{ T "skip" }}</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="wordmark" href="{{ (site.GetPage site.Language.Params.frontPage).RelPermalink }}" aria-label="{{ T "home" }}"><img src="{{ (resources.Get "_p/img/mark.svg" | fingerprint).RelPermalink }}" width="48" height="48" alt=""><span>polku</span></a>
+      <nav class="nav" aria-label="{{ T "nav" }}">
+        {{- range site.Menus.main }}<a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>{{ end -}}
+      </nav>
+      {{- range .Translations }}
+      <a class="nav-lang" href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}">{{ .Language.Params.switchLabel }}</a>
+      {{- end }}
+      <a class="button button-lakka button-small" href="/">{{ T "openMap" }}</a>
+    </div>
+  </header>
+  <main id="content">
+{{ block "main" . }}{{ end }}
+  </main>
+  <footer class="shell footer"><span>{{ T "footer" }}</span><span>{{ T "credits" }}</span></footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+{{ define "data" }}
+{{- $features := slice }}
+{{- range hugo.Data.features.sections }}{{ $features = $features | append (index . $.Language.Lang).name }}{{ range (index . $.Language.Lang).items }}{{ $features = $features | append (partial "facts.html" (dict "s" .)) }}{{ end }}{{ end }}
+{{- range hugo.Data.features.cards }}{{ range (index . $.Language.Lang).items }}{{ $features = $features | append (partial "facts.html" (dict "s" .)) }}{{ end }}{{ end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebApplication" "name" "Polku" "url" "https://polkumap.com/" "description" .Description "inLanguage" .Language.Lang "applicationCategory" "TravelApplication" "operatingSystem" "Any" "isAccessibleForFree" true "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "EUR") "featureList" $features | jsonify | safeJS }}</script>
+{{ end }}
+
+{{ define "main" }}
+{{- $p := .Params }}{{ $lang := .Language.Lang }}
+    <section class="band band-green" aria-labelledby="h1">
+      <div class="shell hero">
+        <div>
+          <h1 id="h1">{{ $p.h1 }}<span aria-hidden="true">.</span></h1>
+          <p class="lede">{{ $p.lede }}</p>
+          <div class="actions">
+            <a class="button button-lakka" href="/">{{ T "openMap" }} <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></a>
+            <a class="button button-line" href="#features">{{ $p.seeFeatures }}</a>
+          </div>
+        </div>
+        <figure class="hero-shot">
+          <div class="screen">{{ partial "shot.html" (dict "src" $p.hero.shot "alt" $p.hero.alt "first" true "sizes" "(max-width: 900px) calc(100vw - 3.6rem), 43rem") }}</div>
+          {{ partial "shot.html" (dict "src" $p.hero.phone "alt" "" "class" "phone" "widths" (slice 180 360) "sizes" "(max-width: 900px) 24vw, 10rem") }}
+          {{ partial "poju.html" (dict "class" "poju") }}
+        </figure>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="counts-h" data-figures>
+      <div class="shell">
+        <div class="head"><h2 id="counts-h">{{ $p.counts.heading }}<span aria-hidden="true">.</span></h2><p class="lede">{{ $p.counts.lede }}</p></div>
+        <ul class="tally">
+          {{- range $p.counts.items }}
+          {{- $f := index hugo.Data.facts .fact }}{{ if not $f }}{{ errorf "%s: no fact %q in data/facts.json" $.File.Path .fact }}{{ end }}
+          <li{{ with .size }} class="t-{{ . }}"{{ end }}><b>{{ partial "number.html" $f.value }}{{ with .unit }}<small> {{ . }}</small>{{ end }}</b><span>{{ partial "facts.html" (dict "s" .text) }}</span></li>
+          {{- end }}
+        </ul>
+        <p class="note">{{ $p.counts.note }}</p>
+      </div>
+    </section>
+
+    <section class="band band-paper" id="features" aria-labelledby="feat-h">
+      <div class="shell">
+        <div class="head"><h2 id="feat-h">{{ $p.features.heading }}</h2><p class="lede">{{ $p.features.lede }}</p></div>
+        {{- range hugo.Data.features.sections }}
+        {{- $w := index . $lang }}{{ $phone := eq .kind "phone" }}
+        <div class="feature{{ if $phone }} feature-phone{{ end }}">
+          <div class="shot{{ if eq .kind "crop" }} shot-crop{{ end }}{{ if $phone }} shot-phone{{ end }}">
+            {{- partial "shot.html" (dict "src" .shot "alt" $w.name "widths" (cond $phone (slice 300 480 600) (slice 480 640 960 1440)) "sizes" (cond $phone "17rem" "(max-width: 900px) calc(100vw - 3rem), 42rem")) }}
+            {{- with .scene }}{{ partial "poju-scene.html" (dict "kind" . "face" (cond (eq . "bike") "right" "left") "placement" . "label" (T (printf "watch%s" (title .)))) }}{{ end -}}
+          </div>
+          <div><h3>{{ $w.name }}</h3><p>{{ partial "facts.html" (dict "s" $w.line) }}{{ with $w.link }} <a href="{{ (site.GetPage .page).RelPermalink }}">{{ .text }}</a>{{ end }}</p>
+            <ul class="ticks">{{ range $w.items }}<li>{{ partial "facts.html" (dict "s" .) }}</li>{{ end }}</ul></div>
+        </div>
+        {{- end }}
+        <div class="cards">
+          {{- range hugo.Data.features.cards }}{{ $w := index . $lang }}
+          <div class="card"><h3>{{ $w.name }}</h3><ul class="ticks">{{ range $w.items }}<li>{{ partial "facts.html" (dict "s" .) }}</li>{{ end }}</ul></div>
+          {{- end }}
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-green" aria-labelledby="priv-h">
+      <div class="shell head">
+        <h2 id="priv-h">{{ $p.privacy.heading }}<span aria-hidden="true">.</span></h2>
+        <p class="lede">{{ $p.privacy.lede }}</p>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="end-h">
+      <div class="shell teaser">
+        <h2 id="end-h">{{ $p.end.heading }}</h2>
+        <a class="button button-lakka" href="/">{{ T "openMap" }} <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></a>
+      </div>
+    </section>
+{{ end }}

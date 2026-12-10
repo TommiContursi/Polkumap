@@ -1,0 +1,21 @@
+# Criterion 2's test: a Swedish language from this one block, with no template change.
+# Build: hugo --config hugo.toml,tools/sv/hugo.toml -d <dir>
+[languages.sv]
+weight = 3
+contentDir = "tools/sv/content"
+label = "Svenska"
+[languages.sv.params]
+switchLabel = "På svenska"
+frontPage = "/guider/paddla"
+[[languages.sv.menus.main]]
+name = "Paddlingsguide"
+pageRef = "/guider/paddla"
+weight = 1
+
+# a mount replaces the default one, so the pages' own strings are mounted again beside Swedish
+[[module.mounts]]
+source = "i18n"
+target = "i18n"
+[[module.mounts]]
+source = "tools/sv/i18n"
+target = "i18n"

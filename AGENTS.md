@@ -57,6 +57,9 @@ comments are public the moment they are pushed.
 - **Every file a page uses is served from polkumap.com,** under the pages'
   own prefix, and no page has an inline script: the map's Content Security
   Policy then needs nothing new.
+- **Build and check:** `hugo --panicOnWarning`, then `node tools/check.mjs`
+  (the pages' own rules, listed at its top) and `node --test
+  tools/check.test.mjs`. CI runs them on every PR.
 - **UI work** (anything people see: layout, type, spacing, motion, Poju)
   follows [docs/agents/ui-work.md](docs/agents/ui-work.md).
 - **Evaluate tools when they improve the result;** ask the user before

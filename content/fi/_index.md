@@ -1,0 +1,45 @@
+---
+title: "Polku – yksi kartta kaikkeen ulkoiluun"
+description: "Maksuton kartta ja reittisuunnittelija pyöräilyyn, juoksuun, vaellukseen, melontaan ja uintiin. Sää sille ajalle, kun olet reitillä. Ei tiliä."
+translationKey: "front"
+layout: "front"
+h1: "Yksi kartta kaikkeen ulkoiluun"
+lede: "Polku yhdistää maastokartat, reittisuunnittelun ja sään. Pyöräile, juokse, vaella, melo tai ui, tai tee kaikkea samalla reitillä. Maksuton, ilman tiliä."
+seeFeatures: "Mitä Polku osaa"
+hero:
+  shot: "uphill.webp"
+  alt: "Polun kartta: polut ja nousut värjättynä jyrkkyyden mukaan maastokartan päällä."
+  phone: "phone-roundtrip.webp"
+counts:
+  heading: "Kaikki yhdellä kartalla"
+  lede: "Polku kokoaa avoimen datan, jota muuten etsisit kymmenestä palvelusta. Laskettu Polun koodista ja datasta."
+  note: "Laskettu 2026-12-09."
+  items:
+    - fact: "map_layers"
+      size: "big"
+      text: "karttatasoa: polkujen tiedot, valaistus, väylät, syvyydet, liikenne, kiinteistörajat …"
+    - fact: "base_maps"
+      text: "taustakarttaa, Maanmittauslaitoksen maastokartasta ilmakuviin ja Norjan merikarttaan"
+    - fact: "weather_layers"
+      text: "säätasoa: sade, pilvet, ukkonen, tuuli, lämpötila, lumi ja sää paikkakunnilla"
+    - fact: "sports"
+      text: "lajia: maastopyöräily, gravel, maantie, vaellus, polkujuoksu, juoksu, melonta ja uinti"
+    - fact: "lakes"
+      text: "järveä Syken syvyysluotauksin (noin): melontareitti kiertää matalikot"
+    - fact: "fi_routing_mb"
+      size: "wide"
+      unit: "MB"
+      text: "koko Suomen reititysdata puhelimeen, ja reitit lasketaan ilman verkkoa (maasto {fi_terrain_gb} GB, Maanmittauslaitoksen kartta {fi_mml_gb} GB)"
+    - fact: "forecast_days"
+      size: "wide"
+      unit: "pv"
+      text: "sääennuste reitille, ja kartalla {timeline_h} tunnin aikajana"
+features:
+  heading: "Mitä Polku osaa"
+  lede: "Kaikki alla oleva toimii selaimessa, puhelimessa ja tietokoneella. Ei asennusta, ei tiliä."
+privacy:
+  heading: "Ei tiliä. Ei evästeitä"
+  lede: "Reitit ja asetukset pysyvät laitteellasi. Polku käyttää avointa dataa: OpenStreetMap, Maanmittauslaitos, Ilmatieteen laitos, Väylävirasto ja Syke."
+end:
+  heading: "Mihin lähdet seuraavaksi?"
+---

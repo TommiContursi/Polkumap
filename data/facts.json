@@ -1,0 +1,13 @@
+{
+ "_note": "Every number a page shows comes from here, with where it was counted, so anyone can count it again. A page names a fact as {key}; tools/check.mjs fails a page that shows any other number.",
+ "sports": {"value": 8, "counted": "2026-12-09", "source": "Polku's sports: mountain biking, gravel, road, hiking, trail running, running, paddling and swimming"},
+ "map_layers": {"value": 42, "counted": "2026-12-09", "source": "The switches under Layers → More, less 3D's three and the weather's"},
+ "weather_layers": {"value": 7, "counted": "2026-12-09", "source": "Layers → More, Weather: rain, clouds, thunder, wind, temperature, snow depth and the weather at places"},
+ "base_maps": {"value": 12, "counted": "2026-12-09", "source": "The base maps Polku offers"},
+ "lakes": {"value": 1900, "counted": "2026-12-09", "source": "Polku's README, Water routes: Syke's soundings, about 1,900 lakes"},
+ "fi_routing_mb": {"value": 127, "counted": "2026-12-09", "source": "Polku's README, Offline and sharing: all of Finland's routing data, about 127 MB"},
+ "fi_terrain_gb": {"value": 2.6, "counted": "2026-12-09", "source": "Polku's README, Offline and sharing: all of Finland's terrain, about 2.6 GB"},
+ "fi_mml_gb": {"value": 8.5, "counted": "2026-12-09", "source": "Polku's README, Offline and sharing: the National Land Survey's map, 8.5 GB"},
+ "forecast_days": {"value": 10, "counted": "2026-12-09", "source": "Polku's README, Weather and conditions: the forecast reaches ten days ahead"},
+ "timeline_h": {"value": 48, "counted": "2026-12-09", "source": "Polku's README, Weather and conditions: a 48-hour map timeline"}
+}

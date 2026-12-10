@@ -1,0 +1,218 @@
+'use strict';
+/* The pages' moving parts: Poju wherever a page has him, his scenes beside the pictures, and on a guide his field
+   device in the corner. Poju shows a still until someone reaches for him: his sprite sheet loads only then. */
+(function (root) {
+  const sceneTimings = Object.freeze({
+    paddle: [130, 110, 150, 110, 130, 110, 150, 110],
+    bike: [120, 120, 120, 120, 120, 120, 120, 120],
+    map: [360, 320, 380, 320, 280, 320, 580, 1640],
+  });
+  const sceneFace = (value) => (value === 'left' ? 'left' : 'right');
+  function sceneFrame(times, elapsed) {
+    for (let frame = 0; frame < times.length; frame++) {
+      if (elapsed < times[frame]) return frame;
+      elapsed -= times[frame];
+    }
+    return null;
+  }
+
+  /* Poju's field device on a guide: as a part of the page (data-step) reaches the middle of the screen, he acts it
+     out, says one line and shows the numbers that matter there; a pin on a picture makes him look at it and explain it. */
+  function device(doc, win, wake) {
+    const box = doc.querySelector('[data-device]'), data = doc.getElementById('opas');
+    if (!box || !data) return;
+    const steps = Object.fromEntries(JSON.parse(data.textContent).map((s) => [s.id, s]));
+    const msg = box.querySelector('[data-device-msg]'), read = box.querySelector('[data-device-read]'), track = box.querySelector('[data-device-track]');
+    const toggle = box.querySelector('[data-device-toggle]'), canvas = box.querySelector('[data-poju]');
+    let current = null, hidden = false, pinnedUntil = 0;
+    for (const id of Object.keys(steps)) { const li = doc.createElement('li'); li.dataset.id = id; track.append(li); }
+    const act = (state) => { if (canvas.poju && !hidden) try { canvas.poju.play(state); } catch { /* an unknown state only skips the gesture */ } };
+    function show(id) {
+      if (!steps[id] || id === current) return;
+      current = id;
+      msg.textContent = steps[id].msg;
+      canvas.poju?.clearLook();
+      read.replaceChildren(...steps[id].read.map(([k, v]) => { const d = doc.createElement('div'), dt = doc.createElement('dt'), dd = doc.createElement('dd'); dt.textContent = k; dd.textContent = v; d.append(dt, dd); return d; }));
+      for (const li of track.children) li.classList.toggle('on', li.dataset.id === id);
+      act(steps[id].state);
+    }
+    function fold(next) {
+      hidden = next;
+      box.classList.toggle('is-folded', hidden);
+      toggle.setAttribute('aria-expanded', String(!hidden));
+      toggle.textContent = hidden ? box.dataset.show : box.dataset.hide;
+      if (canvas.poju) hidden ? canvas.poju.pause() : canvas.poju.resume();
+    }
+    fold(win.matchMedia('(max-width: 640px)').matches);
+    canvas.addEventListener('poju-ready', () => {
+      if (hidden) canvas.poju.pause();
+      else if (current) act(steps[current].state);
+    });
+    // the sheet loads when the reader moves on with the device open, or reaches for it or a pin
+    const reach = () => { if (!hidden) wake(canvas); };
+    win.addEventListener('scroll', reach, { passive: true, once: true });
+    box.addEventListener('pointerenter', () => wake(canvas), { once: true });
+    for (const pin of doc.querySelectorAll('.pin[data-tip]')) {
+      const explain = () => {
+        pinnedUntil = win.performance.now() + 450;
+        canvas.poju?.stop();
+        msg.textContent = pin.dataset.tip;
+        for (const o of doc.querySelectorAll('.pin.on')) o.classList.remove('on');
+        pin.classList.add('on');
+        const b = pin.getBoundingClientRect();
+        if (canvas.poju && !hidden) canvas.poju.lookAt(b.left + b.width / 2, b.top + b.height / 2);
+      };
+      pin.addEventListener('pointerenter', explain); pin.addEventListener('focus', explain);
+      pin.addEventListener('click', () => { fold(false); wake(canvas); explain(); });
+    }
+    toggle.addEventListener('click', () => { fold(!hidden); if (!hidden) { wake(canvas); if (current) act(steps[current].state); } });
+    // the part of the page in the middle of the screen is the current step
+    const io = new win.IntersectionObserver((es) => {
+      const seen = es.filter((e) => e.isIntersecting).map((e) => e.target.dataset.step);
+      if (seen.length && win.performance.now() > pinnedUntil) show(seen[seen.length - 1]);
+    }, { rootMargin: '-45% 0px -45% 0px' });
+    for (const el of doc.querySelectorAll('[data-step]')) io.observe(el);
+    show(Object.keys(steps)[0]);
+  }
+
+  function scenes(doc, win) {
+    const reduce = win.matchMedia('(prefers-reduced-motion: reduce)');
+    let active = null;
+    const clips = new Map();
+    function stop(keepLast = false) {
+      if (!active) return;
+      const { animation, poster, raf } = active;
+      win.cancelAnimationFrame(raf);
+      if (!keepLast) { animation.hidden = true; poster.hidden = false; }
+      active = null;
+    }
+    function play(el) {
+      if (reduce.matches || doc.hidden) return;
+      if (active?.el === el) return;
+      stop();
+      const times = sceneTimings[el.dataset.scene];
+      const animation = el.querySelector('canvas'), poster = el.querySelector('img');
+      const ctx = animation.getContext('2d');
+      if (!times || !ctx) return;
+      let atlas = clips.get(el.dataset.atlas);
+      if (!atlas) {
+        const image = new win.Image();
+        atlas = new Promise((ok, no) => {
+          image.onload = () => (image.naturalWidth === 2560 && image.naturalHeight === 240 ? ok(image) : no());
+          image.onerror = no;
+          image.src = el.dataset.atlas;
+        });
+        clips.set(el.dataset.atlas, atlas);
+      }
+      const playback = { el, animation, poster, raf: 0 };
+      active = playback;
+      atlas.then((image) => {
+        if (active !== playback) return;
+        const cycle = times.reduce((a, b) => a + b, 0), cycles = el.dataset.scene === 'map' ? 1 : 2;
+        let start = null, previous = -1;
+        const tick = (now) => {
+          if (active !== playback) return;
+          start ??= now;
+          const time = now - start;
+          if (time >= cycle * cycles) { stop(el.dataset.scene === 'map'); return; }
+          const frame = sceneFrame(times, time % cycle);
+          if (previous !== frame) {
+            ctx.clearRect(0, 0, 320, 240);
+            ctx.drawImage(image, frame * 320, 0, 320, 240, 0, 0, 320, 240);
+            animation.dataset.frame = String(frame);
+            previous = frame;
+          }
+          poster.hidden = true;
+          animation.hidden = false;
+          playback.raf = win.requestAnimationFrame(tick);
+        };
+        playback.raf = win.requestAnimationFrame(tick);
+      }).catch(() => { clips.delete(el.dataset.atlas); if (active === playback) stop(); });
+    }
+    const items = [...doc.querySelectorAll('[data-scene]')];
+    for (const el of items) {
+      el.dataset.face = sceneFace(el.dataset.face);
+      el.addEventListener('pointerenter', (evt) => { if (evt.pointerType === 'mouse' && evt.buttons === 0) play(el); });
+      el.addEventListener('click', () => play(el));
+    }
+    const motion = () => {
+      if (reduce.matches) stop();
+      for (const el of items) {
+        el.disabled = reduce.matches;
+        if (reduce.matches) { el.querySelector('canvas').hidden = true; el.querySelector('img').hidden = false; }
+      }
+    };
+    motion();
+    reduce.addEventListener('change', motion);
+    doc.addEventListener('visibilitychange', () => { if (doc.hidden) stop(); });
+    if (win.IntersectionObserver) {
+      const io = new win.IntersectionObserver((entries) => {
+        if (active && entries.some((ent) => ent.target === active.el && !ent.isIntersecting)) stop();
+      });
+      for (const el of items) io.observe(el);
+    }
+  }
+
+  /* Poju: each canvas shows his still at once; wake() loads the sheet and brings him to life. */
+  function poju(doc, win) {
+    const canvases = [...doc.querySelectorAll('[data-poju]')];
+    const visible = new WeakMap();
+    for (const canvas of canvases) {
+      const still = new win.Image();
+      still.onload = () => {
+        if (canvas.poju) return;
+        const ctx = canvas.getContext('2d');
+        if (sceneFace(canvas.dataset.face) === 'left') { ctx.translate(canvas.width, 0); ctx.scale(-1, 1); }
+        ctx.drawImage(still, 0, 0, canvas.width, canvas.height);
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        canvas.classList.add('is-ready');
+      };
+      still.src = canvas.dataset.still;
+    }
+    function wake(canvas) {
+      if (canvas.poju || !win.PolkuPoju) return;
+      const box = canvas.closest('[data-device]');
+      const pointerTarget = canvas.closest('.hero-shot');
+      const p = win.PolkuPoju.createPoju(canvas, {
+        src: canvas.dataset.src, facing: () => (box && win.matchMedia('(max-width: 640px)').matches ? 'right' : sceneFace(canvas.dataset.face)), pointerTarget, followPointer: !!pointerTarget && !box,
+      });
+      canvas.poju = p;
+      p.ready.then(() => {
+        canvas.classList.add('is-ready');
+        if (box) canvas.dispatchEvent(new win.Event('poju-ready'));
+        else {
+          p.play(canvas.dataset.play || 'waving');
+          if (visible.get(canvas) === false) p.pause();
+        }
+      }).catch(() => { delete canvas.poju; });
+    }
+    // the hero's Poju wakes when a pointer comes over the picture or a finger touches it
+    for (const canvas of canvases) {
+      const hero = canvas.closest('.hero-shot');
+      if (!hero) continue;
+      const go = () => wake(canvas);
+      hero.addEventListener('pointerover', go, { once: true });
+      hero.addEventListener('pointerdown', go, { once: true });
+    }
+    if (win.IntersectionObserver) {
+      const io = new win.IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          visible.set(entry.target, entry.isIntersecting);
+          if (entry.target.closest('[data-device]')) continue;
+          if (entry.isIntersecting) entry.target.poju?.resume(); else entry.target.poju?.pause();
+        }
+      });
+      for (const canvas of canvases) io.observe(canvas);
+    }
+    return wake;
+  }
+
+  const api = { sceneFrame, sceneTimings, sceneFace };
+  if (!root.document) root.PolkuFront = api; // (tools: node can load this file)
+  else {
+    const doc = root.document;
+    const wake = poju(doc, root);
+    device(doc, root, wake);
+    scenes(doc, root);
+  }
+})(typeof globalThis !== 'undefined' ? globalThis : this);

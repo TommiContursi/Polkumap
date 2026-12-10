@@ -1,0 +1,3 @@
+{{- /* A number in the page's language: 1 900 and 2,6 in Finnish, 1,900 and 2.6 in English. */ -}}
+{{- $p := 0 }}{{ with index (split (string .) ".") 1 }}{{ $p = len . }}{{ end }}
+{{- return lang.FormatNumber $p . }}

@@ -10,12 +10,12 @@ are licensed apart.
   [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
   (CC BY 4.0). Credit them as "Polku (polkumap.com)", with a link.
 
-**Outside both:** Poju (the character, his sprites, stills and scenes) and
-the Polku name and logo. They are © 2026 Tommi Contursi, all rights
+**Outside both:** Poju (the character, his sprites, stills and scenes in
+`assets/_p/poju/`) and the Polku name and logo (`assets/_p/img/mark.svg`). They are © 2026 Tommi Contursi, all rights
 reserved: use them only to refer to Polku.
 
-**Others' work** keeps its own licence: the fonts are under the SIL Open
-Font License, beside them in the repository, and each agent skill under
+**Others' work** keeps its own licence: the fonts in `assets/_p/fonts/` are
+under the SIL Open Font License, beside them, and each agent skill under
 `.agents/skills/` has its own MIT licence in its folder. The map data shown
 in the screenshots is credited on the pages: © OpenStreetMap contributors
 (ODbL), the National Land Survey of Finland (CC BY 4.0) and the other

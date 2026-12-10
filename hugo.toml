@@ -1,0 +1,55 @@
+baseURL = "https://polkumap.com/"
+title = "Polku"
+# English sits at the root beside the map, Finnish under /fi/. The map owns /, so the English home is never
+# rendered (content/en/_index.md) and the English front page is /about/.
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+disableDefaultLanguageRedirect = true
+# Only pages and the one sitemap (content/en/sitemap.md): no lists, feeds, 404 or robots.txt, which are the map's.
+disableKinds = ["taxonomy", "term", "rss", "section", "404", "robotsTXT", "sitemap"]
+refLinksErrorLevel = "ERROR"
+printI18nWarnings = true
+enableGitInfo = false
+
+[languages.en]
+weight = 1
+contentDir = "content/en"
+label = "English"
+[languages.en.params]
+switchLabel = "In English"
+frontPage = "/about"
+[[languages.en.menus.main]]
+name = "Paddling guide"
+pageRef = "/guides/paddling-route"
+weight = 1
+
+[languages.fi]
+weight = 2
+contentDir = "content/fi"
+label = "Suomi"
+[languages.fi.params]
+switchLabel = "Suomeksi"
+frontPage = "/"
+[[languages.fi.menus.main]]
+name = "Melontaopas"
+pageRef = "/oppaat/melontareitti"
+weight = 1
+
+[outputFormats.sitemap]
+mediaType = "application/xml"
+baseName = "sitemap"
+isPlainText = true
+noUgly = true
+
+[imaging]
+resampleFilter = "Lanczos"
+[imaging.webp]
+quality = 60
+
+[markup.goldmark.renderer]
+unsafe = false
+[markup.goldmark.parser]
+wrapStandAloneImageWithinParagraph = false
+
+[build]
+noJSConfigInAssets = true

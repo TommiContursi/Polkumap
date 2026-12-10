@@ -1,0 +1,3 @@
+{{- /* Poju: his still at once, his sheet when someone reaches for him (pages.js). Takes class, face, play. */ -}}
+<canvas class="{{ .class }}" width="192" height="208" aria-hidden="true" data-poju data-face="{{ .face | default "left" }}" data-play="{{ .play | default "waving" }}" data-still="{{ (resources.Get "_p/poju/poju-still.webp" | fingerprint).RelPermalink }}" data-src="{{ (resources.Get "_p/poju/poju-v2.webp" | fingerprint).RelPermalink }}"></canvas>
+{{- /**/ -}}

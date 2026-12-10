@@ -1,0 +1,60 @@
+# Polku's pages: their design system
+
+The pages beside the map (the front page, the sport pages and Poju's guides) have a design system of their own, apart
+from the map's. They share the map's two typefaces and the brand's colours. Everything below is in
+`assets/_p/css/pages.css`, written once; a page adds no styles of its own.
+
+## Tokens (`:root`)
+
+- **Colours:** Kuusi `#024237` (and `--kuusi-2`, `--kuusi-3`), Lakka `#febf1f`, Tuohi `#fdf4e7` (the page), Paper `#fffaf2`,
+  Ink `#271e18`, Muted `#41574b`, Edge `#dbd3c3`, on-green words `--on-green`, `--on-green-2`.
+- **Type:** `--face-display` Bricolage Grotesque for headings and figures, `--face-text` Atkinson Hyperlegible Next for words,
+  as in the map. Sizes `--step-1` (h3), `--step-2` (h2), `--step-3` (h1), `--figure` (a counted number). Both fonts are
+  cut down to the characters English and Finnish need; a new language checks its letters are in them.
+- **Space and shape:** `--gap`, `--section` (a band's padding), `--radius`, `--shadow`, `--ease`.
+
+## Parts
+
+| Part | Classes | Used for |
+|---|---|---|
+| Band | `.band`, `.band-green` (Kuusi with contour lines), `.band-paper` | every section |
+| Section head | `.head` (h2 beside its `.lede`) | a section's opening |
+| Hero | `.hero`, `.hero-shot`, `.screen`, `.phone`, `.crumbs` (the page's kind) | a page's first band |
+| Buttons | `.button-lakka` (the one action), `.button-small` | actions |
+| Feature | `.feature` (`.feature-phone`), `.shot` (`.shot-crop`, `.shot-phone`), `.ticks` | a feature with its picture and list |
+| Words | `.prose` | a sport page's Markdown: headings, paragraphs, lists as ticks, its pictures |
+| Card | `.cards`, `.card`, `.step-n` | features without a picture, a guide's steps |
+| Figures | `.tally` (`.t-big`, `.t-wide`), `.teaser` | what Polku has, a closing line with the action |
+| Poju | `.poju` (the sprite), `.poju-scene` (a scene beside a picture) | Poju |
+| Field guide | `.device` (with `data-step` on the guide's parts), `.pin` on a `.shot` | Poju in a guide's corner, saying what the part in view is about; a pin makes him look at it and explain it |
+| Notes | `.lede`, `.note` | under a heading, sources |
+
+## Structure
+
+- **The front page** says what Polku is and does, and leads on.
+- **Sport pages** say what Polku does for one sport, for searches like "maastopyöräilykartta": a hero, then the words in
+  Markdown, then the action again.
+- **Poju's guides** take one trip from start to finish, for searches like "melontareitin suunnittelu".
+
+## Rules
+
+- **Numbers come from data.** A page names a number as `{key}` from `data/facts.json`; `tools/check.mjs` fails a section
+  marked `data-figures` that shows any other number, or other numbers than its other languages.
+- **Words come from the content files,** one per page per language; the templates have no words of their own, and the
+  interface strings are in `i18n/`.
+- **A desktop screenshot never shows the planner at the bottom:** use `.shot-crop`, which keeps the map's top.
+- **Lakka is for the one action and the winning number.**
+- **Poju appears where he helps:** in a page's hero, beside the picture he acts out, and on a guide as the field guide in
+  the corner, which folds away. He is a still picture until someone reaches for him; without his sprite the page reads the
+  same.
+
+### Poju in context
+
+- Keep the corner and hero Poju facing the page, with a left-facing rest pose when placed to the right of content. Only
+  the hero or an explicit guide pin steers his gaze.
+- A scene belongs next to the thing it illustrates: a map opening in the guides, the bike by the trails, the kayak by the
+  water. Keep the shot, labels and buttons unobstructed. On a phone, the folded device stays away from the right-hand hero
+  art, and when opened, its tiny Poju faces the adjacent text. A new copy in the same viewport needs a distinct job.
+- A scene pairs a WebP still with an eight-frame strip in `assets/_p/poju/`. Only one scene plays at once; a scene can be
+  replayed, and stays a still when motion is reduced. The guide device starts folded on a phone and can be opened from a
+  picture pin.

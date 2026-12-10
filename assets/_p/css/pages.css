@@ -1,0 +1,169 @@
+/* Polku's pages: one stylesheet for every page, inlined in each (DESIGN.md). Tokens once, then the parts every page
+   builds from: a band (a section's colour), a section head, buttons, a feature with its list, cards, the tally,
+   Poju and his field device. A page adds no styles of its own. Hugo fills in the files' hashed addresses. */
+@font-face{font-family:"Bricolage Grotesque";src:url("{{ (resources.Get "_p/fonts/bricolage-grotesque-700.woff2" | fingerprint).RelPermalink }}") format("woff2");font-weight:400 800;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible Next";src:url("{{ (resources.Get "_p/fonts/atkinson-hyperlegible-next.woff2" | fingerprint).RelPermalink }}") format("woff2");font-weight:400 700;font-display:swap}
+
+/* Tokens: the brand's colours, the type and the spaces */
+:root{
+  color-scheme:light;
+  --kuusi:#024237;--kuusi-2:#01322a;--kuusi-3:#0b594a;--lakka:#febf1f;--lakka-2:#ffd04f;--tuohi:#fdf4e7;--paper:#fffaf2;
+  --ink:#271e18;--muted:#41574b;--edge:#dbd3c3;--on-green:#dde9df;--on-green-2:#b5d8cb;--green-edge:#4f8676;
+  --face-display:"Bricolage Grotesque",system-ui,sans-serif;--face-text:"Atkinson Hyperlegible Next",system-ui,sans-serif; /* DESIGN.md, Typography */
+  --step-1:clamp(1.3rem,2.2vw,1.7rem);--step-2:clamp(2rem,4.4vw,3.6rem);--step-3:clamp(2.7rem,6.2vw,5.6rem);--figure:clamp(2.4rem,4.6vw,3.6rem);
+  --gap:clamp(1rem,2.5vw,1.6rem);--section:clamp(3.5rem,8vw,6.5rem);--radius:1rem;
+  --shadow:0 1.2rem 2.4rem -1.4rem rgba(0,0,0,.28);
+  --ease:cubic-bezier(.23,1,.32,1);
+  font:100%/1.55 var(--face-text);color:var(--ink);background:var(--tuohi)
+}
+
+/* Base */
+*{box-sizing:border-box}body{margin:0}img{max-width:100%;height:auto;display:block}a{color:inherit;text-underline-offset:.2em}
+::selection{background:var(--lakka);color:var(--ink)}
+:focus-visible{outline:2px solid #0b6255;outline-offset:3px}
+h1,h2,h3{font-family:var(--face-display);margin:0;text-wrap:balance;letter-spacing:-.04em;line-height:.98;font-weight:800}
+h1{font-size:var(--step-3)}h2{font-size:var(--step-2);color:var(--kuusi)}h3{font-size:var(--step-1);color:var(--kuusi);letter-spacing:-.03em;line-height:1.08}
+h1 span,h2 span{color:var(--lakka)}
+.shell{width:min(74rem,100% - clamp(2.5rem,8vw,7rem));margin-inline:auto}
+.skip{position:absolute;z-index:30;top:.7rem;left:.7rem;padding:.65rem .85rem;background:var(--lakka);color:var(--ink);transform:translateY(-200%)}.skip:focus{transform:none}
+.arrow{width:.95em;height:.95em;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* Bands: every section is one. .band-green is Kuusi with contour lines; .band-paper and the page's own tuohi are light */
+.band{padding-block:var(--section)}
+.band-paper{background:var(--paper);border-block:1px solid var(--edge)}
+.band-green{position:relative;isolation:isolate;overflow:hidden;background:var(--kuusi);color:var(--tuohi)}
+.band-green::before{content:"";position:absolute;inset:0;z-index:-1;background:url("{{ (resources.Get "_p/img/contours.svg" | fingerprint).RelPermalink }}") right center/cover no-repeat;opacity:.22}
+.band-green h2{color:var(--tuohi)}
+.band-green :focus-visible{outline-color:var(--lakka)}
+.lede{font-size:clamp(1.06rem,1.9vw,1.3rem);color:var(--muted);max-width:40ch;margin:1.2rem 0 0}
+.band-green .lede{color:var(--on-green)}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:.8rem 4rem;align-items:end;margin-bottom:clamp(1.8rem,4vw,3rem)}
+.head .lede{margin:0}
+.note{margin:1rem 0 0;font-size:.9rem;color:var(--muted);max-width:90ch}
+.band-green .note{color:var(--on-green-2)}
+/* Buttons */
+.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2rem}
+.button{display:inline-flex;align-items:center;gap:.6rem;min-height:2.9rem;padding:.65rem 1.05rem;border-radius:.7rem;font-weight:700;text-decoration:none;line-height:1.2;transition:background-color .2s var(--ease),transform .16s var(--ease)}
+.button:active{transform:scale(.97)}
+.button-lakka{background:var(--lakka);color:var(--ink);border:1px solid #d9a21a}.button-lakka:hover{background:var(--lakka-2)}
+.button-small{min-height:2.5rem;padding:.45rem .85rem;font-size:.94rem}
+/* Masthead and footer */
+.masthead{background:var(--kuusi);color:var(--tuohi);border-bottom:1px solid #ffffff1a}
+.masthead :focus-visible{outline-color:var(--lakka)}
+.masthead-inner{display:flex;align-items:center;gap:1.2rem;min-height:4.5rem}
+.wordmark{display:inline-flex;align-items:center;gap:.6rem;margin-right:auto;text-decoration:none;font:800 2.15rem/.85 var(--face-display);letter-spacing:-.08em}
+.wordmark img{width:2.4rem;height:2.4rem;border:1px solid #75a797;border-radius:.7rem}
+.nav{display:flex;gap:1.1rem;font-weight:700;font-size:.95rem}
+.nav a,.nav-lang{color:var(--on-green-2);text-decoration:none;font-weight:700;font-size:.95rem}.nav a:hover,.nav-lang:hover,.nav a[aria-current="page"]{color:var(--tuohi);text-decoration:underline}
+.footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding-block:1rem 1.4rem;border-top:1px solid var(--edge);color:var(--muted);font-size:.88rem}
+
+/* A page's hero: words and a picture side by side on the green */
+.hero{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.hero-shot{position:relative;margin:0;min-width:0}
+.screen{padding:.55rem;border:1px solid #8cc0ae;border-radius:1.2rem;background:#1f5146;box-shadow:0 1.6rem 3rem -1.2rem rgba(0,0,0,.55)}
+.screen img{border-radius:.75rem}
+.phone{position:absolute;left:-7%;bottom:-3rem;width:24%;border:.4rem solid #122420;border-radius:1.4rem;box-shadow:0 1.2rem 2rem -.8rem rgba(0,0,0,.6)}
+
+/* A feature: its picture, then its name, one line and a list of what it does */
+.feature{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(1.4rem,4vw,3.5rem);align-items:center;padding-block:clamp(1.4rem,3vw,2.2rem);border-top:1px solid var(--edge)}
+.feature:nth-of-type(even){grid-template-columns:.8fr 1.2fr}.feature:nth-of-type(even)>:first-child{order:2}
+.feature p{margin:.6rem 0 0;color:var(--muted);font-size:1.06rem;max-width:42ch}
+.shot{border-radius:var(--radius);border:1px solid #c9d3cc;box-shadow:var(--shadow);overflow:hidden}
+.shot-crop{aspect-ratio:1440/420}.shot-crop>img{width:100%;height:100%;object-fit:cover;object-position:top}
+.shot-phone{max-width:17rem;justify-self:center;border:.4rem solid #122420;border-radius:1.6rem}
+.feature-phone{grid-template-columns:.45fr 1fr}
+.ticks,.prose ul{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.45rem}
+.ticks li,.prose li{position:relative;padding-left:1.6rem;line-height:1.4}
+.ticks li::before,.prose li::before{content:"";position:absolute;left:0;top:.32em;width:.95rem;height:.95rem;border-radius:50%;background:var(--kuusi) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.4 6.8 11 12 5.2' fill='none' stroke='%23febf1f' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+
+/* A sport page's words: one readable column, its pictures a little wider */
+.prose{max-width:46rem}
+.prose h2{margin-top:clamp(2.4rem,5vw,3.4rem)}.prose>h2:first-child{margin-top:0}
+.prose p{margin:.9rem 0 0;color:var(--muted);font-size:1.1rem;line-height:1.6;max-width:62ch}
+.prose figure{margin:clamp(1.6rem,4vw,2.4rem) 0}
+
+/* Cards: the features without a picture */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:clamp(1.8rem,4vw,2.8rem)}
+.card{padding:1.3rem 1.3rem 1.4rem;border:1px solid var(--edge);border-radius:var(--radius);background:var(--paper)}
+.card h3{font-size:1.3rem}
+.card .ticks{font-size:.97rem}
+.step-n{display:inline-grid;place-items:center;width:2.2rem;height:2.2rem;margin-bottom:.8rem;border-radius:50%;background:var(--lakka);font:800 1.1rem/1 var(--face-display)}
+
+/* Figures: a tally of what Polku has */
+.tally{grid-auto-flow:dense;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--edge);border:1px solid var(--edge);border-radius:1.2rem;overflow:hidden}
+.tally li{display:flex;flex-direction:column;gap:.45rem;padding:1.2rem 1.25rem 1.3rem;background:var(--paper)}
+.tally b{font:800 var(--figure)/1 var(--face-display);letter-spacing:-.045em;color:var(--kuusi);font-variant-numeric:tabular-nums}
+.tally b small{font-size:.45em;letter-spacing:-.02em}
+.tally span{color:var(--muted);font-size:.97rem;line-height:1.4}
+.tally .t-big{grid-column:span 2;grid-row:span 2;background:var(--kuusi);justify-content:flex-end}
+.tally .t-big b{font-size:clamp(4.5rem,11vw,8.5rem);color:var(--lakka)}.tally .t-big span{color:var(--on-green);font-size:1.1rem;max-width:30ch}
+.tally .t-wide{grid-column:span 2}
+.teaser{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem 2rem}
+.teaser p{margin:0;font:800 var(--step-1)/1.15 var(--face-display);letter-spacing:-.03em;max-width:32ch}
+.teaser b{color:var(--lakka)}
+
+/* Poju in a hero */
+.poju{width:clamp(6rem,13vw,10rem);height:auto;aspect-ratio:192/208;opacity:0;transition:opacity .4s var(--ease)}
+.poju.is-ready{opacity:1}
+.hero-shot .poju{position:absolute;right:-1.5rem;bottom:-3.6rem}
+.crumbs{margin:0 0 1rem;color:var(--on-green-2);font-weight:700;font-size:.95rem}
+
+/* Pins on a guide's picture: Poju looks at one and explains it */
+.shot{position:relative}
+.pin{position:absolute;left:var(--x);top:var(--y);translate:-50% -50%;display:grid;place-items:center;width:2rem;height:2rem;padding:0;border-radius:50%;border:2px solid var(--kuusi);background:var(--lakka);color:var(--ink);font:800 .92rem/1 var(--face-display);cursor:pointer;box-shadow:0 .3rem .55rem -.2rem rgba(0,0,0,.35);transition:transform .18s var(--ease),box-shadow .18s var(--ease)}
+.pin::after{content:"";position:absolute;inset:-.75rem}
+.pin:hover,.pin.on{transform:scale(1.14);box-shadow:0 .45rem .8rem -.25rem rgba(0,0,0,.4)}
+.pin:focus-visible{outline:3px solid var(--kuusi);outline-offset:3px}
+
+/* Poju's field device: fixed in the corner of a guide, saying what the part in view is about */
+.device{position:fixed;z-index:20;right:clamp(.75rem,2vw,1.5rem);bottom:clamp(.75rem,2vw,1.5rem);width:21.5rem;border-radius:1.15rem;background:linear-gradient(var(--kuusi-3),var(--kuusi) 2.6rem);color:var(--tuohi);border:1px solid #0d5e50;box-shadow:0 1.2rem 2.4rem -1rem rgba(0,0,0,.45)}
+.device-head{display:flex;align-items:center;gap:.5rem;padding:.55rem .6rem .45rem .85rem;font-size:.7rem;font-weight:700;letter-spacing:.12em}.device-name b{color:var(--lakka)}
+.device-led{width:.5rem;height:.5rem;border-radius:50%;background:var(--lakka)}
+.device-toggle{margin-left:auto;min-height:2rem;padding:.25rem .6rem;border:1px solid var(--green-edge);border-radius:.45rem;background:transparent;color:var(--tuohi);font:700 .78rem/1 var(--face-text);letter-spacing:0;cursor:pointer}.device-toggle:hover{background:var(--kuusi-3)}.device-toggle:focus-visible{outline:2px solid var(--lakka);outline-offset:2px}
+.device-body{padding:0 .6rem .6rem}
+.device-screen{display:grid;grid-template-columns:5.6rem 1fr;gap:.55rem;align-items:center;padding:.55rem .6rem .55rem .3rem;border-radius:.7rem;background:radial-gradient(120% 140% at 20% 30%,#075446,var(--kuusi-2) 70%);border:1px dashed #febf1f66}
+.device-poju{width:5.6rem;height:auto;aspect-ratio:192/208;display:block;opacity:1}.device-poju.is-gone{visibility:hidden}
+.device-msg{margin:0;font-size:.9rem;line-height:1.38;min-height:3.8em;text-wrap:pretty}
+.device-read{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.15rem .6rem;margin:.5rem 0 0;padding-top:.45rem;border-top:1px dashed #5db6ab55}.device-read div{min-width:0}
+.device-read dt{font-size:.62rem;letter-spacing:.09em;text-transform:uppercase;color:#a8cdc2}.device-read dd{margin:0;font:700 .86rem/1.25 var(--face-text);font-variant-numeric:tabular-nums;color:var(--lakka);overflow-wrap:break-word}
+.device-track{display:flex;gap:.3rem;margin:.55rem 0 0;padding:0 .2rem;list-style:none}.device-track li{flex:1;height:.2rem;border-radius:.2rem;background:#5db6ab44;transition:background-color .3s var(--ease)}.device-track li.on{background:var(--lakka)}
+.device.is-folded{width:auto}.device.is-folded .device-body{display:none}
+
+@media(max-width:900px){
+  .hero,.head,.feature,.feature:nth-of-type(even),.feature-phone{grid-template-columns:1fr}
+  .feature:nth-of-type(even)>:first-child{order:0}
+  .phone{width:26%;left:-2%}
+  .tally,.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+  .masthead .button-small{display:none}
+  .masthead-inner{flex-wrap:wrap;gap:.4rem 1.2rem;padding-block:.7rem}
+  .nav{order:3;flex-basis:100%;gap:1.3rem}.nav a{padding-block:.6rem}
+  .tally .t-big{grid-row:auto}
+  .cards{grid-template-columns:1fr}
+  .device{left:.5rem;right:.5rem;bottom:.5rem;width:auto;border-radius:1rem}
+  .device-head{padding-block:.35rem .25rem}
+  .device-screen{grid-template-columns:3.6rem 1fr;padding:.35rem .5rem .35rem .2rem}
+  .device-poju{width:3.6rem}.device-msg{font-size:.84rem;min-height:0}
+  .device-read,.device-track{display:none}
+  body:has(.device){padding-bottom:6.5rem}
+  .pin{width:1.75rem;height:1.75rem;font-size:.82rem}
+}
+@media(prefers-reduced-motion:reduce){.button,.poju,.pin,.device-track li{transition:none}}
+
+/* A contextual clip is its own control. It layers on the illustration without resizing either column. */
+.poju-scene{display:block;width:min(100%,11rem);margin:.65rem 0 0;padding:0;border:0;border-radius:.75rem;background:none;opacity:1}
+.poju-scene:not(:disabled){cursor:pointer;touch-action:manipulation}
+.poju-scene:focus-visible{outline:2px solid var(--kuusi);outline-offset:-3px;box-shadow:inset 0 0 0 5px var(--lakka)}
+.poju-scene-art{display:grid;width:100%;aspect-ratio:4/3;align-items:center}
+.poju-scene-art img,.poju-scene-art canvas{grid-area:1/1;width:100%;height:auto;display:block}
+.poju-scene-art [hidden]{display:none}
+.poju-scene[data-face="left"] .poju-scene-art{transform:scaleX(-1)}
+.poju-scene-overlay{position:absolute;z-index:1;right:var(--poju-inset,.35rem);bottom:var(--poju-bottom,.1rem);margin:0;width:clamp(4.5rem,24%,11rem)}
+.poju-scene-overlay[data-face="right"]{right:auto;left:var(--poju-inset,.35rem)}
+.poju-scene-hero{width:clamp(6.5rem,33%,15rem);--poju-bottom:-.8rem;--poju-inset:.6rem}
+.poju-scene-paddle{width:clamp(6.5rem,29%,12rem)}
+.poju-scene-bike{width:60%;--poju-bottom:22%;--poju-inset:.1rem}
+.poju-scene-step{width:clamp(5rem,22%,10rem)}
+.pin{z-index:2}
+@media(max-width:640px){.device.is-folded{right:auto;width:max-content;max-width:calc(100vw - 1rem)}}

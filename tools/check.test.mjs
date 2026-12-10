@@ -1,0 +1,73 @@
+// node --test tools/check.test.mjs: check.mjs passes a clean two-language site, and finds each of five planted faults by its rule,
+// alone and all together.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join, dirname } from 'node:path';
+import { check } from './check.mjs';
+
+const B = 'https://polkumap.com';
+const facts = { _note: '', lakes: { value: 1900 }, days: { value: 10 } };
+const features = { sections: [], cards: [] };
+
+function page({ lang, url, other, otherLang, h1 = '<h1>Polku</h1>', body = '' }) {
+  return `<!doctype html><html lang="${lang}"><head><title>Polku</title>
+<link rel="canonical" href="${B}${url}">
+<link rel="alternate" hreflang="${lang}" href="${B}${url}">
+${other ? `<link rel="alternate" hreflang="${otherLang}" href="${B}${other}">` : ''}
+<link rel="alternate" hreflang="x-default" href="${B}/about/">
+<script src="/_p/pages.js" defer></script></head>
+<body>${h1}<a href="/">Open the map</a>
+<section data-figures><b>${lang === 'fi' ? '1 900' : '1,900'}</b> lakes, <b>10</b></section>
+<img src="/_p/shot.webp" width="10" height="10" alt="A map">${body}</body></html>`;
+}
+const pages = {
+  '/about/index.html': { lang: 'en', url: '/about/', other: '/fi/', otherLang: 'fi' },
+  '/fi/index.html': { lang: 'fi', url: '/fi/', other: '/about/', otherLang: 'en' },
+};
+const sitemap = (entries) => `<urlset>${entries.map(([loc, alts]) => `<url><loc>${B}${loc}</loc>${alts.map(([l, h]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${B}${h}"/>`).join('')}</url>`).join('')}</urlset>`;
+
+/** A built site in a temp folder: the clean one, with `faults` changing a page's options or adding files. */
+function site(faults = {}) {
+  const dir = mkdtempSync(join(tmpdir(), 'pages-'));
+  const put = (f, body) => { mkdirSync(dirname(join(dir, f)), { recursive: true }); writeFileSync(join(dir, f), body); };
+  put('data/facts.json', JSON.stringify(facts));
+  put('data/features.json', JSON.stringify(features));
+  const site = join(dir, 'public');
+  for (const [f, p] of Object.entries(pages)) put(join('public', f), page({ ...p, ...(faults[f] || {}) }));
+  const alts = (p) => [[p.lang, p.url], ...(p.other ? [[p.otherLang, p.other]] : []), ['x-default', '/about/']];
+  put('public/_p/sitemap.xml', sitemap(Object.values(pages).map((p, i) => [p.url, alts({ ...p, ...(faults[Object.keys(pages)[i]] || {}) })])));
+  put('public/_p/pages.js', '"use strict";');
+  put('public/_p/shot.webp', Buffer.alloc(faults.bigImage ? 300 * 1024 : 2 * 1024));
+  return { site, data: join(dir, 'data') };
+}
+const rules = (s) => [...new Set(check(s.site, { data: s.data }).map((f) => f.rule))].sort();
+
+const FAULTS = {
+  hreflang: { '/fi/index.html': { other: null } }, // the Finnish page drops its pair: English names it, it doesn't name English back
+  'one-h1': { '/about/index.html': { h1: '<h1>Polku</h1><h1>Again</h1>' } },
+  private: { '/about/index.html': { body: '<a href="https://example.github.io/plan">plan</a>' } },
+  numbers: { '/about/index.html': { body: '<section data-figures><b>37</b> services</section>' } },
+  image: { bigImage: true },
+};
+
+test('the clean fixture passes every check', () => {
+  const s = site();
+  assert.deepEqual([...check(s.site, { data: s.data })], []);
+});
+
+for (const [rule, fault] of Object.entries(FAULTS)) {
+  test(`a planted fault fails ${rule}`, () => {
+    assert.ok(rules(site(fault)).includes(rule), rules(site(fault)).join());
+  });
+}
+
+test('all five faults together fail all five rules', () => {
+  const all = { bigImage: true, '/fi/index.html': { other: null }, '/about/index.html': {
+    h1: '<h1>Polku</h1><h1>Again</h1>',
+    body: '<a href="https://example.github.io/plan">plan</a><section data-figures><b>37</b> services</section>',
+  } };
+  const found = rules(site(all));
+  for (const rule of Object.keys(FAULTS)) assert.ok(found.includes(rule), `${rule} not found in ${found.join()}`);
+});
