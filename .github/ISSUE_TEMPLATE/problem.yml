@@ -1,0 +1,27 @@
+name: A problem
+description: Something on Polku's pages or in the map doesn't work, or says something wrong.
+labels: [needs-triage]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The page's address, or where in the map.
+      placeholder: https://polkumap.com/fi/oppaat/melontareitti/
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What you did, what you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: Android phone, Chrome
+  - type: markdown
+    attributes:
+      value: A screenshot helps. Please leave out anything personal, such as where you live.

@@ -1,0 +1,16 @@
+name: An idea
+description: Something Polku or its pages could do or say.
+labels: [needs-triage]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What you'd like to do, and what you do today instead.
+    validations:
+      required: true
+  - type: input
+    id: sport
+    attributes:
+      label: Your sport
+      placeholder: Paddling, MTB, hiking, skiing…
