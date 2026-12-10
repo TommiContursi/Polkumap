@@ -11,7 +11,7 @@ const B = 'https://polkumap.com';
 const facts = { _note: '', lakes: { value: 1900 }, days: { value: 10 } };
 const features = { sections: [], cards: [] };
 
-function page({ lang, url, other, otherLang, h1 = '<h1>Polku</h1>', body = '' }) {
+function page({ lang, url, other, otherLang, h1 = '<h1>Polku</h1>', body = '', noSwitch = false }) {
   return `<!doctype html><html lang="${lang}"><head><title>Polku</title>
 <link rel="canonical" href="${B}${url}">
 <link rel="alternate" hreflang="${lang}" href="${B}${url}">
@@ -19,7 +19,7 @@ ${other ? `<link rel="alternate" hreflang="${otherLang}" href="${B}${other}">` :
 <link rel="alternate" hreflang="x-default" href="${B}/about/">
 <script type="application/ld+json">{"featureList":[]}</script>
 <script src="/_p/pages.js" defer></script></head>
-<body>${h1}<a href="/">Open the map</a>${other ? `<a href="${other}" hreflang="${otherLang}">${otherLang}</a>` : ''}
+<body>${h1}<a href="/">Open the map</a>${other && !noSwitch ? `<a href="${other}" hreflang="${otherLang}">${otherLang}</a>` : ''}
 <section data-figures><b>${lang === 'fi' ? '1 900' : '1,900'}</b> lakes, <b>10</b></section>
 <img src="/_p/shot.webp" width="10" height="10" alt="A map">${body}</body></html>`;
 }
@@ -83,8 +83,14 @@ test('an event handler, a javascript: link or a link to a page that isn\'t built
   assert.ok(rules(site({ '/about/index.html': { body: '<a href="/route/abc">A route</a>' } })).includes('open-link'));
 });
 
-test('a language link to another page than the translation fails switch', () => {
+test('a language link to another page than the translation, or none, fails switch; an outside source with hreflang passes', () => {
   assert.ok(rules(site({ '/fi/index.html': { body: '<a href="/fi/" hreflang="en">In English</a>' } })).includes('switch'));
+  assert.ok(rules(site({ '/fi/index.html': { noSwitch: true } })).includes('switch'));
+  assert.deepEqual([...check(site({ '/fi/index.html': { body: '<a href="https://polkumap.com/about/#top" hreflang="en">x</a><a href="https://example.com/" hreflang="en">source</a>' } }).site, { data: site().data })], []);
+});
+
+test('an empty link fails open-link', () => {
+  assert.ok(rules(site({ '/about/index.html': { body: '<a href="">MTB</a>' } })).includes('open-link'));
 });
 
 test('the size a phone picks reads rem and min-width', () => {

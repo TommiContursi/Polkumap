@@ -10,8 +10,10 @@
 //   inline     no inline script or event handler, no javascript: link (a JSON or JSON-LD data block is fine): the map's CSP allows none
 //   numbers    every number in a section marked data-figures is in data/facts.json, the same in every language
 //   json-ld    every JSON or JSON-LD block parses, Poju's device has its steps, and the front page has a featureList that is data/features.json's
-//   switch     a language link (an <a> with hreflang) goes to the page's own translation in that language
-//   open-link  every link into the map is "/" with the entry-link format, and every other link on the site goes to a built page
+//   switch     a page links to each of its translations with hreflang, and a link on the site with hreflang goes to the
+//              page's own translation in that language
+//   open-link  every link into the map is "/" with the entry-link format, every other link on the site goes to a built page,
+//              and no link is empty
 //   paths      nothing is built outside the pages' prefix, the pages' own folders or the map's reserved paths
 //   image      no picture a page loads is over 200 kB
 //   weight     what a page loads on a phone before Poju plays stays under 100 kB, compressed as it's served
@@ -63,17 +65,24 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
       if (lang !== 'x-default' && other.alts.get(p.lang) !== url) fail('hreflang', file, `${href} doesn't name it back as hreflang="${p.lang}"`);
     }
 
+    const switched = new Set();
     for (const t of tags(html, 'a')) {
       const href = attr(t, 'href') || '';
+      if (attr(t, 'href') === '') fail('open-link', file, `an empty link: ${t.slice(0, 60)}`);
       if (PRIVATE.test(href)) fail('private', file, `links to ${href}`);
       if (/^javascript:/i.test(href.trim())) fail('inline', file, `a javascript: link`);
-      const to = attr(t, 'hreflang');
-      if (to && base + href !== p.alts.get(to)) fail('switch', file, `the ${to} link goes to ${href}, not this page in ${to}`);
+      const to = attr(t, 'hreflang'), u = new URL(href, url);
+      u.hash = '';
+      if (to && u.origin === new URL(base).origin) {
+        if (u.href === p.alts.get(to)) switched.add(to);
+        else fail('switch', file, `the ${to} link goes to ${href}, not this page in ${to}`);
+      }
       if (!href.startsWith('/') || href.startsWith('//')) continue;
       const path = href.split(/[?#]/)[0];
       if (path === '/') { if (!/^\/(\?[a-z]+=[^&#\s]*(&[a-z]+=[^&#\s]*)*)?(#[\w.\/-]*)?$/.test(href)) fail('open-link', file, `${href} isn't the entry-link format`); }
       else if (!pages.has(base + path) && !files.includes(path)) fail('open-link', file, `${href} isn't built`);
     }
+    for (const lang of p.alts.keys()) if (lang !== 'x-default' && lang !== p.lang && !switched.has(lang)) fail('switch', file, `no link to this page in ${lang}`);
     for (const u of loads(html)) {
       if (PRIVATE.test(u)) fail('private', file, `loads ${u}`);
       else if (!u.startsWith(PREFIX)) fail('private', file, `loads ${u}, not from ${PREFIX}`);

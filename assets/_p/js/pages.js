@@ -220,8 +220,8 @@
     return wake;
   }
 
-  /* The menus are <details>, so they open and close without this; it closes them on Esc (focus back on the button), on a
-     tap outside and when focus leaves, keeps one open at a time, and marks one opened from the keyboard so it doesn't move. */
+  /* The menus are <details name="menu">, so they open and close without this, one at a time. It closes them on Esc (focus
+     back on the button), on a tap outside and when focus leaves, and marks one opened from the keyboard so it doesn't move. */
   function menus(doc) {
     const all = () => doc.querySelectorAll('details[data-menu]');
     doc.addEventListener('keydown', (e) => {
@@ -233,9 +233,6 @@
       if (s) delete s.parentElement.dataset.kbd;
       for (const m of all()) if (m.open && !m.contains(e.target)) m.open = false;
     });
-    doc.addEventListener('toggle', (e) => {
-      if (e.target.matches?.('details[data-menu]') && e.target.open) for (const m of all()) if (m !== e.target) m.open = false;
-    }, true);
     doc.addEventListener('focusout', (e) => {
       const m = e.target.closest?.('details[data-menu]');
       if (m?.open && e.relatedTarget && !m.contains(e.relatedTarget)) m.open = false;

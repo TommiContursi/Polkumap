@@ -12,7 +12,7 @@
       <nav class="nav" aria-label="{{ T "nav" }}">
         {{- range site.Menus.main }}
         {{- if gt (len .Children) 1 }}
-        <details class="nav-drop" data-menu><summary{{ if $.HasMenuCurrent "main" . }} class="is-here"{{ end }}>{{ .Name }}<svg class="chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></summary>
+        <details class="nav-drop" name="menu" data-menu><summary{{ if $.HasMenuCurrent "main" . }} class="is-here"{{ end }}>{{ .Name }}<svg class="chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></summary>
           <ul class="nav-pop">{{ partial "menu-links.html" (dict "page" $ "entry" .) }}</ul></details>
         {{- else }}{{ range cond .HasChildren .Children (slice .) }}
         <a class="nav-top" href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
@@ -21,13 +21,13 @@
         {{ partial "lang.html" . }}
       </nav>
       <a class="button button-lakka button-small" href="/">{{ T "openMap" }}</a>
-      <details class="menu" data-menu>
+      <details class="menu" name="menu" data-menu>
         <summary class="menu-button"><svg class="burger" viewBox="0 0 20 20" aria-hidden="true"><line x1="3" y1="5" x2="17" y2="5"/><line x1="3" y1="10" x2="17" y2="10"/><line x1="3" y1="15" x2="17" y2="15"/></svg><span class="menu-word">{{ T "menu" }}</span></summary>
         <nav class="sheet" aria-label="{{ T "nav" }}"><div class="shell">
           {{- range site.Menus.main }}
           <div class="sheet-group{{ if .Params.tiles }} sheet-tiles{{ end }}">{{ if .HasChildren }}<p>{{ .Name }}</p>{{ end }}<ul>{{ partial "menu-links.html" (dict "page" $ "entry" .) }}</ul></div>
           {{- end }}
-          <p class="sheet-lang">{{ partial "lang.html" . }}</p>
+          {{ with .Translations }}<p class="sheet-lang">{{ partial "lang.html" $ }}</p>{{ end }}
         </div></nav>
       </details>
     </div>
