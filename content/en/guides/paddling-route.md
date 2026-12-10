@@ -29,11 +29,11 @@ steps:
       line: "When the route has to cross a shipping lane, Polku takes it straight across and says where the crossing is. The map cannot tell you when to cross: check traffic and the applicable rules."
       items:
         - "Distance, time and the length of carries"
-        - "A stretch along paths, straight or over the water"
+        - "A leg along paths, freehand or over the water"
         - "Check names the crossing and how to make it"
       pins:
         - [16, 26.5, "1.41 km, 19 min and 0 m of carrying. A carry is the way the kayak goes over land."]
-        - [71.4, 27.5, "Over water draws a stretch over the water. Follow paths follows the paths, Straight line draws a straight one."]
+        - [71.4, 27.5, "Over water draws the next leg over the water, and Follow paths draws it along the paths."]
         - [49, 54, "The route crosses the Särkkä fairway at 0.6 km. Cross quickly and straight."]
     - shot: "vesi-saa.webp"
       name: "See the wind for the whole trip, the way back too"
@@ -96,7 +96,7 @@ device:
       state: "review"
       say: "The rain radar and the wind move on the map hour by hour. Leave when the weather is on your side."
       read:
-        - ["Timeline", "48 h"]
+        - ["Timeline", "{timeline_h} h"]
         - ["Radar", "FMI"]
         - ["Step", "1 h"]
     - step: "lahto"

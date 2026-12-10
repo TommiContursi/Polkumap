@@ -207,9 +207,7 @@
     return wake;
   }
 
-  const api = { sceneFrame, sceneTimings, sceneFace };
-  if (!root.document) root.PolkuFront = api; // (tools: node can load this file)
-  else {
+  if (root.document) {
     const doc = root.document;
     const wake = poju(doc, root);
     device(doc, root, wake);

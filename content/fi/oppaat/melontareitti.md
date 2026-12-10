@@ -29,11 +29,11 @@ steps:
       line: "Kun reitin on pakko ylittää laivaväylä, Polku vie sen yli suoraan ja kertoo, missä ylitys on. Kartta ei näytä, milloin väylän voi ylittää: tarkista liikenne ja väistämissäännöt."
       items:
         - "Matka, aika ja kantojen pituus"
-        - "Osuus polkuja pitkin, suoraan tai veden yli"
+        - "Osuus polkuja pitkin, vapaalla kädellä tai veden yli"
         - "Tarkista kertoo väylän ylityksen ja ohjeen siihen"
       pins:
         - [16, 26.5, "1,41 km, 19 min ja 0 m kantoa. Kanto tarkoittaa matkaa, jonka kajakki kulkee maitse."]
-        - [71.4, 27.5, "Over water piirtää osuuden veden yli. Follow paths seuraa polkuja, Straight line vetää suoran."]
+        - [71.4, 27.5, "Over water piirtää seuraavan osuuden veden yli ja Follow paths polkuja pitkin."]
         - [49, 54, "Reitti ylittää Särkän väylän 0,6 km:n kohdalla. Ylitä nopeasti ja suoraan."]
     - shot: "vesi-saa.webp"
       name: "Katso tuuli koko matkalle, myös paluulle"
@@ -96,7 +96,7 @@ device:
       state: "review"
       say: "Sadetutka ja tuuli liikkuvat kartalla tunti kerrallaan. Valitse lähtö, kun sää on puolellasi."
       read:
-        - ["Aikajana", "48 h"]
+        - ["Aikajana", "{timeline_h} h"]
         - ["Tutka", "Ilmatieteen laitos"]
         - ["Askel", "1 h"]
     - step: "lahto"

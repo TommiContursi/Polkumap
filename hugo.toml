@@ -9,7 +9,6 @@ disableDefaultLanguageRedirect = true
 disableKinds = ["taxonomy", "term", "rss", "section", "404", "robotsTXT", "sitemap"]
 refLinksErrorLevel = "ERROR"
 printI18nWarnings = true
-enableGitInfo = false
 
 [languages.en]
 weight = 1
@@ -46,8 +45,6 @@ resampleFilter = "Lanczos"
 [imaging.webp]
 quality = 60
 
-[markup.goldmark.renderer]
-unsafe = false
 [markup.goldmark.parser]
 wrapStandAloneImageWithinParagraph = false
 

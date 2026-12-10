@@ -13,7 +13,7 @@
           <h1 id="h1">{{ $p.h1 }}<span aria-hidden="true">.</span></h1>
           <p class="lede">{{ $p.lede }}</p>
           <div class="actions">
-            <a class="button button-lakka" href="/">{{ T "openMap" }} <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></a>
+            {{ partial "open-map.html" }}
             <a class="button button-line" href="#features">{{ $p.seeFeatures }}</a>
           </div>
         </div>
@@ -70,7 +70,7 @@
     <section class="band" aria-labelledby="end-h">
       <div class="shell teaser">
         <h2 id="end-h">{{ $p.end.heading }}</h2>
-        <a class="button button-lakka" href="/">{{ T "openMap" }} <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></a>
+        {{ partial "open-map.html" }}
       </div>
     </section>
 {{ end }}

@@ -137,9 +137,11 @@ const numbersOut = (s) => s.replace(/\{\w+\}/g, '#').replace(/\d(?:[\d   .,]*
 export function figures(html, lang) {
   const secs = [...html.matchAll(/<section[^>]*data-figures[^>]*>([\s\S]*?)<\/section>/g)].map((m) => m[1]).join(' ');
   let text = secs.replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/\b\d{4}-\d{2}-\d{2}\b/g, ' ');
-  text = lang === 'fi' ? text.replace(/(\d)[   ](\d{3})(?!\d)/g, '$1$2') : text.replace(/(\d),(\d{3})(?!\d)/g, '$1$2');
-  const dec = lang === 'fi' ? ',' : '.';
-  return [...text.matchAll(new RegExp(`\\d+(?:\\${dec}\\d+)?`, 'g'))].map((m) => Number(m[0].replace(',', '.'))).sort((a, b) => a - b);
+  // the language's own separators; a group may be any kind of space, as pages print it
+  const parts = new Intl.NumberFormat(lang).formatToParts(12345.6), sep = (t) => parts.find((p) => p.type === t).value;
+  const group = sep('group').trim() ? sep('group') : '\\s\\u00a0\\u202f', dec = sep('decimal');
+  text = text.replace(new RegExp(`(\\d)[${group}](\\d{3})(?!\\d)`, 'g'), '$1$2');
+  return [...text.matchAll(new RegExp(`\\d+(?:\\${dec}\\d+)?`, 'g'))].map((m) => Number(m[0].replace(dec, '.'))).sort((a, b) => a - b);
 }
 
 function walk(dir) {

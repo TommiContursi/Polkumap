@@ -19,14 +19,14 @@ Polun väri kertoo maastopyöräilyn vaikeuden helposta polusta (S0−) S0:n kau
 
 - Polun leveys ja näkyvyys, märät ja umpeenkasvaneet kohdat, kaatuneet puut, aidat ja kahlaamot
 - Portit ja puomit omilla merkeillään, värjättyinä sen mukaan, kuka niistä pääsee
-- Rinnevarjostus, viiden metrin korkeuskäyrät ja 3D-maasto
+- Rinnevarjostus, {contours_m} metrin korkeuskäyrät ja 3D-maasto
 - LIPAS-rekisterin viralliset maastopyöräilyreitit haussa
 
 ![Ylämäen vaikeus Polun kartalla, nuolet nousujen suuntaan.](uphill.webp)
 
 ## Reitti, joka kulkee polkuja
 
-Lisää pisteitä, niin reitti kulkee polkuja pitkin niiden välillä, tai piirrä se sormella, niin reitti seuraa viivaasi. Reittityyli muuttaa sitä, mitä reititin suosii: sujuvia polkuja, teknistä ajoa, päällystettyjä teitä tai luontopolkuja, koko lenkille tai sen osalle.
+Lisää reittipisteitä, niin reitti kulkee polkuja pitkin niiden välillä, tai piirrä se sormella, niin reitti seuraa viivaasi. Reittityyli muuttaa sitä, mitä reititin suosii: sujuvia polkuja, teknistä ajoa, päällystettyjä teitä tai luontopolkuja, koko lenkille tai sen osalle.
 
 - Muita reittejä samaan pisteeseen, jokaisessa lisämatka ja polkujen osuus
 - Korkeusprofiili värjättynä jyrkkyyden, polun vaikeuden, pinnan, leveyden tai sään mukaan

@@ -11,7 +11,7 @@
     "items": [
      "Mountain biking difficulty S0−–S6 and uphill difficulty ↑S0–↑S5, arrows pointing uphill",
      "Trail width, visibility, wet and overgrown stretches, fallen trees and gates",
-     "Hillshade, 5-metre contours and 3D terrain",
+     "Hillshade, {contours_m}-metre contours and 3D terrain",
      "In Finland, the National Land Survey’s bogs, rock, stones and buildings",
      "Lit ways for the dark, and what’s missing marked for mappers"
     ]
@@ -22,7 +22,7 @@
     "items": [
      "Maastopyöräilyn vaikeus S0−–S6 ja ylämäen vaikeus ↑S0–↑S5, nuolet ylämäkeen päin",
      "Polun leveys, näkyvyys, märät ja umpeenkasvaneet kohdat, kaatuneet puut ja portit",
-     "Rinnevarjostus, 5 metrin korkeuskäyrät ja 3D-maasto",
+     "Rinnevarjostus, {contours_m} metrin korkeuskäyrät ja 3D-maasto",
      "Suomessa Maanmittauslaitoksen suot, kalliot, kivet ja rakennukset",
      "Valaistut reitit pimeälle, puutteet merkittynä kartoittajille"
     ]
@@ -35,18 +35,18 @@
    "scene": "bike",
    "en": {
     "name": "A route that follows the trails",
-    "line": "Add points, drag the route or draw it with your finger.",
+    "line": "Add waypoints, drag the route or draw it with your finger.",
     "items": [
      "Change sports on the way: ride to the shore, paddle across and run on an island",
      "Route styles: flowing, technical, paved, nature paths or near the shore",
      "Other ways to the same point, with their extra length and share of trails",
      "A height profile coloured by gradient, surface, trail width or weather",
-     "Breaks and nights in the schedule, with lean-tos and huts nearby"
+     "Stops and nights in the schedule, with lean-tos and huts nearby"
     ]
    },
    "fi": {
     "name": "Reitti, joka seuraa polkuja",
-    "line": "Lisää pisteitä, vedä reittiä tai piirrä se sormella.",
+    "line": "Lisää reittipisteitä, vedä reittiä tai piirrä se sormella.",
     "items": [
      "Laji voi vaihtua kesken reitin: pyöräile rantaan, melo yli ja juokse saarella",
      "Reittityylit: sujuva, tekninen, päällystetty, luontopolut tai rannan tuntumassa",
@@ -155,7 +155,6 @@
      "Busy roads, road works, accidents and slippery roads",
      "Military areas and shooting ranges",
      "Access restrictions, private roads and fallen trees",
-     "Road cameras and their last 24 hours",
      "Avoid it routes round the spot"
     ]
    },
@@ -166,7 +165,6 @@
      "Vilkkaat tiet, tietyöt, onnettomuudet ja liukkaat tiet",
      "Sotilasalueet ja ampumaradat",
      "Kulkurajoitukset, yksityistiet ja kaatuneet puut",
-     "Kelikamerat ja niiden viimeiset 24 tuntia",
      "Vältä tämä -nappi reitittää kohdan ohi"
     ]
    }
@@ -199,7 +197,7 @@
     "items": [
      "Snow depth and the Finnish Meteorological Institute’s snow measurements",
      "Ploughed paths, ski tracks, skating and snowmobile routes",
-     "Sea ice, winter roads and ice warnings"
+     "Sea-ice charts, winter roads and warnings of thin ice"
     ]
    },
    "fi": {
@@ -207,7 +205,7 @@
     "items": [
      "Lumensyvyys ja Ilmatieteen laitoksen lumimittaukset",
      "Auratut reitit, ladut, luistelu- ja moottorikelkkareitit",
-     "Merijää, talvitiet ja jäävaroitukset"
+     "Merijääkartat, talvitiet ja varoitukset heikoista jäistä"
     ]
    }
   },

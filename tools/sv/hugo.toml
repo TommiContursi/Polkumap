@@ -1,4 +1,4 @@
-# Criterion 2's test: a Swedish language from this one block, with no template change.
+# A test that a language comes from one config block, with no template change: Swedish.
 # Build: hugo --config hugo.toml,tools/sv/hugo.toml -d <dir>
 [languages.sv]
 weight = 3

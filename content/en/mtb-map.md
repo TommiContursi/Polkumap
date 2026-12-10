@@ -19,14 +19,14 @@ Trail colours show mountain biking difficulty, from a very easy path (S0−) thr
 
 - Trail width and visibility, wet and overgrown stretches, fallen trees, fences and fords
 - Gates and barriers, each kind with its own mark, coloured by who may pass
-- Hillshade, 5-metre contours and 3D terrain
+- Hillshade, {contours_m}-metre contours and 3D terrain
 - Official MTB routes from Finland’s LIPAS register in search
 
 ![Uphill difficulty on Polku’s map, with arrows pointing up the climbs.](uphill.webp)
 
 ## A route that follows the trails
 
-Add points and the route follows the trails between them, or draw it with your finger and it follows your line. Route styles change what the router prefers: flowing trails, technical riding, paved roads or nature paths, for the whole ride or one part of it.
+Add waypoints and the route follows the trails between them, or draw it with your finger and it follows your line. Route styles change what the router prefers: flowing trails, technical riding, paved roads or nature paths, for the whole ride or one part of it.
 
 - Other ways to the same point, each with its extra length and share of trails
 - A height profile coloured by gradient, trail difficulty, surface, width or the weather
