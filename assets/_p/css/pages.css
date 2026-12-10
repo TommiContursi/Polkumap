@@ -91,6 +91,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .sheet-tiles a{padding:.45rem .75rem;border:1px solid var(--green-edge);border-radius:.7rem;background:var(--kuusi)}
 .sheet-group a[aria-current]::before{content:"";position:absolute;left:-.8rem;top:.75rem;bottom:.75rem;width:3px;border-radius:2px;background:var(--lakka)}
 .sheet-tiles a[aria-current]{border-color:var(--lakka);box-shadow:inset 0 0 0 1px var(--lakka)}.sheet-tiles a[aria-current]::before{content:none}
+@media(forced-colors:active){.nav-top[aria-current]::after,.nav-drop>summary.is-here::after,.sheet-group a[aria-current]::before{forced-color-adjust:none;background:CanvasText}}
 .sheet-lang{display:flex;flex-wrap:wrap;gap:0 1.4rem;margin:.9rem 0 0;padding-top:.7rem;border-top:1px solid #ffffff1a}
 .sheet-lang .lang{min-height:2.75rem;font-size:1.06rem;color:var(--tuohi);text-decoration-color:var(--lakka)}
 [data-kbd] *{transition:none!important} /* opened from the keyboard: no motion */
