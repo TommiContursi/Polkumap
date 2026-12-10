@@ -32,9 +32,9 @@ steps:
         - "A leg along paths, freehand or over the water"
         - "Check names the crossing and how to make it"
       pins:
-        - [16, 26.5, "1.41 km, 19 min and 0 m of carrying. A carry is the way the kayak goes over land."]
+        - [16, 26.5, "{paddle_km} km, {paddle_min} min and {paddle_carry_m} m of carrying. A carry is the way the kayak goes over land."]
         - [71.4, 27.5, "Over water draws the next leg over the water, and Follow paths draws it along the paths."]
-        - [49, 54, "The route crosses the Särkkä fairway at 0.6 km. Cross quickly and straight."]
+        - [49, 54, "The route crosses the Särkkä fairway at {paddle_fairway_km} km. Cross quickly and straight."]
     - shot: "vesi-saa.webp"
       name: "See the wind for the whole trip, the way back too"
       line: "The weather is for the time you reach each part of the route. A tailwind on the way out often means a headwind back."
@@ -46,7 +46,7 @@ steps:
       pins:
         - [36.7, 24.8, "The hour strip is when you leave. Drag it and the weather is worked out again for the whole route."]
         - [43.5, 75.7, "The conditions in words: in this wind the route suits experienced paddlers."]
-        - [47.5, 95, "A headwind for 93% of the way. The way back can be another story."]
+        - [47.5, 95, "A headwind for {paddle_headwind_pct}% of the way. The way back can be another story."]
     - shot: "saa-kartta.webp"
       name: "See the rain and wind on the map"
       line: "The map’s timeline shows moving wind, rain and temperature {timeline_h} hours ahead."
@@ -70,35 +70,35 @@ device:
       read:
         - ["Sport", "Paddle"]
         - ["Place", "Helsinki"]
-        - ["Route", "1.41 km"]
+        - ["Route", "{paddle_km} km"]
     - step: "askel-1"
       state: "review"
       say: "Let’s start from the shore. A route drawn over the water goes round the reeds, stones and shallows Polku knows."
       read:
         - ["Mode", "Over water"]
-        - ["Deepest", "14.5 m"]
+        - ["Deepest", "{paddle_deepest_m} m"]
         - ["Marks", "FTIA"]
     - step: "askel-2"
       state: "waiting"
       say: "Fairway ahead. Check traffic before deciding whether to cross."
       read:
-        - ["Check", "1"]
-        - ["Fairway", "km 0.6"]
-        - ["Carry", "0 m"]
+        - ["Check", "{paddle_checks}"]
+        - ["Fairway", "km {paddle_fairway_km}"]
+        - ["Carry", "{paddle_carry_m} m"]
     - step: "askel-3"
       state: "failed"
-      say: "Phew, wind 9.6 m/s and gusts of 13.5. A headwind for 93% of the way: this one is for the experienced."
+      say: "Phew, wind {paddle_wind_ms} m/s and gusts of {paddle_gusts_ms}. A headwind for {paddle_headwind_pct}% of the way: this one is for the experienced."
       read:
-        - ["Wind", "9.6 m/s S"]
-        - ["Gusts", "13.5 m/s"]
-        - ["Headwind", "93%"]
+        - ["Wind", "{paddle_wind_ms} m/s S"]
+        - ["Gusts", "{paddle_gusts_ms} m/s"]
+        - ["Headwind", "{paddle_headwind_pct}%"]
     - step: "askel-4"
       state: "review"
       say: "The rain radar and the wind move on the map hour by hour. Leave when the weather is on your side."
       read:
         - ["Timeline", "{timeline_h} h"]
         - ["Radar", "FMI"]
-        - ["Step", "1 h"]
+        - ["Step", "{timeline_step_h} h"]
     - step: "lahto"
       state: "jumping"
       say: "Tell someone your route and when you’ll be back. Check the wind warnings once more. Have a good trip!"

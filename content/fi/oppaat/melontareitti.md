@@ -32,9 +32,9 @@ steps:
         - "Osuus polkuja pitkin, vapaalla kädellä tai veden yli"
         - "Tarkista kertoo väylän ylityksen ja ohjeen siihen"
       pins:
-        - [16, 26.5, "1,41 km, 19 min ja 0 m kantoa. Kanto tarkoittaa matkaa, jonka kajakki kulkee maitse."]
+        - [16, 26.5, "{paddle_km} km, {paddle_min} min ja {paddle_carry_m} m kantoa. Kanto tarkoittaa matkaa, jonka kajakki kulkee maitse."]
         - [71.4, 27.5, "Over water piirtää seuraavan osuuden veden yli ja Follow paths polkuja pitkin."]
-        - [49, 54, "Reitti ylittää Särkän väylän 0,6 km:n kohdalla. Ylitä nopeasti ja suoraan."]
+        - [49, 54, "Reitti ylittää Särkän väylän {paddle_fairway_km} km:n kohdalla. Ylitä nopeasti ja suoraan."]
     - shot: "vesi-saa.webp"
       name: "Katso tuuli koko matkalle, myös paluulle"
       line: "Sää lasketaan sille ajalle, kun olet kussakin reitin kohdassa. Menomatkan myötätuuli tarkoittaa usein paluuta vastatuuleen."
@@ -46,7 +46,7 @@ steps:
       pins:
         - [36.7, 24.8, "Tuntinauha on lähtöaikasi. Vedä sitä, niin sää lasketaan uudelleen koko reitille."]
         - [43.5, 75.7, "Olot sanoina: tällä tuulella reitti sopii kokeneille melojille."]
-        - [47.5, 95, "Vastatuulta 93 % matkasta. Paluu voi olla eri tarina kuin meno."]
+        - [47.5, 95, "Vastatuulta {paddle_headwind_pct} % matkasta. Paluu voi olla eri tarina kuin meno."]
     - shot: "saa-kartta.webp"
       name: "Katso sade ja tuuli kartalta"
       line: "Kartan aikajana näyttää {timeline_h} tuntia eteenpäin liikkuvan tuulen, sateen ja lämpötilan."
@@ -70,35 +70,35 @@ device:
       read:
         - ["Laji", "Melonta"]
         - ["Paikka", "Helsinki"]
-        - ["Reitti", "1,41 km"]
+        - ["Reitti", "{paddle_km} km"]
     - step: "askel-1"
       state: "review"
       say: "Aloitetaan rannasta. Veden yli piirretty reitti kiertää kaislikot, kivet ja matalikot, jotka Polku tuntee."
       read:
         - ["Tila", "Over water"]
-        - ["Syvin", "14,5 m"]
+        - ["Syvin", "{paddle_deepest_m} m"]
         - ["Merkit", "Väylävirasto"]
     - step: "askel-2"
       state: "waiting"
       say: "Väylä edessä. Tarkista liikenne ennen kuin päätät ylityksestä."
       read:
-        - ["Tarkista", "1"]
-        - ["Väylä", "km 0,6"]
-        - ["Kantoa", "0 m"]
+        - ["Tarkista", "{paddle_checks}"]
+        - ["Väylä", "km {paddle_fairway_km}"]
+        - ["Kantoa", "{paddle_carry_m} m"]
     - step: "askel-3"
       state: "failed"
-      say: "Huh, tuulta 9,6 m/s ja puuskissa 13,5. Vastatuulta 93 % matkasta: tämä on kokeneille."
+      say: "Huh, tuulta {paddle_wind_ms} m/s ja puuskissa {paddle_gusts_ms}. Vastatuulta {paddle_headwind_pct} % matkasta: tämä on kokeneille."
       read:
-        - ["Tuuli", "9,6 m/s S"]
-        - ["Puuskat", "13,5 m/s"]
-        - ["Vastatuuli", "93 %"]
+        - ["Tuuli", "{paddle_wind_ms} m/s S"]
+        - ["Puuskat", "{paddle_gusts_ms} m/s"]
+        - ["Vastatuuli", "{paddle_headwind_pct} %"]
     - step: "askel-4"
       state: "review"
       say: "Sadetutka ja tuuli liikkuvat kartalla tunti kerrallaan. Valitse lähtö, kun sää on puolellasi."
       read:
         - ["Aikajana", "{timeline_h} h"]
         - ["Tutka", "Ilmatieteen laitos"]
-        - ["Askel", "1 h"]
+        - ["Askel", "{timeline_step_h} h"]
     - step: "lahto"
       state: "jumping"
       say: "Kerro jollekulle reittisi ja paluuaikasi. Katso vielä tuulivaroitukset. Hyvää retkeä!"
