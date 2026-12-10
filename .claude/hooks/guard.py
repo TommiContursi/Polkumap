@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""PreToolUse hook: AGENTS.md's push and merge rules, before a command runs.
+"""Claude Code hook: AGENTS.md's push and merge rules, before a command runs (and a reminder after).
 
   Refused: a force push (main comes in by a merge).
-  Asked:   a push to main, a bare push on a branch whose upstream is main (push.default
-           is upstream), a push of --all or --mirror, and merging a PR (gh or the connector).
+  Asked:   a push to main (by push.default: under upstream, a branch's push goes to its
+           upstream), a glob refspec, a push of --all or --mirror, merging a PR (gh or a
+           connector) and turning on auto-merge.
   --after: once `gh pr ready` has run, the reminder to comment `@codex review`.
 
 Reads the hook's JSON on stdin and looks only at each simple command's own words (past env
-assignments and wrappers like nohup), so a commit message, an issue body or a heredoc that
+assignments and wrappers like nohup or timeout 60), so a commit message, an issue body or a heredoc that
 quotes one is left alone. A line it can't parse (unbalanced quotes) goes ahead, and so do
 commands inside `bash -c`, scripts and `gh api`.
 python3 .claude/hooks/guard.py --test runs its own checks.
@@ -21,8 +22,11 @@ import sys
 
 PUNCT = set('();<>|&')
 # Words that run what follows them: wrappers, and the shell's keywords (`if …; then cmd`).
-WRAPPERS = {'env', 'command', 'nohup', 'time', 'exec', 'caffeinate',
+WRAPPERS = {'env', 'command', 'nohup', 'time', 'exec', 'caffeinate', 'timeout', 'nice', 'sudo', 'xargs',
             'if', 'then', 'else', 'elif', 'while', 'until', 'do', '!', '{'}
+# shortcut: past these, only options and a number (timeout's 60s, nice's -n 5) are skipped, so
+# `sudo -u name git push` isn't seen; widen it if such a form ever comes up.
+WITH_ARGS = {'env', 'timeout', 'nice', 'sudo', 'xargs'}
 HEREDOC = re.compile(r"<<-?\s*(['\"]?)(\w+)\1([^\n]*)\n(.*?\n)?[ \t]*\2[ \t]*(?=\n|$)", re.S)
 
 
@@ -85,6 +89,9 @@ def words(seg):
     i = 0
     while i < len(seg) and ('=' in seg[i] and not seg[i].startswith('-') or seg[i] in WRAPPERS):
         i += 1
+        if seg[i - 1] in WITH_ARGS:
+            while i < len(seg) and (seg[i].startswith('-') or re.fullmatch(r'\d+(\.\d+)?[smhd]?', seg[i])):
+                i += 1
     return seg[i:]
 
 
@@ -112,12 +119,18 @@ def git_info(cwd, ref):
     return r.stdout.strip() if r.returncode == 0 else ''
 
 
-def judge_push(where, args, cwd, lookup=git_info):
+def push_default(cwd):
+    """The repository's push.default (git's own default is simple)."""
+    r = subprocess.run(['git', '-C', cwd, 'config', 'push.default'], capture_output=True, text=True, timeout=5)
+    return r.stdout.strip() or 'simple'
+
+
+def judge_push(where, args, cwd, lookup=git_info, default=push_default):
     """('deny' | 'ask' | None, reason) for one git push."""
     flags = [a for a in args if a.startswith('-')]
     if any(f in ('-n', '--dry-run') for f in flags):
         return None, ''
-    if any(f == '--force' or f.startswith('--force-with-lease') or (not f.startswith('--') and 'f' in f) for f in flags) \
+    if any(f == '--force' or f.startswith('--force-with-lease') or (not f.startswith('--') and 'f' in f[1:].split('o', 1)[0]) for f in flags) \
             or any(a.startswith('+') for a in args if not a.startswith('-')):
         return 'deny', ('A force push rewrites what others may have fetched. Bring main in with '
                         '`git merge origin/main` and push normally (docs/agents/pull-requests.md, "Bringing main in").')
@@ -133,16 +146,21 @@ def judge_push(where, args, cwd, lookup=git_info):
         elif not a.startswith('-'):
             pos.append(a)
     here = os.path.join(cwd, where) if where else cwd
-    # push.default is upstream: with no refspec, or a branch's name and no :dst, git pushes
-    # to the branch's upstream; HEAD with no :dst goes to the current branch's own name.
+    upstream = default(here) == 'upstream'
+    # Under upstream, no refspec or a branch's name with no :dst goes to the branch's upstream;
+    # otherwise to the branch's own name. HEAD with no :dst goes to the current branch's name.
     for r in pos[1:] or ['']:
         if ':' in r:
             dst = r.split(':', 1)[1]
-        elif r in ('HEAD', '@'):
+        elif r in ('HEAD', '@') or (r == '' and not upstream):
             dst = lookup(here, None)
-        else:
+        elif upstream:
             up = lookup(here, r)
             dst = up.split('/', 1)[1] if '/' in up else r
+        else:
+            dst = r
+        if '*' in dst:
+            return 'ask', 'A glob refspec can push main with the rest: only the user says when main changes (AGENTS.md).'
         if dst in ('main', 'refs/heads/main'):
             return 'ask', ('This push goes to main: only the user says when main changes (AGENTS.md). '
                            'A branch cut from origin/main tracks it: push with `git push -u origin HEAD`.')
@@ -184,9 +202,9 @@ def is_merge(seg):
 MERGE = 'Only the user merges, or says to (AGENTS.md).'
 
 
-def judge(event, lookup=git_info):
+def judge(event, lookup=git_info, default=push_default):
     tool, inp = event.get('tool_name', ''), event.get('tool_input') or {}
-    if tool.endswith('merge_pull_request'):
+    if tool.endswith(('merge_pull_request', 'set_auto_merge')):
         return 'ask', MERGE
     if tool != 'Bash':
         return None, ''
@@ -202,7 +220,7 @@ def judge(event, lookup=git_info):
         verdicts = []
         p = push_args(seg)
         if p:
-            verdicts.append(judge_push(p[0], p[1], cwd, lookup))
+            verdicts.append(judge_push(p[0], p[1], cwd, lookup, default))
         if is_merge(seg):
             verdicts.append(('ask', MERGE))
         for decision, reason in verdicts:
@@ -274,15 +292,28 @@ def test():
         ('! git push origin HEAD:main', on_own, 'ask'),
         ('git push origin HEAD:main && git push --force', on_own, 'deny'),
         ('gh pr merge 12 && git push origin main', on_own, 'ask'),
+        ('timeout 60 git push --force origin topic', on_own, 'deny'),
+        ('nice -n 5 git push -f', on_own, 'deny'),
+        ('env -i git push origin main', on_own, 'ask'),
+        ("git push origin 'refs/heads/*:refs/heads/*'", on_own, 'ask'),
+        ('git push -ofeature=1 origin topic', on_own, None),
     ]
-    bad = [(c, want, got) for c, lookup, want in cases if (got := judge(bash(c), lookup)[0]) != want]
-    if judge({'tool_name': 'mcp__github__merge_pull_request', 'tool_input': {}})[0] != 'ask':
-        bad.append(('the connector\'s merge', 'ask', None))
+    upstream = lambda cwd: 'upstream'
+    simple = [  # this repository's push.default: a branch's name goes to the same name
+        ('git push origin topic', on_main, None),
+        ('git push', on_main, None),
+        ('git push origin main', on_own, 'ask'),
+    ]
+    bad = [(c, want, got) for c, lookup, want in cases if (got := judge(bash(c), lookup, upstream)[0]) != want]
+    bad += [(c, want, got) for c, lookup, want in simple if (got := judge(bash(c), lookup, lambda cwd: 'simple')[0]) != want]
+    for tool in ('mcp__github__merge_pull_request', 'mcp__ccd_pr__set_auto_merge'):
+        if judge({'tool_name': tool, 'tool_input': {}})[0] != 'ask':
+            bad.append((tool, 'ask', None))
     if not after(bash('gh pr ready 12 && echo ok')) or after(bash('gh pr view 12')) or after(bash('gh pr ready --undo')):
         bad.append(('the reminder after gh pr ready', 'once', 'wrong'))
     for c, want, got in bad:
         print(f'FAIL {c!r}: wanted {want}, got {got}')
-    n = len(cases) + 2
+    n = len(cases) + len(simple) + 3
     print(f'{n - len(bad)}/{n} ok')
     sys.exit(1 if bad else 0)
 
