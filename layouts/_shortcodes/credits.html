@@ -1,0 +1,14 @@
+{{- /* Every source in data/credits.json, under what Polku uses it for, in the page's language; tools/check.mjs fails a page that leaves one out. */ -}}
+{{- $lang := .Page.Language.Lang }}{{ $licences := hugo.Data.credits.licences }}
+<div class="credits" data-credits>
+{{- range hugo.Data.credits.rows }}
+<h3>{{ index . $lang }}</h3>
+<ul>
+{{- range .sources }}
+<li>{{ $name := or (index . $lang) .name }}{{ with .url }}<a href="{{ . }}">{{ $name }}</a>{{ else }}{{ $name }}{{ end }}
+  {{- with .licence }}, {{ $l := . }}{{ with index $licences . }}<a href="{{ . }}">{{ $l }}</a>{{ else }}{{ $l }}{{ end }}{{ end }}
+  {{- with .note }}: {{ index . $lang }}{{ end }}</li>
+{{- end }}
+</ul>
+{{- end }}
+</div>

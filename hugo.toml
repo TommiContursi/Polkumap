@@ -45,9 +45,28 @@ name = "Polku"
 weight = 3
 [[languages.en.menus.main]]
 parent = "polku"
+name = "About and credits"
+pageRef = "/credits"
+weight = 1
+[[languages.en.menus.main]]
+parent = "polku"
+name = "Privacy"
+pageRef = "/privacy"
+weight = 2
+[[languages.en.menus.main]]
+parent = "polku"
 name = "Report a problem or an idea"
 url = "https://github.com/TommiContursi/Polkumap/issues/new/choose"
+weight = 3
+# The footer's links, on every page.
+[[languages.en.menus.footer]]
+name = "About and credits"
+pageRef = "/credits"
 weight = 1
+[[languages.en.menus.footer]]
+name = "Privacy"
+pageRef = "/privacy"
+weight = 2
 
 [languages.fi]
 weight = 2
@@ -82,9 +101,28 @@ name = "Polku"
 weight = 3
 [[languages.fi.menus.main]]
 parent = "polku"
+name = "Tietoa ja lähteet"
+pageRef = "/tietoa"
+weight = 1
+[[languages.fi.menus.main]]
+parent = "polku"
+name = "Tietosuoja"
+pageRef = "/tietosuoja"
+weight = 2
+[[languages.fi.menus.main]]
+parent = "polku"
 name = "Ilmoita ongelmasta tai ideasta"
 url = "https://github.com/TommiContursi/Polkumap/issues/new/choose"
+weight = 3
+# The footer's links, on every page.
+[[languages.fi.menus.footer]]
+name = "Tietoa ja lähteet"
+pageRef = "/tietoa"
 weight = 1
+[[languages.fi.menus.footer]]
+name = "Tietosuoja"
+pageRef = "/tietosuoja"
+weight = 2
 
 [outputFormats.sitemap]
 mediaType = "application/xml"

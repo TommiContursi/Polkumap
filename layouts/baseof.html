@@ -35,6 +35,7 @@
   <main id="content">
 {{ block "main" . }}{{ end }}
   </main>
-  <footer class="shell footer"><span>{{ T "footer" }}</span><span>{{ T "credits" }}</span></footer>
+  <footer class="shell footer"><span>{{ T "footer" }}</span><span>{{ T "credits" }}</span>
+    {{- with site.Menus.footer }}<ul class="footer-links">{{ range . }}<li><a href="{{ .URL }}"{{ if $.IsMenuCurrent "footer" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>{{ end }}</ul>{{ end }}</footer>
 </body>
 </html>
