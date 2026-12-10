@@ -120,36 +120,39 @@ def git_info(cwd, ref):
 
 
 def push_default(cwd):
-    """The repository's push.default (git's own default is simple)."""
-    r = subprocess.run(['git', '-C', cwd, 'config', 'push.default'], capture_output=True, text=True, timeout=5)
-    return r.stdout.strip() or 'simple'
+    """'refspec' when a remote.*.push decides a bare push, else push.default (git's own default is simple)."""
+    git = lambda *a: subprocess.run(['git', '-C', cwd, 'config', *a], capture_output=True, text=True, timeout=5).stdout.strip()
+    return 'refspec' if git('--get-regexp', r'^remote\..*\.push$') else git('push.default') or 'simple'
 
 
 def judge_push(where, args, cwd, lookup=git_info, default=push_default):
     """('deny' | 'ask' | None, reason) for one git push."""
-    flags = [a for a in args if a.startswith('-')]
+    valued = {'-o', '--push-option', '--repo', '--receive-pack', '--exec'}
+    flags, pos, skip = [], [], False  # an option's value is neither a flag nor a refspec
+    for a in args:
+        if skip:
+            skip = False
+        elif a.startswith('-'):
+            flags.append(a)
+            skip = a in valued
+        else:
+            pos.append(a)
     dry = False  # the last of --dry-run and --no-dry-run wins
     for f in flags:
         dry = True if f in ('-n', '--dry-run') else False if f == '--no-dry-run' else dry
     if dry:
         return None, ''
     if any(f == '--force' or f.startswith('--force-with-lease') or (not f.startswith('--') and 'f' in f[1:].split('o', 1)[0]) for f in flags) \
-            or any(a.startswith('+') for a in args if not a.startswith('-')):
+            or any(a.startswith('+') for a in pos):
         return 'deny', ('A force push rewrites what others may have fetched. Bring main in with '
                         '`git merge origin/main` and push normally (docs/agents/pull-requests.md, "Bringing main in").')
     if any(f in ('--all', '--mirror', '--branches') for f in flags):
         return 'ask', 'This push sends every branch, main included: only the user says when main changes (AGENTS.md).'
-    valued = {'-o', '--push-option', '--repo', '--receive-pack', '--exec'}
-    pos, skip = [], False
-    for a in args:
-        if skip:
-            skip = False
-        elif a in valued:
-            skip = True
-        elif not a.startswith('-'):
-            pos.append(a)
     here = os.path.join(cwd, where) if where else cwd
-    upstream = default(here) == 'upstream'
+    mode = default(here)
+    if mode == 'refspec' and not pos[1:]:
+        return 'ask', 'A configured remote.*.push decides where this push goes, perhaps main: only the user says when main changes (AGENTS.md).'
+    upstream = mode == 'upstream'
     # Under upstream, no refspec or a branch's name with no :dst goes to the branch's upstream;
     # otherwise to the branch's own name. HEAD with no :dst goes to the current branch's name.
     for r in pos[1:] or ['']:
@@ -264,6 +267,8 @@ def test():
         ('git push --dry-run --no-dry-run --force origin HEAD:main', on_own, 'deny'),
         ('git push -n --no-dry-run origin main', on_own, 'ask'),
         ('git push --no-dry-run -n origin main', on_own, None),
+        ('git push -o --dry-run origin HEAD:main', on_own, 'ask'),
+        ('git push -o --force origin topic', on_own, None),
         ('git push origin main', on_own, 'ask'),
         ('git push origin HEAD:main', on_own, 'ask'),
         ('git -C ../w push origin topic:refs/heads/main', on_own, 'ask'),
@@ -311,7 +316,8 @@ def test():
         ('git push origin main', on_own, 'ask'),
     ]
     bad = [(c, want, got) for c, lookup, want in cases if (got := judge(bash(c), lookup, upstream)[0]) != want]
-    bad += [(c, want, got) for c, lookup, want in simple if (got := judge(bash(c), lookup, lambda cwd: 'simple')[0]) != want]
+    simple += [('git push origin', on_own, 'ask', 'refspec'), ('git push origin topic', on_own, None, 'refspec')]
+    bad += [(c, want, got) for c, lookup, want, *mode in simple if (got := judge(bash(c), lookup, lambda cwd, m=(mode or ['simple'])[0]: m)[0]) != want]
     for tool in ('mcp__github__merge_pull_request', 'mcp__ccd_pr__set_auto_merge'):
         if judge({'tool_name': tool, 'tool_input': {}})[0] != 'ask':
             bad.append((tool, 'ask', None))
