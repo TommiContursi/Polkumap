@@ -118,6 +118,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 /* A sport page's or a plain page's words: one readable column, its pictures a little wider */
 .prose{max-width:46rem}
 .prose h2{margin-top:clamp(2.4rem,5vw,3.4rem)}.prose>h2:first-child{margin-top:0}
+.notes h2{font-family:inherit;font-size:1rem;font-weight:700;letter-spacing:.02em;color:var(--muted);padding-top:1.4rem;border-top:1px solid var(--edge)}.notes>h2:first-child{padding-top:0;border-top:0}.notes h2+h3{margin-top:.9rem}
 .prose h3{margin-top:clamp(1.6rem,3.5vw,2.2rem)}.credits h3{font-size:1.3rem}
 .prose p{margin:.9rem 0 0;color:var(--muted);font-size:1.1rem;line-height:1.6;max-width:62ch}
 .prose figure{margin:clamp(1.6rem,4vw,2.4rem) 0}
