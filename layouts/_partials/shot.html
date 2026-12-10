@@ -1,0 +1,10 @@
+{{- /* A screenshot or picture: WebP at the widths it needs, with its size, lazy unless it's the first. Takes
+  src (under assets/_p/shots/), alt, sizes, widths (default 480, 640, 960, 1440), first, class. */ -}}
+{{- $img := resources.Get (printf "_p/shots/%s" .src) }}
+{{- if not $img }}{{ errorf "no picture assets/_p/shots/%s" .src }}{{ end }}
+{{- $widths := .widths | default (slice 480 640 960 1440) }}
+{{- $set := slice }}{{ $last := "" }}
+{{- range $widths }}{{ if le . $img.Width }}{{ $r := $img.Process (printf "resize %dx webp" .) }}{{ $set = $set | append (printf "%s %dw" $r.RelPermalink .) }}{{ $last = $r }}{{ end }}{{ end }}
+{{- if not $last }}{{ $last = $img.Process "webp" }}{{ $set = slice (printf "%s %dw" $last.RelPermalink $img.Width) }}{{ end }}
+<img{{ with .class }} class="{{ . }}"{{ end }} src="{{ $last.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="{{ .sizes | default "100vw" }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ .alt }}"{{ if .first }} fetchpriority="high"{{ else }} loading="lazy" decoding="async"{{ end }}>
+{{- /**/ -}}

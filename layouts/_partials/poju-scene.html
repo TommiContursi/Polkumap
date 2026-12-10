@@ -1,0 +1,8 @@
+{{- /* One of Poju's scenes: a still, and an eight-frame strip that plays when it's pressed. Takes kind (paddle, bike,
+  map), placement, and face (he rides to the right, else faces left). */ -}}
+{{- $still := resources.Get (printf "_p/poju/scene-%s-still.webp" .kind) | fingerprint }}
+{{- $strip := resources.Get (printf "_p/poju/scene-%s.webp" .kind) | fingerprint -}}
+<button class="poju-scene{{ with .placement }} poju-scene-overlay poju-scene-{{ . }}{{ end }}" type="button" data-scene="{{ .kind }}" data-face="{{ .face | default (cond (eq .kind "bike") "right" "left") }}" data-atlas="{{ $strip.RelPermalink }}" aria-label="{{ T (printf "watch%s" (title .kind)) }}" disabled>
+  <span class="poju-scene-art" aria-hidden="true"><img src="{{ $still.RelPermalink }}" alt="" width="320" height="240" loading="lazy"><canvas width="320" height="240" hidden></canvas></span>
+</button>
+{{- /**/ -}}

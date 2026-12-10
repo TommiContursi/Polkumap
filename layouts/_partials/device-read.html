@@ -1,0 +1,2 @@
+{{- /* One reading on Poju's device, [name, value], its value's numbers as {key}. */ -}}
+{{- return slice (index . 0) (partial "facts.html" (dict "s" (index . 1))) -}}

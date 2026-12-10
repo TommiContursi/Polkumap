@@ -1,0 +1,104 @@
+baseURL = "https://polkumap.com/"
+title = "Polku"
+# English sits at the root beside the map, Finnish under /fi/. The map owns /, so the English home is never
+# rendered (content/en/_index.md) and the English front page is /about/.
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+disableDefaultLanguageRedirect = true
+# Only pages and the one sitemap (content/en/sitemap.md): no lists, feeds, 404 or robots.txt, which are the map's.
+disableKinds = ["taxonomy", "term", "rss", "section", "404", "robotsTXT", "sitemap"]
+refLinksErrorLevel = "ERROR"
+printI18nWarnings = true
+
+[languages.en]
+weight = 1
+contentDir = "content/en"
+label = "English"
+[languages.en.params]
+switchLabel = "In English"
+flag = "_p/img/flag-en.svg"
+frontPage = "/about"
+# The menu: groups (Maps, Guides, Polku) with their pages under them, only pages that are built; an item with no pages
+# under it is a page itself. A group with tiles shows its pages as tiles in the phone's menu.
+[[languages.en.menus.main]]
+identifier = "maps"
+name = "Maps"
+weight = 1
+params.tiles = true
+[[languages.en.menus.main]]
+parent = "maps"
+name = "MTB and gravel"
+pageRef = "/mtb-map"
+weight = 1
+[[languages.en.menus.main]]
+identifier = "guides"
+name = "Guides"
+weight = 2
+[[languages.en.menus.main]]
+parent = "guides"
+name = "Planning a paddling route"
+pageRef = "/guides/paddling-route"
+weight = 1
+[[languages.en.menus.main]]
+identifier = "polku"
+name = "Polku"
+weight = 3
+[[languages.en.menus.main]]
+parent = "polku"
+name = "Report a problem or an idea"
+url = "https://github.com/TommiContursi/Polkumap/issues/new/choose"
+weight = 1
+
+[languages.fi]
+weight = 2
+contentDir = "content/fi"
+label = "Suomi"
+[languages.fi.params]
+switchLabel = "Suomeksi"
+flag = "_p/img/flag-fi.svg"
+frontPage = "/"
+[[languages.fi.menus.main]]
+identifier = "maps"
+name = "Kartat"
+weight = 1
+params.tiles = true
+[[languages.fi.menus.main]]
+parent = "maps"
+name = "Maastopyöräily"
+pageRef = "/maastopyoraily"
+weight = 1
+[[languages.fi.menus.main]]
+identifier = "guides"
+name = "Oppaat"
+weight = 2
+[[languages.fi.menus.main]]
+parent = "guides"
+name = "Melontareitin suunnittelu"
+pageRef = "/oppaat/melontareitti"
+weight = 1
+[[languages.fi.menus.main]]
+identifier = "polku"
+name = "Polku"
+weight = 3
+[[languages.fi.menus.main]]
+parent = "polku"
+name = "Ilmoita ongelmasta tai ideasta"
+url = "https://github.com/TommiContursi/Polkumap/issues/new/choose"
+weight = 1
+
+[outputFormats.sitemap]
+mediaType = "application/xml"
+baseName = "sitemap"
+isPlainText = true
+noUgly = true
+
+[imaging]
+resampleFilter = "Lanczos"
+[imaging.webp]
+quality = 60
+
+[markup.goldmark.parser]
+wrapStandAloneImageWithinParagraph = false
+
+[build]
+noJSConfigInAssets = true

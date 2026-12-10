@@ -1,0 +1,30 @@
+{{- /* A sport page: its hero from the front matter, then its words from the Markdown, numbers as {key}. */ -}}
+{{ define "main" }}
+{{- $p := .Params }}
+    <section class="band band-green" aria-labelledby="h1">
+      <div class="shell hero">
+        <div>
+          <p class="crumbs">{{ $p.kind }}</p>
+          <h1 id="h1">{{ $p.h1 }}<span aria-hidden="true">.</span></h1>
+          <p class="lede">{{ partial "facts.html" (dict "s" $p.lede) }}</p>
+          <div class="actions">{{ partial "open-map.html" }}</div>
+        </div>
+        <figure class="hero-shot"><div class="screen">{{ partial "shot.html" (dict "src" $p.hero.shot "alt" $p.hero.alt "first" true "sizes" "(max-width: 900px) calc(100vw - 3.6rem), 43rem") }}</div>
+          {{- with $p.scene }}{{ partial "poju-scene.html" (dict "kind" . "placement" "hero") }}{{ end -}}
+        </figure>
+      </div>
+    </section>
+
+    <section class="band" aria-label="{{ $p.kind }}">
+      <div class="shell prose">
+{{ partial "facts.html" (dict "s" .Content) | safeHTML }}
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="end-h">
+      <div class="shell teaser">
+        <h2 id="end-h">{{ $p.end }}</h2>
+        {{ partial "open-map.html" }}
+      </div>
+    </section>
+{{ end }}

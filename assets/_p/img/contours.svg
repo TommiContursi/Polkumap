@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="1060" viewBox="0 0 1180 1060" fill="none">
+<defs><path id="a" d="M-125 764C99 606 94 362 291 349c168-12 161 188 347 165 211-26 259-280 594-247"/></defs>
+<g stroke="#68AC99" stroke-width="1.6">
+<use href="#a" transform="translate(-69,-294)"/><use href="#a" transform="translate(-61,-252)"/>
+<use href="#a" transform="translate(-52,-210)"/><use href="#a" transform="translate(-43,-168)"/>
+<use href="#a" transform="translate(-34,-126)"/><use href="#a" transform="translate(-25,-84)"/>
+<use href="#a" transform="translate(-15,-42)"/><use href="#a"/>
+<use href="#a" transform="translate(15,42)"/><use href="#a" transform="translate(25,84)"/>
+<use href="#a" transform="translate(34,126)"/><use href="#a" transform="translate(43,168)"/>
+<use href="#a" transform="translate(52,210)"/><use href="#a" transform="translate(61,252)"/>
+<use href="#a" transform="translate(69,294)"/><use href="#a" transform="translate(78,336)"/>
+<use href="#a" transform="translate(86,378)"/></g></svg>

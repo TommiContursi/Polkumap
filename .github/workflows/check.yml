@@ -1,0 +1,38 @@
+name: Check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    env:
+      HUGO: "0.172.0"
+      HUGO_SHA256: "6c945801f805c730c37dfc6ab98a06f98bd75f105bb5f9d8ce8ad4c1b7f15034"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Install Hugo
+        run: |
+          curl -fsSLo hugo.tar.gz "https://github.com/gohugoio/hugo/releases/download/v${HUGO}/hugo_${HUGO}_linux-amd64.tar.gz"
+          echo "${HUGO_SHA256}  hugo.tar.gz" | sha256sum -c -
+          tar -xzf hugo.tar.gz -C "$RUNNER_TEMP" hugo && rm hugo.tar.gz
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+      # the processed pictures: without them the first build encodes every one again
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: resources
+          key: resources-${{ hashFiles('assets/_p/shots/**', 'assets/_p/poju/**', 'hugo.toml') }}
+          restore-keys: resources-
+      - name: Build
+        run: time hugo --panicOnWarning --printPathWarnings
+      - name: Check the pages
+        run: node tools/check.mjs --weights
+      - name: The checks catch the five planted faults
+        run: node --test tools/check.test.mjs
+      - name: A language from one config block (Swedish test)
+        run: |
+          hugo --quiet --panicOnWarning --config hugo.toml,tools/sv/hugo.toml -d "$RUNNER_TEMP/sv"
+          node tools/check.mjs "$RUNNER_TEMP/sv"
+          grep -q 'hreflang="sv"' "$RUNNER_TEMP/sv/guides/paddling-route/index.html"

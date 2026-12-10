@@ -1,0 +1,5 @@
+{{- /* A string with {key} for each number from data/facts.json, filled in with the page's number format. */ -}}
+{{- $s := .s }}
+{{- range $k, $f := hugo.Data.facts }}{{ if ne $k "_note" }}{{ $s = replace $s (printf "{%s}" $k) (partial "number.html" $f.value) }}{{ end }}{{ end }}
+{{- with findRE `\{\w+\}` $s 1 }}{{ errorf "%s: no fact in data/facts.json" (index . 0) }}{{ end }}
+{{- return $s }}

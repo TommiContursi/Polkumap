@@ -1,0 +1,14 @@
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{{- range hugo.Sites }}{{ range .Pages }}{{ if and (ne .Kind "home" | or (ne .Language.Lang hugo.Sites.Default.Language.Lang)) (not .Params.sitemap.disable) .Permalink }}
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    {{- range .AllTranslations }}
+    <xhtml:link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}"/>
+    {{- end }}
+    {{- range where .AllTranslations "Language.Lang" hugo.Sites.Default.Language.Lang }}
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ .Permalink }}"/>
+    {{- end }}
+  </url>
+{{- end }}{{ end }}{{ end }}
+</urlset>
