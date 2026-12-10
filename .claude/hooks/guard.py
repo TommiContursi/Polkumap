@@ -128,7 +128,10 @@ def push_default(cwd):
 def judge_push(where, args, cwd, lookup=git_info, default=push_default):
     """('deny' | 'ask' | None, reason) for one git push."""
     flags = [a for a in args if a.startswith('-')]
-    if any(f in ('-n', '--dry-run') for f in flags):
+    dry = False  # the last of --dry-run and --no-dry-run wins
+    for f in flags:
+        dry = True if f in ('-n', '--dry-run') else False if f == '--no-dry-run' else dry
+    if dry:
         return None, ''
     if any(f == '--force' or f.startswith('--force-with-lease') or (not f.startswith('--') and 'f' in f[1:].split('o', 1)[0]) for f in flags) \
             or any(a.startswith('+') for a in args if not a.startswith('-')):
@@ -258,6 +261,9 @@ def test():
         ('git push --force-with-lease origin topic', on_own, 'deny'),
         ('git push origin +topic', on_own, 'deny'),
         ('git push --dry-run origin main', on_own, None),
+        ('git push --dry-run --no-dry-run --force origin HEAD:main', on_own, 'deny'),
+        ('git push -n --no-dry-run origin main', on_own, 'ask'),
+        ('git push --no-dry-run -n origin main', on_own, None),
         ('git push origin main', on_own, 'ask'),
         ('git push origin HEAD:main', on_own, 'ask'),
         ('git -C ../w push origin topic:refs/heads/main', on_own, 'ask'),
