@@ -1,0 +1,25 @@
+{{- /* Every line "<from> <to> 301", from each page: its slug at the root (English pages sat there until 2026-12, and a
+Finnish slug there is a guess) and under each other language's folder (a guess in the wrong language), which goes to the
+page in that language. Front pages: /about/ (the English one's old address) and /<lang>/about/. Each with and without
+its last slash. Cloudflare keeps the query string. */ -}}
+{{- $lines := slice }}
+{{- range hugo.Sites }}{{ range .Pages }}{{ if and .RelPermalink (not .Params.sitemap.disable) }}
+  {{- $p := . }}
+  {{- $slug := strings.TrimPrefix (printf "/%s" .Language.Lang) .RelPermalink }}
+  {{- if .IsHome }}
+    {{- $lines = $lines | append (dict "from" (printf "/%s/about/" .Language.Lang) "to" .RelPermalink) }}
+    {{- if eq .Language.Lang hugo.Sites.Default.Language.Lang }}{{ $lines = $lines | append (dict "from" "/about/" "to" .RelPermalink) }}{{ end }}
+  {{- else }}
+    {{- $lines = $lines | append (dict "from" $slug "to" .RelPermalink) }}
+    {{- range hugo.Sites }}{{ if ne .Language.Lang $p.Language.Lang }}
+      {{- $to := $p.RelPermalink }}
+      {{- range where $p.Translations "Language.Lang" .Language.Lang }}{{ $to = .RelPermalink }}{{ end }}
+      {{- $from := printf "/%s%s" .Language.Lang $slug }}
+      {{- if ne $from $to }}{{ $lines = $lines | append (dict "from" $from "to" $to) }}{{ end }}
+    {{- end }}{{ end }}
+  {{- end }}
+{{- end }}{{ end }}{{ end }}
+{{- range $lines }}
+{{ .from }} {{ .to }} 301
+{{ strings.TrimSuffix "/" .from }} {{ .to }} 301
+{{- end }}

@@ -1,9 +1,8 @@
 baseURL = "https://polkumap.com/"
 title = "Polku"
-# English sits at the root beside the map, Finnish under /fi/. The map owns /, so the English home is never
-# rendered (content/en/_index.md) and the English front page is /about/.
+# The map owns /, and the pages sit under their language: /en/ and /fi/. Hugo writes nothing at / (no redirect page).
 defaultContentLanguage = "en"
-defaultContentLanguageInSubdir = false
+defaultContentLanguageInSubdir = true
 disableDefaultLanguageRedirect = true
 # Only pages and the one sitemap (content/en/sitemap.md): no lists, feeds, 404 or robots.txt, which are the map's.
 disableKinds = ["taxonomy", "term", "rss", "section", "404", "robotsTXT", "sitemap"]
@@ -17,7 +16,7 @@ label = "English"
 [languages.en.params]
 switchLabel = "In English"
 flag = "_p/img/flag-en.svg"
-frontPage = "/about"
+frontPage = "/"
 # The menu: groups (Maps, Guides, Polku) with their pages under them, only pages that are built; an item with no pages
 # under it is a page itself. A group with tiles shows its pages as tiles in the phone's menu.
 [[languages.en.menus.main]]
@@ -137,6 +136,13 @@ weight = 2
 [outputFormats.sitemap]
 mediaType = "application/xml"
 baseName = "sitemap"
+isPlainText = true
+noUgly = true
+
+# The 301s from old and guessed addresses, at /_p/redirects (content/en/redirects.md): the map's build makes it /_redirects.
+[outputFormats.redirects]
+mediaType = "text/plain"
+baseName = "redirects"
 isPlainText = true
 noUgly = true
 

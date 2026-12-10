@@ -43,6 +43,7 @@ function site(faults = {}) {
   const alts = (p) => [[p.lang, p.url], ...(p.other ? [[p.otherLang, p.other]] : []), ['x-default', '/about/']];
   put('public/_p/sitemap.xml', sitemap(Object.values(pages).map((p, i) => [p.url, alts({ ...p, ...(faults[Object.keys(pages)[i]] || {}) })])));
   put('public/_p/pages.js', '"use strict";');
+  put('public/_p/redirects.txt', faults.redirects ?? '/en/ /about/ 301\n/fi/about /fi/ 301\n');
   put('public/_p/shot.webp', Buffer.alloc(faults.bigImage ? 300 * 1024 : 2 * 1024));
   return { site, data: join(dir, 'data') };
 }
@@ -115,6 +116,11 @@ test('a credits page that leaves a source, its link or its licence out, or whose
 
 test('an empty link fails open-link', () => {
   assert.ok(rules(site({ '/about/index.html': { body: '<a href="">MTB</a>' } })).includes('open-link'));
+});
+
+test('a redirect to a page that isn\'t built, from a built page or the map\'s path, or no list at all fails redirects', () => {
+  for (const r of ['/en/ /gone/ 301\n', '/fi/ /about/ 301\n', '/js/ /about/ 301\n', '/ /about/ 301\n', '/en/ /about/ 302\n']) assert.deepEqual(rules(site({ redirects: r })), ['redirects'], r);
+  assert.deepEqual(rules(site({ redirects: '' })), []);
 });
 
 test('the size a phone picks reads rem and min-width', () => {

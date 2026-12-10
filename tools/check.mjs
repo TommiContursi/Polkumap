@@ -19,6 +19,8 @@
 //              and no link is empty
 //   name       the footer's "Polku (polkumap.com)" and a page's first mention of Polku (in its <h1> if that names Polku,
 //              else in its lede) link to the map, https://polkumap.com/
+//   redirects  /_p/redirects is there, and each of its lines is "<from> <to> 301": <to> a built page, <from> neither a
+//              built page nor a path the map uses
 //   paths      nothing is built outside the pages' prefix, the pages' own folders or the map's reserved paths
 //   image      no picture a page loads is over 200 kB
 //   weight     what a page loads on a phone before Poju plays stays under 100 kB, compressed as it's served
@@ -56,6 +58,15 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
     const top = f.split('/')[1];
     if (f.startsWith(PREFIX)) continue;
     if (!f.endsWith('/index.html') || f === '/index.html' || RESERVED.includes(top)) fail('paths', f, 'outside the pages\' prefix and folders, or on a path the map uses');
+  }
+
+  const redirects = join(site, '_p', 'redirects.txt');
+  if (!existsSync(redirects)) fail('redirects', '/_p/redirects.txt', 'missing');
+  else for (const line of readFileSync(redirects, 'utf8').split('\n').filter((l) => l.trim())) {
+    const [from, to, code, ...rest] = line.trim().split(/\s+/);
+    const top = from.split('/')[1];
+    if (code !== '301' || rest.length || !from.startsWith('/') || !pages.has(base + to)) fail('redirects', '/_p/redirects.txt', `${line}: not "<from> <a built page> 301"`);
+    else if (pages.has(base + from) || pages.has(base + from + '/') || RESERVED.includes(top) || from === '/') fail('redirects', '/_p/redirects.txt', `${line}: from a page or a path the map uses`);
   }
 
   for (const [url, p] of pages) {
