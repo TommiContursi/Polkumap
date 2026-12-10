@@ -24,7 +24,7 @@
 //   paths      nothing is built outside the pages' prefix, the pages' own folders or the map's reserved paths
 //   image      no picture a page loads is over 200 kB
 //   weight     what a page loads on a phone before Poju plays stays under 100 kB, compressed as it's served
-//   slot       What's new (/changelog/) is built with one empty slot for the map's build to fill, and no other page has one
+//   slot       What's new (/en/changelog/) is built with one empty slot for the map's build to fill, and no other page has one
 import { readFileSync, readdirSync, statSync, existsSync, realpathSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -36,7 +36,7 @@ const RESERVED = ['js', 'css', 'img', 'data', 'fonts', 'profiles', 'sw.js', 'ind
 const PRIVATE = /github(?:usercontent)?\.com\/TommiContursi\/Polku(?![\w-])|\.github\.io/i; // the private repository, and pages outside polkumap.com
 const IMAGE_MAX = 200 * 1024;
 const BUDGET = 100 * 1024;
-const SLOT = /<div\b[^>]*\sdata-slot="whats-new"[^>]*>/g, WHATS_NEW = '/changelog/index.html'; // filled by the map's build
+const SLOT = /<div\b[^>]*\sdata-slot="whats-new"[^>]*>/g, WHATS_NEW = '/en/changelog/index.html'; // filled by the map's build
 const NAME = /Pol(?:ku|u)[a-zäö]*/; // Polku, and Finnish forms such as Polusta
 const linked = (s) => { const i = s.search(NAME); return i < 0 || /<a [^>]*href="https:\/\/polkumap\.com\/"[^>]*>[^<]*$/.test(s.slice(0, i)); };
 const PHONE = { width: 412, dpr: 1.75, rem: 16 }; // Lighthouse's phone
@@ -153,7 +153,7 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
 
     const slots = [...html.matchAll(SLOT)];
     if (file === WHATS_NEW ? slots.length !== 1 || !html.slice(slots[0].index + slots[0][0].length).startsWith('</div>') : slots.length)
-      fail('slot', file, file === WHATS_NEW ? `${slots.length} slots, or one that isn't empty: the map's build fills exactly one empty <div data-slot="whats-new">` : 'a What\'s new slot outside /changelog/');
+      fail('slot', file, file === WHATS_NEW ? `${slots.length} slots, or one that isn't empty: the map's build fills exactly one empty <div data-slot="whats-new">` : 'a What\'s new slot outside /en/changelog/');
 
     let bytes = gzipSync(html).length;
     for (const u of eager(html)) {

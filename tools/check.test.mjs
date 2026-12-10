@@ -28,7 +28,7 @@ ${noFeatures ? '' : '<script type="application/ld+json">{"featureList":[]}</scri
 const pages = {
   '/about/index.html': { lang: 'en', url: '/about/', other: '/fi/', otherLang: 'fi' },
   '/fi/index.html': { lang: 'fi', url: '/fi/', other: '/about/', otherLang: 'en' },
-  '/changelog/index.html': { lang: 'en', url: '/changelog/', body: '<div class="prose" data-slot="whats-new"></div>' },
+  '/en/changelog/index.html': { lang: 'en', url: '/en/changelog/', body: '<div class="prose" data-slot="whats-new"></div>' },
 };
 const sitemap = (entries) => `<urlset>${entries.map(([loc, alts]) => `<url><loc>${B}${loc}</loc>${alts.map(([l, h]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${B}${h}"/>`).join('')}</url>`).join('')}</urlset>`;
 
@@ -131,8 +131,8 @@ test('the size a phone picks reads rem and min-width', () => {
 });
 
 test('What\'s new without its one empty slot, or a slot on another page, fails slot', () => {
-  assert.ok(rules(site({ '/changelog/index.html': { body: '' } })).includes('slot'));
-  assert.ok(rules(site({ '/changelog/index.html': { body: '<div data-slot="whats-new"></div><div data-slot="whats-new"></div>' } })).includes('slot'));
-  assert.ok(rules(site({ '/changelog/index.html': { body: '<div data-slot="whats-new"><h2>2026-12-10</h2></div>' } })).includes('slot'));
+  assert.ok(rules(site({ '/en/changelog/index.html': { body: '' } })).includes('slot'));
+  assert.ok(rules(site({ '/en/changelog/index.html': { body: '<div data-slot="whats-new"></div><div data-slot="whats-new"></div>' } })).includes('slot'));
+  assert.ok(rules(site({ '/en/changelog/index.html': { body: '<div data-slot="whats-new"><h2>2026-12-10</h2></div>' } })).includes('slot'));
   assert.ok(rules(site({ '/about/index.html': { body: '<div data-slot="whats-new"></div>' } })).includes('slot'));
 });
