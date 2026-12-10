@@ -2,7 +2,7 @@
 title: "About Polku, and the open data it uses | Polku"
 description: "Polku is a free outdoor map and route planner for Finland, made by Tommi Contursi. Here is every data source and service it uses, with their licences."
 translationKey: "credits"
-layout: "page"
+layout: "plain"
 kind: "Polku"
 h1: "About Polku"
 lede: "Polku is a free outdoor map and multi-sport route planner for Finland. It works in your browser, on your phone or computer, with nothing to install and no account."

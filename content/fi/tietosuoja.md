@@ -2,7 +2,7 @@
 title: "Tietosuoja: mitä Polku säilyttää ja mitä se lähettää | Polku"
 description: "Polku ei tarvitse tiliä eikä käytä evästeitä. Mitä jää laitteellesi, ja mitä Polku lähettää, kenelle ja miksi."
 translationKey: "privacy"
-layout: "page"
+layout: "plain"
 kind: "Polku"
 h1: "Tietosuoja"
 lede: "Polku toimii selaimessasi ilman tiliä ja evästeitä. Tässä kerrotaan, mitä jää laitteellesi ja mitä lähetetään, kenelle ja miksi."
@@ -23,8 +23,8 @@ Polku kysyy tietoja suoraan datapalveluilta, jotka on lueteltu [Tietoa Polusta](
 - **Reititysdata** haetaan alueittain, {routing_area_deg}° leveys- ja pituuspiirejä kerrallaan (noin {routing_area_w_km} × {routing_area_h_km} km), eikä koskaan sijainnin kanssa. Laitteellasi laskettu reitti ei lähetä mitään.
 - **Polun oma reitityspalvelin** (route.polkumap.com, Cloudflaren kautta) saa reitin pisteet, kun se laskee reitin, samoin kuin julkinen BRouter saisi. Palvelin ei kirjaa reittejä eikä osoitteita, eikä mitään tallenneta matkalla välimuistiin. Kun avaat suunnittelijan tai teet ensimmäisen reitin, joka tarvitsee palvelinta, Polku kysyy palvelimelta kerran ilman sijaintia, millä alueella se reitittää. Näin ensimmäisen reitin ei tarvitse odottaa yhteyttä.
 - **data.polkumap.com** Cloudflare R2:ssa jakaa Polun reititysdatan, OpenStreetMap-datan, hakemiston sekä kopiot Maanmittauslaitoksen kartasta, maastosta, LIPASista, Digiroadista ja metsätyypeistä. Cloudflare näkee, mitä näistä tiedostoista selain lukee, mutta ei koskaan sijaintia. Se säilyttää otoksen näistä pyynnöistä sivuston analytiikassa noin kuukauden, eikä täyttä lokia ole. Reititysdatasta, OpenStreetMap-datasta ja kopioista näkyy siten suunnilleen, mikä alue on kartalla tai suunnitteilla.
-- **Haku** lukee hakemistoa laitteellasi, joten siitä näkyvät vain kirjoitetun sanan ensimmäiset kirjaimet (ja hyvin yleisestä sanasta kartan alue noin {search_area_km} kilometrin tarkkuudella), ei koskaan sanoja. Photon, jolta kysytään, kun hakemiston vastaus ei ole täydellinen, saa hakusanat ja kartan keskipisteen noin kilometrin tarkkuudella.
-- **QLever ja Overpass** saavat Polun oman OpenStreetMap-datan ulkopuolella (ja patojen ja sulkujen osalta kaikkialla) jokaisen pyydetyn karttatiilen alueen, noin {osm_tile_min_km}–{osm_tile_max_km} kilometriä leveän, kuten karttatiilten palvelimetkin. Polkutietoja, vesistön vaaroja ja talviteitä varten QLever saa kerralla enintään {qlever_tiles_w} × {qlever_tiles_h} tiiltä. Toiminto **Places to sleep nearby** lähettää alueen {sleep_radius_km} kilometrin säteellä yöpymispaikasta ja **All OpenStreetMap details** kortin tien tai paikan OpenStreetMap-numeron tai napautetun kohdan.
+- **Haku** lukee hakemistoa laitteellasi, joten haun osalta Cloudflaren näkemistä tiedostoista selviävät kirjoitetun sanan ensimmäiset kirjaimet (ja hyvin yleisestä sanasta kartan alue noin {search_area_km} kilometrin tarkkuudella), ei koskaan sanoja. Photon, jolta kysytään, kun hakemiston vastaus ei ole täydellinen, saa hakusanat ja kartan keskipisteen noin kilometrin tarkkuudella.
+- **QLever ja Overpass** saavat Polun oman OpenStreetMap-datan ulkopuolella (ja patojen, pohjapatojen ja sulkujen osalta kaikkialla) jokaisen pyydetyn karttatiilen alueen, noin {osm_tile_min_km}–{osm_tile_max_km} kilometriä leveän, kuten karttatiilten palvelimetkin. Polkutietoja, vesistön vaaroja ja talviteitä varten QLever saa kerralla enintään {qlever_tiles_w} × {qlever_tiles_h} tiiltä. Toiminto **Places to sleep nearby** lähettää alueen {sleep_radius_km} kilometrin säteellä yöpymispaikasta ja **All OpenStreetMap details** kortin tien tai paikan OpenStreetMap-numeron tai napautetun kohdan.
 
 ## Sijaintisi
 

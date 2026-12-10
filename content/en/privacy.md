@@ -2,7 +2,7 @@
 title: "Privacy: what Polku keeps and what it sends | Polku"
 description: "Polku has no account and no cookies. What stays on your device, and what Polku sends, to whom and why."
 translationKey: "privacy"
-layout: "page"
+layout: "plain"
 kind: "Polku"
 h1: "Privacy"
 lede: "Polku runs in your browser, with no account or cookies. Here is what stays on your device, and what is sent, to whom and why."
@@ -23,7 +23,7 @@ Polku asks the data services on [About Polku]({{< relref "credits" >}}) directly
 - **Routing data** is fetched by area, {routing_area_deg}° of latitude and longitude at a time (about {routing_area_w_km} × {routing_area_h_km} km), never with a position. A route worked out on your device sends nothing at all.
 - **Polku’s own routing server** (route.polkumap.com, through Cloudflare) receives a route’s points when it works the route out, as the public BRouter would. The server keeps no log of routes or addresses, and nothing is cached on the way. Opening the planner, or the first route that needs the server, makes one call there with no position: it asks where the server routes, so the first route needn’t wait for the connection.
 - **data.polkumap.com**, on Cloudflare R2, serves Polku’s routing data, its OpenStreetMap data, its search index and its copies of the National Land Survey’s map, the terrain, LIPAS, Digiroad and the forest types. Cloudflare sees which of these files a browser reads, never a position, and keeps a sample of those requests in the site’s analytics for about a month, with no full log. For the routing data, the OpenStreetMap data and the copies, that tells roughly which area is on the map or being planned.
-- **Search** reads the index on your device, so it tells only the first letters of a word typed (and, for a very common word, the map’s area to about {search_area_km} km), never the words. Photon, asked when the index’s answer isn’t complete, receives the words and the map’s centre rounded to about a kilometre.
+- **Search** reads the index on your device, so for search, the files Cloudflare sees read tell the first letters of a word typed (and, for a very common word, the map’s area to about {search_area_km} km), never the words. Photon, asked when the index’s answer isn’t complete, receives the words and the map’s centre rounded to about a kilometre.
 - **QLever and Overpass**, beyond Polku’s own OpenStreetMap data (and for dams, weirs and locks everywhere), receive the area of each map tile asked for, about {osm_tile_min_km} to {osm_tile_max_km} km across, as the hosts of the map’s tiles do. For trail details, water hazards and winter ways, QLever receives up to {qlever_tiles_w} × {qlever_tiles_h} such tiles together. For **Places to sleep nearby** they receive the area within {sleep_radius_km} km of the night’s stop, and for **All OpenStreetMap details** the OpenStreetMap number of the way or place on the card, or the spot tapped.
 
 ## Your position

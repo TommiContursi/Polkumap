@@ -2,7 +2,7 @@
 title: "Tietoa Polusta ja sen käyttämästä avoimesta datasta | Polku"
 description: "Polku on maksuton ulkoilukartta ja reittisuunnittelija Suomeen. Sitä tekee Tommi Contursi. Tässä kaikki data ja palvelut, joita Polku käyttää, lisensseineen."
 translationKey: "credits"
-layout: "page"
+layout: "plain"
 kind: "Polku"
 h1: "Tietoa Polusta"
 lede: "Polku on maksuton ulkoilukartta ja usean lajin reittisuunnittelija Suomeen. Se toimii selaimessa puhelimella ja tietokoneella: mitään ei tarvitse asentaa eikä tiliä luoda."
