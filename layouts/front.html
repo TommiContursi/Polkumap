@@ -2,7 +2,7 @@
 {{- $features := slice }}
 {{- range hugo.Data.features.sections }}{{ $features = $features | append (index . $.Language.Lang).name }}{{ range (index . $.Language.Lang).items }}{{ $features = $features | append (partial "facts.html" (dict "s" .)) }}{{ end }}{{ end }}
 {{- range hugo.Data.features.cards }}{{ range (index . $.Language.Lang).items }}{{ $features = $features | append (partial "facts.html" (dict "s" .)) }}{{ end }}{{ end }}
-<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebApplication" "name" "Polku" "url" "https://polkumap.com/" "description" .Description "inLanguage" .Language.Lang "applicationCategory" "TravelApplication" "operatingSystem" "Any" "isAccessibleForFree" true "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "EUR") "featureList" $features | jsonify | safeJS }}</script>
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebApplication" "name" "Polku" "url" "https://polkumap.com/" "description" .Description "inLanguage" .Language.Lang "applicationCategory" "TravelApplication" "operatingSystem" "Any" "isAccessibleForFree" true "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "EUR") "featureList" $features "sameAs" hugo.Data.social.accounts | jsonify | safeJS }}</script>
 {{ end }}
 
 {{ define "main" }}
@@ -10,8 +10,7 @@
     <section class="band band-green" aria-labelledby="h1">
       <div class="shell hero">
         <div>
-          <h1 id="h1">{{ $p.h1 }}<span aria-hidden="true">.</span></h1>
-          <p class="lede">{{ $p.lede }}</p>
+          {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
           <div class="actions">
             {{ partial "open-map.html" }}
             <a class="button button-line" href="#features">{{ $p.seeFeatures }}</a>

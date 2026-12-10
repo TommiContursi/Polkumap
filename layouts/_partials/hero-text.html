@@ -1,0 +1,7 @@
+{{- /* A page's <h1> and lede, the first mention of Polku linked to the map: in the <h1> if it names Polku, else in the lede.
+       Takes h1 (text) and lede (escaped HTML). */ -}}
+{{- $re := `Pol(?:ku|u)[a-zäö]*` }}{{ $a := `<a href="https://polkumap.com/">$0</a>` }}
+{{- $h := .h1 | htmlEscape }}{{ $l := .lede }}
+{{- if findRE $re $h 1 }}{{ $h = replaceRE $re $a $h 1 }}{{ else }}{{ $l = replaceRE $re $a $l 1 }}{{ end }}
+<h1 id="h1">{{ $h | safeHTML }}<span aria-hidden="true">.</span></h1>
+          <p class="lede">{{ $l | safeHTML }}</p>
