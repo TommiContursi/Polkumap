@@ -22,8 +22,7 @@ as an issue of its own; the public issue says it was passed on and closes.
 
 ## Pull requests as a triage surface
 
-**PRs as a request surface: no.** _(Set to `yes` if this repository treats
-outside PRs as feature requests; `/triage` reads this flag.)_
+**PRs as a request surface: no.**
 
 GitHub shares one number space across issues and PRs, so a bare `#42` may be
 either: resolve with `gh pr view 42` and fall back to `gh issue view 42`.
