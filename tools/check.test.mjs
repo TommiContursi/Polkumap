@@ -13,13 +13,13 @@ const features = { sections: [], cards: [] };
 const credits = { licences: {}, rows: [{ en: 'Maps', fi: 'Kartat', sources: [{ name: '© OSM', url: 'https://osm.example/', licence: 'ODbL' }, { name: 'Esri', fi: 'Esrin' }] }] };
 const creditsList = (lang) => `<div data-credits><h3>${lang === 'fi' ? 'Kartat' : 'Maps'}</h3><ul><li><a href="https://osm.example/">© OSM</a>, <a href="https://odbl.example/">ODbL</a></li><li>${lang === 'fi' ? 'Esrin' : 'Esri'}</li></ul></div>`;
 
-function page({ lang, url, other, otherLang, h1 = '<h1>Polku</h1>', body = '', noSwitch = false, list = creditsList(lang) }) {
+function page({ lang, url, other, otherLang, h1 = '<h1>Polku</h1>', body = '', noSwitch = false, noFeatures = false, list = creditsList(lang) }) {
   return `<!doctype html><html lang="${lang}"><head><title>Polku</title>
 <link rel="canonical" href="${B}${url}">
 <link rel="alternate" hreflang="${lang}" href="${B}${url}">
 ${other ? `<link rel="alternate" hreflang="${otherLang}" href="${B}${other}">` : ''}
 <link rel="alternate" hreflang="x-default" href="${B}/about/">
-<script type="application/ld+json">{"featureList":[]}</script>
+${noFeatures ? '' : '<script type="application/ld+json">{"featureList":[]}</script>'}
 <script src="/_p/pages.js" defer></script></head>
 <body>${h1}<a href="/">Open the map</a>${other && !noSwitch ? `<a href="${other}" hreflang="${otherLang}">${otherLang}</a>` : ''}
 <section data-figures><b>${lang === 'fi' ? '1 900' : '1,900'}</b> lakes, <b>10</b></section>
@@ -78,6 +78,11 @@ test('all five faults together fail all five rules', () => {
 
 test('a guide whose device has no steps fails json-ld', () => {
   assert.ok(rules(site({ '/about/index.html': { body: '<aside data-device></aside>' } })).includes('json-ld'));
+});
+
+test('a front page (its tally) without a featureList fails json-ld; another page with figures needs none', () => {
+  assert.ok(rules(site({ '/about/index.html': { noFeatures: true, body: '<ul class="tally"></ul>' } })).includes('json-ld'));
+  assert.deepEqual([...check(site({ '/about/index.html': { noFeatures: true } }).site, { data: site().data })], []);
 });
 
 test('an event handler, a javascript: link or a link to a page that isn\'t built fails', () => {

@@ -28,6 +28,9 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Figures | `.tally` (`.t-big`, `.t-wide`), `.teaser` | what Polku has, a closing line with the action |
 | Poju | `.poju` (the sprite), `.poju-scene` (a scene beside a picture) | Poju |
 | Field guide | `.device` (with `data-step` on the guide's parts), `.pin` on a `.shot` | Poju in a guide's corner, saying what the part in view is about; a pin makes him look at it and explain it |
+| Bench | `.bench` (`.seg`, `.pad` with `.pad-map` and `.r-new`, `.r-old`, `.r-web` over their `.halo`, `.finger`; `.bench-run`, `.legend` with each engine described in a `small`, `.bench-say`, `.bench-try` (the place's route in Polku), `.bench-note`) | a measured drag replayed over Polku's map, one line for each engine |
+| Strips | `.strips`, `.strip` with `.cells` | one recorded drag, a cell a move, lit where a line was drawn |
+| Stats | `.stats` | three measured figures, each with its range and a line on it |
 | Notes | `.lede`, `.note` | under a heading, sources |
 | Footer | `.footer`, `.footer-links` | the foot of every page: what Polku is, the pictures' credits, and its links from `hugo.toml` (`menus.footer`) |
 
@@ -37,6 +40,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 - **Sport pages** say what Polku does for one sport, for searches like "maastopyöräilykartta": a hero, then the words in
   Markdown, then the action again.
 - **Poju's guides** take one trip from start to finish, for searches like "melontareitin suunnittelu".
+- **Feature pages** show one thing Polku does and let the reader try it, such as the drag bench on Routing.
 - **Plain pages** (About and credits, Privacy) are a heading on the green and their words in Markdown. The credits list comes
   from `data/credits.json` through the `credits` shortcode, and `tools/check.mjs` fails a credits page that leaves a source out.
 
@@ -58,6 +62,9 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 - **Poju appears where he helps:** in a page's hero, beside the picture he acts out, and on a guide as the field guide in
   the corner, which folds away. He is a still picture until someone reaches for him; without his sprite the page reads the
   same.
+- **A bench replays what was measured and says so.** Its data loads when someone reaches for it; Play and a time slider
+  drive it by touch, mouse and keyboard; with reduced motion it shows the end, still; the result is said once, at the end.
+  Its lines differ by pattern and width, never by colour alone, and each has a halo so it reads over the map.
 
 ### Poju in context
 

@@ -36,6 +36,10 @@
    "en": {
     "name": "A route that follows the trails",
     "line": "Add waypoints, drag the route or draw it with your finger.",
+    "link": {
+     "page": "/routing",
+     "text": "How fast the route follows"
+    },
     "items": [
      "Change sports on the way: ride to the shore, paddle across and run on an island",
      "Route styles: flowing, technical, paved, nature paths or near the shore",
@@ -47,6 +51,10 @@
    "fi": {
     "name": "Reitti, joka seuraa polkuja",
     "line": "Lisää reittipisteitä, vedä reittiä tai piirrä se sormella.",
+    "link": {
+     "page": "/reititys",
+     "text": "Kuinka nopeasti reitti seuraa"
+    },
     "items": [
      "Laji voi vaihtua kesken reitin: pyöräile rantaan, melo yli ja juokse saarella",
      "Reittityylit: sujuva, tekninen, päällystetty, luontopolut tai rannan tuntumassa",

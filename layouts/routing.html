@@ -1,0 +1,107 @@
+{{- /* The Routing page: the drag bench in its hero, the recorded drags it replays, how and where routes are worked out.
+  Its words are in the front matter, its numbers in data/facts.json, the recorded drags in data/drag.json. */ -}}
+{{ define "main" }}
+{{- $p := .Params }}{{ $b := $p.bench }}{{ $f := hugo.Data.facts }}
+{{- $drag := resources.FromString "_p/data/drag.json" (jsonify hugo.Data.drag) | fingerprint }}
+    <section class="band band-green" aria-labelledby="h1" data-figures>
+      <div class="shell hero">
+        <div>
+          <p class="crumbs">{{ $p.kind }}</p>
+          <h1 id="h1">{{ $p.h1 }}<span aria-hidden="true">.</span></h1>
+          <p class="lede">{{ $p.lede }}</p>
+          <div class="actions">{{ partial "open-map.html" (dict "href" $p.open) }}</div>
+        </div>
+        <figure class="hero-shot bench" data-bench data-src="{{ $drag.RelPermalink }}" data-done="{{ $b.done }}" data-hint="{{ $b.hint }}" data-play="{{ $b.play }}" data-pause="{{ $b.pause }}" data-again="{{ $b.again }}">
+          <div class="bench-bar">
+            <div class="seg" role="group" aria-label="{{ $b.where }}">
+              {{- range $i, $pl := $b.places }}<button type="button" aria-pressed="{{ eq $i 0 }}" data-place="{{ .id }}">{{ .name }}</button>{{ end -}}
+            </div>
+          </div>
+          <div class="pad">
+            {{- range $i, $pl := $b.places }}
+            {{ partial "shot.html" (dict "src" (printf "routing-%s.webp" .id) "alt" .alt "sizes" "(max-width: 640px) 84vw, (max-width: 1100px) 46vw, 560px" "widths" (slice 640 960 1334) "first" (eq $i 0) "class" (printf "pad-map%s" (cond (eq $i 0) "" " is-hidden"))) }}
+            {{- end }}
+            <svg viewBox="67 0 667 500" aria-hidden="true">
+              {{- range slice "web" "old" "new" }}<path class="halo halo-{{ . }}" data-halo="{{ . }}" d=""/><path class="r-{{ . }}" data-line="{{ . }}" d=""/>{{ end }}
+              <circle class="finger" data-finger r="13" cx="-40" cy="-40"/>
+            </svg>
+          </div>
+          <div class="bench-run" hidden>
+            <button type="button" class="button button-small button-line" data-run>{{ $b.play }}</button>
+            <input type="range" data-time min="0" max="1000" step="10" value="0" aria-label="{{ $b.time }}">
+          </div>
+          <p class="legend-h"><span>{{ $b.timeH }}</span><span>{{ $b.countH }}</span></p>
+          {{- range $i, $pl := $b.places }}
+          <ul class="legend" data-for="{{ .id }}"{{ if $i }} hidden{{ end }}>
+            {{- range slice (dict "k" "new" "name" $b.names.new "ms" .new "about" $b.about.new) (dict "k" "old" "name" $b.names.old "ms" .old "about" $b.about.old) (dict "k" "web" "name" $b.names.web "ms" .web "about" $b.about.web) }}
+            <li class="leg leg-{{ .k }}"><svg viewBox="0 0 40 12" aria-hidden="true"><path d="M3 6h34"/></svg><span>{{ .name }} <b>{{ partial "facts.html" (dict "s" .ms) }}</b><small>{{ .about }}</small></span> <output data-count="{{ .k }}" aria-live="off"></output></li>
+            {{- end }}
+          </ul>
+          {{- end }}
+          <p class="bench-say" data-say aria-live="polite"></p>
+          {{- range $i, $pl := $b.places }}
+          <p class="bench-try" data-for="{{ .id }}"{{ if $i }} hidden{{ end }}><a class="button button-lakka" href="{{ .open }}">{{ $b.try }} <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></a></p>
+          {{- end }}
+          <figcaption class="bench-note">{{ partial "facts.html" (dict "s" $b.note) }} <a href="https://brouter.de/">brouter.de</a> {{ $b.credit }}</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="band band-paper" aria-labelledby="what-h">
+      <div class="shell prose">
+        <h2 id="what-h">{{ $p.what.heading }}</h2>
+        {{- range $p.what.text }}
+        <p>{{ . }}</p>
+        {{- end }}
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="speed-h" data-figures>
+      <div class="shell">
+        <div class="head"><h2 id="speed-h">{{ $p.speed.heading }}<span aria-hidden="true">.</span></h2><p class="lede">{{ $p.speed.lede }}</p></div>
+        <div class="strips">
+          <p class="strip-h">{{ partial "facts.html" (dict "s" $p.speed.strips) }}</p>
+          {{- range $b.places }}{{ $rec := index hugo.Data.drag .id }}
+          <h3>{{ .name }}</h3>
+          {{- range slice (dict "k" "new" "name" $b.names.new "lines" .linesNew) (dict "k" "old" "name" $b.names.old "lines" .linesOld) (dict "k" "web" "name" $b.names.web "lines" .linesWeb) }}
+          {{- $lit := dict }}{{ range (index $rec .k).lit }}{{ $lit = merge $lit (dict (string .) true) }}{{ end }}
+          {{- $words := partial "facts.html" (dict "s" .lines) }}
+          <div class="strip strip-{{ .k }}"><span class="strip-name">{{ .name }}</span><div class="cells" role="img" aria-label="{{ $words }}">{{ range seq 0 (sub hugo.Data.drag.spots 1) }}<i{{ if index $lit (string .) }} class="on"{{ end }}></i>{{ end }}</div><b>{{ $words }}</b></div>
+          {{- end }}{{ end }}
+        </div>
+        <p class="note">{{ partial "facts.html" (dict "s" $p.speed.note) }}</p>
+        <dl class="stats">
+          {{- range $p.speed.stats }}
+          <div><dt>{{ .label }}</dt><dd><b>{{ partial "facts.html" (dict "s" .figure) | safeHTML }}</b></dd><dd class="sub">{{ partial "facts.html" (dict "s" .sub) }}</dd></div>
+          {{- end }}
+        </dl>
+        <p class="note">{{ partial "facts.html" (dict "s" $p.speed.foot) }}</p>
+      </div>
+    </section>
+
+    <section class="band band-paper" aria-labelledby="how-h">
+      <div class="shell">
+        <div class="head"><h2 id="how-h">{{ $p.how.heading }}</h2><p class="lede">{{ $p.how.lede }}</p></div>
+        <div class="cards">
+          {{- range $i, $c := $p.how.cards }}
+          <div class="card"><span class="step-n" aria-hidden="true">{{ add $i 1 }}</span><h3>{{ .name }}</h3><ul class="ticks">{{ range .items }}<li>{{ . }}</li>{{ end }}</ul></div>
+          {{- end }}
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="where-h">
+      <div class="shell">
+        <div class="head"><h2 id="where-h">{{ $p.where.heading }}</h2><p class="lede">{{ $p.where.lede }}</p></div>
+        <ul class="ticks">{{ range $p.where.items }}<li>{{ . }}</li>{{ end }}</ul>
+        {{ partial "poju-scene.html" (dict "kind" "bike") }}
+      </div>
+    </section>
+
+    <section class="band band-green" aria-labelledby="end-h">
+      <div class="shell teaser">
+        <div><h2 id="end-h">{{ $p.end }}</h2><p class="lede">{{ $p.endLede }}</p></div>
+        {{ partial "open-map.html" (dict "href" $p.open) }}
+      </div>
+    </section>
+{{ end }}
