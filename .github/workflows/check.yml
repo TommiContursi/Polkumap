@@ -37,7 +37,7 @@ jobs:
         run: |
           hugo --quiet --panicOnWarning --config hugo.toml,tools/sv/hugo.toml -d "$RUNNER_TEMP/sv"
           node tools/check.mjs "$RUNNER_TEMP/sv"
-          grep -q 'hreflang="sv"' "$RUNNER_TEMP/sv/guides/paddling-route/index.html"
+          grep -q 'hreflang="sv"' "$RUNNER_TEMP/sv/en/guides/paddling-route/index.html"
       # the archive the map's repository pins (pages.lock): packed on every run, so a PR shows it builds; the same
       # bytes from the same pages (sorted, no owners or times), so anyone can rebuild a release and compare
       - name: Pack pages.tar.gz
