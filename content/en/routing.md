@@ -5,8 +5,8 @@ translationKey: "routing"
 layout: "routing"
 kind: "Routing"
 h1: "The route is ready before you lift your finger"
-lede: "Polku works out routes on your device. A few seconds after your first route in an area, it prepares the map around your route, and from then on a dragged waypoint’s line follows in milliseconds."
-open: "/?v=1&r=otrnJ%7B%7D%7EvC_jA_Xc%5B%7B_B&m=aa&a=mtb"
+lede: "When you drag a waypoint, Polku works out the new route on your phone. A few seconds after your first route in an area, it prepares the map around your route, and from then on the route follows your finger in milliseconds."
+open: "/?v=1&r=wzrnJof%60wCod%40fEw%7CAoK&m=aa&a=mtb"
 bench:
   where: "Where the drag was recorded"
   hint: "Press Play, or move the slider through the drag."
@@ -17,6 +17,11 @@ bench:
   time: "Time in the drag"
   timeH: "Median from a move to its line"
   countH: "Lines drawn"
+  try: "Drag this route yourself in Polku"
+  about:
+    new: "Polku’s prepared map, on your phone"
+    old: "BRouter working on your phone: how Polku routes until the map is prepared"
+    web: "BRouter’s own public server on the internet: each change goes there and back"
   names:
     new: "Polku"
     old: "BRouter on the device"
@@ -26,7 +31,8 @@ bench:
   places:
     - id: "hki"
       name: "Helsinki"
-      alt: "Polku’s map round Töölönlahti and Hakaniemi in Helsinki"
+      alt: "Polku’s map of Keskuspuisto between Pirkkola and Paloheinä in Helsinki"
+      open: "/?v=1&r=wzrnJof%60wCod%40fEw%7CAoK&m=aa&a=mtb"
       new: "{drag_hki_new_lo}–{drag_hki_new_hi} ms"
       old: "{drag_hki_old_lo}–{drag_hki_old_hi} ms"
       web: "{drag_hki_web_med} ms"
@@ -35,16 +41,23 @@ bench:
       linesWeb: "{drag_hki_lines_web} / {drag_spots}"
     - id: "jkl"
       name: "Jyväskylä"
-      alt: "Polku’s map round Jyväsjärvi in Jyväskylä"
+      alt: "Polku’s map of Laajavuori in Jyväskylä"
+      open: "/?v=1&r=_r%7DzJ_ht%7BCg%5E_q%40g%5EgbC&m=aa&a=mtb"
       new: "{drag_jkl_new_lo}–{drag_jkl_new_hi} ms"
       old: "{drag_jkl_old_lo}–{drag_jkl_old_hi} ms"
       web: "{drag_jkl_web_med} ms"
       linesNew: "{drag_jkl_lines_new} / {drag_spots}"
       linesOld: "{drag_jkl_lines_old} / {drag_spots}"
       linesWeb: "{drag_jkl_lines_web} / {drag_spots}"
+what:
+  heading: "What happens when you drag a route"
+  text:
+    - "To work out a route, software finds the way from one point to the next along paths and roads, and picks the way that suits your sport. On land, Polku’s routes are worked out by BRouter, open-source routing software with a profile for each sport."
+    - "When you drag a waypoint, the route has to be worked out again many times a second, as your finger moves. The line on the map can only follow as fast as the answers come."
+    - "Where the area’s routing data isn’t on your phone, each change has to go to a server on the internet, such as brouter.de, and back. Polku downloads the routing data where you plan and works out routes on your phone; your first route in a new area comes from Polku’s own server. A few seconds after it, Polku also prepares the map around your route, and from then on routes there come from the prepared map at once."
 speed:
   heading: "The route keeps up with your finger"
-  lede: "Measured against BRouter, which works out Polku’s routes where the map isn’t prepared, on the same machine with the same data, and against brouter.de, the public server a planner without routing data on your device waits for."
+  lede: "Measured against BRouter, which works out Polku’s routes where the map isn’t prepared, on the same machine with the same data, and against brouter.de, BRouter’s public server on the internet."
   strips: "The recorded drags, one for each engine in each place: {drag_spots} moves of a waypoint, {drag_per_second} a second. Each square is a move, and a filled one got its line onto the map."
   note: "The replay above shows these drags: each line appears when it was drawn in the measurement. No route is worked out in your browser."
   stats:
@@ -63,7 +76,7 @@ how:
   lede: "The first two steps happen once for an area, the third every time you move a waypoint."
   cards:
     - name: "Routing data on your device"
-      items: ["Downloaded where you plan, in parts of 1° by 1°", "From Polku’s own copy, updated weekly", "Routes worked out on your device, with no connection too"]
+      items: ["The paths and roads of the area where you plan, with what a route needs to know about them", "Downloaded in parts of 1° by 1°, from Polku’s own copy, updated weekly", "Routes worked out on your phone, with no connection too"]
     - name: "The map is prepared"
       items: ["Around your route, in the background", "A few seconds after the first route there", "Until then, routes are worked out as before"]
     - name: "A route in milliseconds"
@@ -77,4 +90,5 @@ where:
     - "On the public BRouter when Polku’s server can’t answer"
     - "Valhalla as a fallback when BRouter pauses, stops answering or finds no path"
 end: "Drag a route on the real map"
+endLede: "Free, in your browser, with no installation or account."
 ---

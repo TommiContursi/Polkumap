@@ -28,7 +28,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Figures | `.tally` (`.t-big`, `.t-wide`), `.teaser` | what Polku has, a closing line with the action |
 | Poju | `.poju` (the sprite), `.poju-scene` (a scene beside a picture) | Poju |
 | Field guide | `.device` (with `data-step` on the guide's parts), `.pin` on a `.shot` | Poju in a guide's corner, saying what the part in view is about; a pin makes him look at it and explain it |
-| Bench | `.bench` (`.seg`, `.pad` with `.pad-map` and `.r-new`, `.r-old`, `.r-web` over their `.halo`, `.finger`; `.bench-run`, `.legend`, `.bench-say`, `.bench-note`) | a measured drag replayed over Polku's map, one line for each engine |
+| Bench | `.bench` (`.seg`, `.pad` with `.pad-map` and `.r-new`, `.r-old`, `.r-web` over their `.halo`, `.finger`; `.bench-run`, `.legend` with each engine described in a `small`, `.bench-say`, `.bench-try` (the place's route in Polku), `.bench-note`) | a measured drag replayed over Polku's map, one line for each engine |
 | Strips | `.strips`, `.strip` with `.cells` | one recorded drag, a cell a move, lit where a line was drawn |
 | Stats | `.stats` | three measured figures, each with its range and a line on it |
 | Notes | `.lede`, `.note` | under a heading, sources |

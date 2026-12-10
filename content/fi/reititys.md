@@ -5,8 +5,8 @@ translationKey: "routing"
 layout: "routing"
 kind: "Reititys"
 h1: "Reitti on valmis ennen kuin nostat sormen"
-lede: "Polku laskee reitit laitteellasi. Muutama sekunti alueen ensimmäisen reitin jälkeen se valmistelee kartan reittisi ympäriltä, ja siitä lähtien vedetyn reittipisteen viiva seuraa millisekunneissa."
-open: "/?v=1&r=otrnJ%7B%7D%7EvC_jA_Xc%5B%7B_B&m=aa&a=mtb"
+lede: "Kun vedät reittipistettä, Polku laskee uuden reitin puhelimessasi. Muutama sekunti alueen ensimmäisen reitin jälkeen se valmistelee kartan reittisi ympäriltä, ja siitä lähtien reitti seuraa sormeasi millisekunneissa."
+open: "/?v=1&r=wzrnJof%60wCod%40fEw%7CAoK&m=aa&a=mtb"
 bench:
   where: "Missä veto mitattiin"
   hint: "Paina Toista tai liu’uta vedon aikaa."
@@ -17,6 +17,11 @@ bench:
   time: "Aika vedossa"
   timeH: "Mediaani siirrosta viivaan"
   countH: "Viivoja"
+  try: "Vedä tätä reittiä itse Polussa"
+  about:
+    new: "Polun valmisteltu kartta, puhelimessasi"
+    old: "BRouter puhelimessasi: näin Polku laskee reitit, kunnes kartta on valmisteltu"
+    web: "BRouterin oma julkinen palvelin netissä: jokainen muutos käy siellä ja takaisin"
   names:
     new: "Polku"
     old: "BRouter laitteella"
@@ -26,7 +31,8 @@ bench:
   places:
     - id: "hki"
       name: "Helsinki"
-      alt: "Polun kartta Töölönlahden ja Hakaniemen kohdalta Helsingistä"
+      alt: "Polun kartta Keskuspuistosta Pirkkolan ja Paloheinän väliltä Helsingistä"
+      open: "/?v=1&r=wzrnJof%60wCod%40fEw%7CAoK&m=aa&a=mtb"
       new: "{drag_hki_new_lo}–{drag_hki_new_hi} ms"
       old: "{drag_hki_old_lo}–{drag_hki_old_hi} ms"
       web: "{drag_hki_web_med} ms"
@@ -35,16 +41,23 @@ bench:
       linesWeb: "{drag_hki_lines_web} / {drag_spots}"
     - id: "jkl"
       name: "Jyväskylä"
-      alt: "Polun kartta Jyväsjärven ympäriltä Jyväskylästä"
+      alt: "Polun kartta Laajavuoresta Jyväskylästä"
+      open: "/?v=1&r=_r%7DzJ_ht%7BCg%5E_q%40g%5EgbC&m=aa&a=mtb"
       new: "{drag_jkl_new_lo}–{drag_jkl_new_hi} ms"
       old: "{drag_jkl_old_lo}–{drag_jkl_old_hi} ms"
       web: "{drag_jkl_web_med} ms"
       linesNew: "{drag_jkl_lines_new} / {drag_spots}"
       linesOld: "{drag_jkl_lines_old} / {drag_spots}"
       linesWeb: "{drag_jkl_lines_web} / {drag_spots}"
+what:
+  heading: "Mitä tapahtuu, kun vedät reittiä"
+  text:
+    - "Kun reitti lasketaan, ohjelma etsii polkuja ja teitä pitkin kulkevan reitin pisteestä toiseen ja valitsee lajillesi sopivimman. Maalla Polun reitit laskee BRouter, avoimen lähdekoodin reititysohjelma, jolla on oma profiili kullekin lajille."
+    - "Kun vedät reittipistettä, reitti pitää laskea uudelleen monta kertaa sekunnissa sitä mukaa kuin sormesi liikkuu. Viiva kartalla pysyy mukana vain niin nopeasti kuin vastaukset tulevat."
+    - "Jos alueen reititysdata ei ole puhelimessa, jokaisen muutoksen täytyy käydä netin palvelimella, kuten brouter.de:ssä, ja takaisin. Polku lataa reititysdatan sieltä, missä suunnittelet, ja laskee reitit puhelimessasi; uuden alueen ensimmäinen reitti tulee Polun omalta palvelimelta. Muutama sekunti sen jälkeen Polku myös valmistelee kartan reittisi ympäriltä, ja siitä lähtien reitit siellä tulevat valmistellulta kartalta heti."
 speed:
   heading: "Reitti pysyy sormen alla"
-  lede: "Vertailukohtina ovat BRouter, joka laskee Polun reitit siellä, missä karttaa ei ole valmisteltu, samalla koneella ja samalla datalla, sekä brouter.de, julkinen palvelin, jota suunnittelija odottaa, kun reititysdata ei ole laitteella."
+  lede: "Vertailukohtina ovat BRouter, joka laskee Polun reitit siellä, missä karttaa ei ole valmisteltu, samalla koneella ja samalla datalla, sekä brouter.de, BRouterin julkinen palvelin netissä."
   strips: "Tallennetut vedot, yksi kullekin reitittimelle kummassakin kaupungissa: reittipiste siirtyi {drag_spots} kertaa, {drag_per_second} kertaa sekunnissa. Jokainen ruutu on yksi siirto, ja täytetyn ruudun viiva ehti kartalle."
   note: "Yllä oleva toisto näyttää nämä vedot: kukin viiva näkyy silloin, kun se piirtyi mittauksessa. Selaimessasi ei lasketa reittiä."
   stats:
@@ -63,7 +76,7 @@ how:
   lede: "Kaksi ensimmäistä vaihetta tehdään alueelle kerran, kolmas aina, kun liikutat reittipistettä."
   cards:
     - name: "Reititysdata laitteelle"
-      items: ["Ladataan sieltä, missä suunnittelet, 1° × 1° paloina", "Polun omasta, viikoittain päivitetystä kopiosta", "Reitit lasketaan laitteellasi, myös ilman verkkoa"]
+      items: ["Suunnittelualueesi polut ja tiet sekä se, mitä reitin pitää niistä tietää", "Ladataan 1° × 1° paloina Polun omasta, viikoittain päivitetystä kopiosta", "Reitit lasketaan puhelimessasi, myös ilman verkkoa"]
     - name: "Kartta valmistellaan"
       items: ["Reittisi ympäriltä, taustalla", "Muutama sekunti alueen ensimmäisen reitin jälkeen", "Sitä ennen reitit lasketaan kuten ennenkin"]
     - name: "Reitti millisekunneissa"
@@ -77,4 +90,5 @@ where:
     - "Julkisella BRouterilla, jos Polun palvelin ei vastaa"
     - "Valhallalla varalla, jos BRouter pysähtyy, lakkaa vastaamasta tai ei löydä reittiä"
 end: "Vedä reittiä oikealla kartalla"
+endLede: "Maksuton, toimii selaimessa, ei asennusta eikä tiliä."
 ---

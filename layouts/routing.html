@@ -33,14 +33,26 @@
           <p class="legend-h"><span>{{ $b.timeH }}</span><span>{{ $b.countH }}</span></p>
           {{- range $i, $pl := $b.places }}
           <ul class="legend" data-for="{{ .id }}"{{ if $i }} hidden{{ end }}>
-            {{- range slice (dict "k" "new" "name" $b.names.new "ms" .new) (dict "k" "old" "name" $b.names.old "ms" .old) (dict "k" "web" "name" $b.names.web "ms" .web) }}
-            <li class="leg leg-{{ .k }}"><svg viewBox="0 0 40 12" aria-hidden="true"><path d="M3 6h34"/></svg><span>{{ .name }} <b>{{ partial "facts.html" (dict "s" .ms) }}</b></span> <output data-count="{{ .k }}" aria-live="off"></output></li>
+            {{- range slice (dict "k" "new" "name" $b.names.new "ms" .new "about" $b.about.new) (dict "k" "old" "name" $b.names.old "ms" .old "about" $b.about.old) (dict "k" "web" "name" $b.names.web "ms" .web "about" $b.about.web) }}
+            <li class="leg leg-{{ .k }}"><svg viewBox="0 0 40 12" aria-hidden="true"><path d="M3 6h34"/></svg><span>{{ .name }} <b>{{ partial "facts.html" (dict "s" .ms) }}</b><small>{{ .about }}</small></span> <output data-count="{{ .k }}" aria-live="off"></output></li>
             {{- end }}
           </ul>
           {{- end }}
           <p class="bench-say" data-say aria-live="polite"></p>
+          {{- range $i, $pl := $b.places }}
+          <p class="bench-try" data-for="{{ .id }}"{{ if $i }} hidden{{ end }}><a class="button button-lakka" href="{{ .open }}">{{ $b.try }} <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></a></p>
+          {{- end }}
           <figcaption class="bench-note">{{ partial "facts.html" (dict "s" $b.note) }} <a href="https://brouter.de/">brouter.de</a> {{ $b.credit }}</figcaption>
         </figure>
+      </div>
+    </section>
+
+    <section class="band band-paper" aria-labelledby="what-h">
+      <div class="shell prose">
+        <h2 id="what-h">{{ $p.what.heading }}</h2>
+        {{- range $p.what.text }}
+        <p>{{ . }}</p>
+        {{- end }}
       </div>
     </section>
 
@@ -88,7 +100,7 @@
 
     <section class="band band-green" aria-labelledby="end-h">
       <div class="shell teaser">
-        <h2 id="end-h">{{ $p.end }}</h2>
+        <div><h2 id="end-h">{{ $p.end }}</h2><p class="lede">{{ $p.endLede }}</p></div>
         {{ partial "open-map.html" (dict "href" $p.open) }}
       </div>
     </section>

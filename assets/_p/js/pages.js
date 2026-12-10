@@ -186,7 +186,7 @@
       if (r.ready) return r.ready;
       let at = 0;
       const times = r.at.map((d) => (at += d)), eng = {};
-      for (const k of KEYS) { let n = 0; eng[k] = r[k].d.map(([ms, c, l]) => ({ ms, n: (n += c), d: 'M' + undelta(l).join('L') })); }
+      for (const k of KEYS) { let n = 0; eng[k] = r[k].d.map(([ms, c, l]) => ({ ms, n: (n += c), d: l.map((s) => 'M' + undelta(s).join('L')).join('') })); }
       return (r.ready = { times, finger: undelta(r.finger), eng, end: Math.max(times.at(-1), ...KEYS.map((k) => eng[k].at(-1)?.ms ?? 0)) + 400 });
     }
     const latest = (list, ms) => { let i = -1; while (i + 1 < list.length && (list[i + 1].ms ?? list[i + 1]) <= ms) i++; return i; };
