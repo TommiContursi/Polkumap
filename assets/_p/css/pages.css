@@ -70,7 +70,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 @starting-style{.nav-drop[open] .nav-pop{opacity:0;transform:scale(.97) translateY(-.25rem)}}
 .nav-pop a{display:block;padding:.6rem .8rem;border-radius:.55rem;text-decoration:none;font-weight:700}
 .nav-pop a:hover{background:var(--tuohi)}
-.nav-pop a[aria-current]{color:var(--kuusi);text-decoration:underline 3px var(--lakka);text-underline-offset:.45em;text-decoration-skip-ink:none}
+.nav-pop a[aria-current]{position:relative;color:var(--kuusi)}.nav-pop a[aria-current]::after{content:"";position:absolute;left:.8rem;right:.8rem;bottom:.2rem;height:3px;border-radius:2px;background:var(--lakka);box-shadow:0 0 0 1px var(--kuusi)} /* the Kuusi edge gives the stripe 3:1 on paper */
 .nav-pop :focus-visible{outline-color:var(--kuusi)}
 .lang{display:inline-flex;align-items:center;gap:.45rem}
 .flag{width:1.3rem;height:.87rem;object-fit:cover;border-radius:.15rem;box-shadow:0 0 0 1px #ffffff40}
@@ -92,7 +92,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .sheet-tiles a{padding:.45rem .75rem;border:1px solid var(--green-edge);border-radius:.7rem;background:var(--kuusi)}
 .sheet-group a[aria-current]::before{content:"";position:absolute;left:-.8rem;top:.75rem;bottom:.75rem;width:3px;border-radius:2px;background:var(--lakka)}
 .sheet-tiles a[aria-current]{border:2px solid var(--lakka);padding:calc(.45rem - 1px) calc(.75rem - 1px)}.sheet-tiles a[aria-current]::before{content:none}
-@media(forced-colors:active){.nav-top[aria-current]::after,.nav-drop>summary.is-here::after,.sheet-group a[aria-current]::before{forced-color-adjust:none;background:CanvasText}}
+@media(forced-colors:active){.nav-top[aria-current]::after,.nav-drop>summary.is-here::after,.sheet-group a[aria-current]::before,.nav-pop a[aria-current]::after{forced-color-adjust:none;background:CanvasText}}
 .sheet-lang{display:flex;flex-wrap:wrap;gap:0 1.4rem;margin:.9rem 0 0;padding-top:.7rem;border-top:1px solid #ffffff1a}
 .sheet-lang .lang{min-height:2.75rem;font-size:1.06rem;color:var(--tuohi);text-decoration-color:var(--lakka)}
 [data-kbd] *{transition:none!important} /* opened from the keyboard: no motion */
