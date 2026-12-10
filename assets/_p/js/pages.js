@@ -310,6 +310,25 @@
      back on the button), on a tap outside and when focus leaves, and marks one opened from the keyboard so it doesn't move. */
   function menus(doc) {
     const all = () => doc.querySelectorAll('details[data-menu]');
+    // With a mouse, a dropdown opens on hover after a short intent delay (at once when another is already open) and closes a
+    // moment after the pointer leaves, so a diagonal move to the panel keeps it; touch and keyboard still tap or press Enter.
+    const fine = matchMedia('(hover: hover) and (pointer: fine)'), drops = [...doc.querySelectorAll('.nav-drop')];
+    for (const d of drops) {
+      let t, byHover = false;
+      d.addEventListener('pointerenter', (e) => {
+        if (e.pointerType !== 'mouse' || !fine.matches) return;
+        clearTimeout(t);
+        t = setTimeout(() => { if (!d.open) { d.open = true; byHover = true; } }, drops.some((x) => x.open) ? 0 : 120);
+      });
+      d.addEventListener('pointerleave', (e) => {
+        if (e.pointerType !== 'mouse') return;
+        clearTimeout(t);
+        t = setTimeout(() => { if (!d.querySelector(':focus-visible')) { d.open = false; byHover = false; } }, 300);
+      });
+      // the first mouse click (detail > 0; a key's click has 0) on a dropdown the hover opened keeps it open; the next closes it
+      d.querySelector('summary').addEventListener('click', (e) => { if (byHover && d.open && e.detail) { e.preventDefault(); byHover = false; } });
+      d.addEventListener('toggle', () => { if (!d.open) byHover = false; });
+    }
     doc.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') { for (const m of all()) if (m.open) { m.open = false; m.querySelector('summary').focus(); } }
       else if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('details[data-menu]>summary')) e.target.parentElement.dataset.kbd = '';
