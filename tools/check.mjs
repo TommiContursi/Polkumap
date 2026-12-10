@@ -17,6 +17,8 @@
 //              page's own translation in that language
 //   open-link  every link into the map is "/" with the entry-link format, every other link on the site goes to a built page,
 //              and no link is empty
+//   name       the footer's "Polku (polkumap.com)" and a page's first mention of Polku (in its <h1> if that names Polku,
+//              else in its lede) link to the map, https://polkumap.com/
 //   paths      nothing is built outside the pages' prefix, the pages' own folders or the map's reserved paths
 //   image      no picture a page loads is over 200 kB
 //   weight     what a page loads on a phone before Poju plays stays under 100 kB, compressed as it's served
@@ -31,6 +33,8 @@ const RESERVED = ['js', 'css', 'img', 'data', 'fonts', 'profiles', 'sw.js', 'ind
 const PRIVATE = /github(?:usercontent)?\.com\/TommiContursi\/Polku(?![\w-])|\.github\.io/i; // the private repository, and pages outside polkumap.com
 const IMAGE_MAX = 200 * 1024;
 const BUDGET = 100 * 1024;
+const NAME = /Pol(?:ku|u)[a-zäö]*/; // Polku, and Finnish forms such as Polusta
+const linked = (s) => { const i = s.search(NAME); return i < 0 || /<a [^>]*href="https:\/\/polkumap\.com\/"[^>]*>[^<]*$/.test(s.slice(0, i)); };
 const PHONE = { width: 412, dpr: 1.75, rem: 16 }; // Lighthouse's phone
 
 export function check(site, { data = 'data', base = 'https://polkumap.com' } = {}) {
@@ -58,6 +62,10 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
     const { file, html } = p;
     const h1 = (html.match(/<h1[\s>]/g) || []).length;
     if (h1 !== 1) fail('one-h1', file, `${h1} <h1> elements`);
+    const part = (re) => (html.match(re) || [])[1];
+    const head = part(/<h1[^>]*>([\s\S]*?)<\/h1>/), lede = part(/<p class="lede">([\s\S]*?)<\/p>/), foot = part(/<footer[^>]*>([\s\S]*?)<\/footer>/);
+    const first = head && NAME.test(head.replace(/<[^>]*>/g, '')) ? ['<h1>', head] : ['lede', lede];
+    for (const [where, s] of [first, ['footer', foot]]) if (s && !linked(s)) fail('name', file, `the ${where}'s first Polku isn't a link to https://polkumap.com/`);
     const canon = tags(html, 'link').find((t) => attr(t, 'rel') === 'canonical');
     if (!canon || attr(canon, 'href') !== url) fail('canonical', file, `canonical ${canon ? attr(canon, 'href') : 'missing'}, not ${url}`);
 

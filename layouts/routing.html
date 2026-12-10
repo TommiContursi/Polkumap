@@ -7,8 +7,7 @@
       <div class="shell hero">
         <div>
           <p class="crumbs">{{ $p.kind }}</p>
-          <h1 id="h1">{{ $p.h1 }}<span aria-hidden="true">.</span></h1>
-          <p class="lede">{{ $p.lede }}</p>
+          {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
           <div class="actions">{{ partial "open-map.html" (dict "href" $p.open) }}</div>
         </div>
         <figure class="hero-shot bench" data-bench data-src="{{ $drag.RelPermalink }}" data-done="{{ $b.done }}" data-hint="{{ $b.hint }}" data-play="{{ $b.play }}" data-pause="{{ $b.pause }}" data-again="{{ $b.again }}">
