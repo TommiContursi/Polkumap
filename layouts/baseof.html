@@ -35,7 +35,7 @@
   <main id="content">
 {{ block "main" . }}{{ end }}
   </main>
-  <footer class="shell footer"><span>{{ T "footer" }}</span><span>{{ T "credits" }}</span>
+  <footer class="shell footer"><span>{{ replaceRE `^Polku \(polkumap\.com\)` `<a href="https://polkumap.com/">$0</a>` (T "footer" | htmlEscape) 1 | safeHTML }}</span><span>{{ T "credits" }}</span>
     {{- with site.Menus.footer }}<ul class="footer-links">{{ range . }}<li><a href="{{ .URL }}"{{ if $.IsMenuCurrent "footer" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>{{ end }}</ul>{{ end }}</footer>
 </body>
 </html>

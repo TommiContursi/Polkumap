@@ -9,8 +9,7 @@
       <div class="shell hero">
         <div>
           <p class="crumbs">{{ $p.kind }}</p>
-          <h1 id="h1">{{ $p.h1 }}<span aria-hidden="true">.</span></h1>
-          <p class="lede">{{ $p.lede }}</p>
+          {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
           <div class="actions">{{ partial "open-map.html" }}</div>
         </div>
         <figure class="hero-shot"><div class="screen">{{ partial "shot.html" (dict "src" $p.hero.shot "alt" $p.hero.alt "first" true "sizes" "(max-width: 900px) calc(100vw - 3.6rem), 43rem") }}</div>{{ partial "poju-scene.html" (dict "kind" "paddle" "placement" "hero") }}</figure>

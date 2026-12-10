@@ -13,7 +13,7 @@ const features = { sections: [], cards: [] };
 const credits = { licences: {}, rows: [{ en: 'Maps', fi: 'Kartat', sources: [{ name: '© OSM', url: 'https://osm.example/', licence: 'ODbL' }, { name: 'Esri', fi: 'Esrin' }] }] };
 const creditsList = (lang) => `<div data-credits><h3>${lang === 'fi' ? 'Kartat' : 'Maps'}</h3><ul><li><a href="https://osm.example/">© OSM</a>, <a href="https://odbl.example/">ODbL</a></li><li>${lang === 'fi' ? 'Esrin' : 'Esri'}</li></ul></div>`;
 
-function page({ lang, url, other, otherLang, h1 = '<h1>Polku</h1>', body = '', noSwitch = false, noFeatures = false, list = creditsList(lang) }) {
+function page({ lang, url, other, otherLang, h1 = '<h1><a href="https://polkumap.com/">Polku</a></h1>', body = '', foot = '<a href="https://polkumap.com/">Polku (polkumap.com)</a> is free.', noSwitch = false, noFeatures = false, list = creditsList(lang) }) {
   return `<!doctype html><html lang="${lang}"><head><title>Polku</title>
 <link rel="canonical" href="${B}${url}">
 <link rel="alternate" hreflang="${lang}" href="${B}${url}">
@@ -23,7 +23,7 @@ ${noFeatures ? '' : '<script type="application/ld+json">{"featureList":[]}</scri
 <script src="/_p/pages.js" defer></script></head>
 <body>${h1}<a href="/">Open the map</a>${other && !noSwitch ? `<a href="${other}" hreflang="${otherLang}">${otherLang}</a>` : ''}
 <section data-figures><b>${lang === 'fi' ? '1 900' : '1,900'}</b> lakes, <b>10</b></section>
-<img src="/_p/shot.webp" width="10" height="10" alt="A map">${list}${body}</body></html>`;
+<img src="/_p/shot.webp" width="10" height="10" alt="A map">${list}${body}<footer><span>${foot}</span></footer></body></html>`;
 }
 const pages = {
   '/about/index.html': { lang: 'en', url: '/about/', other: '/fi/', otherLang: 'fi' },
@@ -89,6 +89,14 @@ test('an event handler, a javascript: link or a link to a page that isn\'t built
   assert.ok(rules(site({ '/about/index.html': { body: '<button onclick="go()">Go</button>' } })).includes('inline'));
   assert.ok(rules(site({ '/about/index.html': { body: '<a href="javascript:go()">Go</a>' } })).includes('inline'));
   assert.ok(rules(site({ '/about/index.html': { body: '<a href="/route/abc">A route</a>' } })).includes('open-link'));
+});
+
+test('an unlinked first Polku (the <h1>, or the lede when the <h1> doesn\'t name it) or footer name fails name', () => {
+  const lede = (s) => `<h1>Plan a route</h1><p class="lede">${s}</p>`;
+  assert.ok(rules(site({ '/about/index.html': { h1: '<h1>About Polku</h1>' } })).includes('name'));
+  assert.ok(rules(site({ '/fi/index.html': { h1: lede('Kun vedät, Polku laskee. <a href="https://polkumap.com/">Polku</a>') } })).includes('name'));
+  assert.ok(rules(site({ '/about/index.html': { foot: 'Polku (polkumap.com) is free.' } })).includes('name'));
+  assert.deepEqual([...check(site({ '/fi/index.html': { h1: lede('Kun vedät, <a href="https://polkumap.com/">Polku</a> laskee. Polku') } }).site, { data: site().data })], []);
 });
 
 test('a language link to another page than the translation, or none, fails switch; an outside source with hreflang passes', () => {
