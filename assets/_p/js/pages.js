@@ -310,13 +310,23 @@
      back on the button), on a tap outside and when focus leaves, and marks one opened from the keyboard so it doesn't move. */
   function menus(doc) {
     const all = () => doc.querySelectorAll('details[data-menu]');
-    // A mouse opens the bar's dropdowns by hovering (closing a moment after it leaves, unless keyboard focus is in it); touch and
-    // keyboard still tap or press Enter.
-    for (const d of doc.querySelectorAll('.nav-drop')) {
-      let t;
-      d.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { clearTimeout(t); d.open = true; } });
-      d.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') t = setTimeout(() => { if (!d.querySelector(':focus-visible')) d.open = false; }, 250); });
-      d.querySelector('summary').addEventListener('click', (e) => { if (e.pointerType === 'mouse' && d.open) e.preventDefault(); });
+    // With a mouse, a dropdown opens on hover after a short intent delay (at once when another is already open) and closes a
+    // moment after the pointer leaves, so a diagonal move to the panel keeps it; touch and keyboard still tap or press Enter.
+    const fine = matchMedia('(hover: hover) and (pointer: fine)'), drops = [...doc.querySelectorAll('.nav-drop')];
+    for (const d of drops) {
+      let t, byHover = false;
+      d.addEventListener('pointerenter', (e) => {
+        if (e.pointerType !== 'mouse' || !fine.matches) return;
+        clearTimeout(t);
+        t = setTimeout(() => { if (!d.open) { d.open = true; byHover = true; } }, drops.some((x) => x.open) ? 0 : 120);
+      });
+      d.addEventListener('pointerleave', (e) => {
+        if (e.pointerType !== 'mouse') return;
+        clearTimeout(t);
+        t = setTimeout(() => { if (!d.querySelector(':focus-visible')) { d.open = false; byHover = false; } }, 300);
+      });
+      // the first click on a dropdown the hover opened keeps it open; the next one closes it
+      d.querySelector('summary').addEventListener('click', (e) => { if (byHover) { e.preventDefault(); byHover = false; } });
     }
     doc.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') { for (const m of all()) if (m.open) { m.open = false; m.querySelector('summary').focus(); } }
