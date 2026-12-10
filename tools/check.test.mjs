@@ -10,8 +10,8 @@ import { check, pick } from './check.mjs';
 const B = 'https://polkumap.com';
 const facts = { _note: '', lakes: { value: 1900 }, days: { value: 10 } };
 const features = { sections: [], cards: [] };
-const credits = { licences: {}, rows: [{ en: 'Maps', fi: 'Kartat', sources: [{ name: '© OSM', url: 'https://osm.example/' }, { name: 'Esri', fi: 'Esrin' }] }] };
-const creditsList = (lang) => `<div data-credits><h3>${lang === 'fi' ? 'Kartat' : 'Maps'}</h3><ul><li><a href="https://osm.example/">© OSM</a></li><li>${lang === 'fi' ? 'Esrin' : 'Esri'}</li></ul></div>`;
+const credits = { licences: {}, rows: [{ en: 'Maps', fi: 'Kartat', sources: [{ name: '© OSM', url: 'https://osm.example/', licence: 'ODbL' }, { name: 'Esri', fi: 'Esrin' }] }] };
+const creditsList = (lang) => `<div data-credits><h3>${lang === 'fi' ? 'Kartat' : 'Maps'}</h3><ul><li><a href="https://osm.example/">© OSM</a>, <a href="https://odbl.example/">ODbL</a></li><li>${lang === 'fi' ? 'Esrin' : 'Esri'}</li></ul></div>`;
 
 function page({ lang, url, other, otherLang, h1 = '<h1>Polku</h1>', body = '', noSwitch = false, list = creditsList(lang) }) {
   return `<!doctype html><html lang="${lang}"><head><title>Polku</title>
@@ -92,9 +92,10 @@ test('a language link to another page than the translation, or none, fails switc
   assert.deepEqual([...check(site({ '/fi/index.html': { body: '<a href="https://polkumap.com/about/#top" hreflang="en">x</a><a href="https://example.com/" hreflang="en">source</a>' } }).site, { data: site().data })], []);
 });
 
-test('a credits page that leaves a source or its link out, or whose translation lists none, fails credits', () => {
+test('a credits page that leaves a source, its link or its licence out, or whose translation lists none, fails credits', () => {
   assert.ok(rules(site({ '/fi/index.html': { list: '<div data-credits><h3>Kartat</h3><a href="https://osm.example/">© OSM</a></div>' } })).includes('credits'));
   assert.ok(rules(site({ '/about/index.html': { list: '<div data-credits><h3>Maps</h3>© OSM Esri</div>' } })).includes('credits'));
+  assert.ok(rules(site({ '/about/index.html': { list: '<div data-credits><h3>Maps</h3><a href="https://osm.example/">© OSM</a> Esri</div>' } })).includes('credits'));
   assert.ok(rules(site({ '/fi/index.html': { list: '' } })).includes('credits'));
   assert.ok(rules(site({ '/fi/index.html': { list: '' }, '/about/index.html': { list: '' } })).includes('credits'));
 });

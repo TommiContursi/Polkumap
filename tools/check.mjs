@@ -9,7 +9,7 @@
 //   private    no link to the private repository or github.io, and every file a page loads comes from the pages' prefix
 //   inline     no inline script or event handler, no javascript: link (a JSON or JSON-LD data block is fine): the map's CSP allows none
 //   numbers    every number in a section marked data-figures is in data/facts.json, the same in every language
-//   credits    a page marked data-credits names every source in data/credits.json, in its language, with its link, and so
+//   credits    a page marked data-credits names every source in data/credits.json, in its language, with its link and licence, and so
 //              does each of its translations; some page is one
 //   json-ld    every JSON or JSON-LD block parses, Poju's device has its steps, and the front page has a featureList that is data/features.json's
 //   switch     a page links to each of its translations with hreflang, and a link on the site with hreflang goes to the
@@ -106,12 +106,13 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
     }
 
     if (credits && html.includes('data-credits')) {
-      const text = html.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+      const text = html.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&'), plain = text.replace(/<[^>]+>/g, '');
       for (const row of credits.rows) {
         if (!text.includes(`>${row[p.lang]}<`)) fail('credits', file, `no heading "${row[p.lang]}"`);
         for (const s of row.sources) {
           const name = s[p.lang] || s.name;
           if (!text.includes(s.url ? `<a href="${s.url}">${name}</a>` : name)) fail('credits', file, `doesn't credit ${name}${s.url ? ` with its link ${s.url}` : ''}`);
+          else if (s.licence && !plain.includes(`${name}, ${s.licence}`)) fail('credits', file, `gives ${name} without its licence, ${s.licence}`);
         }
       }
       for (const [lang, href] of p.alts) if (pages.get(href) && !pages.get(href).html.includes('data-credits')) fail('credits', file, `its ${lang} page lists no credits`);
