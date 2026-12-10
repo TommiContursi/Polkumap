@@ -11,26 +11,35 @@
           <p class="lede">{{ $p.lede }}</p>
           <div class="actions">{{ partial "open-map.html" (dict "href" $p.open) }}</div>
         </div>
-        <figure class="hero-shot bench" data-bench data-src="{{ $drag.RelPermalink }}" data-done="{{ $b.done }}">
+        <figure class="hero-shot bench" data-bench data-src="{{ $drag.RelPermalink }}" data-done="{{ $b.done }}" data-hint="{{ $b.hint }}" data-play="{{ $b.play }}" data-pause="{{ $b.pause }}" data-again="{{ $b.again }}">
           <div class="bench-bar">
             <div class="seg" role="group" aria-label="{{ $b.where }}">
               {{- range $i, $pl := $b.places }}<button type="button" aria-pressed="{{ eq $i 0 }}" data-place="{{ .id }}">{{ .name }}</button>{{ end -}}
             </div>
-            {{- range $i, $pl := $b.places }}
-            <p class="versus" data-for="{{ .id }}"{{ if $i }} hidden{{ end }}><span class="v-old">BRouter <b>{{ partial "facts.html" (dict "s" .old) }}</b></span> <span class="v-new">Polku <b>{{ partial "facts.html" (dict "s" .new) }}</b></span> <span class="v-times">{{ partial "facts.html" (dict "s" .times) }}</span></p>
-            {{- end }}
           </div>
           <div class="pad">
-            <svg viewBox="0 0 800 500" role="application" aria-label="{{ $b.pad }}" aria-describedby="bench-say" tabindex="0">
-              <path class="r-old" data-line="old" d=""/><path class="r-new" data-line="new" d=""/>
-              <circle class="start" cx="70" cy="440" r="11"/>
-              <circle class="tip tip-old" data-end="old" r="7"/><circle class="tip tip-new" data-end="new" r="7"/>
-              <circle class="finger" data-finger cx="560" cy="140" r="18"/>
+            {{- range $i, $pl := $b.places }}
+            {{ partial "shot.html" (dict "src" (printf "routing-%s.webp" .id) "alt" .alt "sizes" "(max-width: 640px) 84vw, (max-width: 1100px) 46vw, 560px" "widths" (slice 640 960 1334) "first" (eq $i 0) "class" (printf "pad-map%s" (cond (eq $i 0) "" " is-hidden"))) }}
+            {{- end }}
+            <svg viewBox="67 0 667 500" aria-hidden="true">
+              {{- range slice "web" "old" "new" }}<path class="halo halo-{{ . }}" data-halo="{{ . }}" d=""/><path class="r-{{ . }}" data-line="{{ . }}" d=""/>{{ end }}
+              <circle class="finger" data-finger r="13" cx="-40" cy="-40"/>
             </svg>
-            <div class="pad-legend" aria-hidden="true"><p class="leg leg-new"><i></i>Polku <output data-count="new"></output></p><p class="leg leg-old"><i></i>BRouter <output data-count="old"></output></p></div>
           </div>
-          <p class="bench-say" id="bench-say" data-say aria-live="polite">{{ $b.hint }}</p>
-          {{ partial "poju.html" (dict "class" "poju" "play" "waving") }}
+          <div class="bench-run" hidden>
+            <button type="button" class="button button-small button-line" data-run>{{ $b.play }}</button>
+            <input type="range" data-time min="0" max="1000" step="10" value="0" aria-label="{{ $b.time }}">
+          </div>
+          <p class="legend-h"><span>{{ $b.timeH }}</span><span>{{ $b.countH }}</span></p>
+          {{- range $i, $pl := $b.places }}
+          <ul class="legend" data-for="{{ .id }}"{{ if $i }} hidden{{ end }}>
+            {{- range slice (dict "k" "new" "name" $b.names.new "ms" .new) (dict "k" "old" "name" $b.names.old "ms" .old) (dict "k" "web" "name" $b.names.web "ms" .web) }}
+            <li class="leg leg-{{ .k }}"><svg viewBox="0 0 40 12" aria-hidden="true"><path d="M3 6h34"/></svg><span>{{ .name }} <b>{{ partial "facts.html" (dict "s" .ms) }}</b></span> <output data-count="{{ .k }}" aria-live="off"></output></li>
+            {{- end }}
+          </ul>
+          {{- end }}
+          <p class="bench-say" data-say aria-live="polite"></p>
+          <figcaption class="bench-note">{{ partial "facts.html" (dict "s" $b.note) }} <a href="https://brouter.de/">brouter.de</a> {{ $b.credit }}</figcaption>
         </figure>
       </div>
     </section>
@@ -42,8 +51,8 @@
           <p class="strip-h">{{ partial "facts.html" (dict "s" $p.speed.strips) }}</p>
           {{- range $b.places }}{{ $rec := index hugo.Data.drag .id }}
           <h3>{{ .name }}</h3>
-          {{- range slice (dict "k" "new" "name" "Polku" "lines" .linesNew) (dict "k" "old" "name" "BRouter" "lines" .linesOld) }}
-          {{- $lit := dict }}{{ $t := (index $rec .k).trace }}{{ range seq 0 2 (sub (len $t) 1) }}{{ $lit = merge $lit (dict (string (index $t .)) true) }}{{ end }}
+          {{- range slice (dict "k" "new" "name" $b.names.new "lines" .linesNew) (dict "k" "old" "name" $b.names.old "lines" .linesOld) (dict "k" "web" "name" $b.names.web "lines" .linesWeb) }}
+          {{- $lit := dict }}{{ range (index $rec .k).lit }}{{ $lit = merge $lit (dict (string .) true) }}{{ end }}
           {{- $words := partial "facts.html" (dict "s" .lines) }}
           <div class="strip strip-{{ .k }}"><span class="strip-name">{{ .name }}</span><div class="cells" role="img" aria-label="{{ $words }}">{{ range seq 0 (sub hugo.Data.drag.spots 1) }}<i{{ if index $lit (string .) }} class="on"{{ end }}></i>{{ end }}</div><b>{{ $words }}</b></div>
           {{- end }}{{ end }}
