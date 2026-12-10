@@ -20,7 +20,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Band | `.band`, `.band-green` (Kuusi with contour lines), `.band-paper` | every section |
 | Section head | `.head` (h2 beside its `.lede`) | a section's opening |
 | Hero | `.hero`, `.hero-shot`, `.screen`, `.phone`, `.crumbs` (the page's kind) | a page's first band |
-| Buttons | `.button-lakka` (the one action), `.button-small` | actions |
+| Buttons | `.button-lakka` (the one action), `.button-line` (on the green), `.button-small` | actions |
 | Feature | `.feature` (`.feature-phone`), `.shot` (`.shot-crop`, `.shot-phone`), `.ticks` | a feature with its picture and list |
 | Words | `.prose` | a sport page's Markdown: headings, paragraphs, lists as ticks, its pictures |
 | Card | `.cards`, `.card`, `.step-n` | features without a picture, a guide's steps |

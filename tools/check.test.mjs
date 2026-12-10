@@ -71,3 +71,7 @@ test('all five faults together fail all five rules', () => {
   const found = rules(site(all));
   for (const rule of Object.keys(FAULTS)) assert.ok(found.includes(rule), `${rule} not found in ${found.join()}`);
 });
+
+test('a guide whose device has no steps fails json-ld', () => {
+  assert.ok(rules(site({ '/about/index.html': { body: '<aside data-device></aside>' } })).includes('json-ld'));
+});

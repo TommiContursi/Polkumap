@@ -5,7 +5,7 @@ translationKey: "sport-mtb"
 layout: "sport"
 kind: "Maastopyöräily"
 h1: "Maastopyöräilykartta, jossa näkyy polkujen vaikeus"
-lede: "Polku värittää jokaisen polun sen mukaan, kuinka vaikea sitä on ajaa ja kuinka vaikea siinä on nousta. Suunnittele lenkki polkuja pitkin ja katso sää juuri sille hetkelle, kun olet matkalla."
+lede: "Polku värittää polut sen mukaan, kuinka vaikeita niitä on ajaa ja kuinka vaikeaa niissä on nousta. Suunnittele lenkki polkuja pitkin ja katso sää juuri sille hetkelle, kun olet matkalla."
 hero:
   shot: "trails.webp"
   alt: "Polun kartta, jossa polut on värjätty maastopyöräilyn vaikeuden mukaan."

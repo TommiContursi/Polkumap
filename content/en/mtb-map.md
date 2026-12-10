@@ -5,7 +5,7 @@ translationKey: "sport-mtb"
 layout: "sport"
 kind: "Mountain biking"
 h1: "An MTB trail map with the grades on it"
-lede: "Polku colours every trail by how hard it is to ride, and by how hard it is to climb. Plan a ride along the trails and see the weather for when you’re out there."
+lede: "Polku colours the trails by how hard they are to ride, and how hard they are to climb. Plan a ride along the trails and see the weather for when you’re out there."
 hero:
   shot: "trails.webp"
   alt: "Trails on Polku’s map coloured by mountain biking difficulty."
@@ -13,7 +13,7 @@ scene: "bike"
 end: "Find your next trail"
 ---
 
-## Every trail coloured by how hard it is
+## Trails coloured by how hard they are
 
 Trail colours show mountain biking difficulty, from a very easy path (S0−) through S0 to S6, and the estimated uphill difficulty from ↑S0 to ↑S5, on their own or together, with arrows pointing uphill. Polku works out the uphill grade from the elevation model along each trail, and adjusts it for loose surfaces and mapped technical difficulty. Where OpenStreetMap gives an uphill grade, that one counts.
 
