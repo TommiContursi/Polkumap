@@ -3,6 +3,8 @@ on:
   pull_request:
   push:
     branches: [main]
+    # a release: the same build and checks, then the archive goes onto the tag's GitHub release (the release job)
+    tags: ['v*']
 permissions:
   contents: read
 jobs:
@@ -36,3 +38,36 @@ jobs:
           hugo --quiet --panicOnWarning --config hugo.toml,tools/sv/hugo.toml -d "$RUNNER_TEMP/sv"
           node tools/check.mjs "$RUNNER_TEMP/sv"
           grep -q 'hreflang="sv"' "$RUNNER_TEMP/sv/guides/paddling-route/index.html"
+      # the archive the map's repository pins (pages.lock): packed on every run, so a PR shows it builds; the same
+      # bytes from the same pages (sorted, no owners or times), so anyone can rebuild a release and compare
+      - name: Pack pages.tar.gz
+        run: |
+          tar --sort=name --owner=0 --group=0 --numeric-owner --mtime=@0 -cf - -C public . | gzip -9n > pages.tar.gz
+          sha256sum pages.tar.gz | tee pages.tar.gz.sha256
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: pages
+          path: pages.tar.gz*
+          retention-days: 14
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: check
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      # only what was reviewed and merged is published
+      - name: The tag is on main
+        run: git merge-base --is-ancestor "$GITHUB_SHA" origin/main
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: pages
+      # the notes are the annotated tag's message (docs/agents/release-notes.md); a release that exists already fails,
+      # so a published archive never changes under its checksum
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" --verify-tag --notes-from-tag --title "$GITHUB_REF_NAME" pages.tar.gz pages.tar.gz.sha256
