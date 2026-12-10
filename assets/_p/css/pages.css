@@ -144,6 +144,39 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .hero-shot .poju{position:absolute;right:-1.5rem;bottom:-3.6rem}
 .crumbs{margin:0 0 1rem;color:var(--on-green-2);font-weight:700;font-size:.95rem}
 
+/* The drag bench: two lines chase the point at their recorded pace; the strips are the recorded drags, still */
+.bench{padding:var(--gap);border:1px solid var(--green-edge);border-radius:1.4rem;background:var(--kuusi-2)}
+.bench-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.8rem 1.2rem;margin-bottom:1rem}
+.seg{display:inline-flex;padding:.2rem;border:1px solid var(--green-edge);border-radius:.7rem}
+.seg button{min-height:2.75rem;padding:.4rem .85rem;border:0;border-radius:.5rem;background:transparent;color:var(--tuohi);font:700 .95rem/1 var(--face-text);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--tuohi);color:var(--kuusi)}.seg button:hover:not([aria-pressed="true"]){background:var(--kuusi-3)}
+.versus:not([hidden]){display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .9rem;margin:0;font-variant-numeric:tabular-nums}
+.versus b{display:block;font:800 clamp(1.6rem,3.4vw,2.6rem)/1 var(--face-display);letter-spacing:-.04em}
+.v-old,.v-new{font-size:.85rem;font-weight:700}.v-old{color:var(--on-green-2)}.v-new{color:var(--lakka)}.v-times{font-weight:700}
+.pad{position:relative;border-radius:var(--radius);overflow:hidden;background:var(--kuusi);border:1px solid #1d5a4d}
+.pad svg{display:block;width:100%;height:auto;touch-action:none;cursor:crosshair;user-select:none}
+.pad svg:focus-visible{outline:2px solid var(--lakka);outline-offset:-2px}
+.r-old,.r-new{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.r-old{stroke:var(--on-green-2);stroke-width:6;stroke-dasharray:1 12}.r-new{stroke:var(--lakka);stroke-width:6}
+.start{fill:var(--tuohi)}.tip{stroke:var(--kuusi-2);stroke-width:3;opacity:0}.tip-old{fill:var(--on-green-2)}.tip-new{fill:var(--lakka)}
+.finger{fill:#fdf4e72a;stroke:var(--tuohi);stroke-width:2.5}
+.bench-say{min-height:1.55em;margin:.7rem 0 0;font-weight:700}
+.pad-legend{position:absolute;left:.7rem;bottom:.6rem;display:flex;gap:.4rem;pointer-events:none;visibility:hidden}.is-on .pad-legend{visibility:visible}
+.leg{display:flex;align-items:center;gap:.45rem;margin:0;padding:.2rem .55rem;border-radius:.5rem;background:#01322ad9;font-size:.9rem;font-weight:700;font-variant-numeric:tabular-nums}
+.leg i{width:1.3rem;height:.35rem;border-radius:1rem}.leg-new i{background:var(--lakka)}.leg-old i{background:repeating-linear-gradient(90deg,var(--on-green-2) 0 3px,transparent 3px 8px)}
+.bench .poju{right:-1rem;bottom:-3rem;width:clamp(5rem,9vw,7.5rem)}
+.strips{display:grid;gap:.5rem}.strips h3{margin-top:.8rem;font-size:1.2rem}
+.strip-h{margin:0;color:var(--muted);max-width:60ch}
+.strip{display:grid;grid-template-columns:5.5rem 1fr 6.5rem;gap:.8rem;align-items:center}
+.strip-name,.strip b{font-weight:700;font-size:.92rem}.strip b{font-variant-numeric:tabular-nums;text-align:right}
+.cells{display:grid;grid-template-columns:repeat(120,1fr);gap:1px}
+.cells i{display:block;height:.6rem;border-radius:1px;background:#41574b26}
+.strip-new .cells i.on{background:var(--kuusi)}.strip-old .cells i.on{background:var(--muted);height:.6rem;transform:scaleY(.5)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:clamp(2rem,4vw,3rem) 0 0}
+.stats div{padding:1.2rem 1.3rem;border:1px solid var(--edge);border-radius:var(--radius);background:var(--paper)}
+.stats dt{font-weight:700;color:var(--muted)}.stats dd{margin:0}.stats .sub{margin-top:.4rem;color:var(--muted);font-size:.95rem}
+.stats b{font:800 var(--figure)/1 var(--face-display);letter-spacing:-.045em;color:var(--kuusi);font-variant-numeric:tabular-nums}.stats b small{font-size:.45em;letter-spacing:-.02em}
+
 /* Pins on a guide's picture: Poju looks at one and explains it */
 .pin{position:absolute;left:var(--x);top:var(--y);translate:-50% -50%;display:grid;place-items:center;width:2rem;height:2rem;padding:0;border-radius:50%;border:2px solid var(--kuusi);background:var(--lakka);color:var(--ink);font:800 .92rem/1 var(--face-display);cursor:pointer;box-shadow:0 .3rem .55rem -.2rem rgba(0,0,0,.35);transition:transform .18s var(--ease),box-shadow .18s var(--ease)}
 .pin::after{content:"";position:absolute;inset:-.75rem}
@@ -169,6 +202,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
   .feature:nth-of-type(even)>:first-child{order:0}
   .phone{width:26%;left:-2%}
   .tally,.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats{grid-template-columns:1fr}
 }
 @media(max-width:640px){
   .masthead-inner{min-height:3.75rem;gap:.5rem .6rem}
@@ -182,6 +216,8 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
   .device-read,.device-track{display:none}
   body:has(.device){padding-bottom:6.5rem}
   .pin{width:1.75rem;height:1.75rem;font-size:.82rem}
+  .strip{grid-template-columns:1fr auto}.strip .cells{grid-column:1/-1;grid-row:2;grid-template-columns:repeat(60,1fr)}
+  .bench{padding:.7rem}.bench .poju{display:none}
 }
 @media(prefers-reduced-motion:reduce){.button,.poju,.pin,.device-track li{transition:none}.masthead *{transition:none!important}}
 @media(max-width:359px){.wordmark span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}

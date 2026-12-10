@@ -166,6 +166,118 @@
     }
   }
 
+  /* The drag bench on Routing: two lines chase the point, each drawn when its engine drew a line in a recorded drag
+     (data/drag.json). No route is worked out here:
+     a line goes to where the point was at the recorded spot's moment. The recording loads when someone reaches for it. */
+  const PAD = { a: { x: 70, y: 440 }, w: 800, h: 500 };
+  /** A route-looking line from the start to p, bending one way or the other by where p is, as a reroute would. */
+  function routeTo(p) {
+    const A = PAD.a, dx = p.x - A.x, dy = p.y - A.y, len = Math.hypot(dx, dy) || 1, nx = -dy / len, ny = dx / len, pts = [A];
+    for (let i = 1; i < 6; i++) {
+      const w = Math.sin(i * 1.9 + Math.round(p.x / 40) * 0.8 + Math.round(p.y / 40) * 1.3) * Math.min(42, len * 0.12);
+      pts.push({ x: A.x + (dx * i) / 6 + nx * w, y: A.y + (dy * i) / 6 + ny * w });
+    }
+    pts.push(p);
+    let d = `M${A.x} ${A.y}`;
+    for (let i = 1; i < pts.length - 1; i++) d += ` Q${pts[i].x.toFixed(1)} ${pts[i].y.toFixed(1)} ${((pts[i].x + pts[i + 1].x) / 2).toFixed(1)} ${((pts[i].y + pts[i + 1].y) / 2).toFixed(1)}`;
+    return `${d} L${p.x.toFixed(1)} ${p.y.toFixed(1)}`;
+  }
+  /** An engine's line at `ms` into a drag: the moment of the latest recorded move drawn by then (the recording looping
+      after its last move, `period`), and how many lines it has drawn. Once a line reaches the point's last move
+      (`still`), no more come: the app asks for no route while the point stays put. */
+  function replay(trace, ms, step, period, still) {
+    let at = null, lines = 0;
+    for (let c = 0; c * period <= ms; c++) {
+      for (let i = 0; i < trace.length; i += 2) {
+        if (trace[i + 1] + c * period > ms || (at !== null && at >= still)) return { at, lines };
+        if (i === 0 || trace[i] !== trace[i - 2]) lines++; // a move's two legs come as two entries: one line
+        at = trace[i] * step + c * period;
+      }
+    }
+    return { at, lines };
+  }
+
+  function bench(doc, win) {
+    const box = doc.querySelector('[data-bench]');
+    if (!box) return;
+    const svg = box.querySelector('svg'), dot = box.querySelector('[data-finger]'), say = box.querySelector('[data-say]');
+    const reduce = win.matchMedia('(prefers-reduced-motion: reduce)'), fmt = new Intl.NumberFormat(doc.documentElement.lang);
+    const engines = ['new', 'old'].map((k) => ({ k, line: box.querySelector(`[data-line="${k}"]`), end: box.querySelector(`[data-end="${k}"]`), out: box.querySelector(`[data-count="${k}"]`) }));
+    const hint = say.textContent;
+    let rec = null, loading = null, place = box.querySelector('[data-place]').dataset.place, path = [], t0 = 0, frame = 0;
+    let held = false, demo = false, shown = false, started = false, inView = !win.IntersectionObserver;
+    const finger = () => path[path.length - 1] || { t: 0, x: +dot.getAttribute('cx'), y: +dot.getAttribute('cy') };
+
+    function load() {
+      loading ??= win.fetch(box.dataset.src).then((r) => r.json()).then((d) => { rec = d; if (started) run(); else first(); }).catch(() => { loading = null; });
+      return loading;
+    }
+    function moveTo(x, y) {
+      const p = { t: win.performance.now() - t0, x: Math.max(20, Math.min(PAD.w - 20, x)), y: Math.max(20, Math.min(PAD.h - 20, y)) };
+      path.push(p);
+      dot.setAttribute('cx', p.x); dot.setAttribute('cy', p.y);
+    }
+    const at = (ms) => { let p = path[0]; for (const q of path) { if (q.t > ms) break; p = q; } return p; };
+    function begin() {
+      const f = finger();
+      t0 = win.performance.now(); path = [{ t: 0, x: f.x, y: f.y }];
+      for (const e of engines) { e.line.setAttribute('d', ''); e.end.style.opacity = 0; e.out.value = fmt.format(0); }
+      box.classList.add('is-on'); say.textContent = ''; shown = false; started = true;
+    }
+    function tick(now) {
+      frame = 0;
+      if (!rec) return;
+      const ms = now - t0, r = rec[place];
+      if (demo) { const s = Math.min(1, ms / 2200), a = s * Math.PI * 2.2; moveTo(400 + Math.sin(a) * 300, 250 - Math.sin(a * 2) * 160); if (s === 1) demo = false; }
+      const last = finger();
+      let behind = held || demo;
+      for (const e of engines) {
+        const { at: when, lines } = replay(r[e.k].trace, ms, r[e.k].step, r[e.k].period, last.t);
+        e.out.value = fmt.format(lines);
+        if (when == null) { behind = true; continue; }
+        const p = at(when);
+        e.line.setAttribute('d', routeTo(p)); e.end.setAttribute('cx', p.x); e.end.setAttribute('cy', p.y); e.end.style.opacity = 1;
+        if (when < last.t) behind = true;
+      }
+      if (behind) { frame = win.requestAnimationFrame(tick); return; }
+      if (!shown) {
+        shown = true;
+        say.textContent = box.dataset.done.replace('{new}', engines[0].out.value).replace('{old}', engines[1].out.value);
+        box.querySelector('[data-poju]')?.poju?.play('jumping');
+      }
+    }
+    const run = () => { if (!frame) frame = win.requestAnimationFrame(tick); };
+    // the demo drag: two seconds out from the start and round, as a hand would; with reduced motion, the still
+    function show() { begin(); if (reduce.matches) { say.textContent = hint; return; } demo = true; run(); }
+    const first = () => { if (rec && inView && !started) show(); };
+
+    const toPad = (ev) => { const p = new DOMPoint(ev.clientX, ev.clientY).matrixTransform(svg.getScreenCTM().inverse()); return p; };
+    // a tap moves the point there, a drag takes it along: either works without dragging (WCAG 2.5.7)
+    svg.addEventListener('pointerdown', (ev) => {
+      load(); svg.setPointerCapture(ev.pointerId); demo = false; held = true; begin();
+      const p = toPad(ev); moveTo(p.x, p.y); run();
+    });
+    svg.addEventListener('pointermove', (ev) => { if (held) { const p = toPad(ev); moveTo(p.x, p.y); } });
+    const up = () => { held = false; run(); };
+    svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+    svg.addEventListener('keydown', (ev) => {
+      const d = { ArrowLeft: [-30, 0], ArrowRight: [30, 0], ArrowUp: [0, -30], ArrowDown: [0, 30] }[ev.key];
+      if (!d) return;
+      ev.preventDefault(); load(); demo = false;
+      if (!box.classList.contains('is-on') || shown) begin();
+      const f = finger(); moveTo(f.x + d[0], f.y + d[1]); run();
+    });
+    for (const b of box.querySelectorAll('[data-place]')) b.addEventListener('click', () => {
+      place = b.dataset.place;
+      for (const o of box.querySelectorAll('[data-place]')) o.setAttribute('aria-pressed', String(o === b));
+      for (const v of box.querySelectorAll('[data-for]')) v.hidden = v.dataset.for !== place;
+      load().then(show);
+    });
+    // reaching for it: a pointer over it, a finger on it, focus in it or the first scroll
+    for (const [el, type] of [[box, 'pointerover'], [box, 'focusin'], [win, 'scroll']]) el.addEventListener(type, load, { once: true, passive: true });
+    if (win.IntersectionObserver) new win.IntersectionObserver((es) => { inView = es[es.length - 1].isIntersecting; first(); }, { threshold: 0.5 }).observe(svg);
+  }
+
   /* Poju: each canvas shows his still at once; wake() loads the sheet and brings him to life. */
   function poju(doc, win) {
     const canvases = [...doc.querySelectorAll('[data-poju]')];
@@ -243,6 +355,7 @@
     const doc = root.document;
     scenes(doc, root); // first, so a guide's device can't keep the scenes from playing
     device(doc, root, poju(doc, root));
+    bench(doc, root);
     menus(doc);
   }
 })(typeof globalThis !== 'undefined' ? globalThis : this);

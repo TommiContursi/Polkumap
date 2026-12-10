@@ -9,7 +9,8 @@
 //   private    no link to the private repository or github.io, and every file a page loads comes from the pages' prefix
 //   inline     no inline script or event handler, no javascript: link (a JSON or JSON-LD data block is fine): the map's CSP allows none
 //   numbers    every number in a section marked data-figures is in data/facts.json, the same in every language
-//   json-ld    every JSON or JSON-LD block parses, Poju's device has its steps, and the front page has a featureList that is data/features.json's
+//   json-ld    every JSON or JSON-LD block parses, Poju's device has its steps, and the front page (its tally) has a featureList
+//              that is data/features.json's
 //   switch     a page links to each of its translations with hreflang, and a link on the site with hreflang goes to the
 //              page's own translation in that language
 //   open-link  every link into the map is "/" with the entry-link format, every other link on the site goes to a built page,
@@ -103,7 +104,7 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
     }
 
     if (html.includes('data-device') && !/<script type="application\/json" id="opas">/.test(html)) fail('json-ld', file, 'Poju\'s device has no steps (#opas)');
-    if (html.includes('data-figures') && !html.includes('"featureList"')) fail('json-ld', file, 'the front page has no featureList');
+    if (html.includes('class="tally"') && !html.includes('"featureList"')) fail('json-ld', file, 'the front page has no featureList');
 
     const shown = figures(html, p.lang);
     const known = new Set(Object.entries(facts).filter(([k]) => !k.startsWith('_')).map(([, f]) => f.value));

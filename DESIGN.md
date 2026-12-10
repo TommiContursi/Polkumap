@@ -28,6 +28,9 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Figures | `.tally` (`.t-big`, `.t-wide`), `.teaser` | what Polku has, a closing line with the action |
 | Poju | `.poju` (the sprite), `.poju-scene` (a scene beside a picture) | Poju |
 | Field guide | `.device` (with `data-step` on the guide's parts), `.pin` on a `.shot` | Poju in a guide's corner, saying what the part in view is about; a pin makes him look at it and explain it |
+| Bench | `.bench` (`.seg`, `.versus`, `.pad` with `.r-new`, `.r-old`, `.finger`, `.pad-legend`, `.bench-say`) | a point to drag, with recorded timings replayed against each other |
+| Strips | `.strips`, `.strip` with `.cells` | one recorded drag, a cell a move, lit where a line was drawn |
+| Stats | `.stats` | three measured figures, each with its range and a line on it |
 | Notes | `.lede`, `.note` | under a heading, sources |
 
 ## Structure
@@ -36,6 +39,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 - **Sport pages** say what Polku does for one sport, for searches like "maastopyöräilykartta": a hero, then the words in
   Markdown, then the action again.
 - **Poju's guides** take one trip from start to finish, for searches like "melontareitin suunnittelu".
+- **Feature pages** show one thing Polku does and let the reader try it, such as the drag bench on Routing.
 
 ## Rules
 
@@ -55,6 +59,9 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 - **Poju appears where he helps:** in a page's hero, beside the picture he acts out, and on a guide as the field guide in
   the corner, which folds away. He is a still picture until someone reaches for him; without his sprite the page reads the
   same.
+- **A bench replays what was measured and says so.** Its data loads when someone reaches for it; a tap or the arrow keys
+  move the point as well as a drag; with reduced motion it waits for the reader; the result is said once, at the end. A
+  bench's two lines differ by pattern and width, never by colour alone.
 
 ### Poju in context
 

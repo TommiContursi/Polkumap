@@ -45,9 +45,14 @@ name = "Polku"
 weight = 3
 [[languages.en.menus.main]]
 parent = "polku"
+name = "Routing"
+pageRef = "/routing"
+weight = 1
+[[languages.en.menus.main]]
+parent = "polku"
 name = "Report a problem or an idea"
 url = "https://github.com/TommiContursi/Polkumap/issues/new/choose"
-weight = 1
+weight = 2
 
 [languages.fi]
 weight = 2
@@ -82,9 +87,14 @@ name = "Polku"
 weight = 3
 [[languages.fi.menus.main]]
 parent = "polku"
+name = "Reititys"
+pageRef = "/reititys"
+weight = 1
+[[languages.fi.menus.main]]
+parent = "polku"
 name = "Ilmoita ongelmasta tai ideasta"
 url = "https://github.com/TommiContursi/Polkumap/issues/new/choose"
-weight = 1
+weight = 2
 
 [outputFormats.sitemap]
 mediaType = "application/xml"

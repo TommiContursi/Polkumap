@@ -1,3 +1,4 @@
-{{- /* The one action: Open the map. Goes to "/" until the map takes entry links for a sport or layers. */ -}}
-<a class="button button-lakka" href="/">{{ T "openMap" }} <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></a>
+{{- /* The one action: Open the map, at "/" or at the entry link a page gives (href). */ -}}
+{{- $href := "/" }}{{ with . }}{{ with .href }}{{ $href = . }}{{ end }}{{ end -}}
+<a class="button button-lakka" href="{{ $href }}">{{ T "openMap" }} <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></a>
 {{- /**/ -}}

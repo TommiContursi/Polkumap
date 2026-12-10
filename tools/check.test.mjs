@@ -11,13 +11,13 @@ const B = 'https://polkumap.com';
 const facts = { _note: '', lakes: { value: 1900 }, days: { value: 10 } };
 const features = { sections: [], cards: [] };
 
-function page({ lang, url, other, otherLang, h1 = '<h1>Polku</h1>', body = '', noSwitch = false }) {
+function page({ lang, url, other, otherLang, h1 = '<h1>Polku</h1>', body = '', noSwitch = false, noFeatures = false }) {
   return `<!doctype html><html lang="${lang}"><head><title>Polku</title>
 <link rel="canonical" href="${B}${url}">
 <link rel="alternate" hreflang="${lang}" href="${B}${url}">
 ${other ? `<link rel="alternate" hreflang="${otherLang}" href="${B}${other}">` : ''}
 <link rel="alternate" hreflang="x-default" href="${B}/about/">
-<script type="application/ld+json">{"featureList":[]}</script>
+${noFeatures ? '' : '<script type="application/ld+json">{"featureList":[]}</script>'}
 <script src="/_p/pages.js" defer></script></head>
 <body>${h1}<a href="/">Open the map</a>${other && !noSwitch ? `<a href="${other}" hreflang="${otherLang}">${otherLang}</a>` : ''}
 <section data-figures><b>${lang === 'fi' ? '1 900' : '1,900'}</b> lakes, <b>10</b></section>
@@ -75,6 +75,11 @@ test('all five faults together fail all five rules', () => {
 
 test('a guide whose device has no steps fails json-ld', () => {
   assert.ok(rules(site({ '/about/index.html': { body: '<aside data-device></aside>' } })).includes('json-ld'));
+});
+
+test('a front page (its tally) without a featureList fails json-ld; another page with figures needs none', () => {
+  assert.ok(rules(site({ '/about/index.html': { noFeatures: true, body: '<ul class="tally"></ul>' } })).includes('json-ld'));
+  assert.deepEqual([...check(site({ '/about/index.html': { noFeatures: true } }).site, { data: site().data })], []);
 });
 
 test('an event handler, a javascript: link or a link to a page that isn\'t built fails', () => {
