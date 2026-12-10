@@ -1,0 +1,144 @@
+{
+ "_note": "The data and services Polku uses, as the About and credits page lists them: copied on 2026-12-10 from Polku’s README (its Data & credits table, and the sources its Maps and trails and Weather sections name), with the app’s own attribution where a licence asks for more. Each source has its name in English (and in Finnish where it differs), a link and a licence where the README gives them, and a note on what it’s used for. tools/check.mjs fails a credits page that leaves a source out. When the README’s list changes, change this file.",
+ "licences": {
+  "ODbL": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "rows": [
+  {
+   "en": "Map and trail data",
+   "fi": "Kartta- ja polkuaineisto",
+   "sources": [
+    {"name": "© OpenStreetMap contributors", "fi": "© OpenStreetMapin tekijät", "url": "https://www.openstreetmap.org/copyright", "licence": "ODbL"},
+    {"name": "OpenFreeMap vector tiles (© OpenMapTiles)", "fi": "OpenFreeMapin vektoritiilet (© OpenMapTiles)", "url": "https://openfreemap.org"}
+   ]
+  },
+  {
+   "en": "Terrain and base maps",
+   "fi": "Maasto ja taustakartat",
+   "sources": [
+    {"name": "Mapterhorn", "url": "https://mapterhorn.com"},
+    {"name": "© National Land Survey of Finland (Maanmittauslaitos), via Kapsi ry", "fi": "© Maanmittauslaitos, Kapsi ry:n kautta", "url": "https://kartat.kapsi.fi", "licence": "CC BY 4.0"},
+    {"name": "Esri World Imagery (Imagery © Esri, Maxar, Earthstar Geographics)", "fi": "Esri World Imagery (ilmakuvat © Esri, Maxar, Earthstar Geographics)"},
+    {"name": "© Kartverket", "url": "https://www.kartverket.no", "licence": "CC BY 4.0", "note": {"en": "Norgeskart and Sjøkart, Norway", "fi": "Norgeskart ja Sjøkart, Norja"}},
+    {"name": "OpenTopoMap", "url": "https://opentopomap.org", "licence": "CC BY-SA"},
+    {"name": "OpenStreetMap’s standard map, from the OSM Foundation’s tile servers", "fi": "OpenStreetMapin peruskartta OSM Foundationin palvelimilta", "url": "https://operations.osmfoundation.org/policies/tiles/"}
+   ]
+  },
+  {
+   "en": "Property boundaries (Finland and Norway)",
+   "fi": "Kiinteistörajat (Suomi ja Norja)",
+   "sources": [
+    {"name": "The National Land Survey of Finland’s property map, from its open vector tiles", "fi": "Maanmittauslaitoksen kiinteistökartta sen avoimista vektoritiilistä", "licence": "CC BY 4.0"},
+    {"name": "Kartverket’s cadastre map, Matrikkelkart", "fi": "Kartverketin kiinteistökartta Matrikkelkart", "licence": "CC BY 4.0"}
+   ]
+  },
+  {
+   "en": "Lakes, rivers and the sea’s shores, bogs, rock, cliffs, reeds, power lines, stones, shoals and rapids, and lake depths (Finland)",
+   "fi": "Järvet, joet ja merenranta, suot, kalliot, jyrkänteet, kaislikot, voimalinjat, kivet, karikot ja kosket sekä järvien syvyydet (Suomi)",
+   "sources": [
+    {"name": "The National Land Survey of Finland’s topographic database, from its open vector tiles", "fi": "Maanmittauslaitoksen maastotietokanta sen avoimista vektoritiilistä", "licence": "CC BY 4.0"},
+    {"name": "Finnish Environment Institute (Syke)", "fi": "Suomen ympäristökeskus (Syke)", "note": {"en": "makes the lake depth contours and delivers them to the National Land Survey", "fi": "tekee järvien syvyyskäyrät ja toimittaa ne Maanmittauslaitokselle"}}
+   ]
+  },
+  {
+   "en": "Routes and outdoor places",
+   "fi": "Reitit ja ulkoilupaikat",
+   "sources": [
+    {"name": "LIPAS, University of Jyväskylä", "fi": "LIPAS, Jyväskylän yliopisto", "url": "https://lipas.fi", "licence": "CC BY 4.0"},
+    {"name": "Waymarked Trails", "url": "https://waymarkedtrails.org"}
+   ]
+  },
+  {
+   "en": "Routing on land",
+   "fi": "Reititys maalla",
+   "sources": [
+    {"name": "BRouter", "url": "https://brouter.de", "note": {"en": "on your device or Polku’s own server, from Polku’s weekly copy of its routing data, or on brouter.de’s own server", "fi": "laitteellasi tai Polun omalla palvelimella Polun viikoittaisesta kopiosta sen reititysaineistoa, tai brouter.de:n omalla palvelimella"}},
+    {"name": "Sonny’s LiDAR elevation models", "fi": "Sonnyn LiDAR-korkeusmallit", "licence": "CC BY 4.0", "note": {"en": "heights in the routing data", "fi": "korkeudet reititysaineistossa"}},
+    {"name": "CIAT’s SRTM", "fi": "CIAT:n SRTM", "note": {"en": "heights in the routing data", "fi": "korkeudet reititysaineistossa"}},
+    {"name": "Valhalla, on FOSSGIS servers", "fi": "Valhalla FOSSGIS:n palvelimilla", "url": "https://www.fossgis.de", "note": {"en": "as a fallback", "fi": "varalla"}}
+   ]
+  },
+  {
+   "en": "Search",
+   "fi": "Haku",
+   "sources": [
+    {"name": "Photon", "url": "https://photon.komoot.io", "note": {"en": "its OpenStreetMap dump for Finland in Polku’s own index, and Photon itself where the index’s answer isn’t complete", "fi": "sen OpenStreetMap-aineisto Suomesta Polun omassa hakemistossa, ja Photon itse, kun hakemiston vastaus ei ole täydellinen"}},
+    {"name": "The National Land Survey of Finland’s Geographic Names Register", "fi": "Maanmittauslaitoksen paikannimirekisteri", "url": "https://www.maanmittauslaitos.fi/en/maps-and-spatial-data/datasets-and-interfaces/product-descriptions/geographic-names", "licence": "CC BY 4.0"},
+    {"name": "GeoNames’ towns", "fi": "GeoNamesin kaupungit", "url": "https://www.geonames.org", "licence": "CC BY 4.0"}
+   ]
+  },
+  {
+   "en": "Detailed map features",
+   "fi": "Kartan tarkemmat tiedot",
+   "sources": [
+    {"name": "Geofabrik’s OpenStreetMap extracts", "fi": "Geofabrikin OpenStreetMap-otteet", "url": "https://download.geofabrik.de/", "note": {"en": "hosted by Polku on data.polkumap.com", "fi": "Polun omalla data.polkumap.com-palvelimella"}},
+    {"name": "QLever’s OpenStreetMap planet, University of Freiburg", "fi": "QLeverin OpenStreetMap-aineisto koko maailmasta, Freiburgin yliopisto", "url": "https://qlever.dev"},
+    {"name": "Overpass API", "url": "https://overpass-api.de"}
+   ]
+  },
+  {
+   "en": "Fairways and navigation marks",
+   "fi": "Väylät ja merimerkit",
+   "sources": [
+    {"name": "© Finnish Transport Infrastructure Agency (Väylävirasto)", "fi": "© Väylävirasto", "licence": "CC BY 4.0"},
+    {"name": "OpenSeaMap’s seamarks", "fi": "OpenSeaMapin merimerkit", "url": "https://openseamap.org", "licence": "ODbL", "note": {"en": "beyond Finland", "fi": "Suomen ulkopuolella"}}
+   ]
+  },
+  {
+   "en": "Lake depths, stones, shoals and rapids for routing",
+   "fi": "Järvien syvyydet, kivet, karikot ja kosket reitityksessä",
+   "sources": [
+    {"name": "Finnish Environment Institute (Syke), lake and river soundings and depth areas", "fi": "Suomen ympäristökeskus (Syke), järvien ja jokien luotaukset ja syvyysalueet", "licence": "CC BY 4.0"},
+    {"name": "The National Land Survey of Finland’s topographic database", "fi": "Maanmittauslaitoksen maastotietokanta", "licence": "CC BY 4.0", "note": {"en": "stones, shoals and rapids in Finland", "fi": "kivet, karikot ja kosket Suomessa"}}
+   ]
+  },
+  {
+   "en": "Water depths on the map",
+   "fi": "Kartan vesisyvyydet",
+   "sources": [
+    {"name": "© Traficom nautical chart data", "fi": "© Traficomin merikarttatiedot", "note": {"en": "at sea and on charted lakes; not for navigational purposes, not an official nautical chart", "fi": "merellä ja kartoitetuilla järvillä; ei navigointiin, ei virallinen merikartta"}},
+    {"name": "Kartverket’s Sjøkart – Dybdedata", "fi": "Kartverketin Sjøkart – Dybdedata", "url": "https://www.kartverket.no", "licence": "CC BY 4.0", "note": {"en": "Norway’s sea; not approved for navigation", "fi": "Norjan merialueet; ei hyväksytty navigointiin"}},
+    {"name": "Open Waters’ Seascape", "fi": "Open Watersin Seascape", "url": "https://openwaters.io/charts/seascape", "licence": "ODbL", "note": {"en": "elsewhere; not for navigation", "fi": "muualla; ei navigointiin"}},
+    {"name": "EMODnet Bathymetry", "url": "https://emodnet.ec.europa.eu/en/bathymetry", "note": {"en": "Europe’s seas when Seascape isn’t answering; not for navigation", "fi": "Euroopan merialueet, kun Seascape ei vastaa; ei navigointiin"}}
+   ]
+  },
+  {
+   "en": "Traffic, road conditions and ships",
+   "fi": "Liikenne, kelit ja laivat",
+   "sources": [
+    {"name": "© Fintraffic / Digitraffic", "url": "https://www.digitraffic.fi/en/", "licence": "CC BY 4.0", "note": {"en": "including ships’ positions (AIS)", "fi": "myös laivojen sijainnit (AIS)"}},
+    {"name": "© Fintraffic / Digiroad", "licence": "CC BY 4.0"},
+    {"name": "Statens vegvesen’s road database, NVDB", "fi": "Statens vegvesenin tietokanta NVDB", "url": "https://nvdbapiles.atlas.vegvesen.no/", "licence": "NLOD", "note": {"en": "busy roads in Norway", "fi": "vilkkaat tiet Norjassa"}}
+   ]
+  },
+  {
+   "en": "Weather, radar and sea ice",
+   "fi": "Sää, tutka ja merijää",
+   "sources": [
+    {"name": "Finnish Meteorological Institute (FMI) open data", "fi": "Ilmatieteen laitoksen (FMI) avoin data", "url": "https://en.ilmatieteenlaitos.fi/open-data", "licence": "CC BY 4.0", "note": {"en": "the forecast in Scandinavia, Finland and the Baltics, radar, lightning, measured snow and sea-ice charts (with the E.U. Copernicus Marine Service)", "fi": "ennuste Skandinaviassa, Suomessa ja Baltiassa, tutka, salamat, mitattu lumi ja jääkartat (yhdessä EU:n Copernicus Marine Servicen kanssa)"}},
+    {"name": "Open-Meteo", "url": "https://open-meteo.com", "note": {"en": "the forecast beyond them and where FMI doesn’t answer, and the snow depth", "fi": "ennuste niiden ulkopuolella ja kun FMI ei vastaa, sekä lumen syvyys"}},
+    {"name": "RainViewer", "url": "https://www.rainviewer.com/api.html"}
+   ]
+  },
+  {
+   "en": "Shadows and forest types",
+   "fi": "Varjot ja metsätyypit",
+   "sources": [
+    {"name": "Tree heights © Meta and WRI, via TGE Labs", "fi": "Puiden korkeudet © Meta ja WRI, TGE Labsin kautta"},
+    {"name": "Syke’s CORINE Land Cover", "fi": "Syken CORINE-maanpeite", "note": {"en": "Finland", "fi": "Suomi"}},
+    {"name": "Copernicus’s Forest Type", "fi": "Copernicuksen Forest Type", "note": {"en": "Sweden, Norway and Estonia", "fi": "Ruotsi, Norja ja Viro"}}
+   ]
+  },
+  {
+   "en": "Drawing the map",
+   "fi": "Kartan piirto",
+   "sources": [
+    {"name": "MapLibre GL JS", "url": "https://maplibre.org"},
+    {"name": "maplibre-contour", "url": "https://github.com/onthegomap/maplibre-contour"},
+    {"name": "Noto Sans, for the labels", "fi": "Noto Sans, kartan nimien kirjasin", "licence": "SIL Open Font License"},
+    {"name": "OpenFreeMap’s icons", "fi": "OpenFreeMapin kuvakkeet", "url": "https://openfreemap.org"}
+   ]
+  }
+ ]
+}

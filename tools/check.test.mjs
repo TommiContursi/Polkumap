@@ -10,8 +10,10 @@ import { check, pick } from './check.mjs';
 const B = 'https://polkumap.com';
 const facts = { _note: '', lakes: { value: 1900 }, days: { value: 10 } };
 const features = { sections: [], cards: [] };
+const credits = { licences: {}, rows: [{ en: 'Maps', fi: 'Kartat', sources: [{ name: '© OSM', url: 'https://osm.example/' }, { name: 'Esri', fi: 'Esrin' }] }] };
+const creditsList = (lang) => `<div data-credits><h3>${lang === 'fi' ? 'Kartat' : 'Maps'}</h3><ul><li><a href="https://osm.example/">© OSM</a></li><li>${lang === 'fi' ? 'Esrin' : 'Esri'}</li></ul></div>`;
 
-function page({ lang, url, other, otherLang, h1 = '<h1>Polku</h1>', body = '', noSwitch = false }) {
+function page({ lang, url, other, otherLang, h1 = '<h1>Polku</h1>', body = '', noSwitch = false, list = creditsList(lang) }) {
   return `<!doctype html><html lang="${lang}"><head><title>Polku</title>
 <link rel="canonical" href="${B}${url}">
 <link rel="alternate" hreflang="${lang}" href="${B}${url}">
@@ -21,7 +23,7 @@ ${other ? `<link rel="alternate" hreflang="${otherLang}" href="${B}${other}">` :
 <script src="/_p/pages.js" defer></script></head>
 <body>${h1}<a href="/">Open the map</a>${other && !noSwitch ? `<a href="${other}" hreflang="${otherLang}">${otherLang}</a>` : ''}
 <section data-figures><b>${lang === 'fi' ? '1 900' : '1,900'}</b> lakes, <b>10</b></section>
-<img src="/_p/shot.webp" width="10" height="10" alt="A map">${body}</body></html>`;
+<img src="/_p/shot.webp" width="10" height="10" alt="A map">${list}${body}</body></html>`;
 }
 const pages = {
   '/about/index.html': { lang: 'en', url: '/about/', other: '/fi/', otherLang: 'fi' },
@@ -35,6 +37,7 @@ function site(faults = {}) {
   const put = (f, body) => { mkdirSync(dirname(join(dir, f)), { recursive: true }); writeFileSync(join(dir, f), body); };
   put('data/facts.json', JSON.stringify(facts));
   put('data/features.json', JSON.stringify(features));
+  put('data/credits.json', JSON.stringify(credits));
   const site = join(dir, 'public');
   for (const [f, p] of Object.entries(pages)) put(join('public', f), page({ ...p, ...(faults[f] || {}) }));
   const alts = (p) => [[p.lang, p.url], ...(p.other ? [[p.otherLang, p.other]] : []), ['x-default', '/about/']];
@@ -87,6 +90,13 @@ test('a language link to another page than the translation, or none, fails switc
   assert.ok(rules(site({ '/fi/index.html': { body: '<a href="/fi/" hreflang="en">In English</a>' } })).includes('switch'));
   assert.ok(rules(site({ '/fi/index.html': { noSwitch: true } })).includes('switch'));
   assert.deepEqual([...check(site({ '/fi/index.html': { body: '<a href="https://polkumap.com/about/#top" hreflang="en">x</a><a href="https://example.com/" hreflang="en">source</a>' } }).site, { data: site().data })], []);
+});
+
+test('a credits page that leaves a source or its link out, or whose translation lists none, fails credits', () => {
+  assert.ok(rules(site({ '/fi/index.html': { list: '<div data-credits><h3>Kartat</h3><a href="https://osm.example/">© OSM</a></div>' } })).includes('credits'));
+  assert.ok(rules(site({ '/about/index.html': { list: '<div data-credits><h3>Maps</h3>© OSM Esri</div>' } })).includes('credits'));
+  assert.ok(rules(site({ '/fi/index.html': { list: '' } })).includes('credits'));
+  assert.ok(rules(site({ '/fi/index.html': { list: '' }, '/about/index.html': { list: '' } })).includes('credits'));
 });
 
 test('an empty link fails open-link', () => {

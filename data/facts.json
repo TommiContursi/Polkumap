@@ -18,5 +18,14 @@
  "paddle_wind_ms": {"value": 9.6, "counted": "2026-12-10", "source": "The paddling guide's pictures: the wind, vesi-saa.webp"},
  "paddle_gusts_ms": {"value": 13.5, "counted": "2026-12-10", "source": "The paddling guide's pictures: the gusts, vesi-saa.webp"},
  "paddle_headwind_pct": {"value": 93, "counted": "2026-12-10", "source": "The paddling guide's pictures: the headwind's share, vesi-saa.webp"},
- "timeline_step_h": {"value": 1, "counted": "2026-12-10", "source": "The paddling guide's pictures: the timeline's step, saa-kartta.webp"}
+ "timeline_step_h": {"value": 1, "counted": "2026-12-10", "source": "The paddling guide's pictures: the timeline's step, saa-kartta.webp"},
+ "routing_area_deg": {"value": 1, "counted": "2026-12-10", "source": "Polku's README, privacy: the routing data is fetched 1° of latitude and longitude at a time"},
+ "routing_area_w_km": {"value": 55, "counted": "2026-12-10", "source": "Polku's README, privacy: an area of routing data is about 55 × 111 km"},
+ "routing_area_h_km": {"value": 111, "counted": "2026-12-10", "source": "Polku's README, privacy: an area of routing data is about 55 × 111 km"},
+ "search_area_km": {"value": 150, "counted": "2026-12-10", "source": "Polku's README, privacy: for a very common word, search tells the map's area to about 150 km"},
+ "osm_tile_min_km": {"value": 1, "counted": "2026-12-10", "source": "Polku's README, privacy: QLever and Overpass receive a map tile's area, about 1 to 20 km across"},
+ "osm_tile_max_km": {"value": 20, "counted": "2026-12-10", "source": "Polku's README, privacy: QLever and Overpass receive a map tile's area, about 1 to 20 km across"},
+ "qlever_tiles_w": {"value": 4, "counted": "2026-12-10", "source": "Polku's README, privacy: QLever gets up to 4 × 3 tiles together"},
+ "qlever_tiles_h": {"value": 3, "counted": "2026-12-10", "source": "Polku's README, privacy: QLever gets up to 4 × 3 tiles together"},
+ "sleep_radius_km": {"value": 3, "counted": "2026-12-10", "source": "Polku's README, privacy: Places to sleep nearby sends the area within 3 km of the night's stop"}
 }
