@@ -32,7 +32,7 @@ const RESERVED = ['js', 'css', 'img', 'data', 'fonts', 'profiles', 'sw.js', 'ind
 const PRIVATE = /github(?:usercontent)?\.com\/TommiContursi\/Polku(?![\w-])|\.github\.io/i; // the private repository, and pages outside polkumap.com
 const IMAGE_MAX = 200 * 1024;
 const BUDGET = 100 * 1024;
-const SLOT = /<div\b[^>]*\sdata-slot="whats-new"[^>]*>/g, WHATS_NEW = '/changelog/index.html'; // filled by the map's tools/site.sh
+const SLOT = /<div\b[^>]*\sdata-slot="whats-new"[^>]*>/g, WHATS_NEW = '/changelog/index.html'; // filled by the map's build
 const PHONE = { width: 412, dpr: 1.75, rem: 16 }; // Lighthouse's phone
 
 export function check(site, { data = 'data', base = 'https://polkumap.com' } = {}) {
