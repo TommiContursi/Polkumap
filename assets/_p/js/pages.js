@@ -67,11 +67,19 @@
     }
     toggle.addEventListener('click', () => { fold(!hidden); if (!hidden) { wake(canvas); if (current) act(steps[current].state); } });
     // the part of the page in the middle of the screen is the current step
-    const io = new win.IntersectionObserver((es) => {
-      const seen = es.filter((e) => e.isIntersecting).map((e) => e.target.dataset.step);
-      if (seen.length && win.performance.now() > pinnedUntil) show(seen[seen.length - 1]);
-    }, { rootMargin: '-45% 0px -45% 0px' });
-    for (const el of doc.querySelectorAll('[data-step]')) io.observe(el);
+    // margins in px from the screen's height: a percentage is resolved against the width in some browsers
+    let io = null;
+    const watch = () => {
+      io?.disconnect();
+      const m = `-${Math.round(win.innerHeight * 0.45)}px`;
+      io = new win.IntersectionObserver((es) => {
+        const seen = es.filter((e) => e.isIntersecting).map((e) => e.target.dataset.step);
+        if (seen.length && win.performance.now() > pinnedUntil) show(seen[seen.length - 1]);
+      }, { rootMargin: `${m} 0px ${m} 0px` });
+      for (const el of doc.querySelectorAll('[data-step]')) io.observe(el);
+    };
+    watch();
+    win.addEventListener('resize', watch, { passive: true });
     // the last part may never reach the middle of a tall screen: at the page's end it's the current step
     const ids = Object.keys(steps), end = () => {
       if (win.innerHeight + win.scrollY >= doc.documentElement.scrollHeight - 4 && win.performance.now() > pinnedUntil) show(ids[ids.length - 1]);
