@@ -52,7 +52,7 @@ bench:
 what:
   heading: "What happens when you drag a route"
   text:
-    - "To work out a route, software finds the way from one point to the next along paths and roads, and picks the way that suits your sport. On land, Polku’s routes are worked out by BRouter, open-source routing software with a profile for each sport."
+    - "To work out a route, software finds the way from one point to the next along paths and roads, and picks the way that suits your sport. On land, Polku’s routes are worked out by BRouter, routing software with a profile for each sport."
     - "When you drag a waypoint, the route has to be worked out again many times a second, as your finger moves. The line on the map can only follow as fast as the answers come."
     - "Where the area’s routing data isn’t on your phone, each change has to go to a server on the internet, such as brouter.de, and back. Polku downloads the routing data where you plan and works out routes on your phone; your first route in a new area comes from Polku’s own server. A few seconds after it, Polku also prepares the map around your route, and from then on routes there come from the prepared map at once."
 speed:

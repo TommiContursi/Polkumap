@@ -52,7 +52,7 @@ bench:
 what:
   heading: "Mitä tapahtuu, kun vedät reittiä"
   text:
-    - "Kun reitti lasketaan, ohjelma etsii polkuja ja teitä pitkin kulkevan reitin pisteestä toiseen ja valitsee lajillesi sopivimman. Maalla Polun reitit laskee BRouter, avoimen lähdekoodin reititysohjelma, jolla on oma profiili kullekin lajille."
+    - "Kun reitti lasketaan, ohjelma etsii polkuja ja teitä pitkin kulkevan reitin pisteestä toiseen ja valitsee lajillesi sopivimman. Maalla Polun reitit laskee BRouter, reititysohjelma, jolla on oma profiili kullekin lajille."
     - "Kun vedät reittipistettä, reitti pitää laskea uudelleen monta kertaa sekunnissa sitä mukaa kuin sormesi liikkuu. Viiva kartalla pysyy mukana vain niin nopeasti kuin vastaukset tulevat."
     - "Jos alueen reititysdata ei ole puhelimessa, jokaisen muutoksen täytyy käydä netin palvelimella, kuten brouter.de:ssä, ja takaisin. Polku lataa reititysdatan sieltä, missä suunnittelet, ja laskee reitit puhelimessasi; uuden alueen ensimmäinen reitti tulee Polun omalta palvelimelta. Muutama sekunti sen jälkeen Polku myös valmistelee kartan reittisi ympäriltä, ja siitä lähtien reitit siellä tulevat valmistellulta kartalta heti."
 speed:
