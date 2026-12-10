@@ -12,3 +12,14 @@ read them and for the map's repository that pins the release.
   pictures load as they come into view").
 - Shipped notes stay as they are: a later change gets its own bullet in its
   own release.
+
+## Making a release
+
+A release is an annotated tag on `main`, named by the month and its number
+(`v2026.12.1`, then `v2026.12.2`), whose message is the notes:
+`git tag -a v2026.12.1 -F notes.md && git push origin v2026.12.1`. The
+`check` workflow builds and checks the tagged commit, then the `release` job
+makes the GitHub release with `pages.tar.gz` and `pages.tar.gz.sha256`. A tag
+off `main` fails, and so does a tag whose release exists: a published archive
+never changes. The pages go live when the map's repository pins the tag and
+its checksum.

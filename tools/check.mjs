@@ -9,6 +9,8 @@
 //   private    no link to the private repository or github.io, and every file a page loads comes from the pages' prefix
 //   inline     no inline script or event handler, no javascript: link (a JSON or JSON-LD data block is fine): the map's CSP allows none
 //   numbers    every number in a section marked data-figures is in data/facts.json, the same in every language
+//   credits    a page marked data-credits names every source in data/credits.json, in its language, with its link and licence, and so
+//              does each of its translations; some page is one
 //   json-ld    every JSON or JSON-LD block parses, Poju's device has its steps, and the front page (its tally) has a featureList
 //              that is data/features.json's
 //   switch     a page links to each of its translations with hreflang, and a link on the site with hreflang goes to the
@@ -37,6 +39,7 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
   const fail = (rule, file, msg) => found.push({ rule, file, msg });
   const facts = JSON.parse(readFileSync(join(data, 'facts.json'), 'utf8'));
   const features = JSON.parse(readFileSync(join(data, 'features.json'), 'utf8'));
+  const credits = existsSync(join(data, 'credits.json')) ? JSON.parse(readFileSync(join(data, 'credits.json'), 'utf8')) : null;
   const files = walk(site).map((f) => '/' + relative(site, f).split(sep).join('/'));
   const pages = new Map(); // address → { file, html, lang, alts }
   for (const f of files.filter((f) => f.endsWith('/index.html'))) {
@@ -103,6 +106,18 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
       }
     }
 
+    if (credits && html.includes('data-credits')) {
+      const text = html.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&'), plain = text.replace(/<[^>]+>/g, '');
+      for (const row of credits.rows) {
+        if (!text.includes(`>${row[p.lang]}<`)) fail('credits', file, `no heading "${row[p.lang]}"`);
+        for (const s of row.sources) {
+          const name = s[p.lang] || s.name;
+          if (!text.includes(s.url ? `<a href="${s.url}">${name}</a>` : name)) fail('credits', file, `doesn't credit ${name}${s.url ? ` with its link ${s.url}` : ''}`);
+          else if (s.licence && !plain.includes(`${name}, ${s.licence}`)) fail('credits', file, `gives ${name} without its licence, ${s.licence}`);
+        }
+      }
+      for (const [lang, href] of p.alts) if (pages.get(href) && !pages.get(href).html.includes('data-credits')) fail('credits', file, `its ${lang} page lists no credits`);
+    }
     if (html.includes('data-device') && !/<script type="application\/json" id="opas">/.test(html)) fail('json-ld', file, 'Poju\'s device has no steps (#opas)');
     if (html.includes('class="tally"') && !html.includes('"featureList"')) fail('json-ld', file, 'the front page has no featureList');
 
@@ -128,6 +143,8 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
     if (bytes > BUDGET) fail('weight', file, `${Math.round(bytes / 1024)} kB before Poju plays, over ${BUDGET / 1024} kB`);
     for (const u of images(html)) if (files.includes(u) && statSync(join(site, u)).size > IMAGE_MAX) fail('image', file, `${u} is ${Math.round(statSync(join(site, u)).size / 1024)} kB, over ${IMAGE_MAX / 1024} kB`);
   }
+
+  if (credits && ![...pages.values()].some((p) => p.html.includes('data-credits'))) fail('credits', '/', 'no page lists the credits');
 
   const map = existsSync(join(site, '_p/sitemap.xml')) ? readFileSync(join(site, '_p/sitemap.xml'), 'utf8') : '';
   if (!map) fail('sitemap', '/_p/sitemap.xml', 'missing');

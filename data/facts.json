@@ -50,5 +50,14 @@
  "loops_off_lo": {"value": 4.7, "counted": "2026-12-10", "source": "The same round trips with the prepared map turned off: seconds from Make to the three loops, fastest of 4 runs"},
  "loops_off_hi": {"value": 6.4, "counted": "2026-12-10", "source": "The same, slowest of the 4 runs"},
  "compare_legs": {"value": 836, "counted": "2026-12-10", "source": "Routes both engines worked out, round Tampere (its 1° part prepared), 6 route styles (MTB, gravel, hiking and Polku’s road with short cuts, hike and MTB), 90 random legs of 1, 3 or 10 km a style, each also with a place to avoid on it; the engines’ own code of 2026-12-10 run on the development Mac. Every one costs exactly what BRouter’s route costs: none less, none more"},
- "compare_same_line": {"value": 774, "counted": "2026-12-10", "source": "Of those routes, the ones on BRouter’s line exactly; the rest take another line of the same cost"}
+ "compare_same_line": {"value": 774, "counted": "2026-12-10", "source": "Of those routes, the ones on BRouter’s line exactly; the rest take another line of the same cost"},
+ "routing_area_deg": {"value": 1, "counted": "2026-12-10", "source": "Polku's README, privacy: the routing data is fetched 1° of latitude and longitude at a time"},
+ "routing_area_w_km": {"value": 55, "counted": "2026-12-10", "source": "Polku's README, privacy: an area of routing data is about 55 × 111 km"},
+ "routing_area_h_km": {"value": 111, "counted": "2026-12-10", "source": "Polku's README, privacy: an area of routing data is about 55 × 111 km"},
+ "search_area_km": {"value": 150, "counted": "2026-12-10", "source": "Polku's README, privacy: for a very common word, search tells the map's area to about 150 km"},
+ "osm_tile_min_km": {"value": 1, "counted": "2026-12-10", "source": "Polku's README, privacy: QLever and Overpass receive a map tile's area, about 1 to 20 km across"},
+ "osm_tile_max_km": {"value": 20, "counted": "2026-12-10", "source": "Polku's README, privacy: QLever and Overpass receive a map tile's area, about 1 to 20 km across"},
+ "qlever_tiles_w": {"value": 4, "counted": "2026-12-10", "source": "Polku's README, privacy: QLever gets up to 4 × 3 tiles together"},
+ "qlever_tiles_h": {"value": 3, "counted": "2026-12-10", "source": "Polku's README, privacy: QLever gets up to 4 × 3 tiles together"},
+ "sleep_radius_km": {"value": 3, "counted": "2026-12-10", "source": "Polku's README, privacy: Places to sleep nearby sends the area within 3 km of the night's stop"}
 }

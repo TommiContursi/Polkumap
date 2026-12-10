@@ -23,7 +23,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Hero | `.hero`, `.hero-shot`, `.screen`, `.phone`, `.crumbs` (the page's kind) | a page's first band |
 | Buttons | `.button-lakka` (the one action), `.button-line` (on the green), `.button-small` | actions |
 | Feature | `.feature` (`.feature-phone`), `.shot` (`.shot-crop`, `.shot-phone`), `.ticks` | a feature with its picture and list |
-| Words | `.prose` | a sport page's Markdown: headings, paragraphs, lists as ticks, its pictures |
+| Words | `.prose`, `.credits` | a sport page's or a plain page's Markdown: headings, paragraphs, lists as ticks, its pictures; the credits' list |
 | Card | `.cards`, `.card`, `.step-n` | features without a picture, a guide's steps |
 | Figures | `.tally` (`.t-big`, `.t-wide`), `.teaser` | what Polku has, a closing line with the action |
 | Poju | `.poju` (the sprite), `.poju-scene` (a scene beside a picture) | Poju |
@@ -32,6 +32,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Strips | `.strips`, `.strip` with `.cells` | one recorded drag, a cell a move, lit where a line was drawn |
 | Stats | `.stats` | three measured figures, each with its range and a line on it |
 | Notes | `.lede`, `.note` | under a heading, sources |
+| Footer | `.footer`, `.footer-links` | the foot of every page: what Polku is, the pictures' credits, and its links from `hugo.toml` (`menus.footer`) |
 
 ## Structure
 
@@ -40,6 +41,8 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
   Markdown, then the action again.
 - **Poju's guides** take one trip from start to finish, for searches like "melontareitin suunnittelu".
 - **Feature pages** show one thing Polku does and let the reader try it, such as the drag bench on Routing.
+- **Plain pages** (About and credits, Privacy) are a heading on the green and their words in Markdown. The credits list comes
+  from `data/credits.json` through the `credits` shortcode, and `tools/check.mjs` fails a credits page that leaves a source out.
 
 ## Rules
 
