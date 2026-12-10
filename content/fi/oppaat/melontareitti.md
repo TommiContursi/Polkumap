@@ -58,7 +58,6 @@ steps:
 before:
   heading: "Onko paluusuunnitelma selvä?"
   lede: "Katso vielä Ilmatieteen laitoksen tuulivaroitukset ja kerro jollekulle reittisi ja arvioitu paluuaika."
-  note: "Polku ei tunne virtauksia, yksityisiä rantoja eikä kaikkia kiviä, ja syvyydet ovat tiedossa vain osasta järviä. Käytä virallisia karttoja ja pidä tähystystä."
 device:
   label: "Poju, oppaasi"
   name: "POJU · KENTTÄOPAS"

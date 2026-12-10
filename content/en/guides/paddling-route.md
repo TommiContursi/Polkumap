@@ -58,7 +58,6 @@ steps:
 before:
   heading: "Is the way back clear?"
   lede: "Check the Finnish Meteorological Institute’s wind warnings, and tell someone your route and when you expect to be back."
-  note: "Polku doesn’t know currents, private shores or every stone, and depths are known for only some lakes. Use official charts and keep a lookout."
 device:
   label: "Poju, your guide"
   name: "POJU · FIELD GUIDE"
