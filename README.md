@@ -29,7 +29,7 @@ Add waypoints, drag the route or draw it with your finger.
 
 - **Several sports, one route.** Change sports on the way: ride to the shore, paddle across and run on an island
 - **Route styles.** Route styles: flowing, technical, paved, nature paths or near the shore
-- **Alternative routes.** Other ways to the same point, with their extra length and share of trails
+- **Alternative routes.** Alternative routes to the same point, with their extra length and share of trails
 - **A profile that says more.** A height profile coloured by gradient, surface, trail width or weather
 - **Stops and nights.** Stops and nights in the schedule, with lean-tos and huts nearby
 

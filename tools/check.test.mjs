@@ -79,7 +79,7 @@ test('a claim without its proof or its two lines fails claims, and a README that
   assert.match(readmeSection(good, facts), /^- \*\*Waves\.\*\* Waves 10 days ahead$/m);
   assert.deepEqual(found({ features: good, readme: readmeSection(good, facts) }), []);
   assert.deepEqual(found({ features: good }), ['readme']);
-  assert.deepEqual(found({ features: water({ ...good.sections[0].items[0], proof: { readme: 'Water routes', anchor: 'docs/plans/x.md' } }), readme: readmeSection(good, facts) }), ['claims']);
+  assert.deepEqual(found({ features: water({ ...good.sections[0].items[0], proof: { readme: 'Water routes', anchor: 'a/b.md' } }), readme: readmeSection(good, facts) }), ['claims']);
   assert.deepEqual(found({ features: water({ ...good.sections[0].items[0], fi: { sell: 'Aallot' } }), readme: readmeSection(good, facts) }), ['claims']);
 });
 
