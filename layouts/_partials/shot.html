@@ -9,5 +9,5 @@
 {{- if not $last }}{{ $last = $img.Process "webp" }}{{ $set = slice (printf "%s %dw" $last.RelPermalink $img.Width) }}{{ end }}
 {{- with .page }}<a class="shot-open" href="{{ partial "map-link.html" (dict "page" . "open" $.open) }}">{{ end -}}
 <img{{ with .class }} class="{{ . }}"{{ end }} src="{{ $last.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="{{ .sizes | default "100vw" }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ .alt }}"{{ if .first }} fetchpriority="high"{{ else }} loading="lazy" decoding="async"{{ end }}>
-{{- with .page }}<span class="open-tag">{{ T "openMap" }} <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></span></a>{{ end }}
+{{- with .page }}<span class="open-tag"><span class="open-word">{{ T "openMap" }}</span> <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></span></a>{{ end }}
 {{- /**/ -}}
