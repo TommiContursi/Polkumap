@@ -33,7 +33,7 @@
         {{- $w := index . $lang }}{{ $phone := eq .kind "phone" }}
         <div class="feature{{ if $phone }} feature-phone{{ end }}">
           <div class="shot{{ if $phone }} shot-phone{{ end }}">
-            {{- partial "shot.html" (dict "page" $ "src" .shot "alt" $w.sell "widths" (cond $phone (slice 300 480 600) (slice 480 640 960 1440)) "sizes" (cond $phone "17rem" "(max-width: 900px) calc(100vw - 3rem), 42rem")) -}}
+            {{- partial "shot.html" (dict "page" $ "src" .shot "alt" $w.alt "widths" (cond $phone (slice 300 480 600) (slice 480 640 960 1440)) "sizes" (cond $phone "17rem" "(max-width: 900px) calc(100vw - 3rem), 42rem")) -}}
           </div>
           <div><h3>{{ $w.sell }}</h3><p>{{ partial "facts.html" (dict "s" $w.exact) }}</p>
             <p><a class="button button-lakka button-small" href="{{ partial "map-link.html" (dict "page" $ "open" (index hugo.Data.shots .shot).open) }}">{{ $w.button }} <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></a></p></div>

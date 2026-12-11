@@ -6,13 +6,15 @@
    "kind": "plain",
    "en": {
     "sell": "Paddle or swim straight across the water, not along the shore",
-    "exact": "Polku routes a paddle or a swim across lakes and sea the way you’d go yourself: straight over fairways, round shallows, rocks and reeds. It works out the waves for a kayak, a canoe, a SUP or a swimmer, and carries round dams and rapids.",
-    "button": "Open a paddling route"
+    "exact": "Polku routes a paddle or a swim across lakes and sea. It keeps off boat fairways where there’s room beside them and crosses them straight when it must, and goes round reeds, rocks and shallows. It works out the waves for a kayak, a canoe, a SUP or a swimmer, and carries round dams and rapids.",
+    "button": "Open a paddling route",
+    "alt": "A paddling route on Polku’s map, straight across a sound between islands, with the wind along it and the crossing of a fairway marked."
    },
    "fi": {
     "sell": "Melo tai ui suoraan veden yli, ei rantaa pitkin",
-    "exact": "Polku reitittää melonnan ja uinnin järven ja meren yli niin kuin itse kulkisit: laivaväylät suoraan yli, matalikot, kivet ja kaislikot kiertäen. Aallot se arvioi erikseen kajakille, kanootille, SUP-laudalle ja uimarille, ja padot ja kosket se kiertää kantaen.",
-    "button": "Avaa melontareitti"
+    "exact": "Polku reitittää melonnan ja uinnin järvien ja meren yli. Se pysyy poissa veneväyliltä, kun vieressä on tilaa, ylittää ne suoraan, kun on pakko, ja kiertää kaislikot, kivet ja matalikot. Aallot se arvioi erikseen kajakille, kanootille, SUP-laudalle ja uimarille, ja padot ja kosket se kiertää kantaen.",
+    "button": "Avaa melontareitti",
+    "alt": "Melontareitti Polun kartalla saarten välisen salmen yli. Tuuli näkyy reitin varrella, ja väylän ylitys on merkitty."
    },
    "proof": {
     "readme": "Water routes",
@@ -25,12 +27,14 @@
    "en": {
     "sell": "Ride, paddle and run on one route",
     "exact": "Ride to the shore, paddle across and run on the island, all in one plan. Each leg is routed for its own sport at its own speed, the changeovers are in the schedule, and Polku tells you if you’d leave the bike or the boat where you don’t come back.",
-    "button": "Open a ride, paddle and run"
+    "button": "Open a ride, paddle and run",
+    "alt": "A ride, a paddle and a run on one route on a phone, each leg in its own colour, with the times along the way."
    },
    "fi": {
     "sell": "Pyöräile, melo ja juokse samalla reitillä",
-    "exact": "Pyöräile rantaan, melo salmen yli ja juokse saarella, kaikki samassa suunnitelmassa. Jokainen osuus reititetään omalle lajilleen sen omalla vauhdilla, vaihdot ovat aikataulussa, ja Polku kertoo, jos pyörä tai kajakki jäisi paikkaan, jonne et palaa.",
-    "button": "Avaa pyöräily, melonta ja juoksu"
+    "exact": "Pyöräile rantaan, melo salmen yli ja juokse saarella, kaikki samassa suunnitelmassa. Jokainen osuus reititetään omalle lajilleen sen omalla vauhdilla, vaihdot ovat aikataulussa, ja Polku kertoo, jos pyörä tai vene jäisi paikkaan, jonne et palaa.",
+    "button": "Avaa pyöräily, melonta ja juoksu",
+    "alt": "Pyöräily, melonta ja juoksu samalla reitillä puhelimessa, jokainen osuus omalla värillään ja ajat reitin varrella."
    },
    "proof": {
     "readme": "Route planning",
@@ -43,12 +47,14 @@
    "en": {
     "sell": "See the weather at every point of the route, for the hour you’re there",
     "exact": "Polku works out when you’ll be at each point of the route and reads the forecast for that hour, up to {forecast_days} days ahead. The wind changes your time on the way, and the forecast is read again for the new times.",
-    "button": "Open the route’s weather"
+    "button": "Open the route’s weather",
+    "alt": "The weather card beside a route on Polku’s map: the wind, the rain and the temperature hour by hour for where you’ll be."
    },
    "fi": {
-    "sell": "Näe sää jokaisessa reitin kohdassa sille tunnille, kun olet siellä",
-    "exact": "Polku laskee, milloin olet missäkin reitin kohdassa, ja hakee ennusteen juuri sille tunnille, jopa {forecast_days} päivää eteenpäin. Tuuli muuttaa matka-aikaa, ja ennuste luetaan uudelleen uusille ajoille.",
-    "button": "Avaa reitin sää"
+    "sell": "Katso sää reitin jokaisesta kohdasta juuri sille tunnille, kun olet siellä",
+    "exact": "Polku laskee, milloin olet missäkin reitin kohdassa, ja hakee ennusteen juuri sille tunnille, jopa {forecast_days} päivää eteenpäin. Koska tuuli muuttaa matka-aikaa, ennuste haetaan uudelleen uusille ajankohdille.",
+    "button": "Avaa reitin sää",
+    "alt": "Sääkortti reitin vieressä Polun kartalla: tuuli, sade ja lämpötila tunti tunnilta siellä, missä silloin olet."
    },
    "proof": {
     "readme": "Weather and conditions",
@@ -61,12 +67,14 @@
    "en": {
     "sell": "Find the best time to leave",
     "exact": "Polku compares departures hour by hour: how much of the trip would be in the rain, the heat, a headwind or a strong wind on the water, and when the dark would fall. It names the best times. Or say when you want to be there, and Polku works out when to leave.",
-    "button": "Open the best time to leave"
+    "button": "Open the best time to leave",
+    "alt": "Best time to leave on a phone, under a paddling route: every hour of the day as a bar, and the conditions for leaving now."
    },
    "fi": {
     "sell": "Löydä paras lähtöaika",
     "exact": "Polku vertaa lähtöaikoja tunti tunnilta: kuinka suuri osa matkasta osuisi sateeseen, helteeseen, vastatuuleen tai kovaan tuuleen vesillä, ja milloin tulisi pimeä. Se nimeää parhaat hetket. Voit myös kertoa, milloin haluat olla perillä, ja Polku laskee lähtöajan.",
-    "button": "Avaa paras lähtöaika"
+    "button": "Avaa paras lähtöaika",
+    "alt": "Paras lähtöaika puhelimessa melontareitin alla: päivän jokainen tunti pylväänä ja olot, jos lähdet nyt."
    },
    "proof": {
     "readme": "Weather and conditions",
@@ -233,7 +241,7 @@
     {
      "en": {
       "sell": "Alternative routes",
-      "exact": "Other ways to the same point, with their extra length and share of trails"
+      "exact": "Alternative routes to the same point, with their extra length and share of trails"
      },
      "fi": {
       "sell": "Vaihtoehtoiset reitit",
@@ -418,29 +426,29 @@
     {
      "en": {
       "sell": "Fairways and shallows",
-      "exact": "Crosses shipping lanes straight, goes round reeds, stones and shallows"
+      "exact": "Keeps off fairways where there’s room, crosses them straight when it must, and goes round reeds, stones and shallows"
      },
      "fi": {
       "sell": "Väylät ja matalikot",
-      "exact": "Ylittää laivaväylät suoraan, kiertää kaislikot, kivet ja matalikot"
+      "exact": "Pysyy poissa väyliltä, kun tilaa on, ylittää ne suoraan, kun on pakko, ja kiertää kaislikot, kivet ja matalikot"
      },
      "proof": {
       "readme": "Water routes",
-      "anchor": "fairways, rocks and shoals"
+      "anchor": "cross them directly when needed"
      }
     },
     {
      "en": {
       "sell": "Check on the water",
-      "exact": "Check shows where the route crosses a fairway, and it keeps off no-entry zones"
+      "exact": "Check shows where the route follows a fairway, warns a swimmer at every crossing, and the route keeps off no-entry zones"
      },
      "fi": {
       "sell": "Tarkistus vesillä",
-      "exact": "Tarkistus näyttää, missä reitti ylittää väylän, ja reitti kiertää kieltoalueet"
+      "exact": "Tarkistus näyttää, missä reitti kulkee väylää pitkin, ja varoittaa uimaria jokaisesta väylän ylityksestä. Reitti kiertää kieltoalueet"
      },
      "proof": {
       "readme": "Water routes",
-      "anchor": "no-entry zones"
+      "anchor": "warns a swimmer at every boat fairway crossing"
      }
     },
     {
