@@ -132,6 +132,7 @@
   },
   {
    "shot": "roundtrip.webp",
+   "open": "/?sport=mtb",
    "kind": "crop",
    "readme": "Route planning",
    "en": {

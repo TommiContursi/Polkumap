@@ -3,8 +3,8 @@
 {{- $href := .open | default .page.Params.open | default "/" }}
 {{- $lang := .page.Language.Lang }}
 {{- if ne $lang "en" }}
-  {{- $at := split $href "#" }}{{ $q := index $at 0 }}
-  {{- $href = printf "%s%slang=%s" $q (cond (in $q "?") "&" "?") $lang }}
-  {{- with after 1 $at }}{{ $href = printf "%s#%s" $href (delimit . "#") }}{{ end }}
+  {{- $parts := split $href "#" }}{{ $query := index $parts 0 }}
+  {{- $href = printf "%s%slang=%s" $query (cond (in $query "?") "&" "?") $lang }}
+  {{- with after 1 $parts }}{{ $href = printf "%s#%s" $href (delimit . "#") }}{{ end }}
 {{- end }}
 {{- return $href }}

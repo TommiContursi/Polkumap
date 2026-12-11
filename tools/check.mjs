@@ -19,7 +19,8 @@
 //              and no link is empty
 //   entry      every link into the map opens it in the page's language (?lang=fi from a Finnish page, none or en from an
 //              English one), with only the sports and layers in data/entry.json, each key once, and a view only as
-//              #zoom/lat/lon; from a sport page or a guide (<main data-layout>) it opens a sport, or a shared route (?r=)
+//              #zoom/lat/lon; from a sport page or a guide (<main data-layout>) it opens a sport, or a shared route (?r=);
+//              and every screenshot (a .screen's or a .shot's picture) is such a link
 //   name       the footer's "Polku (polkumap.com)" and a page's first mention of Polku (in its <h1> if that names Polku,
 //              else in its lede) link to the map, https://polkumap.com/
 //   redirects  /_p/redirects is there, and each of its lines is "<from> <to> 301": <to> a built page, <from> neither a
@@ -122,6 +123,7 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
       }
       else if (!pages.has(base + path) && !files.includes(path)) fail('open-link', file, `${href} isn't built`);
     }
+    for (const m of html.matchAll(/<(?:div|figure) class="(?:screen|shot)\b[^"]*">(?!\s*<a class="shot-open")/g)) fail('entry', file, `a screenshot that isn't a link into the map: ${m[0]}`);
     for (const lang of p.alts.keys()) if (lang !== 'x-default' && lang !== p.lang && !switched.has(lang)) fail('switch', file, `no link to this page in ${lang}`);
     for (const u of loads(html)) {
       if (PRIVATE.test(u)) fail('private', file, `loads ${u}`);

@@ -117,7 +117,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 /* a picture that opens the map in the state it shows: its tag says so in words, not only by a pointer */
 .shot-open{display:block;position:relative;color:var(--ink);text-decoration:none;border-radius:inherit}
 .open-tag{position:absolute;top:.5rem;right:.5rem;display:inline-flex;align-items:center;gap:.3rem;padding:.3rem .55rem;border:1px solid var(--edge);border-radius:.5rem;background:var(--paper);font-weight:700;font-size:.82rem;line-height:1.2;box-shadow:0 .3rem .6rem -.25rem rgba(0,0,0,.35)}
-.shot-open:hover .open-tag{background:var(--lakka);border-color:#d9a21a}
+.shot-open:hover .open-tag{border-color:var(--kuusi);text-decoration:underline}
 .shot-open:focus-visible{outline:3px solid var(--kuusi);outline-offset:-3px}
 .screen .shot-open{border-radius:.75rem}.screen .shot-open:focus-visible{outline-color:var(--lakka);outline-offset:2px}
 .feature-phone{grid-template-columns:.45fr 1fr}
