@@ -29,7 +29,11 @@
 //   image      no picture a page loads is over 250 kB (a picture's sharpness comes first, up to there)
 //   weight     what a page loads on a phone before Poju plays stays under 110 kB, compressed as it's served
 //   slot       What's new (/en/changelog/) is built with one empty slot for the map's build to fill, and no other page has one
-import { readFileSync, readdirSync, statSync, existsSync, realpathSync } from 'node:fs';
+//   claims     every claim in data/features.json (a section, an item) has its proof: a section of Polku's README and a phrase
+//              from it, never a path or a link (Polku's tests check the phrase stands in that section); and each item a
+//              selling line and an exact line in every language
+//   readme     README.md's feature section is data/features.json's, as `node tools/check.mjs --readme` writes it
+import { readFileSync, readdirSync, statSync, existsSync, realpathSync, writeFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { gzipSync } from 'node:zlib';
@@ -46,13 +50,19 @@ const linked = (s) => { const i = s.search(NAME); return i < 0 || /<a [^>]*href=
 const VIEW = /^#\d+(\.\d+)?\/-?\d+(\.\d+)?\/-?\d+(\.\d+)?(\/-?\d+(\.\d+)?\/\d+(\.\d+)?)?$/; // the map's view: #zoom/lat/lon[/bearing/pitch]
 const PHONE = { width: 412, dpr: 1.75, rem: 16 }; // Lighthouse's phone
 
-export function check(site, { data = 'data', base = 'https://polkumap.com' } = {}) {
+export function check(site, { data = 'data', base = 'https://polkumap.com', readme = join(data, '..', 'README.md') } = {}) {
   const found = [];
   found.weights = new Map(); // page → bytes before Poju plays, for `--weights`
   const fail = (rule, file, msg) => found.push({ rule, file, msg });
   const facts = JSON.parse(readFileSync(join(data, 'facts.json'), 'utf8'));
   const features = JSON.parse(readFileSync(join(data, 'features.json'), 'utf8'));
   const entry = JSON.parse(readFileSync(join(data, 'entry.json'), 'utf8'));
+  for (const [where, o, item] of claims(features)) {
+    const p = o.proof || {}, langs = Object.keys(o).filter((k) => k !== 'proof');
+    if (![p.readme, p.anchor].every((v) => typeof v === 'string' && v.trim()) || /\/|\.md\b|https?:/.test(p.readme + p.anchor)) fail('claims', 'data/features.json', `${where}: no proof as {readme, anchor}, or a path or link in it`);
+    if (item) for (const l of langs) if (!o[l]?.sell || !o[l]?.exact) fail('claims', 'data/features.json', `${where}: no selling line and exact line in ${l}`);
+  }
+  if (!existsSync(readme) || !readFileSync(readme, 'utf8').includes(readmeSection(features, facts))) fail('readme', 'README.md', 'its feature section isn\'t data/features.json\'s: run node tools/check.mjs --readme');
   const credits = existsSync(join(data, 'credits.json')) ? JSON.parse(readFileSync(join(data, 'credits.json'), 'utf8')) : null;
   const files = walk(site).map((f) => '/' + relative(site, f).split(sep).join('/'));
   const pages = new Map(); // address → { file, html, lang, alts }
@@ -207,9 +217,22 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
 // what a page's names for its features and their items should be, as the front page template makes them
 function expectedFeatures(features, lang) {
   const out = [];
-  for (const s of features.sections) out.push(s[lang].name, ...s[lang].items);
-  for (const c of features.cards) out.push(...c[lang].items);
-  return out.map(numbersOut);
+  for (const s of features.sections) out.push(s[lang]?.name, ...s.items.map((i) => i[lang]?.exact));
+  for (const c of features.cards) out.push(...c.items.map((i) => i[lang]?.exact));
+  return out.map((s) => numbersOut(s ?? ''));
+}
+/** Every claim in data/features.json as [where, object, is it an item]: each section and each item. */
+const claims = (features) => [...features.sections.flatMap((s, i) => [[`sections[${i}]`, s, false], ...s.items.map((it, j) => [`sections[${i}].items[${j}]`, it, true])]),
+  ...features.cards.flatMap((c, i) => c.items.map((it, j) => [`cards[${i}].items[${j}]`, it, true]))];
+
+const README_START = '<!-- features: made from data/features.json by node tools/check.mjs --readme; change that file, not this list -->', README_END = '<!-- /features -->';
+/** README.md's feature section, in English, with data/facts.json's numbers as the pages print them in English. */
+export function readmeSection(features, facts) {
+  const fill = (s) => s.replace(/\{(\w+)\}/g, (_, k) => { const v = facts[k].value, p = (String(v).split('.')[1] || '').length; return v.toLocaleString('en-US', { minimumFractionDigits: p, maximumFractionDigits: p }); });
+  const list = (items) => items.map((i) => `- **${fill(i.en.sell)}.** ${fill(i.en.exact)}`).join('\n');
+  const out = [README_START, '', ...features.sections.flatMap((s) => [`### ${s.en.name}`, '', fill(s.en.line), '', list(s.items), '']),
+    ...features.cards.flatMap((c) => [`### ${c.en.name}`, '', list(c.items), '']), README_END];
+  return out.join('\n');
 }
 // a feature's words with its numbers taken out, so "{timeline_h}-hour" and "48-hour" compare equal
 const numbersOut = (s) => s.replace(/\{\w+\}/g, '#').replace(/\d(?:[\d   .,]*\d)?/g, '#');
@@ -292,6 +315,13 @@ function length(expr, phone) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href) {
+  if (process.argv.includes('--readme')) {
+    const read = (f) => JSON.parse(readFileSync(join('data', f), 'utf8')), md = readFileSync('README.md', 'utf8');
+    const [a, b] = [md.indexOf(README_START), md.indexOf(README_END)];
+    if (a < 0 || b < a) { console.error(`README.md has no ${README_START} … ${README_END} to fill`); process.exit(1); }
+    writeFileSync('README.md', md.slice(0, a) + readmeSection(read('features.json'), read('facts.json')) + md.slice(b + README_END.length));
+    process.exit(0);
+  }
   const site = process.argv.slice(2).find((a) => !a.startsWith('--')) || 'public';
   const found = check(site);
   for (const f of found) console.log(`${f.rule}: ${f.file}: ${f.msg}`);

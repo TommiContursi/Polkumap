@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
-import { check, pick } from './check.mjs';
+import { check, pick, readmeSection } from './check.mjs';
 
 const B = 'https://polkumap.com';
 const facts = { _note: '', lakes: { value: 1900 }, days: { value: 10 } };
@@ -38,7 +38,8 @@ function site(faults = {}) {
   const dir = mkdtempSync(join(tmpdir(), 'pages-'));
   const put = (f, body) => { mkdirSync(dirname(join(dir, f)), { recursive: true }); writeFileSync(join(dir, f), body); };
   put('data/facts.json', JSON.stringify(facts));
-  put('data/features.json', JSON.stringify(features));
+  put('data/features.json', JSON.stringify(faults.features ?? features));
+  put('README.md', faults.readme ?? `# Polkumap\n\n${readmeSection(features, facts)}\n`);
   put('data/credits.json', JSON.stringify(credits));
   put('data/entry.json', JSON.stringify(entry));
   const site = join(dir, 'public');
@@ -70,6 +71,17 @@ for (const [rule, fault] of Object.entries(FAULTS)) {
     assert.ok(rules(site(fault)).includes(rule), rules(site(fault)).join());
   });
 }
+
+test('a claim without its proof or its two lines fails claims, and a README that isn\'t made from data/features.json fails readme', () => {
+  const found = (f) => rules(site(f)).filter((r) => r !== 'json-ld'); // the fixture's pages list no features
+  const water = (item) => ({ sections: [{ proof: { readme: 'Water routes', anchor: 'over water' }, en: { name: 'Water', line: 'Over water.' }, items: [item] }], cards: [] });
+  const good = water({ en: { sell: 'Waves', exact: 'Waves {days} days ahead' }, proof: { readme: 'Water routes', anchor: 'Wave estimates' } });
+  assert.match(readmeSection(good, facts), /^- \*\*Waves\.\*\* Waves 10 days ahead$/m);
+  assert.deepEqual(found({ features: good, readme: readmeSection(good, facts) }), []);
+  assert.deepEqual(found({ features: good }), ['readme']);
+  assert.deepEqual(found({ features: water({ ...good.sections[0].items[0], proof: { readme: 'Water routes', anchor: 'docs/plans/x.md' } }), readme: readmeSection(good, facts) }), ['claims']);
+  assert.deepEqual(found({ features: water({ ...good.sections[0].items[0], fi: { sell: 'Aallot' } }), readme: readmeSection(good, facts) }), ['claims']);
+});
 
 test('all five faults together fail all five rules', () => {
   const all = { bigImage: true, '/fi/index.html': { other: null }, '/about/index.html': {

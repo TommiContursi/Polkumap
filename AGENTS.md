@@ -35,9 +35,10 @@ comments are public the moment they are pushed.
 
 ## The words
 
-- **Every claim is one Polku's README makes.** A page says what Polku does
-  today; a sentence the README doesn't back goes. Every number comes from the
-  data files, never typed into a page.
+- **Every claim comes from `data/features.json`,** with its proof: a section
+  of Polku's README and a phrase that stands there, which Polku's tests
+  check. A page says what Polku does today; a claim with no proof goes. Every
+  number comes from `data/facts.json`, never typed into a page.
 - **Confident, without lists of limits beside a feature.** Safety gets at
   most one sentence, where it belongs (water, ice).
 - **Finnish is written natively,** never translated word for word: the way a
