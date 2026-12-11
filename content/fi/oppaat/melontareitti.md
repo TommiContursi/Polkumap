@@ -45,7 +45,7 @@ steps:
         - "Kuinka suuri osa matkasta on vastatuulta"
         - "Paras lähtöaika etsii tunnit, jolloin ylität selät pienissä aalloissa"
       pins:
-        - [72, 8.6, "Lähtöaikasi. Vaihda se, niin sää lasketaan uudelleen koko reitille."]
+        - [40.5, 3.5, "Lähtöaikasi. Vaihda se, niin sää lasketaan uudelleen koko reitille."]
         - [53.6, 62.5, "Tuuli reitin varrella juuri silloin, kun olet kussakin kohdassa."]
         - [86.5, 92.6, "Vastatuulta {paddle_headwind_pct} % matkasta. Paluu voi olla eri tarina kuin meno."]
     - shot: "saa-kartta.webp"

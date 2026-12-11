@@ -45,7 +45,7 @@ steps:
         - "How much of the trip is into the wind"
         - "Best time to leave finds the hours you cross open water in small waves"
       pins:
-        - [72, 8.6, "When you leave. Change it and the weather is worked out again for the whole route."]
+        - [40.5, 3.5, "When you leave. Change it and the weather is worked out again for the whole route."]
         - [53.6, 62.5, "The wind along the route, for the time you reach each part of it."]
         - [86.5, 92.6, "A headwind for {paddle_headwind_pct}% of the way. The way back can be another story."]
     - shot: "saa-kartta.webp"
