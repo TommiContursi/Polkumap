@@ -1,5 +1,6 @@
 {{ define "data" }}
 {{- $features := slice }}
+{{- range hugo.Data.features.firsts }}{{ $features = $features | append (partial "facts.html" (dict "s" (index . $.Language.Lang).exact)) }}{{ end }}
 {{- range hugo.Data.features.sections }}{{ $features = $features | append (index . $.Language.Lang).name }}{{ range .items }}{{ $features = $features | append (partial "facts.html" (dict "s" (index . $.Language.Lang).exact)) }}{{ end }}{{ end }}
 {{- range hugo.Data.features.cards }}{{ range .items }}{{ $features = $features | append (partial "facts.html" (dict "s" (index . $.Language.Lang).exact)) }}{{ end }}{{ end }}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebApplication" "name" "Polku" "url" "https://polkumap.com/" "description" .Description "inLanguage" .Language.Lang "applicationCategory" "TravelApplication" "operatingSystem" "Any" "isAccessibleForFree" true "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "EUR") "featureList" $features "sameAs" hugo.Data.social.accounts | jsonify | safeJS }}</script>
@@ -11,6 +12,7 @@
       <div class="shell hero">
         <div>
           {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
+          <ul class="ticks">{{ range hugo.Data.features.firsts }}<li><a href="{{ partial "map-link.html" (dict "page" $ "open" (index hugo.Data.shots .shot).open) }}">{{ (index . $lang).sell }}</a></li>{{ end }}</ul>
           <div class="actions">
             {{ partial "open-map.html" . }}
             <a class="button button-line" href="#features">{{ $p.seeFeatures }}</a>
@@ -21,6 +23,22 @@
           {{ partial "shot.html" (dict "page" . "decor" true "src" $p.hero.phone "alt" "" "class" "phone" "widths" (slice 180 360) "sizes" "(max-width: 900px) 24vw, 10rem") }}
           {{ partial "poju.html" (dict "class" "poju") }}
         </figure>
+      </div>
+    </section>
+
+    <section class="band band-paper" aria-labelledby="firsts-h">
+      <div class="shell">
+        <div class="head"><h2 id="firsts-h">{{ $p.firsts.heading }}<span aria-hidden="true">.</span></h2><p class="lede">{{ $p.firsts.lede }}</p></div>
+        {{- range hugo.Data.features.firsts }}
+        {{- $w := index . $lang }}{{ $phone := eq .kind "phone" }}
+        <div class="feature{{ if $phone }} feature-phone{{ end }}">
+          <div class="shot{{ if $phone }} shot-phone{{ end }}">
+            {{- partial "shot.html" (dict "page" $ "src" .shot "alt" $w.sell "widths" (cond $phone (slice 300 480 600) (slice 480 640 960 1440)) "sizes" (cond $phone "17rem" "(max-width: 900px) calc(100vw - 3rem), 42rem")) -}}
+          </div>
+          <div><h3>{{ $w.sell }}</h3><p>{{ partial "facts.html" (dict "s" $w.exact) }}</p>
+            <p><a class="button button-lakka button-small" href="{{ partial "map-link.html" (dict "page" $ "open" (index hugo.Data.shots .shot).open) }}">{{ $w.button }} <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></a></p></div>
+        </div>
+        {{- end }}
       </div>
     </section>
 

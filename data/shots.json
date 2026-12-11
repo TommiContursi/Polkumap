@@ -64,5 +64,15 @@
  "saa-kartta.webp": {
   "open": "/?sport=paddle#8.2/60.75/24.6",
   "step": "weather"
+ },
+ "multisport.webp": {
+  "open": "/?v=1&r=wxdnJwdzvCvhAf%40~f%40onE~H%7BfA&m=awa&s=mpu&a=mtb",
+  "frame": "phone"
+ },
+ "besttime.webp": {
+  "open": "/?v=1&r=oycnJsuiwCnd%40keC&m=w&a=paddle",
+  "at": "2026-07-10T08:00+03:00",
+  "step": "besttime",
+  "frame": "phone"
  }
 }

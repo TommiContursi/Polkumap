@@ -6,7 +6,7 @@
  "base_maps": {"value": 12, "counted": "2026-12-09", "source": "The base maps Polku offers"},
  "lakes": {"value": 1900, "counted": "2026-12-09", "source": "Polku's README, Water routes: Syke's soundings, about 1,900 lakes"},
  "fi_routing_mb": {"value": 127, "counted": "2026-12-09", "source": "Polku's README, Offline and sharing: all of Finland's routing data, about 127 MB"},
- "contours_m": {"value": 5, "counted": "2026-12-10", "source": "Polku's README, Maps and trails: 5 m contours"},
+ "contours_m": {"value": 1, "counted": "2026-12-11", "source": "Polku's README, Maps and trails: contours every 1 m by default from zoom 16"},
  "forecast_days": {"value": 10, "counted": "2026-12-09", "source": "Polku's README, Weather and conditions: the forecast reaches ten days ahead"},
  "timeline_h": {"value": 48, "counted": "2026-12-09", "source": "Polku's README, Weather and conditions: a 48-hour map timeline"},
  "paddle_km": {"value": 1.47, "counted": "2026-12-11", "source": "The paddling guide's pictures: the route's length, vesi-heads-up.webp"},
@@ -59,5 +59,9 @@
  "osm_tile_max_km": {"value": 20, "counted": "2026-12-10", "source": "Polku's README, privacy: QLever and Overpass receive a map tile's area, about 1 to 20 km across"},
  "qlever_tiles_w": {"value": 4, "counted": "2026-12-10", "source": "Polku's README, privacy: QLever gets up to 4 × 3 tiles together"},
  "qlever_tiles_h": {"value": 3, "counted": "2026-12-10", "source": "Polku's README, privacy: QLever gets up to 4 × 3 tiles together"},
- "sleep_radius_km": {"value": 3, "counted": "2026-12-10", "source": "Polku's README, privacy: Places to sleep nearby sends the area within 3 km of the night's stop"}
+ "sleep_radius_km": {"value": 3, "counted": "2026-12-10", "source": "Polku's README, privacy: Places to sleep nearby sends the area within 3 km of the night's stop"},
+ "marked_route_kinds": {"value": 11, "counted": "2026-12-11", "source": "Polku's README, Maps and trails: hiking, MTB, cycling, paddling, water trekking, walking, nature, fitness and multi-use routes, ski tracks and snowmobile routes from LIPAS"},
+ "lean_tos": {"value": 3004, "counted": "2026-12-11", "source": "LIPAS, lean-tos, kotas and shelters (type 301), in Polku’s copy of LIPAS built 2026-12-09"},
+ "wilderness_huts": {"value": 172, "counted": "2026-12-11", "source": "LIPAS, wilderness huts (type 302), in Polku’s copy of LIPAS built 2026-12-09"},
+ "lodges": {"value": 80, "counted": "2026-12-11", "source": "LIPAS, outdoor and ski lodges (type 304), in Polku’s copy of LIPAS built 2026-12-09"}
 }

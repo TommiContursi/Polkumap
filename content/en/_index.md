@@ -4,12 +4,15 @@ description: "A free map and route planner for cycling, running, hiking, paddlin
 translationKey: "front"
 layout: "front"
 h1: "One map for everything outdoors"
-lede: "Polku brings together trail maps, route planning and the weather. Ride, run, hike, paddle or swim, or all of them on one route. Free, with no account."
+lede: "Polku is a free map and route planner for riding, running, hiking, paddling and swimming. No account needed."
 seeFeatures: "What Polku does"
 hero:
   shot: "uphill.webp"
   alt: "Polku’s map: trails and climbs coloured by gradient over the terrain map."
   phone: "phone-roundtrip.webp"
+firsts:
+  heading: "The whole trip in one plan"
+  lede: "The water, the changes of sport, the weather and when to leave: Polku plans for all of them at once."
 counts:
   heading: "All of it on one map"
   lede: "Polku brings together open data from many services on one map. Counted from Polku’s code and data."
@@ -24,6 +27,9 @@ counts:
       text: "weather layers: rain, clouds, thunder, wind, temperature, snow and the weather at places"
     - fact: "sports"
       text: "sports: mountain biking, gravel, road, hiking, trail running, running, paddling and swimming"
+    - fact: "lean_tos"
+      size: "wide"
+      text: "lean-tos and shelters, and {wilderness_huts} wilderness huts and {lodges} lodges, from Finland’s LIPAS register"
     - fact: "lakes"
       text: "or so lakes with Syke’s soundings: a paddling route goes round the shallows"
     - fact: "fi_routing_mb"

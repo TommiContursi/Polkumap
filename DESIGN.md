@@ -20,7 +20,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Masthead | `.masthead`, `.wordmark`, `.nav` (`.nav-drop` with `.nav-pop`, `.nav-top`), `.menu` (`.menu-button`, `.sheet`, `.sheet-tiles`), `.lang` with `.flag` | the bar at the top of every page |
 | Band | `.band`, `.band-green` (Kuusi with contour lines), `.band-paper` | every section |
 | Section head | `.head` (h2 beside its `.lede`) | a section's opening |
-| Hero | `.hero`, `.hero-shot`, `.screen`, `.phone`, `.crumbs` (the page's kind) | a page's first band |
+| Hero | `.hero`, `.hero-shot`, `.screen`, `.phone`, `.crumbs` (the page's kind); on the front page `.ticks` under the lede | a page's first band; the front page's list is the four firsts, each a link into the map |
 | Buttons | `.button-lakka` (the one action), `.button-line` (on the green), `.button-small` | actions |
 | Feature | `.feature` (`.feature-phone`), `.shot` (`.shot-crop`, `.shot-phone`), `.ticks` | a feature with its picture and list |
 | Picture link | `.shot-open` with its `.open-tag` (`.open-word`) | a screenshot that opens the map in the state it shows |
@@ -38,7 +38,8 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 
 ## Structure
 
-- **The front page** says what Polku is and does, and leads on.
+- **The front page** says what Polku is and does, and leads on: the four firsts (`firsts` in `data/features.json`) in the
+  hero's list and then each with its picture, its exact line and a button into that map, before the counts and the rest.
 - **Sport pages** say what Polku does for one sport, for searches like "maastopyöräilykartta": a hero, then the words in
   Markdown, then the action again.
 - **Poju's guides** take one trip from start to finish, for searches like "melontareitin suunnittelu".

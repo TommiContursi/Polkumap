@@ -4,12 +4,15 @@ description: "Maksuton kartta ja reittisuunnittelija pyöräilyyn, juoksuun, vae
 translationKey: "front"
 layout: "front"
 h1: "Yksi kartta kaikkeen ulkoiluun"
-lede: "Polku yhdistää maastokartat, reittisuunnittelun ja sään. Pyöräile, juokse, vaella, melo tai ui, tai tee kaikkea samalla reitillä. Maksuton, ilman tiliä."
+lede: "Polku on maksuton kartta ja reittisuunnittelija pyöräilyyn, juoksuun, vaellukseen, melontaan ja uintiin. Tiliä ei tarvita."
 seeFeatures: "Mitä Polku osaa"
 hero:
   shot: "uphill.webp"
   alt: "Polun kartta: polut ja nousut värjättynä jyrkkyyden mukaan maastokartan päällä."
   phone: "phone-roundtrip.webp"
+firsts:
+  heading: "Koko retki samassa suunnitelmassa"
+  lede: "Vesi, lajinvaihdot, sää ja lähtöaika: Polku ottaa ne kaikki huomioon kerralla."
 counts:
   heading: "Kaikki yhdellä kartalla"
   lede: "Polku kokoaa avoimen datan monesta palvelusta yhdelle kartalle. Laskettu Polun koodista ja datasta."
@@ -24,6 +27,9 @@ counts:
       text: "säätasoa: sade, pilvet, ukkonen, tuuli, lämpötila, lumi ja sää paikkakunnilla"
     - fact: "sports"
       text: "lajia: maastopyöräily, gravel, maantie, vaellus, polkujuoksu, juoksu, melonta ja uinti"
+    - fact: "lean_tos"
+      size: "wide"
+      text: "laavua, kotaa ja katosta sekä {wilderness_huts} autiotupaa ja {lodges} ulkoilumajaa Suomen LIPAS-rekisteristä"
     - fact: "lakes"
       text: "järven verran Syken syvyysluotauksia: melontareitti kiertää matalikot"
     - fact: "fi_routing_mb"
