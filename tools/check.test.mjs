@@ -75,12 +75,13 @@ for (const [rule, fault] of Object.entries(FAULTS)) {
 test('a claim without its proof or its two lines fails claims, and a README that isn\'t made from data/features.json fails readme', () => {
   const found = (f) => rules(site(f)).filter((r) => r !== 'json-ld'); // the fixture's pages list no features
   const water = (item) => ({ sections: [{ proof: { readme: 'Water routes', anchor: 'over water' }, en: { name: 'Water', line: 'Over water.' }, items: [item] }], cards: [] });
-  const good = water({ en: { sell: 'Waves', exact: 'Waves {days} days ahead' }, proof: { readme: 'Water routes', anchor: 'Wave estimates' } });
+  const good = water({ en: { sell: 'Waves', exact: 'Waves {days} days ahead' }, fi: { sell: 'Aallot', exact: 'Aallot {days} päivää eteenpäin' }, proof: { readme: 'Water routes', anchor: 'Wave estimates' } });
   assert.match(readmeSection(good, facts), /^- \*\*Waves\.\*\* Waves 10 days ahead$/m);
   assert.deepEqual(found({ features: good, readme: readmeSection(good, facts) }), []);
   assert.deepEqual(found({ features: good }), ['readme']);
   assert.deepEqual(found({ features: water({ ...good.sections[0].items[0], proof: { readme: 'Water routes', anchor: 'a/b.md' } }), readme: readmeSection(good, facts) }), ['claims']);
   assert.deepEqual(found({ features: water({ ...good.sections[0].items[0], fi: { sell: 'Aallot' } }), readme: readmeSection(good, facts) }), ['claims']);
+  assert.deepEqual(found({ features: water({ en: good.sections[0].items[0].en, proof: good.sections[0].items[0].proof }), readme: readmeSection(good, facts) }), ['claims']);
 });
 
 test('all five faults together fail all five rules', () => {
