@@ -1015,5 +1015,264 @@
     }
    ]
   }
- ]
+ ],
+ "sports": {
+  "mtb": [
+   {
+    "shot": "weather.webp",
+    "proof": {
+     "readme": "Weather and conditions",
+     "anchor": "Route weather shows headwind, crosswind, tailwind, temperature and rain"
+    },
+    "en": {
+     "name": "The wind and the weather on your ride",
+     "line": "Polku shows the headwind, crosswind and tailwind, the temperature and the rain for the time you reach each part of the ride, up to {forecast_days} days ahead. The wind changes your time on the way, and the forecast is read again for the new times.",
+     "alt": "The weather along a route on Polku’s map: the wind, the temperature and the rain for each part of the ride."
+    },
+    "fi": {
+     "name": "Tuuli ja sää lenkilläsi",
+     "line": "Polku näyttää vasta-, sivu- ja myötätuulen, lämpötilan ja sateen sille ajalle, jolloin olet kullakin lenkin osalla, jopa {forecast_days} päivää eteenpäin. Tuuli muuttaa matka-aikaa, ja ennuste luetaan uudelleen uusille ajoille.",
+     "alt": "Sää reitin varrella Polun kartalla: tuuli, lämpötila ja sade lenkin jokaisella osalla."
+    },
+    "items": [
+     {
+      "en": {
+       "sell": "Best time to leave",
+       "exact": "Best time to leave compares departures hour by hour for rain, heat, headwind and the dark"
+      },
+      "fi": {
+       "sell": "Paras lähtöaika",
+       "exact": "Paras lähtöaika vertaa lähtöjä tunti tunnilta: sade, helle, vastatuuli ja pimeä"
+      },
+      "proof": {
+       "readme": "Weather and conditions",
+       "anchor": "Best time to leave"
+      }
+     },
+     {
+      "en": {
+       "sell": "Wet ground",
+       "exact": "After rain, muddy paths and wet roots count against the route, and the ride says the trails may be wet"
+      },
+      "fi": {
+       "sell": "Märkä maasto",
+       "exact": "Sateen jälkeen mutaiset polut ja märät juuret painavat reitin valinnassa, ja lenkki kertoo, että polut voivat olla märkiä"
+      },
+      "proof": {
+       "readme": "Route planning",
+       "anchor": "the route's card says trails may be wet"
+      }
+     },
+     {
+      "en": {
+       "sell": "In the dark",
+       "exact": "How much of the ride is after sunset, and how much of that is lit"
+      },
+      "fi": {
+       "sell": "Pimeällä",
+       "exact": "Kuinka suuri osa lenkistä on auringonlaskun jälkeen ja kuinka paljon siitä on valaistu"
+      },
+      "proof": {
+       "readme": "Weather and conditions",
+       "anchor": "how much of the dark is lit"
+      }
+     }
+    ]
+   },
+   {
+    "proof": {
+     "readme": "Route planning",
+     "anchor": "draw along the paths you mean with Trace"
+    },
+    "en": {
+     "name": "A route that follows your finger",
+     "line": "Add waypoints and the route follows the trails between them, or draw along the trails you mean and it follows your line when you lift your finger. Drag the route anywhere, and it finds its way along the trails as you move."
+    },
+    "fi": {
+     "name": "Reitti, joka seuraa sormeasi",
+     "line": "Lisää reittipisteitä, niin reitti kulkee polkuja pitkin niiden välillä, tai piirrä haluamiasi polkuja pitkin, niin reitti seuraa viivaasi, kun nostat sormen. Vedä reittiä mistä tahansa, ja se löytää tiensä polkuja pitkin sitä mukaa kuin liikutat."
+    },
+    "items": [
+     {
+      "en": {
+       "sell": "Route styles",
+       "exact": "Route styles change what the router prefers: flowing trails, technical riding, paved roads or nature paths, for the whole ride or one part of it"
+      },
+      "fi": {
+       "sell": "Reittityylit",
+       "exact": "Reittityyli muuttaa sitä, mitä reititin suosii: sujuvia polkuja, teknistä ajoa, päällystettyjä teitä tai luontopolkuja, koko lenkille tai sen osalle"
+      },
+      "proof": {
+       "readme": "Route planning",
+       "anchor": "Route style"
+      }
+     },
+     {
+      "en": {
+       "sell": "Alternative routes",
+       "exact": "Alternative routes to the same point, each with its extra length and share of trails"
+      },
+      "fi": {
+       "sell": "Vaihtoehtoiset reitit",
+       "exact": "Vaihtoehtoisia reittejä samaan pisteeseen, jokaisessa lisämatka ja polkujen osuus"
+      },
+      "proof": {
+       "readme": "Route planning",
+       "anchor": "alternative routes to it can appear on the map"
+      }
+     },
+     {
+      "en": {
+       "sell": "A profile that says more",
+       "exact": "A height profile coloured by gradient, trail difficulty, uphill difficulty, surface, width or the weather"
+      },
+      "fi": {
+       "sell": "Profiili, joka kertoo enemmän",
+       "exact": "Korkeusprofiili värjättynä jyrkkyyden, polun vaikeuden, ylämäen vaikeuden, pinnan, leveyden tai sään mukaan"
+      },
+      "proof": {
+       "readme": "Route planning",
+       "anchor": "coloured by gradient, uphill or MTB difficulty or both"
+      }
+     },
+     {
+      "en": {
+       "sell": "Private ways",
+       "exact": "Routes keep off ways marked private, and Check says where one went round"
+      },
+      "fi": {
+       "sell": "Yksityiset tiet",
+       "exact": "Reitti välttää yksityiseksi merkittyjä teitä, ja Tarkistus kertoo, missä se kiersi sellaisen"
+      },
+      "proof": {
+       "readme": "Route planning",
+       "anchor": "Routes keep off ways marked private"
+      }
+     }
+    ]
+   },
+   {
+    "shot": "uphill.webp",
+    "proof": {
+     "readme": "Maps and trails",
+     "anchor": "Trail colours show mountain biking difficulty"
+    },
+    "en": {
+     "name": "Trails coloured by how hard they are",
+     "line": "Trail colours show mountain biking difficulty, from a very easy path (S0−) through S0 to S6, and the uphill difficulty from ↑S0 to ↑S5, on their own or together, with arrows pointing uphill. Polku works out the uphill grade for the trails from the elevation model along each one, and adjusts it for loose surfaces and mapped technical difficulty. Where OpenStreetMap gives an uphill grade, that one counts.",
+     "alt": "Uphill difficulty on Polku’s map, with arrows pointing up the climbs."
+    },
+    "fi": {
+     "name": "Polut värjätty vaikeuden mukaan",
+     "line": "Polun väri kertoo maastopyöräilyn vaikeuden helposta polusta (S0−) S0:n kautta S6:een ja ylämäen vaikeuden ↑S0:sta ↑S5:een, erikseen tai yhdessä, ja nuolet osoittavat ylämäkeen. Polku laskee polkujen ylämäkiluokan korkeusmallista kunkin polun varrelta ja ottaa huomioon irtonaisen pinnan ja kartalle merkityn teknisen vaikeuden. Jos OpenStreetMapissa on polulle ylämäkiluokka, se ratkaisee.",
+     "alt": "Ylämäen vaikeus Polun kartalla, nuolet nousujen suuntaan."
+    },
+    "items": [
+     {
+      "en": {
+       "sell": "What the trail is like",
+       "exact": "Trail width and visibility, wet and overgrown stretches, fallen trees, fences and fords"
+      },
+      "fi": {
+       "sell": "Millainen polku on",
+       "exact": "Polun leveys ja näkyvyys, märät ja umpeenkasvaneet kohdat, kaatuneet puut, aidat ja kahlaamot"
+      },
+      "proof": {
+       "readme": "Maps and trails",
+       "anchor": "Trail width and visibility, wet or overgrown"
+      }
+     },
+     {
+      "en": {
+       "sell": "Warnings and Avoid",
+       "exact": "On your route they become warnings in Check, and Avoid keeps the route off them where there’s a way round"
+      },
+      "fi": {
+       "sell": "Varoitukset ja välttäminen",
+       "exact": "Reitilläsi niistä tulee varoituksia Tarkistukseen, ja Vältä pitää reitin niistä erossa, kun kiertotie löytyy"
+      },
+      "proof": {
+       "readme": "Route planning",
+       "anchor": "Avoid keeps a route off paths that are hard to see, overgrown or muddy"
+      }
+     },
+     {
+      "en": {
+       "sell": "Gates and barriers",
+       "exact": "Gates and barriers, each kind with its own mark, coloured by who may pass"
+      },
+      "fi": {
+       "sell": "Portit ja puomit",
+       "exact": "Portit ja puomit omilla merkeillään, värjättyinä sen mukaan, kuka niistä pääsee"
+      },
+      "proof": {
+       "readme": "Maps and trails",
+       "anchor": "gates and barriers that Access restrictions shows"
+      }
+     },
+     {
+      "en": {
+       "sell": "The lie of the land",
+       "exact": "Hillshade, contours {contours_m} m apart up close, and 3D terrain"
+      },
+      "fi": {
+       "sell": "Maaston muodot",
+       "exact": "Rinnevarjostus, korkeuskäyrät lähellä {contours_m} metrin välein ja 3D-maasto"
+      },
+      "proof": {
+       "readme": "Maps and trails",
+       "anchor": "1 m by default"
+      }
+     },
+     {
+      "en": {
+       "sell": "Official MTB routes",
+       "exact": "Official MTB routes from Finland’s LIPAS register in search"
+      },
+      "fi": {
+       "sell": "Viralliset reitit",
+       "exact": "LIPAS-rekisterin viralliset maastopyöräilyreitit haussa"
+      },
+      "proof": {
+       "readme": "Maps and trails",
+       "anchor": "Search finds official routes"
+      }
+     }
+    ]
+   },
+   {
+    "shot": "roundtrip.webp",
+    "proof": {
+     "readme": "Route planning",
+     "anchor": "including into the wind first"
+    },
+    "en": {
+     "name": "Three round trips to compare",
+     "line": "Give a distance or a time and a direction, into the wind first if you like, and Polku makes three loops to compare by distance, time, climbing, share of trails and repeated stretches.",
+     "alt": "Three round trips on Polku’s map, side by side to compare."
+    },
+    "fi": {
+     "name": "Kolme lenkkiä vertailuun",
+     "line": "Anna matka tai aika ja suunta, halutessasi ensin vastatuuleen, niin Polku tekee kolme lenkkiä, joita voit verrata matkan, ajan, nousumetrien, polkujen osuuden ja toistuvien pätkien mukaan.",
+     "alt": "Kolme lenkkiä Polun kartalla rinnakkain vertailtavina."
+    },
+    "items": []
+   },
+   {
+    "proof": {
+     "readme": "Offline and sharing",
+     "anchor": "made on your device with no account"
+    },
+    "en": {
+     "name": "On your bike computer",
+     "line": "Send the ride to your Garmin or Wahoo as a FIT course, made on your device with no account, or export it as GPX. Save the map along the ride for where there’s no signal."
+    },
+    "fi": {
+     "name": "Pyöräilytietokoneeseen",
+     "line": "Lähetä lenkki Garminiin tai Wahooseen FIT-reittinä, joka tehdään laitteellasi ilman tiliä, tai vie se GPX-tiedostona. Tallenna kartta reitin varrelta sinne, missä ei ole kenttää."
+    },
+    "items": []
+   }
+  ]
+ }
 }

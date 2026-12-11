@@ -40,8 +40,9 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 
 - **The front page** says what Polku is and does, and leads on: the four firsts (`firsts` in `data/features.json`) in the
   hero's list and then each with its picture, its exact line and a button into that map, before the counts and the rest.
-- **Sport pages** say what Polku does for one sport, for searches like "maastopyöräilykartta": a hero, then the words in
-  Markdown, then the action again.
+- **Sport pages** say what Polku does for one sport, for searches like "maastopyöräilykartta": a hero, then its claims
+  from `data/features.json`'s `sports` (the front matter's `features`) as headings, lines, ticks and pictures, then the
+  action again.
 - **Poju's guides** take one trip from start to finish, for searches like "melontareitin suunnittelu".
 - **Feature pages** show one thing Polku does and let the reader try it, such as the drag bench on Routing.
 - **Plain pages** (About and credits, Privacy) are a heading on the green and their words in Markdown. The credits list comes
