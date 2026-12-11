@@ -29,7 +29,7 @@
 //   image      no picture a page loads is over 250 kB (a picture's sharpness comes first, up to there)
 //   weight     what a page loads on a phone before Poju plays stays under 110 kB, compressed as it's served
 //   slot       What's new (/en/changelog/) is built with one empty slot for the map's build to fill, and no other page has one
-//   claims     every claim in data/features.json (a section, an item) has its proof: a section of Polku's README and a phrase
+//   claims     every claim in data/features.json (one of the firsts, a section, an item) has its proof: a section of Polku's README and a phrase
 //              from it, never a path or a link (Polku's tests check the phrase stands in that section); and each item a
 //              selling line and an exact line in every language
 //   readme     README.md's feature section is data/features.json's, as `node tools/check.mjs --readme` writes it
@@ -216,13 +216,13 @@ export function check(site, { data = 'data', base = 'https://polkumap.com', read
 
 // what a page's names for its features and their items should be, as the front page template makes them
 function expectedFeatures(features, lang) {
-  const out = [];
+  const out = (features.firsts || []).map((f) => f[lang]?.exact);
   for (const s of features.sections) out.push(s[lang]?.name, ...s.items.map((i) => i[lang]?.exact));
   for (const c of features.cards) out.push(...c.items.map((i) => i[lang]?.exact));
   return out.map((s) => numbersOut(s ?? ''));
 }
-/** Every claim in data/features.json as [where, object, is it an item]: each section and each item. */
-const claims = (features) => [...features.sections.flatMap((s, i) => [[`sections[${i}]`, s, false], ...s.items.map((it, j) => [`sections[${i}].items[${j}]`, it, true])]),
+/** Every claim in data/features.json as [where, object, is it an item]: each of the firsts, each section and each item. */
+const claims = (features) => [...(features.firsts || []).map((f, i) => [`firsts[${i}]`, f, true]), ...features.sections.flatMap((s, i) => [[`sections[${i}]`, s, false], ...s.items.map((it, j) => [`sections[${i}].items[${j}]`, it, true])]),
   ...features.cards.flatMap((c, i) => c.items.map((it, j) => [`cards[${i}].items[${j}]`, it, true]))];
 
 const README_START = '<!-- features: made from data/features.json by node tools/check.mjs --readme; change that file, not this list -->', README_END = '<!-- /features -->';
@@ -230,7 +230,7 @@ const README_START = '<!-- features: made from data/features.json by node tools/
 export function readmeSection(features, facts) {
   const fill = (s) => s.replace(/\{(\w+)\}/g, (_, k) => { const v = facts[k].value, p = (String(v).split('.')[1] || '').length; return v.toLocaleString('en-US', { minimumFractionDigits: p, maximumFractionDigits: p }); });
   const list = (items) => items.map((i) => `- **${fill(i.en.sell)}.** ${fill(i.en.exact)}`).join('\n');
-  const out = [README_START, '', ...features.sections.flatMap((s) => [`### ${s.en.name}`, '', fill(s.en.line), '', list(s.items), '']),
+  const out = [README_START, '', ...(features.firsts || []).flatMap((f) => [`### ${fill(f.en.sell)}`, '', fill(f.en.exact), '']), ...features.sections.flatMap((s) => [`### ${s.en.name}`, '', fill(s.en.line), '', list(s.items), '']),
     ...features.cards.flatMap((c) => [`### ${c.en.name}`, '', list(c.items), '']), README_END];
   return out.join('\n');
 }
