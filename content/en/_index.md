@@ -8,7 +8,6 @@ lede: "Polku brings together trail maps, route planning and the weather. Ride, r
 seeFeatures: "What Polku does"
 hero:
   shot: "uphill.webp"
-  open: "/?sport=mtb"
   alt: "Polku’s map: trails and climbs coloured by gradient over the terrain map."
   phone: "phone-roundtrip.webp"
 counts:

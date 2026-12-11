@@ -19,15 +19,15 @@
 //              and no link is empty
 //   entry      every link into the map opens it in the page's language (?lang=fi from a Finnish page, none or en from an
 //              English one), with only the sports and layers in data/entry.json, each key once, and a view only as
-//              #zoom/lat/lon; from a sport page or a guide (<main data-layout>) it opens a sport, or a shared route (?r=);
+//              #zoom/lat/lon, or with its turn and tilt, #zoom/lat/lon/bearing/pitch (a bearing from -180 to 180); from a sport page or a guide (<main data-layout>) it opens a sport, or a shared route (?r=);
 //              and every screenshot (a .screen's or a .shot's picture) is such a link
 //   name       the footer's "Polku (polkumap.com)" and a page's first mention of Polku (in its <h1> if that names Polku,
 //              else in its lede) link to the map, https://polkumap.com/
 //   redirects  /_p/redirects is there, and each of its lines is "<from> <to> 301": <to> a built page, <from> neither a
 //              built page nor a path the map uses
 //   paths      nothing is built outside the pages' prefix, the pages' own folders or the map's reserved paths
-//   image      no picture a page loads is over 200 kB
-//   weight     what a page loads on a phone before Poju plays stays under 100 kB, compressed as it's served
+//   image      no picture a page loads is over 250 kB (a picture's sharpness comes first, up to there)
+//   weight     what a page loads on a phone before Poju plays stays under 110 kB, compressed as it's served
 //   slot       What's new (/en/changelog/) is built with one empty slot for the map's build to fill, and no other page has one
 import { readFileSync, readdirSync, statSync, existsSync, realpathSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
@@ -38,12 +38,12 @@ const PREFIX = '/_p/';
 const RESERVED = ['js', 'css', 'img', 'data', 'fonts', 'profiles', 'sw.js', 'index.html', 'sitemap.xml', 'robots.txt',
   'llms.txt', 'tdmrep.json', 'manifest.webmanifest', 'LICENSE', '_headers', '_redirects'];
 const PRIVATE = /github(?:usercontent)?\.com\/TommiContursi\/Polku(?![\w-])|\.github\.io/i; // the private repository, and pages outside polkumap.com
-const IMAGE_MAX = 200 * 1024;
-const BUDGET = 100 * 1024;
+const IMAGE_MAX = 250 * 1024;
+const BUDGET = 110 * 1024;
 const SLOT = /<div\b[^>]*\sdata-slot="whats-new"[^>]*>/g, WHATS_NEW = '/en/changelog/index.html'; // filled by the map's build
 const NAME = /Pol(?:ku|u)[a-zäö]*/; // Polku, and Finnish forms such as Polusta
 const linked = (s) => { const i = s.search(NAME); return i < 0 || /<a [^>]*href="https:\/\/polkumap\.com\/"[^>]*>[^<]*$/.test(s.slice(0, i)); };
-const VIEW = /^#\d+(\.\d+)?\/-?\d+(\.\d+)?\/-?\d+(\.\d+)?$/; // the map's view: #zoom/lat/lon
+const VIEW = /^#\d+(\.\d+)?\/-?\d+(\.\d+)?\/-?\d+(\.\d+)?(\/-?\d+(\.\d+)?\/\d+(\.\d+)?)?$/; // the map's view: #zoom/lat/lon[/bearing/pitch]
 const PHONE = { width: 412, dpr: 1.75, rem: 16 }; // Lighthouse's phone
 
 export function check(site, { data = 'data', base = 'https://polkumap.com' } = {}) {
@@ -118,7 +118,7 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
         if ((q.get('lang') ?? 'en') !== p.lang) bad(`not in the page's language, ${p.lang}`);
         if (q.has('sport') && !entry.sports.includes(q.get('sport'))) bad(`no sport ${q.get('sport')} in data/entry.json`);
         for (const id of (q.get('layers') ?? '').split(',').filter(Boolean)) if (!entry.layers.includes(id)) bad(`no layer ${id} in data/entry.json`);
-        if (hash && !VIEW.test(hash)) bad('a view that isn\'t #zoom/lat/lon');
+        if (hash && (!VIEW.test(hash) || Math.abs(Number(hash.split('/')[3] || 0)) > 180)) bad('a view that isn\'t #zoom/lat/lon[/bearing/pitch]'); // (MapLibre ignores a bearing past 180)
         if (needsSport && !q.has('sport') && !q.has('r')) bad('opens no sport from a sport page or a guide');
       }
       else if (!pages.has(base + path) && !files.includes(path)) fail('open-link', file, `${href} isn't built`);

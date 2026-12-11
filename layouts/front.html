@@ -17,8 +17,8 @@
           </div>
         </div>
         <figure class="hero-shot">
-          <div class="screen">{{ partial "shot.html" (dict "page" . "open" $p.hero.open "src" $p.hero.shot "alt" $p.hero.alt "first" true "sizes" "(max-width: 900px) calc(100vw - 3.6rem), 43rem") }}</div>
-          {{ partial "shot.html" (dict "src" $p.hero.phone "alt" "" "class" "phone" "widths" (slice 180 360) "sizes" "(max-width: 900px) 24vw, 10rem") }}
+          <div class="screen">{{ partial "shot.html" (dict "page" . "src" $p.hero.shot "alt" $p.hero.alt "first" true "sizes" "(max-width: 900px) calc(100vw - 3.6rem), 43rem") }}</div>
+          {{ partial "shot.html" (dict "page" . "decor" true "src" $p.hero.phone "alt" "" "class" "phone" "widths" (slice 180 360) "sizes" "(max-width: 900px) 24vw, 10rem") }}
           {{ partial "poju.html" (dict "class" "poju") }}
         </figure>
       </div>
@@ -44,7 +44,7 @@
         {{- $w := index . $lang }}{{ $phone := eq .kind "phone" }}
         <div class="feature{{ if $phone }} feature-phone{{ end }}">
           <div class="shot{{ if eq .kind "crop" }} shot-crop{{ end }}{{ if $phone }} shot-phone{{ end }}">
-            {{- partial "shot.html" (dict "page" $ "open" .open "src" .shot "alt" $w.name "widths" (cond $phone (slice 300 480 600) (slice 480 640 960 1440)) "sizes" (cond $phone "17rem" "(max-width: 900px) calc(100vw - 3rem), 42rem")) }}
+            {{- partial "shot.html" (dict "page" $ "src" .shot "alt" $w.name "widths" (cond $phone (slice 300 480 600) (slice 480 640 960 1440)) "sizes" (cond $phone "17rem" "(max-width: 900px) calc(100vw - 3rem), 42rem")) }}
             {{- with .scene }}{{ partial "poju-scene.html" (dict "kind" . "placement" .) }}{{ end -}}
           </div>
           <div><h3>{{ $w.name }}</h3><p>{{ partial "facts.html" (dict "s" $w.line) }}{{ with $w.link }} <a href="{{ (site.GetPage .page).RelPermalink }}">{{ .text }}</a>{{ end }}</p>
