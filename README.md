@@ -46,7 +46,7 @@ Add waypoints, drag the route or draw it with your finger.
 - **In any country.** Routing, speeds and route styles work the same in any country
 - **Route styles.** Route styles: flowing, technical, paved, nature paths or near the shore
 - **Wet ground.** After rain, muddy paths and wet roots count against a route
-- **Alternative routes.** Other ways to the same point, with their extra length and share of trails
+- **Alternative routes.** Alternative routes to the same point, with their extra length and share of trails
 - **A profile that says more.** A height profile coloured by gradient, surface, trail width or weather
 - **Stops and nights.** Stops and nights in the schedule, with lean-tos and huts nearby
 
