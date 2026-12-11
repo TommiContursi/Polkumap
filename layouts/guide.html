@@ -10,9 +10,9 @@
         <div>
           <p class="crumbs">{{ $p.kind }}</p>
           {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
-          <div class="actions">{{ partial "open-map.html" }}</div>
+          <div class="actions">{{ partial "open-map.html" . }}</div>
         </div>
-        <figure class="hero-shot"><div class="screen">{{ partial "shot.html" (dict "src" $p.hero.shot "alt" $p.hero.alt "first" true "sizes" "(max-width: 900px) calc(100vw - 3.6rem), 43rem") }}</div>{{ partial "poju-scene.html" (dict "kind" "paddle" "placement" "hero") }}</figure>
+        <figure class="hero-shot"><div class="screen">{{ partial "shot.html" (dict "page" . "src" $p.hero.shot "alt" $p.hero.alt "first" true "sizes" "(max-width: 900px) calc(100vw - 3.6rem), 43rem") }}</div>{{ partial "poju-scene.html" (dict "kind" "paddle" "placement" "hero") }}</figure>
       </div>
     </section>
 
@@ -21,7 +21,7 @@
         <div class="head"><h2 id="steps-h">{{ $p.steps.heading }}</h2><p class="lede">{{ $p.steps.lede }}</p></div>
         {{- range $i, $s := $p.steps.items }}{{ $n := add $i 1 }}
         <div class="feature" data-step="askel-{{ $n }}">
-          <div class="shot">{{ partial "shot.html" (dict "src" .shot "alt" .name "sizes" "(max-width: 900px) calc(100vw - 3rem), 42rem") }}
+          <div class="shot">{{ partial "shot.html" (dict "page" $ "src" .shot "alt" .name "sizes" "(max-width: 900px) calc(100vw - 3rem), 42rem") }}
             {{- range $k, $pin := .pins }}<button class="pin" type="button" style="--x:{{ index $pin 0 }}%;--y:{{ index $pin 1 }}%" {{ $tip := partial "facts.html" (dict "s" (index $pin 2)) }}data-tip="{{ $tip }}" aria-label="{{ add $k 1 }}: {{ $tip }}">{{ add $k 1 }}</button>{{ end }}
             {{- if eq $n 1 }}{{ partial "poju-scene.html" (dict "kind" "map" "placement" "step") }}{{ end -}}
           </div>

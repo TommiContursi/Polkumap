@@ -8,7 +8,7 @@
         <div>
           <p class="crumbs">{{ $p.kind }}</p>
           {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
-          <div class="actions">{{ partial "open-map.html" (dict "href" $p.open) }}</div>
+          <div class="actions">{{ partial "open-map.html" . }}</div>
         </div>
         <figure class="hero-shot bench" data-bench data-src="{{ $drag.RelPermalink }}" data-done="{{ $b.done }}" data-hint="{{ $b.hint }}" data-play="{{ $b.play }}" data-pause="{{ $b.pause }}" data-again="{{ $b.again }}">
           <div class="bench-bar">
@@ -39,7 +39,7 @@
           {{- end }}
           <p class="bench-say" data-say aria-live="polite"></p>
           {{- range $i, $pl := $b.places }}
-          <p class="bench-try" data-for="{{ .id }}"{{ if $i }} hidden{{ end }}><a class="button button-lakka" href="{{ .open }}">{{ $b.try }} <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></a></p>
+          <p class="bench-try" data-for="{{ .id }}"{{ if $i }} hidden{{ end }}><a class="button button-lakka" href="{{ partial "map-link.html" (dict "page" $ "open" .open) }}">{{ $b.try }} <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></a></p>
           {{- end }}
           <figcaption class="bench-note">{{ partial "facts.html" (dict "s" $b.note) }} <a href="https://brouter.de/">brouter.de</a> {{ $b.credit }}</figcaption>
         </figure>
@@ -100,7 +100,7 @@
     <section class="band band-green" aria-labelledby="end-h">
       <div class="shell teaser">
         <div><h2 id="end-h">{{ $p.end }}</h2><p class="lede">{{ $p.endLede }}</p></div>
-        {{ partial "open-map.html" (dict "href" $p.open) }}
+        {{ partial "open-map.html" . }}
       </div>
     </section>
 {{ end }}

@@ -8,6 +8,7 @@ lede: "Polku yhdistää maastokartat, reittisuunnittelun ja sään. Pyöräile, 
 seeFeatures: "Mitä Polku osaa"
 hero:
   shot: "uphill.webp"
+  open: "/?sport=mtb"
   alt: "Polun kartta: polut ja nousut värjättynä jyrkkyyden mukaan maastokartan päällä."
   phone: "phone-roundtrip.webp"
 counts:

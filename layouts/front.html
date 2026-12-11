@@ -12,12 +12,12 @@
         <div>
           {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
           <div class="actions">
-            {{ partial "open-map.html" }}
+            {{ partial "open-map.html" . }}
             <a class="button button-line" href="#features">{{ $p.seeFeatures }}</a>
           </div>
         </div>
         <figure class="hero-shot">
-          <div class="screen">{{ partial "shot.html" (dict "src" $p.hero.shot "alt" $p.hero.alt "first" true "sizes" "(max-width: 900px) calc(100vw - 3.6rem), 43rem") }}</div>
+          <div class="screen">{{ partial "shot.html" (dict "page" . "open" $p.hero.open "src" $p.hero.shot "alt" $p.hero.alt "first" true "sizes" "(max-width: 900px) calc(100vw - 3.6rem), 43rem") }}</div>
           {{ partial "shot.html" (dict "src" $p.hero.phone "alt" "" "class" "phone" "widths" (slice 180 360) "sizes" "(max-width: 900px) 24vw, 10rem") }}
           {{ partial "poju.html" (dict "class" "poju") }}
         </figure>
@@ -44,7 +44,7 @@
         {{- $w := index . $lang }}{{ $phone := eq .kind "phone" }}
         <div class="feature{{ if $phone }} feature-phone{{ end }}">
           <div class="shot{{ if eq .kind "crop" }} shot-crop{{ end }}{{ if $phone }} shot-phone{{ end }}">
-            {{- partial "shot.html" (dict "src" .shot "alt" $w.name "widths" (cond $phone (slice 300 480 600) (slice 480 640 960 1440)) "sizes" (cond $phone "17rem" "(max-width: 900px) calc(100vw - 3rem), 42rem")) }}
+            {{- partial "shot.html" (dict "page" $ "open" .open "src" .shot "alt" $w.name "widths" (cond $phone (slice 300 480 600) (slice 480 640 960 1440)) "sizes" (cond $phone "17rem" "(max-width: 900px) calc(100vw - 3rem), 42rem")) }}
             {{- with .scene }}{{ partial "poju-scene.html" (dict "kind" . "placement" .) }}{{ end -}}
           </div>
           <div><h3>{{ $w.name }}</h3><p>{{ partial "facts.html" (dict "s" $w.line) }}{{ with $w.link }} <a href="{{ (site.GetPage .page).RelPermalink }}">{{ .text }}</a>{{ end }}</p>
@@ -69,7 +69,7 @@
     <section class="band" aria-labelledby="end-h">
       <div class="shell teaser">
         <h2 id="end-h">{{ $p.end.heading }}</h2>
-        {{ partial "open-map.html" }}
+        {{ partial "open-map.html" . }}
       </div>
     </section>
 {{ end }}

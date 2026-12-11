@@ -17,6 +17,9 @@
 //              page's own translation in that language
 //   open-link  every link into the map is "/" with the entry-link format, every other link on the site goes to a built page,
 //              and no link is empty
+//   entry      every link into the map opens it in the page's language (?lang=fi from a Finnish page, none or en from an
+//              English one), with only the sports and layers in data/entry.json, each key once, and a view only as
+//              #zoom/lat/lon; from a sport page or a guide (<main data-layout>) it opens a sport, or a shared route (?r=)
 //   name       the footer's "Polku (polkumap.com)" and a page's first mention of Polku (in its <h1> if that names Polku,
 //              else in its lede) link to the map, https://polkumap.com/
 //   redirects  /_p/redirects is there, and each of its lines is "<from> <to> 301": <to> a built page, <from> neither a
@@ -39,6 +42,7 @@ const BUDGET = 100 * 1024;
 const SLOT = /<div\b[^>]*\sdata-slot="whats-new"[^>]*>/g, WHATS_NEW = '/en/changelog/index.html'; // filled by the map's build
 const NAME = /Pol(?:ku|u)[a-zäö]*/; // Polku, and Finnish forms such as Polusta
 const linked = (s) => { const i = s.search(NAME); return i < 0 || /<a [^>]*href="https:\/\/polkumap\.com\/"[^>]*>[^<]*$/.test(s.slice(0, i)); };
+const VIEW = /^#\d+(\.\d+)?\/-?\d+(\.\d+)?\/-?\d+(\.\d+)?$/; // the map's view: #zoom/lat/lon
 const PHONE = { width: 412, dpr: 1.75, rem: 16 }; // Lighthouse's phone
 
 export function check(site, { data = 'data', base = 'https://polkumap.com' } = {}) {
@@ -47,6 +51,7 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
   const fail = (rule, file, msg) => found.push({ rule, file, msg });
   const facts = JSON.parse(readFileSync(join(data, 'facts.json'), 'utf8'));
   const features = JSON.parse(readFileSync(join(data, 'features.json'), 'utf8'));
+  const entry = JSON.parse(readFileSync(join(data, 'entry.json'), 'utf8'));
   const credits = existsSync(join(data, 'credits.json')) ? JSON.parse(readFileSync(join(data, 'credits.json'), 'utf8')) : null;
   const files = walk(site).map((f) => '/' + relative(site, f).split(sep).join('/'));
   const pages = new Map(); // address → { file, html, lang, alts }
@@ -90,6 +95,7 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
       if (lang !== 'x-default' && other.alts.get(p.lang) !== url) fail('hreflang', file, `${href} doesn't name it back as hreflang="${p.lang}"`);
     }
 
+    const needsSport = ['sport', 'guide'].includes(attr(tag(html, 'main'), 'data-layout'));
     const switched = new Set();
     for (const t of tags(html, 'a')) {
       const href = attr(t, 'href') || '';
@@ -104,7 +110,16 @@ export function check(site, { data = 'data', base = 'https://polkumap.com' } = {
       }
       if (!href.startsWith('/') || href.startsWith('//')) continue;
       const path = href.split(/[?#]/)[0];
-      if (path === '/') { if (!/^\/(\?[a-z]+=[^&#\s]*(&[a-z]+=[^&#\s]*)*)?(#[\w.\/-]*)?$/.test(href)) fail('open-link', file, `${href} isn't the entry-link format`); }
+      if (path === '/') {
+        if (!/^\/(\?[a-z]+=[^&#\s]*(&[a-z]+=[^&#\s]*)*)?(#[\w.\/-]*)?$/.test(href)) fail('open-link', file, `${href} isn't the entry-link format`);
+        const { searchParams: q, hash } = new URL(href, base), bad = (msg) => fail('entry', file, `${href}: ${msg}`);
+        for (const k of new Set(q.keys())) if (q.getAll(k).length > 1) bad(`${k} given twice`);
+        if ((q.get('lang') ?? 'en') !== p.lang) bad(`not in the page's language, ${p.lang}`);
+        if (q.has('sport') && !entry.sports.includes(q.get('sport'))) bad(`no sport ${q.get('sport')} in data/entry.json`);
+        for (const id of (q.get('layers') ?? '').split(',').filter(Boolean)) if (!entry.layers.includes(id)) bad(`no layer ${id} in data/entry.json`);
+        if (hash && !VIEW.test(hash)) bad('a view that isn\'t #zoom/lat/lon');
+        if (needsSport && !q.has('sport') && !q.has('r')) bad('opens no sport from a sport page or a guide');
+      }
       else if (!pages.has(base + path) && !files.includes(path)) fail('open-link', file, `${href} isn't built`);
     }
     for (const lang of p.alts.keys()) if (lang !== 'x-default' && lang !== p.lang && !switched.has(lang)) fail('switch', file, `no link to this page in ${lang}`);

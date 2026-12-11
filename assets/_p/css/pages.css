@@ -112,8 +112,14 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .feature:nth-of-type(even){grid-template-columns:.8fr 1.2fr}.feature:nth-of-type(even)>:first-child{order:2}
 .feature p{margin:.6rem 0 0;color:var(--muted);font-size:1.06rem;max-width:42ch}
 .shot{position:relative;border-radius:var(--radius);border:1px solid #c9d3cc;box-shadow:var(--shadow);overflow:hidden}
-.shot-crop{aspect-ratio:1440/420}.shot-crop>img{width:100%;height:100%;object-fit:cover;object-position:top}
+.shot-crop{aspect-ratio:1440/420}.shot-crop>.shot-open{height:100%}.shot-crop img{width:100%;height:100%;object-fit:cover;object-position:top}
 .shot-phone{max-width:17rem;justify-self:center;border:.4rem solid #122420;border-radius:1.6rem}
+/* a picture that opens the map in the state it shows: its tag says so in words, not only by a pointer */
+.shot-open{display:block;position:relative;color:var(--ink);text-decoration:none;border-radius:inherit}
+.open-tag{position:absolute;right:.6rem;bottom:.6rem;display:inline-flex;align-items:center;gap:.35rem;padding:.4rem .6rem;border:1px solid var(--edge);border-radius:.5rem;background:var(--paper);font-weight:700;font-size:.86rem;line-height:1.2;box-shadow:0 .3rem .6rem -.25rem rgba(0,0,0,.35)}
+.shot-open:hover .open-tag{background:var(--lakka);border-color:#d9a21a}
+.shot-open:focus-visible{outline:3px solid var(--kuusi);outline-offset:-3px}
+.screen .shot-open{border-radius:.75rem}.screen .shot-open:focus-visible{outline-color:var(--lakka);outline-offset:2px}
 .feature-phone{grid-template-columns:.45fr 1fr}
 .ticks,.prose ul{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.45rem}
 .ticks li,.prose li{position:relative;padding-left:1.6rem;line-height:1.4}

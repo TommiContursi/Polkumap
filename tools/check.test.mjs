@@ -1,5 +1,5 @@
 // node --test tools/check.test.mjs: check.mjs passes a clean two-language site, and finds each of five planted faults by its rule,
-// alone and all together.
+// alone and all together, and each other rule's own faults.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
@@ -11,9 +11,10 @@ const B = 'https://polkumap.com';
 const facts = { _note: '', lakes: { value: 1900 }, days: { value: 10 } };
 const features = { sections: [], cards: [] };
 const credits = { licences: {}, rows: [{ en: 'Maps', fi: 'Kartat', sources: [{ name: '© OSM', url: 'https://osm.example/', licence: 'ODbL' }, { name: 'Esri', fi: 'Esrin' }] }] };
+const entry = { sports: ['mtb', 'paddle'], layers: ['depthAreas', 'fairways'] };
 const creditsList = (lang) => `<div data-credits><h3>${lang === 'fi' ? 'Kartat' : 'Maps'}</h3><ul><li><a href="https://osm.example/">© OSM</a>, <a href="https://odbl.example/">ODbL</a></li><li>${lang === 'fi' ? 'Esrin' : 'Esri'}</li></ul></div>`;
 
-function page({ lang, url, other, otherLang, h1 = '<h1><a href="https://polkumap.com/">Polku</a></h1>', body = '', foot = '<a href="https://polkumap.com/">Polku (polkumap.com)</a> is free.', noSwitch = false, noFeatures = false, list = creditsList(lang) }) {
+function page({ lang, url, other, otherLang, h1 = '<h1><a href="https://polkumap.com/">Polku</a></h1>', body = '', foot = '<a href="https://polkumap.com/">Polku (polkumap.com)</a> is free.', noSwitch = false, noFeatures = false, list = creditsList(lang), layout = '' }) {
   return `<!doctype html><html lang="${lang}"><head><title>Polku</title>
 <link rel="canonical" href="${B}${url}">
 <link rel="alternate" hreflang="${lang}" href="${B}${url}">
@@ -21,9 +22,9 @@ ${other ? `<link rel="alternate" hreflang="${otherLang}" href="${B}${other}">` :
 <link rel="alternate" hreflang="x-default" href="${B}/about/">
 ${noFeatures ? '' : '<script type="application/ld+json">{"featureList":[]}</script>'}
 <script src="/_p/pages.js" defer></script></head>
-<body>${h1}<a href="/">Open the map</a>${other && !noSwitch ? `<a href="${other}" hreflang="${otherLang}">${otherLang}</a>` : ''}
+<body><main${layout ? ` data-layout="${layout}"` : ''}>${h1}<a href="${lang === 'fi' ? '/?lang=fi' : '/'}">Open the map</a>${other && !noSwitch ? `<a href="${other}" hreflang="${otherLang}">${otherLang}</a>` : ''}
 <section data-figures><b>${lang === 'fi' ? '1 900' : '1,900'}</b> lakes, <b>10</b></section>
-<img src="/_p/shot.webp" width="10" height="10" alt="A map">${list}${body}<footer><span>${foot}</span></footer></body></html>`;
+<img src="/_p/shot.webp" width="10" height="10" alt="A map">${list}${body}</main><footer><span>${foot}</span></footer></body></html>`;
 }
 const pages = {
   '/about/index.html': { lang: 'en', url: '/about/', other: '/fi/', otherLang: 'fi' },
@@ -39,6 +40,7 @@ function site(faults = {}) {
   put('data/facts.json', JSON.stringify(facts));
   put('data/features.json', JSON.stringify(features));
   put('data/credits.json', JSON.stringify(credits));
+  put('data/entry.json', JSON.stringify(entry));
   const site = join(dir, 'public');
   for (const [f, p] of Object.entries(pages)) put(join('public', f), page({ ...p, ...(faults[f] || {}) }));
   const alts = (p) => [[p.lang, p.url], ...(p.other ? [[p.otherLang, p.other]] : []), ['x-default', '/about/']];
@@ -135,4 +137,22 @@ test('What\'s new without its one empty slot, or a slot on another page, fails s
   assert.ok(rules(site({ '/en/changelog/index.html': { body: '<div data-slot="whats-new"></div><div data-slot="whats-new"></div>' } })).includes('slot'));
   assert.ok(rules(site({ '/en/changelog/index.html': { body: '<div data-slot="whats-new"><h2>2026-12-10</h2></div>' } })).includes('slot'));
   assert.ok(rules(site({ '/about/index.html': { body: '<div data-slot="whats-new"></div>' } })).includes('slot'));
+});
+
+test('a link into the map in another language than its page, or none from a Finnish page, fails entry', () => {
+  assert.ok(rules(site({ '/fi/index.html': { body: '<a href="/?sport=mtb">Avaa kartta</a>' } })).includes('entry'));
+  assert.ok(rules(site({ '/about/index.html': { body: '<a href="/?lang=fi">Open the map</a>' } })).includes('entry'));
+  assert.deepEqual([...check(site({ '/about/index.html': { body: '<a href="/?lang=en">x</a>' }, '/fi/index.html': { body: '<a href="/?v=1&amp;r=abc&amp;lang=fi">x</a>' } }).site, { data: site().data })], []);
+});
+
+test('an unknown sport or layer, a key twice or a view that isn\'t #zoom/lat/lon fails entry; a good one passes', () => {
+  for (const href of ['/?sport=kayak', '/?layers=depthAreas,depth', '/?sport=mtb&amp;sport=paddle', '/?sport=paddle#helsinki', '/?sport=paddle#11/61.0'])
+    assert.deepEqual(rules(site({ '/about/index.html': { body: `<a href="${href}">x</a>` } })), ['entry'], href);
+  assert.deepEqual(rules(site({ '/about/index.html': { body: '<a href="/?sport=paddle&amp;layers=depthAreas,fairways#11/61.0/25.6">x</a>' } })), []);
+});
+
+test('a sport page or a guide whose link into the map opens no sport (nor a shared route) fails entry', () => {
+  assert.ok(rules(site({ '/about/index.html': { layout: 'sport' } })).includes('entry'));
+  assert.ok(rules(site({ '/fi/index.html': { layout: 'guide' } })).includes('entry'));
+  assert.deepEqual(rules(site({ '/about/index.html': { layout: 'front' } })), []);
 });

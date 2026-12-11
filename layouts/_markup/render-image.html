@@ -1,3 +1,3 @@
 {{- /* ![alt](name.webp) in a page's Markdown: a screenshot from assets/_p/shots/, as the shot partial makes it. */ -}}
-<figure class="shot">{{ partial "shot.html" (dict "src" .Destination "alt" .Text "sizes" "(max-width: 48rem) calc(100vw - 3rem), 46rem") }}</figure>
+<figure class="shot">{{ partial "shot.html" (dict "page" .Page "src" .Destination "alt" .Text "sizes" "(max-width: 48rem) calc(100vw - 3rem), 46rem") }}</figure>
 {{- /**/ -}}

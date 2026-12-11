@@ -3,6 +3,7 @@
  "sections": [
   {
    "shot": "trails.webp",
+   "open": "/?sport=mtb",
    "kind": "plain",
    "readme": "Maps and trails",
    "en": {
@@ -30,6 +31,7 @@
   },
   {
    "shot": "phone-planner.webp",
+   "open": "/?sport=mtb",
    "kind": "phone",
    "readme": "Route planning",
    "scene": "bike",
@@ -93,6 +95,7 @@
   },
   {
    "shot": "water.webp",
+   "open": "/?sport=paddle",
    "kind": "crop",
    "readme": "Water routes",
    "scene": "paddle",
@@ -154,6 +157,7 @@
   },
   {
    "shot": "traffic.webp",
+   "open": "/?sport=road",
    "kind": "plain",
    "readme": "Route planning",
    "en": {

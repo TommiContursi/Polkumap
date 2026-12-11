@@ -1,0 +1,5 @@
+{
+ "_note": "The ids the map takes in an entry link (/?sport=…&layers=…): its sports, and the ids of its layer switches under Layers, copied from the map’s code on 2026-12-11. The map ignores an id it doesn’t know without a word, so tools/check.mjs fails a link with one. Copy them again when the map adds or renames a sport or a layer.",
+ "sports": ["mtb", "gravel", "road", "hike", "trailrun", "run", "paddle", "swim"],
+ "layers": ["seaIce", "depthAreas", "depthContours", "soundings", "fairways", "nautical", "access", "pois", "shops", "lipasRoutes", "lipasPoints", "lipasWinter", "restricted", "winterWays", "lit", "wmtHiking", "wmtMtb", "wmtCycling", "drPaved", "drPrivate", "drSpeed", "maastoOverlay", "mmlMaastoOverlay", "propertyLines", "sfTraffic", "sfIncidents", "sfRoadworks", "sfRoadcond", "sfShips", "sfCameras", "missingSurface", "missingMtb"]
+}
