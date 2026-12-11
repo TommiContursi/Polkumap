@@ -1,4 +1,5 @@
-{{- /* A sport page: its hero from the front matter, then its words from the Markdown, numbers as {key}. */ -}}
+{{- /* A sport page: its hero from the front matter, then its claims from data/features.json's sports (the front matter's
+  features names which), else its words from the Markdown, numbers as {key}. */ -}}
 {{ define "main" }}
 {{- $p := .Params }}
     <section class="band band-green" aria-labelledby="h1">
@@ -16,7 +17,20 @@
 
     <section class="band" aria-label="{{ $p.kind }}">
       <div class="shell prose">
+{{- with $p.features }}{{ $lang := $.Language.Lang }}
+        {{- range index hugo.Data.features.sports . }}{{ $w := index . $lang }}
+        <h2>{{ $w.name }}</h2>
+        <p>{{ partial "facts.html" (dict "s" $w.line) }}</p>
+        {{- with .items }}
+        <ul>{{ range . }}<li>{{ partial "facts.html" (dict "s" (index . $lang).exact) }}</li>{{ end }}</ul>
+        {{- end }}
+        {{- with .shot }}
+        <figure class="shot">{{ partial "shot.html" (dict "page" $ "src" . "alt" $w.alt "sizes" "(max-width: 48rem) calc(100vw - 3rem), 46rem") }}</figure>
+        {{- end }}
+        {{- end }}
+{{- else }}
 {{ partial "facts.html" (dict "s" .Content) | safeHTML }}
+{{- end }}
       </div>
     </section>
 
