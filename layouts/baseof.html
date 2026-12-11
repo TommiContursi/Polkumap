@@ -20,7 +20,7 @@
         {{- end }}
         {{ partial "lang.html" . }}
       </nav>
-      <a class="button button-lakka button-small" href="/">{{ T "openMap" }}</a>
+      <a class="button button-lakka button-small" href="{{ partial "map-link.html" (dict "page" .) }}">{{ T "openMap" }}</a>
       <details class="menu" name="menu" data-menu>
         <summary class="menu-button"><svg class="burger" viewBox="0 0 20 20" aria-hidden="true"><line x1="3" y1="5" x2="17" y2="5"/><line x1="3" y1="10" x2="17" y2="10"/><line x1="3" y1="15" x2="17" y2="15"/></svg><span class="menu-word">{{ T "menu" }}</span></summary>
         <nav class="sheet" aria-label="{{ T "nav" }}"><div class="shell">
@@ -32,7 +32,7 @@
       </details>
     </div>
   </header>
-  <main id="content">
+  <main id="content" data-layout="{{ .Layout }}">
 {{ block "main" . }}{{ end }}
   </main>
   <footer class="shell footer"><span>{{ replaceRE `^Polku \(polkumap\.com\)` `<a href="https://polkumap.com/">$0</a>` (T "footer" | htmlEscape) 1 | safeHTML }}</span><span>{{ T "credits" }}</span>

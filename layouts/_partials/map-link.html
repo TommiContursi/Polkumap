@@ -1,0 +1,10 @@
+{{- /* A link into the map from a page: the entry link given (open), else the page's own (its front matter's open), else
+  "/", in the page's language. Takes page, open. The map opens in English without ?lang=. */ -}}
+{{- $href := .open | default .page.Params.open | default "/" }}
+{{- $lang := .page.Language.Lang }}
+{{- if ne $lang "en" }}
+  {{- $parts := split $href "#" }}{{ $query := index $parts 0 }}
+  {{- $href = printf "%s%slang=%s" $query (cond (in $query "?") "&" "?") $lang }}
+  {{- with after 1 $parts }}{{ $href = printf "%s#%s" $href (delimit . "#") }}{{ end }}
+{{- end }}
+{{- return $href }}

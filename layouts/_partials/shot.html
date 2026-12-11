@@ -1,10 +1,13 @@
 {{- /* A screenshot or picture: WebP at the widths it needs, with its size, lazy unless it's the first. Takes
-  src (under assets/_p/shots/), alt, sizes, widths (default 480, 640, 960, 1440), first, class. */ -}}
+  src (under assets/_p/shots/), alt, sizes, widths (default 480, 640, 960, 1440), first, class; with page, it's a link
+  into the map in the state it shows (open, else the page's own: map-link.html). */ -}}
 {{- $img := resources.Get (printf "_p/shots/%s" .src) }}
 {{- if not $img }}{{ errorf "no picture assets/_p/shots/%s" .src }}{{ end }}
 {{- $widths := .widths | default (slice 480 640 960 1440) }}
 {{- $set := slice }}{{ $last := "" }}
 {{- range $widths }}{{ if le . $img.Width }}{{ $r := $img.Process (printf "resize %dx webp" .) }}{{ $set = $set | append (printf "%s %dw" $r.RelPermalink .) }}{{ $last = $r }}{{ end }}{{ end }}
 {{- if not $last }}{{ $last = $img.Process "webp" }}{{ $set = slice (printf "%s %dw" $last.RelPermalink $img.Width) }}{{ end }}
+{{- with .page }}<a class="shot-open" href="{{ partial "map-link.html" (dict "page" . "open" $.open) }}">{{ end -}}
 <img{{ with .class }} class="{{ . }}"{{ end }} src="{{ $last.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="{{ .sizes | default "100vw" }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ .alt }}"{{ if .first }} fetchpriority="high"{{ else }} loading="lazy" decoding="async"{{ end }}>
+{{- with .page }}<span class="open-tag"><span class="open-word">{{ T "openMap" }}</span> <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></span></a>{{ end }}
 {{- /**/ -}}

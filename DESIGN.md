@@ -23,6 +23,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Hero | `.hero`, `.hero-shot`, `.screen`, `.phone`, `.crumbs` (the page's kind) | a page's first band |
 | Buttons | `.button-lakka` (the one action), `.button-line` (on the green), `.button-small` | actions |
 | Feature | `.feature` (`.feature-phone`), `.shot` (`.shot-crop`, `.shot-phone`), `.ticks` | a feature with its picture and list |
+| Picture link | `.shot-open` with its `.open-tag` (`.open-word`) | a screenshot that opens the map in the state it shows |
 | Words | `.prose`, `.credits` | a sport page's or a plain page's Markdown: headings, paragraphs, lists as ticks, its pictures; the credits' list |
 | Dated list | `.dated` on a `.prose` | What's new: each date a small label in the words' face over a line, so the changes under it lead |
 | Card | `.cards`, `.card`, `.step-n` | features without a picture, a guide's steps |
@@ -58,6 +59,12 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
   marked `data-figures` that shows any other number, or other numbers than its other languages.
 - **Words come from the content files,** one per page per language; the templates have no words of their own, and the
   interface strings are in `i18n/`.
+- **Every link into the map opens the page's own map:** its sport, layers and view from the page's `open` (or a
+  picture's own), in the page's language, made by `map-link.html`; `tools/check.mjs` fails one in another language, with
+  an id the map doesn't know, or with no sport on a sport page or a guide. **A screenshot is a link into the map** in the
+  state it shows, with Open the map ↗ in its top right corner (the arrow alone on a phone, clear of a guide's pins), and
+  `tools/check.mjs` fails one that isn't;
+  Routing's bench pictures stay a replay, with their own "Drag this route yourself in Polku" under them.
 - **A desktop screenshot never shows the planner at the bottom:** use `.shot-crop`, which keeps the map's top.
 - **Lakka is for the one action, the winning number and the marks that point the way:** a guide's step numbers and pins, the device's light.
 - **Poju appears where he helps:** in a page's hero, beside the picture he acts out, and on a guide as the field guide in
