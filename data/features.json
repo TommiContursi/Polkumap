@@ -1039,7 +1039,7 @@
     },
     "fi": {
      "name": "Tuuli ja sää lenkilläsi",
-     "line": "Polku näyttää vasta-, sivu- ja myötätuulen, lämpötilan ja sateen sille ajalle, jolloin olet kullakin lenkin osalla, jopa {forecast_days} päivää eteenpäin. Tuuli muuttaa matka-aikaa, ja ennuste luetaan uudelleen uusille ajoille.",
+     "line": "Polku näyttää vasta-, sivu- ja myötätuulen, lämpötilan ja sateen sille ajalle, jolloin olet kullakin lenkin osalla, jopa {forecast_days} päivää eteenpäin. Koska tuuli muuttaa matka-aikaa, ennuste haetaan uudelleen uusille ajankohdille.",
      "alt": "Sää reitin varrella Polun kartalla: tuuli, lämpötila ja sade lenkin jokaisella osalla."
     },
     "items": [
@@ -1060,11 +1060,11 @@
      {
       "en": {
        "sell": "Wet ground",
-       "exact": "After rain, muddy paths and wet roots count against the route, and the ride says the trails may be wet"
+       "exact": "After rain, muddy paths and wet roots count against the route, and the route’s card says the trails may be wet"
       },
       "fi": {
        "sell": "Märkä maasto",
-       "exact": "Sateen jälkeen mutaiset polut ja märät juuret painavat reitin valinnassa, ja lenkki kertoo, että polut voivat olla märkiä"
+       "exact": "Sateen jälkeen mutaiset polut ja märät juuret painavat reitin valinnassa, ja reitin kortti kertoo, että polut voivat olla märkiä"
       },
       "proof": {
        "readme": "Route planning",
@@ -1273,11 +1273,11 @@
     },
     "en": {
      "name": "On your bike computer",
-     "line": "Send the ride to your Garmin or Wahoo as a FIT course, made on your device with no account, or export it as GPX. Save the map along the ride for where there’s no signal."
+     "line": "Export the ride as a FIT course for your Garmin or Wahoo, made on your device with no account, or as GPX. Save the map along the ride for where there’s no signal."
     },
     "fi": {
      "name": "Pyöräilytietokoneeseen",
-     "line": "Lähetä lenkki Garminiin tai Wahooseen FIT-reittinä, joka tehdään laitteellasi ilman tiliä, tai vie se GPX-tiedostona. Tallenna kartta reitin varrelta sinne, missä ei ole kenttää."
+     "line": "Tallenna lenkki FIT-reittinä Garminia tai Wahoota varten, laitteellasi ja ilman tiliä, tai GPX-tiedostona. Lataa reitin varren kartta laitteelle, niin se toimii myös ilman kenttää."
     },
     "items": []
    }
