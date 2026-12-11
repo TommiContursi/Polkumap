@@ -15,7 +15,7 @@ The code is under the [MIT licence](LICENSE), the words and pictures under
 
 ### Paddle or swim straight across the water, not along the shore
 
-Polku routes a paddle or a swim across lakes and sea the way you’d go yourself: straight over fairways, round shallows, rocks and reeds. It works out the waves for a kayak, a canoe, a SUP or a swimmer, and carries round dams and rapids.
+Polku routes a paddle or a swim across lakes and sea. It keeps off boat fairways where there’s room beside them and crosses them straight when it must, and goes round reeds, rocks and shallows. It works out the waves for a kayak, a canoe, a SUP or a swimmer, and carries round dams and rapids.
 
 ### Ride, paddle and run on one route
 
@@ -66,8 +66,8 @@ A paddling or swimming route goes over the water, not along the shore.
 
 - **Your craft.** Kayak, canoe, SUP and open-water swimming, each with its own choices
 - **Waves.** Waves estimated from the length of open water upwind
-- **Fairways and shallows.** Crosses shipping lanes straight, goes round reeds, stones and shallows
-- **Check on the water.** Check shows where the route crosses a fairway, and it keeps off no-entry zones
+- **Fairways and shallows.** Keeps off fairways where there’s room, crosses them straight when it must, and goes round reeds, stones and shallows
+- **Check on the water.** Check shows where the route follows a fairway, warns a swimmer at every crossing, and the route keeps off no-entry zones
 - **Carries and locks.** Carries round dams and rapids, goes through locks
 - **A chart on the map.** Depths, seamarks and live ship positions (AIS) on the map
 
