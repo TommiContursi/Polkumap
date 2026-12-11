@@ -343,7 +343,7 @@
     {
      "en": {
       "sell": "Road weather cameras",
-      "exact": "Road weather cameras, each with its live picture and the last 24 hours as a time-lapse"
+      "exact": "Road weather cameras, each with its live picture and the last {camera_history_h} hours as a time-lapse"
      },
      "fi": {
       "sell": "Kelikamerat",

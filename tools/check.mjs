@@ -58,9 +58,9 @@ export function check(site, { data = 'data', base = 'https://polkumap.com', read
   const features = JSON.parse(readFileSync(join(data, 'features.json'), 'utf8'));
   const entry = JSON.parse(readFileSync(join(data, 'entry.json'), 'utf8'));
   for (const [where, o, item] of claims(features)) {
-    const p = o.proof || {}, langs = Object.keys(o).filter((k) => k !== 'proof' && typeof o[k] === 'object');
+    const p = o.proof || {};
     if (![p.readme, p.anchor].every((v) => typeof v === 'string' && v.trim()) || /\/|\.md\b|https?:/.test(p.readme + p.anchor)) fail('claims', 'data/features.json', `${where}: no proof as {readme, anchor}, or a path or link in it`);
-    if (item) for (const l of langs) if (!o[l]?.sell || !o[l]?.exact) fail('claims', 'data/features.json', `${where}: no selling line and exact line in ${l}`);
+    if (item) for (const l of ['en', 'fi']) if (!o[l]?.sell || !o[l]?.exact) fail('claims', 'data/features.json', `${where}: no selling line and exact line in ${l}`);
   }
   if (!existsSync(readme) || !readFileSync(readme, 'utf8').includes(readmeSection(features, facts))) fail('readme', 'README.md', 'its feature section isn\'t data/features.json\'s: run node tools/check.mjs --readme');
   const credits = existsSync(join(data, 'credits.json')) ? JSON.parse(readFileSync(join(data, 'credits.json'), 'utf8')) : null;
