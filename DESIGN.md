@@ -62,7 +62,8 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 - **Every link into the map opens the page's own map:** its sport, layers and view from the page's `open` (or a
   picture's own), in the page's language, made by `map-link.html`; `tools/check.mjs` fails one in another language, with
   an id the map doesn't know, or with no sport on a sport page or a guide. **A screenshot is a link into the map** in the
-  state it shows, with Open the map ↗ in its top right corner (the arrow alone on a phone, clear of a guide's pins);
+  state it shows, with Open the map ↗ in its top right corner (the arrow alone on a phone, clear of a guide's pins), and
+  `tools/check.mjs` fails one that isn't;
   Routing's bench pictures stay a replay, with their own "Drag this route yourself in Polku" under them.
 - **A desktop screenshot never shows the planner at the bottom:** use `.shot-crop`, which keeps the map's top.
 - **Lakka is for the one action, the winning number and the marks that point the way:** a guide's step numbers and pins, the device's light.
