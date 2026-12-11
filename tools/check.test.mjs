@@ -145,10 +145,11 @@ test('a link into the map in another language than its page, or none from a Finn
   assert.deepEqual([...check(site({ '/about/index.html': { body: '<a href="/?lang=en">x</a>' }, '/fi/index.html': { body: '<a href="/?v=1&amp;r=abc&amp;lang=fi">x</a>' } }).site, { data: site().data })], []);
 });
 
-test('an unknown sport or layer, a key twice or a view that isn\'t #zoom/lat/lon fails entry; a good one passes', () => {
-  for (const href of ['/?sport=kayak', '/?layers=depthAreas,depth', '/?sport=mtb&amp;sport=paddle', '/?sport=paddle#helsinki', '/?sport=paddle#11/61.0'])
+test('an unknown sport or layer, a key twice or a view that isn\'t #zoom/lat/lon[/bearing/pitch] fails entry; a good one passes', () => {
+  for (const href of ['/?sport=kayak', '/?layers=depthAreas,depth', '/?sport=mtb&amp;sport=paddle', '/?sport=paddle#helsinki', '/?sport=paddle#11/61.0', '/?sport=mtb#15/62.2/25.6/330/60', '/?sport=mtb#15/62.2/25.6/30'])
     assert.deepEqual(rules(site({ '/about/index.html': { body: `<a href="${href}">x</a>` } })), ['entry'], href);
   assert.deepEqual(rules(site({ '/about/index.html': { body: '<a href="/?sport=paddle&amp;layers=depthAreas,fairways#11/61.0/25.6">x</a>' } })), []);
+  assert.deepEqual(rules(site({ '/about/index.html': { body: '<a href="/?sport=mtb#15/62.258/25.69/-30/60">x</a>' } })), []);
 });
 
 test('a sport page or a guide whose link into the map opens no sport (nor a shared route) fails entry', () => {

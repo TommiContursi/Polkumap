@@ -1,0 +1,68 @@
+{
+ "_note": "Each screenshot's map: the link that opens the map as the picture shows it, from every page the picture is on (an entry link with its view, or a shared route); the one step a visitor takes there to see what the picture shows, if any; and the hour the sun is at (at) and the map's settings (look: 3D, the hills' shadows, trail colours, base map), which the link doesn't carry yet; and its frame: a phone's screen (390 × 844), else a computer's (1440 × 900), of which rows keeps the top rows. A step that names a part of the screen keeps only that part. The pictures are retaken from these entries by a script, so a picture and its link stay the same map: change an entry and take its picture again. A picture not listed here is no link into the map.",
+ "uphill.webp": {
+  "open": "/?sport=mtb#15/62.258/25.69/-30/60",
+  "at": "2026-07-10T20:00+03:00",
+  "look": {
+   "trailColors": "up",
+   "terrain3d": true,
+   "hillShadows": true
+  }
+ },
+ "trails.webp": {
+  "open": "/?sport=mtb#15.3/61.512/23.815/20/45",
+  "at": "2026-07-10T19:30+03:00",
+  "look": {
+   "terrain3d": true,
+   "hillShadows": true
+  }
+ },
+ "phone-planner.webp": {
+  "open": "/?v=1&r=gklvJoigpCix%40qpBnFm%7CB&m=aa&a=mtb",
+  "frame": "phone"
+ },
+ "phone-roundtrip.webp": {
+  "open": "/?sport=mtb#12/61.498/23.761",
+  "step": "loops",
+  "frame": "phone"
+ },
+ "roundtrip.webp": {
+  "open": "/?sport=mtb#12.3/63.08/29.80/0/45",
+  "at": "2026-07-10T20:00+03:00",
+  "look": {
+   "terrain3d": true,
+   "hillShadows": true
+  },
+  "step": "loops"
+ },
+ "weather.webp": {
+  "open": "/?v=1&r=kfjvJkgbpCb%60%40juEfaAfcEzJfh%40&m=awa&a=gravel&s=gpu",
+  "step": "routeweather"
+ },
+ "water.webp": {
+  "open": "/?v=1&r=oycnJsuiwCnd%40keC&m=w&a=paddle"
+ },
+ "traffic.webp": {
+  "open": "/?sport=road#12.4/61.4985/23.77"
+ },
+ "vesi-hero.webp": {
+  "open": "/?v=1&r=oycnJsuiwCnd%40keC&m=w&a=paddle",
+  "rows": 700
+ },
+ "vesi-kartta.webp": {
+  "open": "/?v=1&r=oycnJsuiwCnd%40keC&m=w&a=paddle",
+  "rows": 436
+ },
+ "vesi-heads-up.webp": {
+  "open": "/?v=1&r=oycnJsuiwCnd%40keC&m=w&a=paddle",
+  "step": "crossing"
+ },
+ "vesi-saa.webp": {
+  "open": "/?v=1&r=oycnJsuiwCnd%40keC&m=w&a=paddle",
+  "step": "conditions"
+ },
+ "saa-kartta.webp": {
+  "open": "/?sport=paddle#8.2/60.75/24.6",
+  "step": "weather"
+ }
+}

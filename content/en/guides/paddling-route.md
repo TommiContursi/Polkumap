@@ -22,9 +22,9 @@ steps:
         - "The Finnish Transport Infrastructure Agency’s seamarks, tap for more"
         - "Kayak, canoe and SUP, each with its own choices"
       pins:
-        - [4.5, 18, "The route starts here. Before you go, make sure you can get on the water from the shore."]
-        - [30, 84, "Depth figures and contours help, but they aren’t an official chart."]
-        - [46.4, 23, "The seamarks are the Finnish Transport Infrastructure Agency’s. Tap one on the map to see what it is."]
+        - [30.8, 44.7, "The route starts here. Before you go, make sure you can get on the water from the shore."]
+        - [45.5, 94, "Depth figures and contours help, but they aren’t an official chart."]
+        - [55.3, 47, "The seamarks are the Finnish Transport Infrastructure Agency’s. Tap one on the map to see what it is."]
     - shot: "vesi-heads-up.webp"
       name: "See what the route crosses"
       line: "When the route has to cross a shipping lane, Polku takes it straight across and says where the crossing is. The map cannot tell you when to cross: check traffic and the applicable rules."
@@ -33,21 +33,21 @@ steps:
         - "A leg along paths, freehand or over the water"
         - "Check names the crossing and how to make it"
       pins:
-        - [16, 26.5, "{paddle_km} km, {paddle_min} min and {paddle_carry_m} m of carrying. A carry is the way the kayak goes over land."]
-        - [71.4, 27.5, "Over water draws the next leg over the water, and Follow paths draws it along the paths."]
-        - [49, 54, "The route crosses the Särkkä fairway at {paddle_fairway_km} km. Cross quickly and straight."]
+        - [75, 49, "{paddle_km} km and {paddle_min} min on the water, and {paddle_carry_m} m of carrying."]
+        - [73.5, 12.3, "Check gathers what the route meets. Open it to see how to make the crossing."]
+        - [81.5, 76.7, "The route crosses the Särkkä fairway at {paddle_fairway_km} km. Cross quickly and straight."]
     - shot: "vesi-saa.webp"
       name: "See the wind for the whole trip, the way back too"
       line: "The weather is for the time you reach each part of the route. A tailwind on the way out often means a headwind back."
       items:
-        - "The time you leave on an hour strip"
-        - "The conditions in words"
+        - "When you leave, or when you want to arrive"
+        - "The wind along the whole route"
         - "How much of the trip is into the wind"
         - "Best time to leave finds the hours you cross open water in small waves"
       pins:
-        - [36.7, 24.8, "The hour strip is when you leave. Drag it and the weather is worked out again for the whole route."]
-        - [43.5, 75.7, "The conditions in words: in this wind the route suits experienced paddlers."]
-        - [47.5, 95, "A headwind for {paddle_headwind_pct}% of the way. The way back can be another story."]
+        - [72, 8.6, "When you leave. Change it and the weather is worked out again for the whole route."]
+        - [53.6, 62.5, "The wind along the route, for the time you reach each part of it."]
+        - [86.5, 92.6, "A headwind for {paddle_headwind_pct}% of the way. The way back can be another story."]
     - shot: "saa-kartta.webp"
       name: "See the rain and wind on the map"
       line: "The map’s timeline shows moving wind, rain and temperature {timeline_h} hours ahead."

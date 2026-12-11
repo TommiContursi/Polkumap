@@ -22,9 +22,9 @@ steps:
         - "Väyläviraston merimerkit, napauttamalla lisätietoa"
         - "Kajakki, kanootti ja SUP, jokaiselle omat valinnat"
       pins:
-        - [4.5, 18, "Tässä reitti alkaa. Varmista ennen lähtöä, että rannasta pääsee vesille."]
-        - [30, 84, "Syvyysluvut ja -käyrät auttavat, mutta ne eivät ole virallinen merikartta."]
-        - [46.4, 23, "Merimerkit ovat Väylävirastolta. Napauta merkkiä kartalla, niin näet mikä se on."]
+        - [30.8, 44.7, "Tässä reitti alkaa. Varmista ennen lähtöä, että rannasta pääsee vesille."]
+        - [45.5, 94, "Syvyysluvut ja -käyrät auttavat, mutta ne eivät ole virallinen merikartta."]
+        - [55.3, 47, "Merimerkit ovat Väylävirastolta. Napauta merkkiä kartalla, niin näet mikä se on."]
     - shot: "vesi-heads-up.webp"
       name: "Katso, mitä reitti ylittää"
       line: "Kun reitin on pakko ylittää laivaväylä, Polku vie sen yli suoraan ja kertoo, missä ylitys on. Kartta ei näytä, milloin väylän voi ylittää: tarkista liikenne ja väistämissäännöt."
@@ -33,21 +33,21 @@ steps:
         - "Osuus polkuja pitkin, vapaalla kädellä tai veden yli"
         - "Tarkista kertoo väylän ylityksen ja ohjeen siihen"
       pins:
-        - [16, 26.5, "{paddle_km} km, {paddle_min} min ja {paddle_carry_m} m kantoa. Kanto tarkoittaa matkaa, jonka kajakki kulkee maitse."]
-        - [71.4, 27.5, "Over water piirtää seuraavan osuuden veden yli ja Follow paths polkuja pitkin."]
-        - [49, 54, "Reitti ylittää Särkän väylän {paddle_fairway_km} km:n kohdalla. Ylitä nopeasti ja suoraan."]
+        - [75, 49, "{paddle_km} km ja {paddle_min} min vesillä, kantoa {paddle_carry_m} m."]
+        - [73.5, 12.3, "Tarkista kokoaa, mitä reitillä on vastassa. Avaa se, niin näet, miten väylän yli mennään."]
+        - [81.5, 76.7, "Reitti ylittää Särkän väylän {paddle_fairway_km} km:n kohdalla. Ylitä nopeasti ja suoraan."]
     - shot: "vesi-saa.webp"
       name: "Katso tuuli koko matkalle, myös paluulle"
       line: "Sää lasketaan sille ajalle, kun olet kussakin reitin kohdassa. Menomatkan myötätuuli tarkoittaa usein paluuta vastatuuleen."
       items:
-        - "Lähtöaika tuntinauhalla"
-        - "Olot kerrottuna sanoin"
+        - "Lähtöaika tai aika, jolloin haluat olla perillä"
+        - "Tuuli koko reitin matkalta"
         - "Kuinka suuri osa matkasta on vastatuulta"
         - "Paras lähtöaika etsii tunnit, jolloin ylität selät pienissä aalloissa"
       pins:
-        - [36.7, 24.8, "Tuntinauha on lähtöaikasi. Vedä sitä, niin sää lasketaan uudelleen koko reitille."]
-        - [43.5, 75.7, "Olot sanoina: tällä tuulella reitti sopii kokeneille melojille."]
-        - [47.5, 95, "Vastatuulta {paddle_headwind_pct} % matkasta. Paluu voi olla eri tarina kuin meno."]
+        - [72, 8.6, "Lähtöaikasi. Vaihda se, niin sää lasketaan uudelleen koko reitille."]
+        - [53.6, 62.5, "Tuuli reitin varrella juuri silloin, kun olet kussakin kohdassa."]
+        - [86.5, 92.6, "Vastatuulta {paddle_headwind_pct} % matkasta. Paluu voi olla eri tarina kuin meno."]
     - shot: "saa-kartta.webp"
       name: "Katso sade ja tuuli kartalta"
       line: "Kartan aikajana näyttää {timeline_h} tuntia eteenpäin liikkuvan tuulen, sateen ja lämpötilan."
