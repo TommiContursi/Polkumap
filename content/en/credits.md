@@ -4,11 +4,11 @@ description: "Explore the features of Polku, a free worldwide outdoor map and ro
 translationKey: "credits"
 layout: "plain"
 kind: "Polku"
-h1: "The story behind Polku"
+h1: "About Polku"
 lede: "Polku is a free outdoor map and multi-sport route planner that brings detailed maps, weather forecasts and trip planning together. It works worldwide in your browser, with nothing to install and no account."
 ---
 
-I'm Tommi Contursi, and I build Polku in my spare time. It brings together quite a few of my interests, from the outdoors and maps to technology and graphic design. I originally set out to make a better trail map for myself, but it grew into something considerably more ambitious rather quickly.
+I'm Tommi Contursi, and Polku is my independent project, bringing together quite a few of my interests: the outdoors, maps, technology, graphic design and building new things. The original idea was to make a better trail map for myself, but it grew into something considerably more ambitious rather quickly.
 
 ## How it all started
 
