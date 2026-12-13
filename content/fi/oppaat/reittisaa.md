@@ -37,7 +37,7 @@ Tarkoitus ei ole vain löytää päivää, jolloin sääennusteessa ei ole sadet
 
 Melonnassa tuulen suunta vaikuttaa paljon enemmän kuin pelkkä tuulen nopeus. Saaren suojassa ja avoimella selällä olosuhteet voivat olla samanaikaisesti hyvin erilaiset.
 
-Alla oleva kuvakaappaus on tallennettu 2026-12-11. Esimerkkireitti on {paddle_km} km pitkä. Kuvassa vastatuulta on arvioitu olevan {paddle_headwind_pct} prosentilla matkasta, tuulen nopeus on {paddle_wind_ms} m/s ja puuskissa {paddle_gusts_ms} m/s. Kyseessä on esimerkki aiemmasta ennusteesta, ei ajantasainen arvio Suomenlinnan olosuhteista.
+Alla olevan kuvakaappauksen luvut on dokumentoitu 2026-12-11. Esimerkkireitti on {paddle_km} km pitkä. Kuvassa vastatuulta on arvioitu olevan {paddle_headwind_pct} prosentilla matkasta, tuulen nopeus on {paddle_wind_ms} m/s ja puuskissa {paddle_gusts_ms} m/s. Kyseessä on esimerkki aiemmasta ennusteesta, ei ajantasainen arvio Suomenlinnan olosuhteista.
 
 ![Suomenlinnan melontareitin sääennusteen esimerkki, jossa näkyvät vastatuulen osuus ja tuulen nopeus](vesi-saa.webp)
 
