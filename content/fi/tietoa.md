@@ -4,11 +4,11 @@ description: "Tutustu maksuttoman ulkoilukartan ja reittisuunnittelijan ominaisu
 translationKey: "credits"
 layout: "plain"
 kind: "Polku"
-h1: "Polun tarina"
+h1: "Tietoa Polusta"
 lede: "Polku on maksuton ulkoilukartta ja usean lajin reittisuunnittelija, joka yhdistää yksityiskohtaiset kartat, sääennusteet ja retkien suunnittelun. Se toimii selaimessa kaikkialla maailmassa ilman asennusta tai käyttäjätiliä."
 ---
 
-Olen Tommi Contursi ja kehitän Polkua omalla ajallani. Projektissa yhdistyy aika monta kiinnostuksenkohdettani ulkoilusta ja kartoista teknologiaan ja graafiseen suunnitteluun. Alun perin ajattelin tekeväni itselleni paremman polkukartan, mutta aika nopeasti projektista kasvoi jotain huomattavasti kunnianhimoisempaa.
+Olen Tommi Contursi, ja Polku on itsenäinen projektini, jossa yhdistyvät aika monet omista kiinnostuksenkohteistani: ulkoilu, kartat, teknologia, graafinen suunnittelu ja uusien asioiden rakentaminen. Alun perin ajatuksena oli tehdä itselleni parempi polkukartta, mutta aika nopeasti projektista kasvoi jotain huomattavasti kunnianhimoisempaa.
 
 ## Mistä kaikki sai alkunsa?
 
