@@ -1,24 +1,136 @@
 ---
-title: "About Polku, and the open data it uses | Polku"
-description: "Polku is a free outdoor map and route planner for Finland, made by Tommi Contursi. Here is every data source and service it uses, with their licences."
+title: "About Polku | Tommi Contursi"
+description: "Why Tommi Contursi is building Polku, a free worldwide outdoor map and route planner, and where he wants to take it."
 translationKey: "credits"
 layout: "plain"
 kind: "Polku"
 h1: "About Polku"
-lede: "Polku is a free outdoor map and multi-sport route planner for Finland. It works in your browser, on your phone or computer, with nothing to install and no account."
+lede: "Polku is a free outdoor map and multi-sport route planner that brings detailed maps, weather forecasts and trip planning together. It works worldwide in your browser, with nothing to install and no account."
 ---
 
-## Who makes it
+I'm Tommi Contursi, and Polku is my independent project, bringing together quite a few of my interests: the outdoors, maps, technology, graphic design and building new things. The original idea was to make a better trail map for myself, but it grew into something considerably more ambitious rather quickly.
 
-Polku is an independent project made by Tommi Contursi. It grew out of planning outdoor trips with several apps and maps at once, and brings detailed trail maps, multi-sport routes, the weather at the times you’ll be out and water routes together in one browser app.
+## How it all started
 
-## Where it works
+I'm into mountain biking, gravel and road cycling, climbing and spending time outdoors. Maps have fascinated me for a long time, even when I'm not planning a particular trip. I quite often find myself just exploring new areas, trails and waterways on a map and looking for interesting places I'd like to visit someday.
 
-Polku is made for Finland. Its own trail data covers Sweden, Norway and Estonia too, Norway has Kartverket’s maps and sea chart, and the forecast comes from the Finnish Meteorological Institute in Finland, Sweden, Norway, Denmark and the Baltic countries, and from Open-Meteo beyond them.
+I started contributing to OpenStreetMap in 2010, when even Espoo was still largely a blank space on the map. I recorded my own routes with GPS devices and used the GPX tracks to fill in the map. Mountain biking in particular led me to map a lot of trails and their characteristics. A couple of years ago I also made [a mountain biking map style for the JOSM editor](https://github.com/TommiContursi/MTB-TrailMap-JOSM-Style), which makes it easier to see technical difficulty, uphill grades, width, visibility and surface when editing the map, as well as which trails are still missing that information.
 
-## Contact
+Over the years I've used a number of excellent mapping, routing and weather services, including Trailmap, Strava, Komoot, Windy.app, Orca and the maps of the National Land Survey of Finland. Each has its strengths, but I often ended up using several of them to plan a single trip. Quite often one service had a great feature that I wished I could combine with another service's map or route planner. Sometimes I also wondered why a feature that seemed particularly useful to me didn't really exist anywhere.
 
-Found a problem, or have an idea? [Tell us on GitHub](https://github.com/TommiContursi/Polkumap/issues/new/choose): the form asks for what’s needed. In the map, use **Settings → About Polku → Report a problem**.
+When paddling, my needs were a little different from cycling. I wanted to see the route, depths and fairways on the same map, and find out which way the wind would be blowing by the time I reached open water. An ordinary weather forecast tells you how the wind changes throughout the day, but when planning a trip I'm more interested in what that means at the particular place I'm heading to. What if I left an hour later, went around an island the other way or took a longer break? Would I have less of a headwind on the way back? How would the wind affect my speed, and how would that in turn affect the conditions I'd encounter later?
+
+The more I thought about these things, the more ideas I had about what could be done by combining map data, route planning and weather forecasts. I also began wondering why I couldn't plan a trip lasting several days, involving several different sports, on the very same map.
+
+## A bit about me and how Polku is built
+
+I made my first computer games in 1999 when I was twelve and started my first job in graphic design at fifteen. Since then I've worked in media, graphic design, web services and digital products. I have a master's degree in economics and business administration, specialising in information systems science, and I've worked at Nordic Business Forum since 2017, where I now head digital development and IT. Although I still get to do plenty of interesting things with technology at work, the development of AI, and particularly AI coding agents, reignited my enthusiasm for building products of my own.
+
+I currently build Polku mainly with OpenAI Codex, Claude Code and Google Antigravity. I want to be open about that, even though I know the use of AI in software development is a bit of a red flag for some people. That's fine. I find it one of the most interesting developments in software engineering in a long time, and Polku has been an excellent way to learn firsthand what can be done with this approach.
+
+With today's tools, it's fairly easy to put together a map application in fifteen minutes that looks impressive in a screenshot. You can add map layers, a weather forecast, a route planner and a nice interface. What takes considerably more time is getting all those things to actually work, to work together, and to work well when someone uses the application in a way you hadn't initially anticipated. There's even more work involved if you want to build something for which there isn't an existing solution.
+
+Polku's water routing, terrain characteristics calculated from different datasets, offline functionality and weather along a route, for instance, involve quite a lot that can't be solved simply by adding a map layer or connecting to an existing API. There's algorithm development, processing large geospatial datasets, experimenting with different technical approaches, testing, and quite often rebuilding things that already work when a better way of doing them becomes apparent.
+
+I find it unlikely that even large software companies will develop their products without these tools in the future. I believe AI-assisted development will very quickly become an ordinary part of professional software engineering. What I find particularly interesting is that I can now build things in my spare time that would previously have required a very different level of resources.
+
+The first release of Polku was on 2026-10-12. By 2026-10-14 it could already plan trips combining different sports, with stops and overnight stays across several days. In a couple of months the nature of the project has changed quite a bit: I've built geospatial data infrastructure, developed water routing, incorporated national map datasets and spent a great deal of time making existing features faster and testing them. You can follow the development in [Polku's changelog](/en/changelog/).
+
+Polku currently takes up practically all my spare time. Fortunately, it's a project I genuinely enjoy working on. Whenever I get something interesting working, I usually come up with several more ideas for things I could do with it.
+
+## What can you do with one map?
+
+Imagine cycling to the shore of a lake, paddling around the islands, spending the night on one of them and going for a run the following morning before continuing your trip. In Polku you can plan the entire trip together. Each leg can have its own sport, route style and speed, and you can include stops, changeovers and overnight stays. Polku works out when you're likely to reach each place, helps you find somewhere to spend the night and shows the weather forecast along the way.
+
+One of the things I'm particularly excited about is combining route planning with the weather. Polku looks at the forecast for when you're actually expected to reach each point along your route, and the wind can in turn affect your estimated speed. You can compare departure times to see when you'd encounter the least rain, headwind, waves or other unfavourable conditions for your particular sport. You can also plan around when you'd like to arrive, or find out how much of your trip would take place after dark.
+
+I've developed a separate routing engine for travelling on water, which takes into account exposure to wind, estimated waves, depths, obstacles, fairways, reeds and rapids where the relevant data is available. You can adjust the routing to your craft and preferences, and the route can also include carries over land. When paddling it often makes sense to stay close to the shore or take advantage of the shelter provided by islands, so water routing presents quite a few interesting problems to solve. Use official nautical charts and assess the actual conditions on the water before setting out.
+
+When mountain biking, routing can take account of technical trail difficulty, uphill grades and different road and trail surfaces. You can inspect the route on an interactive elevation profile and colour it by different characteristics. That lets you see what sort of terrain you'll encounter, where the steepest climbs are or how much of the trip is on paved roads.
+
+You can also draw a route freehand or trace existing trails with your finger. Different legs can have different route styles, and you can compare alternatives or reshape the route by dragging it on the map. If you haven't got a particular destination in mind, you can ask Polku to suggest round trips based on your preferred length, duration, terrain and other preferences. I particularly like the idea that a tool like this can help you discover new trails even in an area you've been exploring for years.
+
+You can save planned routes on your device, share them with a link or export them as GPX files for other apps and sports devices. Polku also supports importing KML files and exporting FIT courses. Maps, routes and routing data can be downloaded to your device for use in areas without a connection.
+
+## A map that's interesting to explore
+
+I want Polku's map to be interesting to use even when you're not planning a particular trip. You can explore detailed topographic maps, aerial imagery, contours at metre intervals, terrain gradients, different forest types, waterways, buildings and natural features. You can switch to a three-dimensional view and explore the Norwegian mountains, the fells around Kilpisjärvi or the landscapes of Koli in a very different way from a traditional flat map.
+
+One particularly fun feature is calculating the position of the sun and the shadows it casts. You can see how the landscape is illuminated at different times of day and how hills, trees and buildings affect where the sunlight falls. It's useful for choosing a place to stop, planning photography or just exploring the map. After dark you can see which streets and trails are lit, and check sunrise and sunset times.
+
+Polku shows animated wind, rain radar, lightning, snow conditions, vessel traffic and road conditions. In winter you can look for ski tracks, paths maintained in winter, snowmobile trails and ice roads. Snow data can also be used to visualise the landscape and assess conditions along a route. The map includes lean-tos, wilderness huts, campfire sites, springs, swimming spots, official outdoor routes and many other places useful to people spending time outdoors.
+
+What I find particularly interesting is the new information that can be derived by combining datasets. Elevation data can be used to calculate the gradient of a trail even where that information hasn't been explicitly mapped in OpenStreetMap. Combined with information on its surface and technical difficulty, that gives you a much better idea of what the trail might be like to ride. The same map can also show trails from the National Land Survey of Finland that haven't yet been mapped in OpenStreetMap.
+
+You can select a trail, road, lake or other map feature to find out what's known about it. I think it's important that people can distinguish mapped information from estimates and see where data is missing. A blank spot on a map doesn't necessarily mean there's nothing there. That's something I've become quite familiar with over the years of contributing to OpenStreetMap.
+
+## What kind of service do I want to build?
+
+I've set myself quite an ambitious goal with Polku. When I start working on a feature, I want to find out how it could be done better than in any other comparable service. I don't really see much point in building another map service if the goal is simply to reproduce what's already been done. It's far more interesting to explore what we can do differently with today's technology, and what we can build that previously wasn't practical or possible.
+
+Routing speed is a good example. Polku runs the BRouter routing engine directly on your device using WebAssembly. In my measurements on a Samsung Galaxy S26 Ultra, a ten-kilometre leg took around {about_phone_route_min}–{about_phone_route_max} seconds to calculate. In December tests, calculating a road cycling route from Helsinki to Oulu on Polku's own routing server went from about {about_long_route_before} seconds to {about_long_route_after} seconds. When editing a mountain bike route from Leppävaara to Nuuksio, calculating the temporary line as a waypoint was dragged went from around {about_drag_before} seconds to {about_drag_after_ms} milliseconds once the area's routing data was prepared on the device. The final route is calculated when you let go. Improvements like these make it possible to interact with a route in a very different way from a planner where you have to wait for a server response after every change.
+
+Similarly, adding a new country to Polku doesn't simply mean displaying a map of that country. I want people to be able to find interesting places and trails, plan routes, use local map data and have as smooth an experience as in Finland. When adding a sport, the interesting part is figuring out what people who practise it actually need. Mountain bikers, road cyclists, paddlers and hikers have quite different ideas of what makes a good route.
+
+One of the biggest design challenges is making all this work while keeping the service easy to use. I'd like Polku to be as useful to someone planning their first outdoor trip as to an experienced adventurer planning a week-long hike or a multi-sport expedition. A versatile application shouldn't mean that everyone has to learn dozens of features and settings. This is where I get to draw on a lot of my previous experience in graphic design, user interfaces and digital product development.
+
+Although Polku already has quite a few features, the number of features in itself isn't a particularly interesting measure to me. I'd rather spend a week making an existing feature excellent than add ten new ones in that time that only sort of work.
+
+## Why is Polku free?
+
+I've been contributing to OpenStreetMap since the days when entire residential areas and huge numbers of roads and trails were still missing from the map. When I think about what OpenStreetMap looked like then and everything that can be done with its data now, the progress has been quite incredible. Much of that is thanks to volunteers who have spent their own time building a shared map.
+
+Many commercial mapping and outdoor services now use that same open data. With a background in economics and business administration, I understand the business opportunities in a service like this, how it could be commercialised and how money could be made through subscriptions and paid features. I also understand that developing and maintaining a high-quality service costs money, and using open data doesn't mean that everything built on top of it has to be free.
+
+I've paid for several different outdoor, mapping and weather services myself over the years. At times it's felt a little absurd how many separate paid subscriptions you might need to have decent topographic maps, versatile route planning, detailed weather information and the ability to use maps offline. Putting features that can matter to someone's safety outdoors behind a paywall goes quite strongly against my own values. I wouldn't want to build that kind of service myself.
+
+Polku is first and foremost a hobby for me. Although it currently takes up almost all my spare time and I pay for its servers, domains and other development costs myself, the idea isn't all that different from how I used to spend my spare time contributing to OpenStreetMap. I was spending my time building something that anyone could use then, too. Now I can do much the same thing in a slightly different way, drawing on the skills I've acquired over the years and the technology available today.
+
+I'd love it if Polku helped someone discover a new hobby, venture out to explore new places or plan a trip for which they'd previously have needed several paid services. I don't think exploring the outdoors, finding your way and staying safe should depend on your income.
+
+Polku's essential features will remain free and accessible to everyone without an account.
+
+## What can we do with open data?
+
+Besides OpenStreetMap, Polku uses a number of open mapping, weather and geospatial datasets. We're in a rather fortunate position in Finland in this respect. The National Land Survey, Finnish Meteorological Institute, Finnish Environment Institute, Finnish Transport Infrastructure Agency, Fintraffic and the University of Jyväskylä's LIPAS service provide an enormous amount of useful data. Similar datasets are available in many other countries.
+
+I really enjoy exploring what data is available and what could be done by combining it. Many of Polku's features involve using information collected for different purposes together in ways the individual data providers might not have considered. Getting familiar with a new dataset quite often gives me ideas for entirely new features.
+
+There's also a lot of open-source technology behind Polku, including MapLibre and BRouter. While developing it I've built tools of my own for automatically processing and distributing large geospatial datasets. Over time I'd like to contribute more to the wider geospatial community, whether that's through better map data, mapping tools, reusable algorithms or work on existing open-source projects.
+
+It's worth remembering how many people's work goes into a service like Polku. Although I'm developing the application myself, much of what makes it possible is the work that countless other people have put into open map data, research and technology over the years.
+
+You'll find the details of the datasets, technologies and their licences at the end of this page.
+
+## Where do I want to take Polku?
+
+In the long run I'd like to build one service you can use at every stage of spending time outdoors. From the moment you start wondering where you might go next, through discovering places, planning a route, checking the conditions, navigating and recording your activity, to exploring your own trips and experiences afterwards.
+
+I'm interested in things like using your past trips to discover areas you haven't explored yet, or using your actual speeds in different terrain and conditions to plan future routes. It would be great if the service could gradually learn the sorts of routes you like and what a realistic pace for you is in different terrain. Exploring your previous trips on a personal heatmap might also inspire you to explore somewhere new.
+
+I want to develop offline use, navigation, three-dimensional maps, water sports, winter sports, mobile apps and integrations with Garmin, Strava and other outdoor services further. There's still a lot of interesting potential in water sports in particular, such as tides, currents, worldwide bathymetry and different weather models.
+
+Polku already works worldwide. I've put particular effort into the availability, detail and performance of map data in Finland, Sweden, Norway and Estonia. Polku distributes geospatial datasets for those countries from its own servers, making the map faster and less dependent on outside services. Alongside worldwide datasets, Polku also draws on national and local sources, such as the National Land Survey's topographic map in Finland and Kartverket's maps in Norway.
+
+One of the most interesting aspects of developing a worldwide mapping service is exploring what open datasets are available in different countries. I don't want to simply display the same global map everywhere if local sources can provide much more detailed and useful information. Terrain, conditions and ways of spending time outdoors vary enormously around the world. It's precisely these differences that make the development interesting.
+
+Polku already has a lot of features and combinations of features that I'd previously wished for in the map services I used. At the same time I feel like I'm only beginning to discover what's possible with a service like this. The more I learn about different datasets, technologies and the ways people spend time outdoors, the more ideas I get. That's one of my favourite things about the project.
+
+## Feedback and ideas
+
+I'd really love to hear about other people's experiences with Polku, ideas for new features, suggestions for map data and feedback on things that could be done better. Although I'm developing Polku myself, I don't want to develop it solely from my own perspective. People who practise different sports and spend time in different environments have a wealth of experience and knowledge that I don't have.
+
+It would be particularly nice to hear if Polku helped you discover a new place, led you to an interesting trip or allowed you to replace a service you'd previously used. Or if you've ever used another mapping service and wondered why something couldn't be done better. That's how the whole idea for Polku came about in the first place.
+
+I hope you enjoy using Polku outdoors as much as I enjoy building it.
+
+**Tommi Contursi**
+
+[GitHub](https://github.com/TommiContursi) · [LinkedIn](https://fi.linkedin.com/in/tommicontursi/) · [feedback@polkumap.com](mailto:feedback@polkumap.com)
+
+**[Explore Polku](/)**
+
+Found a problem or have an idea? [Tell me on GitHub](https://github.com/TommiContursi/Polkumap/issues/new/choose) or select **Settings → About Polku → Report a problem** on the map.
 
 ## The data Polku uses
 
