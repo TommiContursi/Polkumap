@@ -69,7 +69,7 @@
           {{- end }}{{ end }}
         </div>
         <p class="note">{{ partial "facts.html" (dict "s" $p.speed.note) }}</p>
-        <dl class="stats">
+        <dl class="stats" id="routing-results">
           {{- range $p.speed.stats }}
           <div><dt>{{ .label }}</dt><dd><b>{{ partial "facts.html" (dict "s" .figure) | safeHTML }}</b></dd><dd class="sub">{{ partial "facts.html" (dict "s" .sub) }}</dd></div>
           {{- end }}
