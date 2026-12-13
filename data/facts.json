@@ -64,5 +64,11 @@
  "marked_route_kinds": {"value": 11, "counted": "2026-12-11", "source": "Polku's README, Maps and trails: hiking, MTB, cycling, paddling, water trekking, walking, nature, fitness and multi-use routes, ski tracks and snowmobile routes from LIPAS"},
  "lean_tos": {"value": 3004, "counted": "2026-12-11", "source": "LIPAS, lean-tos, kotas and shelters (type 301), in Polku’s copy of LIPAS built 2026-12-09"},
  "wilderness_huts": {"value": 172, "counted": "2026-12-11", "source": "LIPAS, wilderness huts (type 302), in Polku’s copy of LIPAS built 2026-12-09"},
- "lodges": {"value": 80, "counted": "2026-12-11", "source": "LIPAS, outdoor and ski lodges (type 304), in Polku’s copy of LIPAS built 2026-12-09"}
+ "lodges": {"value": 80, "counted": "2026-12-11", "source": "LIPAS, outdoor and ski lodges (type 304), in Polku’s copy of LIPAS built 2026-12-09"},
+ "about_phone_route_min": {"value":0.02,"counted":"2026-12-13","source":"Tommi Contursi’s public GitHub profile README, a 10 km leg on Samsung Galaxy S26 Ultra, lower end of the measured range"},
+ "about_phone_route_max": {"value":0.5,"counted":"2026-12-13","source":"Tommi Contursi’s public GitHub profile README, same test, upper end"},
+ "about_long_route_before": {"value":40,"counted":"2026-12-12","source":"Polku’s published changelog, Helsinki to Oulu by road cycling, previous server routing time in seconds"},
+ "about_long_route_after": {"value":0.6,"counted":"2026-12-12","source":"Polku’s published changelog, same test, server routing time in seconds after optimisation"},
+ "about_drag_before": {"value":2.7,"counted":"2026-12-12","source":"Polku’s published changelog, Leppävaara to Nuuksio MTB, median time for the line while dragging on a laptop before optimisation, seconds"},
+ "about_drag_after_ms": {"value":5,"counted":"2026-12-12","source":"Polku’s published changelog, same test with prepared routing data on device, median time for the line while dragging, milliseconds"}
 }
