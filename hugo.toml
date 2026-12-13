@@ -39,6 +39,11 @@ name = "Planning a paddling route"
 pageRef = "/guides/paddling-route"
 weight = 1
 [[languages.en.menus.main]]
+parent = "guides"
+name = "Route weather and departure times"
+pageRef = "/guides/route-weather"
+weight = 2
+[[languages.en.menus.main]]
 identifier = "polku"
 name = "Polku"
 weight = 3
@@ -104,6 +109,11 @@ parent = "guides"
 name = "Melontareitin suunnittelu"
 pageRef = "/oppaat/melontareitti"
 weight = 1
+[[languages.fi.menus.main]]
+parent = "guides"
+name = "Reittisää ja paras lähtöaika"
+pageRef = "/oppaat/reittisaa"
+weight = 2
 [[languages.fi.menus.main]]
 identifier = "polku"
 name = "Polku"
