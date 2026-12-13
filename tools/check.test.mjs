@@ -108,12 +108,11 @@ test('an event handler, a javascript: link or a link to a page that isn\'t built
   assert.ok(rules(site({ '/about/index.html': { body: '<a href="/route/abc">A route</a>' } })).includes('open-link'));
 });
 
-test('an unlinked first Polku (the <h1>, or the lede when the <h1> doesn\'t name it) or footer name fails name', () => {
+test('editorial mentions may be unlinked; the footer still identifies Polku with its map', () => {
   const lede = (s) => `<h1>Plan a route</h1><p class="lede">${s}</p>`;
-  assert.ok(rules(site({ '/about/index.html': { h1: '<h1>About Polku</h1>' } })).includes('name'));
-  assert.ok(rules(site({ '/fi/index.html': { h1: lede('Kun vedät, Polku laskee. <a href="https://polkumap.com/">Polku</a>') } })).includes('name'));
+  assert.ok(!rules(site({ '/about/index.html': { h1: '<h1>About Polku</h1>' } })).includes('name'));
+  assert.ok(!rules(site({ '/fi/index.html': { h1: lede('Kun vedät, Polku laskee. <a href="https://polkumap.com/">Polku</a>') } })).includes('name'));
   assert.ok(rules(site({ '/about/index.html': { foot: 'Polku (polkumap.com) is free.' } })).includes('name'));
-  assert.deepEqual([...check(site({ '/fi/index.html': { h1: lede('Kun vedät, <a href="https://polkumap.com/">Polku</a> laskee. Polku') } }).site, { data: site().data })], []);
 });
 
 test('a language link to another page than the translation, or none, fails switch; an outside source with hreflang passes', () => {

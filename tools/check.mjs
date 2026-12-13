@@ -21,8 +21,7 @@
 //              English one), with only the sports and layers in data/entry.json, each key once, and a view only as
 //              #zoom/lat/lon, or with its turn and tilt, #zoom/lat/lon/bearing/pitch (a bearing from -180 to 180); from a sport page or a guide (<main data-layout>) it opens a sport, or a shared route (?r=);
 //              and every screenshot (a .screen's or a .shot's picture) is such a link
-//   name       the footer's "Polku (polkumap.com)" and a page's first mention of Polku (in its <h1> if that names Polku,
-//              else in its lede) link to the map, https://polkumap.com/
+//   name       the footer's "Polku (polkumap.com)" links to the map, https://polkumap.com/
 //   redirects  /_p/redirects is there, and each of its lines is "<from> <to> 301": <to> a built page, <from> neither a
 //              built page nor a path the map uses
 //   paths      nothing is built outside the pages' prefix, the pages' own folders or the map's reserved paths
@@ -92,9 +91,8 @@ export function check(site, { data = 'data', base = 'https://polkumap.com', read
     const h1 = (html.match(/<h1[\s>]/g) || []).length;
     if (h1 !== 1) fail('one-h1', file, `${h1} <h1> elements`);
     const part = (re) => (html.match(re) || [])[1];
-    const head = part(/<h1[^>]*>([\s\S]*?)<\/h1>/), lede = part(/<p class="lede">([\s\S]*?)<\/p>/), foot = part(/<footer[^>]*>([\s\S]*?)<\/footer>/);
-    const first = head && NAME.test(head.replace(/<[^>]*>/g, '')) ? ['<h1>', head] : ['lede', lede];
-    for (const [where, s] of [first, ['footer', foot]]) if (s && !linked(s)) fail('name', file, `the ${where}'s first Polku isn't a link to https://polkumap.com/`);
+    const foot = part(/<footer[^>]*>([\s\S]*?)<\/footer>/);
+    if (foot && !linked(foot)) fail('name', file, "the footer's Polku isn't a link to https://polkumap.com/");
     const canon = tags(html, 'link').find((t) => attr(t, 'rel') === 'canonical');
     if (!canon || attr(canon, 'href') !== url) fail('canonical', file, `canonical ${canon ? attr(canon, 'href') : 'missing'}, not ${url}`);
 

@@ -46,6 +46,10 @@ comments are public the moment they are pushed.
   writes at work: full, ordinary sentences that sound natural said aloud,
   with the usual word for a thing, the one other apps use.
 - **Polku's words are in [CONTEXT.md](CONTEXT.md):** use them.
+- **Links are editorial:** connect Polku's name to its map where useful; link
+  named projects, people and sources, and prefer relevant views, example routes
+  and guides. Make passages understandable in context. No required first
+  mention, link count or mechanical heading link. Keep natural prose intact.
 - **Never quote the user's chat messages** in the repository, issues or PRs.
   Write what they asked for as a plan or an idea.
 - Dates as dates (2026-12-10), never "today" or "last week".
