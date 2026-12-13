@@ -1,14 +1,14 @@
 ---
-title: "About Polku | Tommi Contursi"
-description: "Why Tommi Contursi is building Polku, a free worldwide outdoor map and route planner, and where he wants to take it."
+title: "About Polku | Free Outdoor Map and Route Planner"
+description: "Explore the features of Polku, a free worldwide outdoor map and route planner, and learn why Tommi Contursi is building it."
 translationKey: "credits"
 layout: "plain"
 kind: "Polku"
-h1: "About Polku"
+h1: "The story behind Polku"
 lede: "Polku is a free outdoor map and multi-sport route planner that brings detailed maps, weather forecasts and trip planning together. It works worldwide in your browser, with nothing to install and no account."
 ---
 
-I'm Tommi Contursi, and Polku is my independent project, bringing together quite a few of my interests: the outdoors, maps, technology, graphic design and building new things. The original idea was to make a better trail map for myself, but it grew into something considerably more ambitious rather quickly.
+I'm Tommi Contursi, and I build Polku in my spare time. It brings together quite a few of my interests, from the outdoors and maps to technology and graphic design. I originally set out to make a better trail map for myself, but it grew into something considerably more ambitious rather quickly.
 
 ## How it all started
 
@@ -26,15 +26,15 @@ The more I thought about these things, the more ideas I had about what could be 
 
 I made my first computer games in 1999 when I was twelve and started my first job in graphic design at fifteen. Since then I've worked in media, graphic design, web services and digital products. I have a master's degree in economics and business administration, specialising in information systems science, and I've worked at Nordic Business Forum since 2017, where I now head digital development and IT. Although I still get to do plenty of interesting things with technology at work, the development of AI, and particularly AI coding agents, reignited my enthusiasm for building products of my own.
 
-I currently build Polku mainly with OpenAI Codex, Claude Code and Google Antigravity. I want to be open about that, even though I know the use of AI in software development is a bit of a red flag for some people. That's fine. I find it one of the most interesting developments in software engineering in a long time, and Polku has been an excellent way to learn firsthand what can be done with this approach.
+I currently build Polku mainly with OpenAI Codex, Claude Code and Google Antigravity. I want to be open about that, even though I know not everyone is enthusiastic about using AI to develop software. That's fine. I find it one of the most interesting developments in software engineering in a long time, and Polku has been an excellent way to learn firsthand what can be done with this approach.
 
-With today's tools, it's fairly easy to put together a map application in fifteen minutes that looks impressive in a screenshot. You can add map layers, a weather forecast, a route planner and a nice interface. What takes considerably more time is getting all those things to actually work, to work together, and to work well when someone uses the application in a way you hadn't initially anticipated. There's even more work involved if you want to build something for which there isn't an existing solution.
+With today's tools, it's fairly easy to put together a map application in fifteen minutes that looks impressive in a screenshot. You can add map layers, a weather forecast, a route planner and a nice interface. What takes considerably more time is getting the features to work well together, including when someone uses the application in a way you hadn't initially anticipated. There's even more work involved if you want to build something for which there isn't an existing solution.
 
 Polku's water routing, terrain characteristics calculated from different datasets, offline functionality and weather along a route, for instance, involve quite a lot that can't be solved simply by adding a map layer or connecting to an existing API. There's algorithm development, processing large geospatial datasets, experimenting with different technical approaches, testing, and quite often rebuilding things that already work when a better way of doing them becomes apparent.
 
-I find it unlikely that even large software companies will develop their products without these tools in the future. I believe AI-assisted development will very quickly become an ordinary part of professional software engineering. What I find particularly interesting is that I can now build things in my spare time that would previously have required a very different level of resources.
+I believe AI coding agents are already part of the development process at many large software companies, and their use will quickly become more commonplace. For me, the exciting part is being able to build things in my spare time that would previously have required a very different level of resources.
 
-The first release of Polku was on 2026-10-12. By 2026-10-14 it could already plan trips combining different sports, with stops and overnight stays across several days. In a couple of months the nature of the project has changed quite a bit: I've built geospatial data infrastructure, developed water routing, incorporated national map datasets and spent a great deal of time making existing features faster and testing them. You can follow the development in [Polku's changelog](/en/changelog/).
+The first version of Polku was released on 2026-10-12. By 2026-10-14 it could already plan trips combining different sports, with stops and overnight stays across several days. During the first two months I also built geospatial data infrastructure, developed water routing, incorporated national map datasets and spent a great deal of time making existing features faster and testing them. You can follow the development in [Polku's changelog](/en/changelog/).
 
 Polku currently takes up practically all my spare time. Fortunately, it's a project I genuinely enjoy working on. Whenever I get something interesting working, I usually come up with several more ideas for things I could do with it.
 
@@ -68,9 +68,13 @@ You can select a trail, road, lake or other map feature to find out what's known
 
 I've set myself quite an ambitious goal with Polku. When I start working on a feature, I want to find out how it could be done better than in any other comparable service. I don't really see much point in building another map service if the goal is simply to reproduce what's already been done. It's far more interesting to explore what we can do differently with today's technology, and what we can build that previously wasn't practical or possible.
 
-Routing speed is a good example. Polku runs the BRouter routing engine directly on your device using WebAssembly. In my measurements on a Samsung Galaxy S26 Ultra, a ten-kilometre leg took around {about_phone_route_min}–{about_phone_route_max} seconds to calculate. In December tests, calculating a road cycling route from Helsinki to Oulu on Polku's own routing server went from about {about_long_route_before} seconds to {about_long_route_after} seconds. When editing a mountain bike route from Leppävaara to Nuuksio, calculating the temporary line as a waypoint was dragged went from around {about_drag_before} seconds to {about_drag_after_ms} milliseconds once the area's routing data was prepared on the device. The final route is calculated when you let go. Improvements like these make it possible to interact with a route in a very different way from a planner where you have to wait for a server response after every change.
+Routing is a good example of how far the development of an individual feature can go. The starting point for Polku's land routing is the open-source [BRouter](https://brouter.de/), which can also be used with apps such as OsmAnd and Locus Map. For Polku, it has been compiled to WebAssembly so routes can be calculated directly in the browser without a server connection, and I've been developing a routing engine of my own on top of its data and cost models. Polku prepares the area's routing graph in the background and uses hierarchical search to calculate routes quickly. Work has also gone into accelerating server-side routing, downloadable regional routing data for offline use, and displaying a quick initial route that can be refined afterwards. On water, Polku uses its own routing engine, independent of BRouter.
 
-Similarly, adding a new country to Polku doesn't simply mean displaying a map of that country. I want people to be able to find interesting places and trails, plan routes, use local map data and have as smooth an experience as in Finland. When adding a sport, the interesting part is figuring out what people who practise it actually need. Mountain bikers, road cyclists, paddlers and hikers have quite different ideas of what makes a good route.
+In my measurements on a Samsung Galaxy S26 Ultra, a ten-kilometre leg took around {about_phone_route_min}–{about_phone_route_max} seconds to calculate. In December tests, the first road cycling route from Helsinki to Oulu came back from Polku's own routing server in about {about_long_route_after} seconds instead of {about_long_route_before}, with the route refined afterwards. When editing a mountain bike route from Leppävaara to Nuuksio, calculating the temporary line as a waypoint was dragged went from around {about_drag_before} seconds to {about_drag_after_ms} milliseconds once the area's routing graph was prepared on the device. The final route is calculated when you let go. In tests of mountain biking round trips in Jyväskylä, Polku evaluated {loops_tried_lo}–{loops_tried_hi} possible loops and presented three to compare in {loops_on_lo}–{loops_on_hi} seconds. You can compare measurements and see how the route follows your finger on the [routing page](/en/routing/).
+
+What interests me isn't just how quickly an individual route can be calculated. Being able to evaluate hundreds of alternatives in less than a second opens up all sorts of possibilities for route planning. I'm still exploring other routing engines as well. If I find a better technical approach, I see no particular reason to stick with the current one just because I've already spent a lot of time on it.
+
+Displaying a worldwide map is relatively easy, but getting to know each country's local data is another job altogether. I want people to be able to find interesting places and trails, plan routes, use local map data and have as smooth an experience as in Finland. When adding a sport, the interesting part is figuring out what people who practise it actually need. Mountain bikers, road cyclists, paddlers and hikers have quite different ideas of what makes a good route.
 
 One of the biggest design challenges is making all this work while keeping the service easy to use. I'd like Polku to be as useful to someone planning their first outdoor trip as to an experienced adventurer planning a week-long hike or a multi-sport expedition. A versatile application shouldn't mean that everyone has to learn dozens of features and settings. This is where I get to draw on a lot of my previous experience in graphic design, user interfaces and digital product development.
 
@@ -142,4 +146,4 @@ Polku brings together open data and free public services. Each source keeps its 
 
 The words and pictures on these pages are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and their code under the MIT licence; Poju and the Polku name and logo are outside both. [The pages’ source](https://github.com/TommiContursi/Polkumap) is public.
 
-Polku’s own application code is proprietary. Its servers, such as data.polkumap.com and route.polkumap.com, serve Polku alone: for the open data, go to its sources above.
+Polku’s own application code is proprietary. Its servers, such as data.polkumap.com and route.polkumap.com, serve Polku alone. The open data is available from the sources listed above.
