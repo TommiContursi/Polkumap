@@ -37,7 +37,7 @@ The idea isn't simply to find a day with no rain in the forecast. On a trip last
 
 When paddling, wind direction matters just as much as wind speed. The conditions in the shelter of an island can be very different from those on open water at the same time.
 
-The screenshot below was captured on 2026-12-11. The example route is {paddle_km} km long. It shows an estimated headwind for {paddle_headwind_pct}% of the trip, with wind of {paddle_wind_ms} m/s and gusts of {paddle_gusts_ms} m/s. This is an example of a previous forecast, not an assessment of current conditions at Suomenlinna.
+The figures in the screenshot below were documented on 2026-12-11. The example route is {paddle_km} km long. It shows an estimated headwind for {paddle_headwind_pct}% of the trip, with wind of {paddle_wind_ms} m/s and gusts of {paddle_gusts_ms} m/s. This is an example of a previous forecast, not an assessment of current conditions at Suomenlinna.
 
 ![Example weather forecast for a paddling route to Suomenlinna showing wind speed and the share of the route into the wind](vesi-saa.webp)
 
