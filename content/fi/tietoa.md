@@ -134,7 +134,7 @@ Toivottavasti Polusta on sinulle yhtä paljon iloa luonnossa liikkuessasi kuin m
 
 **[Lähde tutkimaan Polkua](/?lang=fi)**
 
-Löysitkö virheen tai onko sinulla idea? [Kerro siitä GitHubissa](https://github.com/TommiContursi/Polkumap/issues/new/choose) tai valitse kartassa **Settings → About Polku → Report a problem**.
+Löysitkö virheen tai onko sinulla idea? [Kerro siitä GitHubissa](https://github.com/TommiContursi/Polkumap/issues/new/choose) tai valitse kartan oikean yläkulman valikosta **Ilmoita ongelmasta**.
 
 ## Data, jota Polku käyttää
 
