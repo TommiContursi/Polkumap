@@ -134,7 +134,7 @@ I hope you enjoy using Polku outdoors as much as I enjoy building it.
 
 **[Explore Polku](/)**
 
-Found a problem or have an idea? [Tell me on GitHub](https://github.com/TommiContursi/Polkumap/issues/new/choose) or select **Settings → About Polku → Report a problem** on the map.
+Found a problem or have an idea? [Send feedback]({{< relref "feedback" >}}).
 
 ## The data Polku uses
 

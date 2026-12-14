@@ -64,8 +64,8 @@ pageRef = "/changelog"
 weight = 4
 [[languages.en.menus.main]]
 parent = "polku"
-name = "Report a problem or an idea"
-url = "https://github.com/TommiContursi/Polkumap/issues/new/choose"
+name = "Feedback"
+pageRef = "/feedback"
 weight = 5
 # The footer's links, on every page.
 [[languages.en.menus.footer]]
@@ -125,8 +125,8 @@ pageRef = "/tietosuoja"
 weight = 3
 [[languages.fi.menus.main]]
 parent = "polku"
-name = "Ilmoita ongelmasta tai ideasta"
-url = "https://github.com/TommiContursi/Polkumap/issues/new/choose"
+name = "Palaute"
+pageRef = "/palaute"
 weight = 4
 # The footer's links, on every page.
 [[languages.fi.menus.footer]]
