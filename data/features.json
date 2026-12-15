@@ -282,12 +282,12 @@
     },
     {
      "en": {
-      "sell": "Where routes are worked out",
-      "exact": "Choose where routes are worked out: automatically, on your device or on the server"
+      "sell": "Flexible routing",
+      "exact": "Choose automatic routing, on-device calculation or server-side routing"
      },
      "fi": {
-      "sell": "Missä reitit lasketaan",
-      "exact": "Valitse, missä reitit lasketaan: automaattisesti, laitteellasi tai palvelimella"
+      "sell": "Paikallinen reititys ja palvelinreititys",
+      "exact": "Valitse automaattinen reititys tai reittien laskenta omalla laitteellasi tai palvelimella"
      },
      "proof": {
       "readme": "Route planning",
