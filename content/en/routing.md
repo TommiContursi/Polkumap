@@ -1,10 +1,10 @@
 ---
-title: "Fast route planning and on-device routing | Polku"
-description: "Plan and adjust routes in milliseconds with Polku. See how on-device routing compares with standard BRouter and its public routing server."
+title: "Routing that keeps up with your finger | Polku"
+description: "Drag a waypoint on Polku’s map and the route follows in milliseconds: the routing engine runs on your device, on a map preprocessed around your route. Watch a measured drag replayed against BRouter and brouter.de."
 translationKey: "routing"
 layout: "routing"
 kind: "Routing"
-h1: "Route planning in milliseconds"
+h1: "The route is ready before you lift your finger"
 lede: "Move a waypoint and see your route update almost instantly. Polku combines its own routing server with a routing engine that runs directly in your browser. By preprocessing the routing data around your route, Polku can recalculate routes locally in milliseconds."
 open: "/?v=1&r=wzrnJof%60wCod%40fEw%7CAoK&m=aa&a=mtb"
 bench:

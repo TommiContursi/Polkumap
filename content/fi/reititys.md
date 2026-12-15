@@ -1,10 +1,10 @@
 ---
-title: "Nopea reittisuunnittelu ja reititys omalla laitteella | Polku"
-description: "Suunnittele ja muokkaa reittejä millisekunneissa Polulla. Tutustu paikallisen reitityksen nopeuteen verrattuna BRouteriin ja sen julkiseen reitityspalvelimeen."
+title: "Reititys, joka pysyy sormen mukana | Polku"
+description: "Vedä reittipistettä Polun kartalla, niin reitti seuraa millisekunneissa: reititysmoottori toimii laitteellasi reittisi ympärille esikäsitellyllä kartalla. Katso mitattu veto BRouteria ja brouter.de:tä vastaan."
 translationKey: "routing"
 layout: "routing"
 kind: "Reititys"
-h1: "Reittisuunnittelua millisekunneissa"
+h1: "Reitti on valmis ennen kuin nostat sormen"
 lede: "Siirrä reittipistettä kartalla ja näe uusi reitti lähes välittömästi. Polku yhdistää oman reitityspalvelimensa ja suoraan selaimessasi toimivan reititysmoottorin. Reititysaineiston esikäsittelyn ansiosta reitin laskeminen omalla laitteellasi voi onnistua millisekunneissa."
 open: "/?v=1&r=wzrnJof%60wCod%40fEw%7CAoK&m=aa&a=mtb"
 bench:
