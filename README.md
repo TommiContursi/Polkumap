@@ -50,6 +50,8 @@ Add waypoints, drag the route or draw it with your finger.
 - **A profile that says more.** A height profile coloured by gradient, surface, trail width or weather
 - **Stops and nights.** Stops and nights in the schedule, with lean-tos and huts nearby
 - **Flexible routing.** Choose automatic routing, on-device calculation or server-side routing
+- **Your device as a backup.** The server routes first, and your device takes over when the server is slow or can’t answer and the routing data is there
+- **Land routes that stay on your device.** With On this device, no route on land is sent to a routing server
 
 ### The weather on the map
 
