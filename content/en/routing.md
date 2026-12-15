@@ -1,11 +1,11 @@
 ---
 title: "Routing that keeps up with your finger | Polku"
-description: "Drag a waypoint on Polku’s map and the route follows in milliseconds: Polku prepares the map around your route on your device. Watch a measured drag replayed against BRouter and brouter.de."
+description: "Drag a waypoint on Polku’s map and the route follows in milliseconds: the routing engine runs on your device, on a map preprocessed around your route. Watch a measured drag replayed against BRouter and brouter.de."
 translationKey: "routing"
 layout: "routing"
 kind: "Routing"
 h1: "The route is ready before you lift your finger"
-lede: "When you drag a waypoint, Polku works out the new route on your phone. A few seconds after your first route in an area, it prepares the map around your route, and from then on the route follows your finger in milliseconds."
+lede: "Drag a waypoint and the route is recalculated on your phone. A few seconds after your first route in an area, Polku preprocesses the map around it, and from then on the line follows your finger in milliseconds."
 open: "/?v=1&r=wzrnJof%60wCod%40fEw%7CAoK&m=aa&a=mtb"
 bench:
   where: "Where the drag was recorded"
@@ -20,7 +20,7 @@ bench:
   try: "Drag this route yourself in Polku"
   about:
     new: "Polku’s prepared map, on your phone"
-    old: "BRouter working on your phone: how Polku routes until the map is prepared"
+    old: "BRouter running on your phone: how Polku routes until the map has been preprocessed"
     web: "BRouter’s own public server on the internet: each change goes there and back"
   names:
     new: "Polku"
@@ -52,14 +52,14 @@ bench:
 what:
   heading: "What happens when you drag a route"
   text:
-    - "To work out a route, software finds the way from one point to the next along paths and roads, and picks the way that suits your sport. On land, Polku’s routes are worked out by BRouter, routing software with a profile for each sport."
-    - "When you drag a waypoint, the route has to be worked out again many times a second, as your finger moves. The line on the map can only follow as fast as the answers come."
-    - "Where the area’s routing data isn’t on your phone, each change has to go to a server on the internet, such as brouter.de, and back. Polku downloads the routing data where you plan, so your phone can work out routes. A route the prepared map can’t give at once goes to Polku’s own server first, and your phone works on it too if the server is slow. A few seconds after your first route in an area, Polku prepares the map around your route, and from then on routes there come from the prepared map at once, with nothing sent."
+    - "Route calculation means finding a way from one point to the next along paths, tracks and roads, and choosing the one that suits your sport. On land, Polku’s routing engine is BRouter, which has a routing profile for each sport: a mountain bike and a road bike value the same gravel track very differently."
+    - "Dragging a waypoint asks for that calculation again and again, many times a second as your finger moves, and the line on the map can only follow as fast as the answers arrive. A round trip is the same problem on a larger scale: Polku tries several loops and compares them."
+    - "Where the area’s routing data isn’t on your phone, every change has to travel to a server on the internet, such as brouter.de, and back. That is why Polku downloads the routing data for the area where you plan, so your phone can calculate routes itself. A route the prepared map can’t give at once goes to Polku’s own server first, and your phone works on it too if the server is slow. A few seconds after your first route in an area, Polku preprocesses the map around your route, and from then on routes there come from it at once, with nothing leaving your device."
 speed:
   heading: "The route keeps up with your finger"
-  lede: "Measured against BRouter, which works out Polku’s routes where the map isn’t prepared, on the same machine with the same data, and against brouter.de, BRouter’s public server on the internet."
-  strips: "The recorded drags, one for each engine in each place: {drag_spots} moves of a waypoint, {drag_per_second} a second. Each square is a move, and a filled one got its line onto the map."
-  note: "The replay above shows these drags: each line appears when it was drawn in the measurement. No route is worked out in your browser."
+  lede: "Measured against BRouter, which calculates Polku’s routes wherever the map isn’t prepared, on the same machine with the same routing data, and against brouter.de, BRouter’s public server on the internet."
+  strips: "The recorded drags, one for each routing engine in each place: {drag_spots} moves of a waypoint, {drag_per_second} a second. Each square is a move, and a filled one got its line onto the map."
+  note: "The replay above shows these drags: each line appears at the moment it was drawn in the measurement. No route is calculated in your browser."
   stats:
     - label: "loops tried for one round trip"
       figure: "{loops_tried_lo}–{loops_tried_hi}"
@@ -76,18 +76,18 @@ how:
   lede: "The first two steps happen once for an area, the third every time you move a waypoint."
   cards:
     - name: "Routing data on your device"
-      items: ["The paths and roads of the area where you plan, with what a route needs to know about them", "Downloaded in parts of 1° by 1°, from Polku’s own copy, updated weekly", "Routes worked out on your phone, with no connection too"]
-    - name: "The map is prepared"
-      items: ["Around your route, in the background", "A few seconds after the first route there", "Until then, routes are worked out as before"]
+      items: ["The paths, tracks and roads of the area where you plan, with the attributes a route needs", "Downloaded in areas of 1° by 1° from Polku’s own copy, updated weekly", "Routes calculated on your phone, with no connection too"]
+    - name: "The map is preprocessed"
+      items: ["Around your route, in the background", "A few seconds after the first route in the area", "Until then, BRouter calculates routes as before"]
     - name: "A route in milliseconds"
-      items: ["Routes, round trips’ loops and a dragged waypoint’s line come from the prepared map", "Worked out by BRouter’s own search and pricing", "BRouter on the device checks each route you keep, and puts a cheaper one in its place"]
+      items: ["Routes, round trips’ loops and a dragged waypoint’s line come from the prepared map", "Calculated with BRouter’s own search and cost model; a dragged waypoint’s line uses a quicker search, so it can differ slightly from the route you get when you let go", "BRouter on the device checks each route you keep and puts a cheaper one in its place"]
 where:
   heading: "Where routes are worked out"
-  lede: "A setting in Settings → Data sources, with three choices; Automatic is the default. When a route comes from a fallback, Check says so."
+  lede: "Choose in Settings → Data sources → Where routes are worked out; Automatic is the default. When a route comes from a fallback service, Check says so."
   items:
-    - "Automatic: a route the prepared map on your device can give comes at once, and nothing is sent. Any other route goes to Polku’s own BRouter server first, and your device works on it too when the server is slow and the area’s routing data is there"
-    - "On this device: no route on land is sent to a routing server. The first route in an area waits for its routing data, so it needs a connection once"
-    - "On the server: every route goes to Polku’s server, also while you drag, and no routing data is downloaded as you plan. Your device works a route out only when no server answers in time"
+    - "Automatic: a route the prepared map on your device can give comes at once, and nothing is sent. Any other route goes to Polku’s own BRouter server first, and your device works on it too when the server is slow and the area’s routing data is there. The line that follows a dragged waypoint, alternative routes and round-trip suggestions come from your device wherever it has the routing data"
+    - "On this device: no route on land is sent to a routing server. The first route in an area waits for its routing data, so it needs a connection once, with the browser’s data saver off. A route too long for the data your device fetches isn’t calculated: add waypoints closer together, or choose Automatic"
+    - "On the server: every route’s waypoints go to Polku’s server, also while you drag, and no routing data is downloaded as you plan. Your device calculates a route only when no server answers in time. Without a connection, new routes work only where your device already has the data, as in an area you’ve saved offline"
     - "Where Polku’s server can’t answer and the device has no data, the public BRouter does; Valhalla is a fallback when BRouter pauses, stops answering or finds no path"
 end: "Drag a route on the real map"
 endLede: "Free, in your browser, with no installation or account."
