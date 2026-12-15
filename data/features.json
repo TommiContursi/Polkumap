@@ -279,6 +279,48 @@
       "readme": "Route planning",
       "anchor": "For overnight stops, Polku finds nearby lean-tos, huts and campsites"
      }
+    },
+    {
+     "en": {
+      "sell": "Flexible routing",
+      "exact": "Choose automatic routing, on-device calculation or server-side routing"
+     },
+     "fi": {
+      "sell": "Paikallinen reititys ja palvelinreititys",
+      "exact": "Valitse automaattinen reititys tai reittien laskenta omalla laitteellasi tai palvelimella"
+     },
+     "proof": {
+      "readme": "Route planning",
+      "anchor": "Settings can keep every route on your device instead, or leave them all to the server"
+     }
+    },
+    {
+     "en": {
+      "sell": "Your device as a backup",
+      "exact": "The server routes first, and your device takes over when the server is slow or can’t answer and the routing data is there"
+     },
+     "fi": {
+      "sell": "Laite varalla",
+      "exact": "Palvelin reitittää ensin, ja laitteesi ottaa vastuun, kun palvelin on hidas tai ei vastaa ja reititysdata on laitteella"
+     },
+     "proof": {
+      "readme": "Route planning",
+      "anchor": "your device works it out when the server is slow or can't answer and the routing data is there"
+     }
+    },
+    {
+     "en": {
+      "sell": "Land routes that stay on your device",
+      "exact": "With On this device, no route on land is sent to a routing server"
+     },
+     "fi": {
+      "sell": "Maareitit pysyvät laitteellasi",
+      "exact": "Valinnalla On this device mitään maalla kulkevaa reittiä ei lähetetä reitityspalvelimelle"
+     },
+     "proof": {
+      "readme": "Data & credits",
+      "anchor": "no route on land is sent to a routing server"
+     }
     }
    ]
   },
