@@ -318,7 +318,7 @@
       "exact": "Valinnalla On this device mitään maalla kulkevaa reittiä ei lähetetä reitityspalvelimelle"
      },
      "proof": {
-      "readme": "Data & credits",
+      "readme": "Offline and sharing",
       "anchor": "no route on land is sent to a routing server"
      }
     }
