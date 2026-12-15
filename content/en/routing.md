@@ -54,7 +54,7 @@ what:
   text:
     - "To work out a route, software finds the way from one point to the next along paths and roads, and picks the way that suits your sport. On land, Polku’s routes are worked out by BRouter, routing software with a profile for each sport."
     - "When you drag a waypoint, the route has to be worked out again many times a second, as your finger moves. The line on the map can only follow as fast as the answers come."
-    - "Where the area’s routing data isn’t on your phone, each change has to go to a server on the internet, such as brouter.de, and back. Polku downloads the routing data where you plan and works out routes on your phone; your first route in a new area comes from Polku’s own server. A few seconds after it, Polku also prepares the map around your route, and from then on routes there come from the prepared map at once."
+    - "Where the area’s routing data isn’t on your phone, each change has to go to a server on the internet, such as brouter.de, and back. Polku downloads the routing data where you plan, so your phone can work out routes. A route the prepared map can’t give at once goes to Polku’s own server first, and your phone works on it too if the server is slow. A few seconds after your first route in an area, Polku prepares the map around your route, and from then on routes there come from the prepared map at once, with nothing sent."
 speed:
   heading: "The route keeps up with your finger"
   lede: "Measured against BRouter, which works out Polku’s routes where the map isn’t prepared, on the same machine with the same data, and against brouter.de, BRouter’s public server on the internet."
@@ -83,12 +83,12 @@ how:
       items: ["Routes, round trips’ loops and a dragged waypoint’s line come from the prepared map", "Worked out by BRouter’s own search and pricing", "BRouter on the device checks each route you keep, and puts a cheaper one in its place"]
 where:
   heading: "Where routes are worked out"
-  lede: "Polku tries these in this order. When a route comes from the fallback, Check says so."
+  lede: "A setting in Settings → Data sources, with three choices; Automatic is the default. When a route comes from a fallback, Check says so."
   items:
-    - "On your device, where the area’s routing data is: from the prepared map once it’s ready, otherwise with BRouter"
-    - "On Polku’s own BRouter server, anywhere in the world, for the first route in a new area and wherever the data isn’t on your device"
-    - "On the public BRouter when Polku’s server can’t answer"
-    - "Valhalla as a fallback when BRouter pauses, stops answering or finds no path"
+    - "Automatic: a route the prepared map on your device can give comes at once, and nothing is sent. Any other route goes to Polku’s own BRouter server first, and your device works on it too when the server is slow and the area’s routing data is there"
+    - "On this device: no route on land is sent to a routing server. The first route in an area waits for its routing data, so it needs a connection once"
+    - "On the server: every route goes to Polku’s server, also while you drag, and no routing data is downloaded as you plan. Your device works a route out only when no server answers in time"
+    - "Where Polku’s server can’t answer and the device has no data, the public BRouter does; Valhalla is a fallback when BRouter pauses, stops answering or finds no path"
 end: "Drag a route on the real map"
 endLede: "Free, in your browser, with no installation or account."
 ---

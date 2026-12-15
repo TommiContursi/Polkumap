@@ -49,6 +49,7 @@ Add waypoints, drag the route or draw it with your finger.
 - **Alternative routes.** Alternative routes to the same point, with their extra length and share of trails
 - **A profile that says more.** A height profile coloured by gradient, surface, trail width or weather
 - **Stops and nights.** Stops and nights in the schedule, with lean-tos and huts nearby
+- **Where routes are worked out.** Choose where routes are worked out: automatically, on your device or on the server
 
 ### The weather on the map
 

@@ -54,7 +54,7 @@ what:
   text:
     - "Kun reitti lasketaan, ohjelma etsii polkuja ja teitä pitkin kulkevan reitin pisteestä toiseen ja valitsee lajillesi sopivimman. Maalla Polun reitit laskee BRouter, reititysohjelma, jolla on oma profiili kullekin lajille."
     - "Kun vedät reittipistettä, reitti pitää laskea uudelleen monta kertaa sekunnissa sitä mukaa kuin sormesi liikkuu. Viiva kartalla pysyy mukana vain niin nopeasti kuin vastaukset tulevat."
-    - "Jos alueen reititysdata ei ole puhelimessa, jokaisen muutoksen täytyy käydä netin palvelimella, kuten brouter.de:ssä, ja takaisin. Polku lataa reititysdatan sieltä, missä suunnittelet, ja laskee reitit puhelimessasi; uuden alueen ensimmäinen reitti tulee Polun omalta palvelimelta. Muutama sekunti sen jälkeen Polku myös valmistelee kartan reittisi ympäriltä, ja siitä lähtien reitit siellä tulevat valmistellulta kartalta heti."
+    - "Jos alueen reititysdata ei ole puhelimessa, jokaisen muutoksen täytyy käydä netin palvelimella, kuten brouter.de:ssä, ja takaisin. Polku lataa reititysdatan sieltä, missä suunnittelet, jotta puhelimesi voi laskea reittejä. Reitti, jota valmisteltu kartta ei osaa antaa heti, menee ensin Polun omalle palvelimelle, ja puhelimesi laskee sitä rinnalla, jos palvelin on hidas. Muutama sekunti alueen ensimmäisen reitin jälkeen Polku valmistelee kartan reittisi ympäriltä, ja siitä lähtien reitit siellä tulevat valmistellulta kartalta heti, eikä mitään lähde minnekään."
 speed:
   heading: "Reitti pysyy sormen alla"
   lede: "Vertailukohtina ovat BRouter, joka laskee Polun reitit siellä, missä karttaa ei ole valmisteltu, samalla koneella ja samalla datalla, sekä brouter.de, BRouterin julkinen palvelin netissä."
@@ -83,12 +83,12 @@ how:
       items: ["Reitit, kierrosten lenkit ja vedetyn reittipisteen viiva tulevat valmistellusta kartasta", "Ne lasketaan BRouterin omalla haulla ja hinnoittelulla", "Laitteen BRouter tarkistaa jokaisen reitin, jonka pidät, ja vaihtaa tilalle edullisemman"]
 where:
   heading: "Missä reitit lasketaan"
-  lede: "Polku kokeilee näitä tässä järjestyksessä. Jos reitti tulee varapalvelusta, Tarkista kertoo sen."
+  lede: "Asetus löytyy kohdasta Asetukset → Tietolähteet, ja vaihtoehtoja on kolme. Oletus on Automaattinen. Jos reitti tulee varapalvelusta, Tarkista kertoo sen."
   items:
-    - "Laitteellasi, kun alueen reititysdata on siellä: valmistellusta kartasta, kun se on valmis, muuten BRouterilla"
-    - "Polun omalla BRouter-palvelimella missä päin maailmaa tahansa, kun reitti on alueen ensimmäinen tai data ei ole laitteellasi"
-    - "Julkisella BRouterilla, jos Polun palvelin ei vastaa"
-    - "Valhallalla varalla, jos BRouter pysähtyy, lakkaa vastaamasta tai ei löydä reittiä"
+    - "Automaattinen: reitti, jonka laitteesi valmisteltu kartta osaa antaa, tulee heti eikä mitään lähde minnekään. Muut reitit menevät ensin Polun omalle BRouter-palvelimelle, ja laitteesi laskee reittiä rinnalla, jos palvelin on hidas ja alueen reititysdata on laitteella"
+    - "Tällä laitteella: yhtään maalla kulkevaa reittiä ei lähetetä reitityspalvelimelle. Alueen ensimmäinen reitti odottaa reititysdataa, joten yhteys tarvitaan kerran"
+    - "Palvelimella: jokainen reitti menee Polun palvelimelle, myös vetäessäsi, eikä reititysdataa ladata suunnitellessasi. Laitteesi laskee reitin vain, jos mikään palvelin ei vastaa ajoissa"
+    - "Jos Polun palvelin ei vastaa eikä laitteella ole dataa, vastaa julkinen BRouter; Valhalla on varalla, jos BRouter pysähtyy, lakkaa vastaamasta tai ei löydä reittiä"
 end: "Vedä reittiä oikealla kartalla"
 endLede: "Maksuton, toimii selaimessa, ei asennusta eikä tiliä."
 ---
