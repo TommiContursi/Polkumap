@@ -1,0 +1,29 @@
+{{- $lang := .Page.Language.Lang -}}
+{{- $groups := hugo.Data.features.sections | append hugo.Data.features.cards -}}
+<nav aria-label="{{ if eq $lang "fi" }}Ominaisuuksien aihealueet{{ else }}Feature categories{{ end }}"><ul>
+  <li><a href="#highlights">{{ if eq $lang "fi" }}Polun keskeiset ominaisuudet{{ else }}Polku highlights{{ end }}</a></li>
+  {{- range $index, $group := $groups }}
+  <li><a href="#feature-{{ $index }}">{{ (index $group $lang).name }}</a></li>
+  {{- end }}
+</ul></nav>
+<div data-feature-reference>
+<h2 id="highlights">{{ if eq $lang "fi" }}Polun keskeiset ominaisuudet{{ else }}Polku highlights{{ end }}</h2>
+<ul>
+{{- range hugo.Data.features.firsts }}
+  {{- $w := index . $lang }}
+  <li data-feature-item><strong>{{ $w.sell }}.</strong> {{ partial "facts.html" (dict "s" $w.exact) }}</li>
+{{- end }}
+</ul>
+{{- range $index, $group := $groups }}
+  {{- $w := index $group $lang }}
+  <h2 id="feature-{{ $index }}">{{ $w.name }}</h2>
+  {{- with $w.line }}<p>{{ partial "facts.html" (dict "s" .) }}</p>{{ end }}
+  <ul>
+    {{- range $group.items }}
+    {{- $item := index . $lang }}
+    <li data-feature-item><strong>{{ $item.sell }}.</strong> {{ partial "facts.html" (dict "s" $item.exact) }}</li>
+    {{- end }}
+  </ul>
+  {{- with $w.link }}<p><a href="{{ (site.GetPage .page).RelPermalink }}">{{ .text }}</a></p>{{ end }}
+{{- end }}
+</div>

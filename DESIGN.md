@@ -21,7 +21,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Band | `.band`, `.band-green` (Kuusi with contour lines), `.band-paper` | every section |
 | Section head | `.head` (h2 beside its `.lede`) | a section's opening |
 | Hero | `.hero`, `.hero-shot`, `.screen`, `.phone`, `.crumbs` (the page's kind); on the front page `.ticks` under the lede | a page's first band; the front page's list is the four firsts, each a link into the map |
-| Buttons | `.button-lakka` (the one action), `.button-line` (on the green), `.button-small` | actions |
+| Buttons | `.button-lakka` (the one action), `.button-line` (secondary action, light fill on green, dark outline on paper), `.button-small` | actions |
 | Feature | `.feature` (`.feature-phone`), `.shot` (`.shot-crop`, `.shot-phone`), `.ticks` | a feature with its picture and list |
 | Picture link | `.shot-open` with its `.open-tag` (`.open-word`) | a screenshot that opens the map in the state it shows |
 | Words | `.prose`, `.credits` | a sport page's or a plain page's Markdown: headings, paragraphs, lists as ticks, its pictures; the credits' list |
@@ -52,7 +52,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 
 - **The masthead holds Open the map at every width** and stays at the top while the screen has room for it. Its menu's
   groups and pages are in `hugo.toml` (`menus.main`), only pages that are built; a group with `params.tiles` shows its pages
-  as tiles in the phone's menu. On a big screen each group is a dropdown, even with one page in it, and opens on hover with
+  as tiles in the phone's menu. On a big screen each group is a dropdown, even with one page in it, and standalone pages are direct links. Dropdowns open on hover with
   a mouse; on a phone one Menu opens the sheet. The menus are `<details>`, so they work without JavaScript.
 - **The language link goes to the same page in the other language,** with the language's flag beside its name, never the flag
   alone; `tools/check.mjs` fails a language link that goes anywhere else. A language names its flag in its params (`flag`, a

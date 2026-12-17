@@ -43,6 +43,10 @@ identifier = "polku"
 name = "Polku"
 weight = 3
 [[languages.en.menus.main]]
+name = "Features"
+pageRef = "/features"
+weight = -1
+[[languages.en.menus.main]]
 parent = "polku"
 name = "Routing"
 pageRef = "/routing"
@@ -68,6 +72,10 @@ name = "Feedback"
 pageRef = "/feedback"
 weight = 5
 # The footer's links, on every page.
+[[languages.en.menus.footer]]
+name = "Features"
+pageRef = "/features"
+weight = 0
 [[languages.en.menus.footer]]
 name = "About and credits"
 pageRef = "/credits"
@@ -109,6 +117,10 @@ identifier = "polku"
 name = "Polku"
 weight = 3
 [[languages.fi.menus.main]]
+name = "Ominaisuudet"
+pageRef = "/ominaisuudet"
+weight = -1
+[[languages.fi.menus.main]]
 parent = "polku"
 name = "Reititys"
 pageRef = "/reititys"
@@ -129,6 +141,10 @@ name = "Palaute"
 pageRef = "/palaute"
 weight = 4
 # The footer's links, on every page.
+[[languages.fi.menus.footer]]
+name = "Ominaisuudet"
+pageRef = "/ominaisuudet"
+weight = 0
 [[languages.fi.menus.footer]]
 name = "Tietoa ja lähteet"
 pageRef = "/tietoa"

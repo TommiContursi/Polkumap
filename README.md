@@ -13,127 +13,177 @@ The code is under the [MIT licence](LICENSE), the words and pictures under
 
 <!-- features: made from data/features.json by node tools/check.mjs --readme; change that file, not this list -->
 
-### Paddle or swim straight across the water, not along the shore
+### Plan routes across lakes, rivers and the sea
 
-Polku routes a paddle or a swim across lakes and sea. It keeps off boat fairways where there’s room beside them and crosses them straight when it must, and goes round reeds, rocks and shallows. It works out the waves for a kayak, a canoe, a SUP or a swimmer, and carries round dams and rapids.
+Plan kayaking, canoeing, SUP and open-water swimming routes across the water. Polku considers shipping lanes, reeds, mapped rocks and shallows, estimates wave exposure for your craft and plans portages around dams and rapids.
 
-### Ride, paddle and run on one route
+### One trip, many activities
 
-Ride to the shore, paddle across and run on the island, all in one plan. Each leg is routed for its own sport at its own speed, the changeovers are in the schedule, and Polku tells you if you’d leave the bike or the boat where you don’t come back.
+Cycle to a lake, paddle to an island and continue on foot. Each leg has its own routing profile and pace, with activity changes included in the schedule. Polku also warns if your plan leaves your bike or boat somewhere you won’t return to.
 
-### See the weather at every point of the route, for the hour you’re there
+### Weather where you’ll be, when you’ll be there
 
-Polku works out when you’ll be at each point of the route and reads the forecast for that hour, up to 10 days ahead. The wind changes your time on the way, and the forecast is read again for the new times.
+Polku estimates when you’ll reach each part of your route and combines the itinerary with forecasts up to 10 days ahead. It adjusts travel times for wind and then updates the forecast for the revised schedule.
 
 ### Find the best time to leave
 
-Polku compares departures hour by hour: how much of the trip would be in the rain, the heat, a headwind or a strong wind on the water, and when the dark would fall. It names the best times. Or say when you want to be there, and Polku works out when to leave.
+Compare departures throughout the day based on rain, heat, headwinds, strong winds on water and daylight. Polku suggests favourable departure times. You can also set an arrival time and let Polku calculate when to leave.
 
-### A map that knows the trails
+### Detailed terrain and trail maps
 
-Trail difficulty, surface and condition on the map, each in its own colours.
+Explore trail difficulty, surface, visibility and the shape of the landscape.
 
-- **MTB and uphill grades.** Mountain biking difficulty S0−–S6 and uphill difficulty ↑S0–↑S5, arrows pointing uphill
-- **What the trail is like.** Trail width, visibility, wet and overgrown stretches, fallen trees and gates
-- **The lie of the land.** Hillshade, contours 1 m apart up close, and 3D terrain
-- **Finland’s terrain map.** In Finland, the National Land Survey’s bogs, rock, stones and buildings
-- **Lit ways.** Lit ways for the dark, and what’s missing marked for mappers
+- **MTB and uphill difficulty.** Mountain biking difficulty S0−–S6 and estimated uphill difficulty ↑S0–↑S5, with arrows showing the climbing direction
+- **Trail details.** Trail width, visibility, wet and overgrown sections, fallen trees and gates
+- **Terrain relief.** Hillshade, contour intervals of 1 m at close zoom and 3D terrain
+- **Finnish topographic data.** National Land Survey data for wetlands, rock formations, stones and buildings in Finland
+- **Illuminated roads and trails.** See roads and trails known to be lit after dark, and distinguish missing data
+- **Cycling infrastructure.** Highlight cycleways, distinguish paved and unpaved cycling surfaces, and see explicit bicycle restrictions on paths and tracks.
+- **Hiking difficulty.** View mapped hiking difficulty (SAC T1–T6) on trail cards and colour trails by grade.
+- **Estimated climbing difficulty.** Polku calculates uphill grades from the elevation model, terrain surface and mapped technical difficulty. Explicit mapped uphill grades take precedence.
+- **Forest types and wetlands.** Distinguish coniferous, mixed and deciduous forest in Finland, Sweden, Norway and Estonia, and explore detailed Finnish wetland types.
+- **Property boundaries.** Display cadastral boundaries in Finland and Norway.
+- **National topographic maps.** Use Finland’s National Land Survey topographic and vector maps, and Norway’s Norgeskart and Sjøkart charts.
+- **Aerial photography and overlays.** Use aerial imagery with configurable labels, roads, trails and borders, or turn the overlays off for an unobstructed view.
+- **Access barriers and crossings.** Distinguish gates, fences, barriers, fords and boardwalks using mapped details and access information.
 
-### A route that follows the trails
+### Route planning for your activity
 
-Add waypoints, drag the route or draw it with your finger.
+Draw a route, move waypoints or trace a trail with your finger. Fine-tune the route to your preferences.
 
-- **In any country.** Routing, speeds and route styles work the same in any country
-- **Route styles.** Route styles: flowing, technical, paved, nature paths or near the shore
-- **Wet ground.** After rain, muddy paths and wet roots count against a route
-- **Alternative routes.** Alternative routes to the same point, with their extra length and share of trails
-- **A profile that says more.** A height profile coloured by gradient, surface, trail width or weather
-- **Stops and nights.** Stops and nights in the schedule, with lean-tos and huts nearby
+- **Worldwide routing.** Use activity-specific routing, speeds and route styles in any country
+- **Routing preferences.** Choose between flowing trails, technical riding, paved roads, nature paths and routes near the shore
+- **Wet ground.** After rain, routing can assign a higher cost to muddy paths and wet roots
+- **Alternative routes.** Compare alternatives to the same destination by additional distance and trail share
+- **Interactive elevation profile.** Colour the elevation profile by gradient, surface, trail width or weather
+- **Stops and overnight stays.** Schedule breaks and overnight stays and find nearby shelters and huts
 - **Flexible routing.** Choose automatic routing, on-device calculation or server-side routing
-- **Your device as a backup.** The server routes first, and your device takes over when the server is slow or can’t answer and the routing data is there
-- **Land routes that stay on your device.** With On this device, no route on land is sent to a routing server
+- **Hybrid routing.** Automatic mode uses the server when a route cannot be returned immediately from preprocessed local data, and starts local calculation if needed
+- **Private on-device routing.** With On this device, no land route waypoints are sent to a routing server
+- **Freehand, trace and route drawing.** Draw along paths, draw a freehand line or trace the desired trail with your finger; combine drawing modes on a single route.
+- **Activity-specific speeds.** Set your own travel speeds and use activity-specific routing preferences for individual route sections.
+- **Private roads and shortcuts.** Avoid roads mapped as private by default, with an optional shortcut preference where you have permission to pass.
+- **Ferry routing.** Prefer land routes or allow ferry connections. Estimated ferry crossing time is calculated separately from cycling and walking speed.
+- **Avoid difficult trails and obstacles.** Prefer clearer trails and avoid mapped overgrown or muddy sections and fallen trees for supported outdoor activities.
+- **Multiday itinerary.** Split a trip into days, each with distance, climbing, travel time and rest; set overnight stops and when to continue.
+- **Waypoints and route editing.** Move, rename and reorder waypoints, add stops and change activity or route style for individual legs.
+- **Inspect individual roads and trails.** Select a road, trail or cycleway to view its length, climbs, descents, profile, surface and available OpenStreetMap attributes.
+- **Route colour analysis.** Colour the map route and elevation profile by gradient, uphill or MTB difficulty, way type, surface data, width, visibility, wind, temperature, rain or sport.
+- **Interactive route breakdowns.** Compare distances by surface, terrain, weather and activity. Highlight the corresponding sections on the map by selecting or hovering over a breakdown.
+- **On-device WebAssembly routing.** BRouter runs directly in your browser using WebAssembly; Polku preprocesses the routing network for fast route updates and round-trip generation.
 
-### The weather on the map
+### Weather and conditions
 
-Rain, wind and lightning as they are now, and the forecast for the days ahead.
+Explore current conditions and forecasts for the days ahead directly on the map.
 
 - **Wind on the route.** Headwind, crosswind and tailwind, temperature and rain along the route
 - **The weather on the map.** A 48-hour timeline: rain, clouds, thunder, wind, temperature and snow
 - **Radar and lightning.** The Finnish Meteorological Institute’s radar and the last hour’s lightning
 - **Road weather cameras.** Road weather cameras, each with its live picture and the last 24 hours as a time-lapse
-- **Leave when it suits you.** Leave now, at a time, or arrive by a time
+- **Departure and arrival time.** Leave now, choose a departure time or set your desired arrival time
+- **Hourly trip weather.** Explore daily weather summaries, hourly forecasts, feels-like temperatures, gusts and estimated waves for the times and places on your trip.
+- **Animated weather overlays.** Explore animated wind, rain, clouds, lightning, temperature and snow layers; use reduced motion for a still view.
+- **Weather at locations.** See forecast markers on the map and open a location’s forecast with wind, gusts, precipitation and snow depth.
+- **Wind-adjusted travel times.** Polku uses the wind direction relative to your route to adjust estimated travel times and update the forecast along the revised schedule.
+- **Daylight calculations.** Calculate sunrise, sunset and civil twilight for your location and date, including polar day and polar night.
+- **Trip timeline.** Follow a timed trip on the weather timeline and show changing wind, rain, thunder or rough water along the route.
 
-### Water, fairways and carries
+### Nautical maps and water routing
 
-A paddling or swimming route goes over the water, not along the shore.
+Combine paddling and swimming route planning with nautical information.
 
-- **Your craft.** Kayak, canoe, SUP and open-water swimming, each with its own choices
-- **Waves.** Waves estimated from the length of open water upwind
-- **Fairways and shallows.** Keeps off fairways where there’s room, crosses them straight when it must, and goes round reeds, stones and shallows
-- **Check on the water.** Check shows where the route follows a fairway, warns a swimmer at every crossing, and the route keeps off no-entry zones
-- **Carries and locks.** Carries round dams and rapids, goes through locks
-- **A chart on the map.** Depths, seamarks and live ship positions (AIS) on the map
+- **Water activities.** Routing preferences for kayaks, canoes, SUP boards and open-water swimming
+- **Estimated wave conditions.** Wave exposure estimated from wind and the length of open water upwind
+- **Fairways and shallows.** Avoid fairways where possible, cross them directly where necessary, and account for reedbeds, mapped rocks and shallows
+- **Water-route warnings.** See fairway sections, swimming-route fairway crossings and waterway access restrictions
+- **Portages and locks.** Plan portages around dams and rapids, or pass through locks
+- **Nautical charts and vessel traffic.** Charted depths, nautical marks and live AIS vessel positions on the map
+- **Water routing preferences.** Choose how close to shore to travel, whether to allow portages, how to handle fairways and rapids, and whether to favour sheltered water.
+- **Bathymetry and shallow water.** See charted depths and use surveyed Finnish lake soundings in water-route calculation to help avoid shallows.
+- **Nautical navigation information.** Display fairways, nautical marks, buoys, lights, sectors, speed limits and depths using the available regional data.
+- **AIS vessel details.** Inspect reported vessel details such as course, speed, destination and position age; follow a selected vessel on the map.
+- **Craft-specific wave exposure.** Different wave preferences for sea kayaks, canoes, SUP boards and swimmers help the planner compare exposed crossings and sheltered alternatives.
 
-### Three round trips to compare
+### Generate and compare round trips
 
-Give a distance or a time and a direction, and Polku makes the loops.
+Choose your preferred distance or duration and direction to discover new routes.
 
-- **Into the wind first.** The direction can be into the wind first
-- **Three to compare.** Three loops: distance, time, climbing, share of trails and repeated stretches
-- **Loops on the water.** Paddling and swimming loops along the shore or round islands
-- **No ferries.** Riding and running loops don’t take a ferry
+- **Start into the wind.** Choose an initial direction, including into the wind for supported activities
+- **Compare round trips.** Compare three alternatives by distance, time, climbing, trail share and repeated sections
+- **Water round trips.** Generate paddling and swimming loops along shorelines or around islands
+- **Avoid ferries on round trips.** Cycling and running round trips exclude ferries
+- **Distance or duration.** Generate a round trip from a chosen location by distance or time, and request more alternatives or edit a suggestion.
 
-### Check before you go
+### Route analysis and warnings
 
-Every warning on the route in one place, each with its source.
+Review route conditions, hazards and data coverage, with sources shown for warnings.
 
 - **Traffic and roads.** Busy roads, road works, accidents and slippery roads
 - **Access and obstacles.** Access restrictions, private roads and fallen trees
-- **In the dark.** After sunset and in the dark, with how much of the way is lit, and a short night
-- **What it couldn’t check.** What a source couldn’t answer, in a group of its own
-- **Avoid it.** Avoid it routes round the spot
+- **Daylight and darkness.** Check when your route crosses sunset or darkness, how much is lit and whether an overnight stay is short
+- **Missing information.** Identify sources that could not be checked instead of treating missing data as a clear route
+- **Avoid a hazard.** Reroute around a selected spot when an alternative is available
+- **Steep sections and alpine terrain.** Flag steep climbs and descents, steps, technical trails and alpine hiking difficulty where the relevant data is available.
+- **Data coverage and confidence.** Distinguish mapped surface information, estimates and missing data; see which sources could not check part of the trip.
+- **Unrouted legs and fallback engines.** The route analysis identifies sections that could not be routed and explains why. It also indicates when a fallback router was used.
 
-### Official routes and lean-tos
+### Official routes and outdoor places
 
-- **Marked routes.** 11 kinds of marked routes from Finland’s LIPAS register, ski tracks and snowmobile routes included
+- **Official marked routes.** 11 types of marked routes from Finland’s LIPAS register, including ski tracks and snowmobile routes
 - **Lean-tos and huts.** Lean-tos, huts, campfire sites and landing places
-- **On its own line.** Follow an official route on its own line
+- **Follow an official route.** Use the recorded geometry of an official route directly in the planner
+- **Outdoor places on the map.** Discover campsites, shelters, picnic sites, drinking water, swimming spots, harbours, toilets and bicycle parking.
+- **Shops and services.** Find shops, cafés, restaurants, bars and pharmacies from OpenStreetMap near your route.
 
-### Winter
+### Winter maps and conditions
 
 - **Snow.** Snow depth and the Finnish Meteorological Institute’s snow measurements
 - **Winter ways.** Ploughed paths, ski tracks, skating and snowmobile routes
 - **Ice.** Sea-ice charts, winter roads and warnings of thin ice
+- **Winter route timing.** Account for snow in travel times and flag freezing rain, cold, darkness and winter-road conditions.
+- **Forecast snow on the landscape.** View forecast snow accumulation in the map’s 2D and 3D terrain views.
 
-### With no connection
+### Offline maps and routing
 
-- **A strip along the route.** The map, terrain and weather along a route, its size shown before you save
-- **Whole regions.** All of Finland or a region of it, routing included
+- **Offline route corridor.** Save maps, terrain and the current forecast along your route, with the download size shown in advance
+- **Regional downloads.** Download all of Finland or selected regions, including routing data
 - **Routing with no connection.** Download all of Finland’s routing data (127 MB)
-- **See what’s saved.** Preview what’s saved before you leave
+- **Offline preview.** Preview the map and data available offline before leaving
+- **Norwegian maps offline.** Download Kartverket’s Norgeskart topographic map and Sjøkart nautical chart for offline use in Norway.
+- **Pause and resume downloads.** Pause a regional map download and continue it even after reloading the application; refresh data that has changed.
+- **Offline coverage checks.** See whether downloaded areas lack required terrain, map data, contour lines, forecast or routing data before setting out.
 
-### Share and export
+### Save, share and export routes
 
 - **A link to share.** A share link for a route or a single spot
-- **GPX and KML.** GPX and KML import, GPX export
-- **A course for your watch.** A FIT course for Garmin and Wahoo, made on your device with no account
-- **Kept on your device.** Your routes kept on your device
+- **GPX and KML files.** Import GPX and KML files and export GPX routes
+- **FIT course export.** Create a FIT course file on your device for compatible Garmin, Wahoo and other devices, without an account
+- **Local route storage.** Save named routes on your device
+- **Multiple-track import.** Import GPX and KML files with separate tracks preserved as their own lines; plan connections between the tracks.
+- **Route and settings backup.** Export your routes, current plan and settings in a single backup file, then import the file on another device or browser.
+- **Share planned departures.** Share a route with its planned departure time. Opening another shared route offers Undo to restore the previous plan.
+- **FIT course points.** FIT course files include route elevation, estimated moving time and course points for intermediate waypoints and mapped hazards such as fords, dams and portages.
 
-### 3D map
+### 3D terrain and lighting
 
-- **Terrain.** Terrain with its heights
-- **Buildings.** Buildings at their heights
-- **Shadows.** Hills’, trees’ and houses’ shadows by the sun
+- **3D terrain.** Explore the shape and elevation of the landscape in 3D
+- **3D buildings.** View buildings in 3D using mapped or estimated heights
+- **Sun and shadows.** See how terrain, trees and buildings cast shadows at different times of day
+- **Adjustable 3D view.** Tilt the map and choose whether terrain is raised and buildings are displayed in 3D.
+- **Time-dependent illumination.** Adjust the time of day to see the sun’s direction and its effect on hillshade and calculated shadows.
 
-### Easy to read
+### Accessibility and display
 
-- **High contrast.** High contrast for bright sun: thicker trails, solid panels, darker words
+- **High contrast.** Thicker trails, solid panels and darker text for bright sunlight
 - **Dark.** Dark panels, and a Night map in dark colours
+- **Keyboard navigation.** Explore the map and select route waypoints using the keyboard as well as a mouse or touch screen.
+- **Reduced motion.** Use reduced motion to display weather without animation and disable motion in panels and position tracking.
 
-### For mappers
+### OpenStreetMap editing
 
-- **What’s missing.** Missing surface and missing MTB grade on the map
-- **Fix it on OpenStreetMap.** A link to OpenStreetMap from every feature
-- **Its history.** Its history in one tap
+- **Missing map attributes.** Highlight paths and tracks with missing surface or MTB difficulty data
+- **Edit OpenStreetMap.** Open the source feature in OpenStreetMap to help improve the map
+- **Mapping history.** View the OpenStreetMap feature’s edit history
+- **Map data inspection.** Inspect mapped trail attributes and missing surface or difficulty information to identify opportunities to improve OpenStreetMap.
 
 <!-- /features -->
