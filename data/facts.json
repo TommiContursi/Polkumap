@@ -3,7 +3,7 @@
  "sports": {"value": 8, "counted": "2026-12-09", "source": "Polku's sports: mountain biking, gravel, road, hiking, trail running, running, paddling and swimming"},
  "map_layers": {"value": 42, "counted": "2026-12-09", "source": "The switches under Layers → More, less 3D's three and the weather's"},
  "weather_layers": {"value": 7, "counted": "2026-12-09", "source": "Layers → More, Weather: rain, clouds, thunder, wind, temperature, snow depth and the weather at places"},
- "base_maps": {"value": 12, "counted": "2026-12-09", "source": "The base maps Polku offers"},
+ "base_maps": {"value": 13, "counted": "2026-12-17", "source": "Polku’s README, Maps and trails: Polku has 13 base maps"},
  "lakes": {"value": 1900, "counted": "2026-12-09", "source": "Polku's README, Water routes: Syke's soundings, about 1,900 lakes"},
  "fi_routing_mb": {"value": 127, "counted": "2026-12-09", "source": "Polku's README, Offline and sharing: all of Finland's routing data, about 127 MB"},
  "contours_m": {"value": 1, "counted": "2026-12-11", "source": "Polku's README, Maps and trails: contours every 1 m by default from zoom 16"},
