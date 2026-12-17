@@ -12,11 +12,11 @@
       <div class="shell hero">
         <div>
           {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
-          <ul class="ticks">{{ range hugo.Data.features.firsts }}<li><a href="{{ partial "map-link.html" (dict "page" $ "open" (index hugo.Data.shots .shot).open) }}">{{ (index . $lang).sell }}</a></li>{{ end }}</ul>
           <div class="actions">
             {{ partial "open-map.html" . }}
             <a class="button button-line" href="{{ (site.GetPage $p.catalogPage).RelPermalink }}">{{ $p.seeFeatures }}</a>
           </div>
+          <ul class="ticks">{{ range hugo.Data.features.firsts }}<li><a href="{{ partial "map-link.html" (dict "page" $ "open" (index hugo.Data.shots .shot).open) }}">{{ (index . $lang).sell }}</a></li>{{ end }}</ul>
         </div>
         <figure class="hero-shot">
           <div class="screen">{{ partial "shot.html" (dict "page" . "src" $p.hero.shot "alt" $p.hero.alt "first" true "sizes" "(max-width: 900px) calc(100vw - 3.6rem), 43rem") }}</div>
@@ -48,16 +48,16 @@
         <ul class="tally">
           {{- range $p.counts.items }}
           {{- $f := index hugo.Data.facts .fact }}{{ if not $f }}{{ errorf "%s: no fact %q in data/facts.json" $.File.Path .fact }}{{ end }}
-          <li{{ with .size }} class="t-{{ . }}"{{ end }}><b>{{ partial "number.html" $f.value }}{{ with .unit }}<small> {{ . }}</small>{{ end }}</b><span>{{ partial "facts.html" (dict "s" .text) }}</span></li>
+          <li{{ with .size }} class="t-{{ . }}"{{ end }}><b>{{ partial "number.html" $f.value }}{{ with .endFact }}{{ $last := index hugo.Data.facts . }}{{ if not $last }}{{ errorf "%s: no fact %q in data/facts.json" $.File.Path . }}{{ end }}–{{ partial "number.html" $last.value }}{{ end }}{{ with .unit }}<small> {{ . }}</small>{{ end }}</b><span>{{ partial "facts.html" (dict "s" .text) }}</span></li>
           {{- end }}
         </ul>
-        <p class="note">{{ $p.counts.note }}</p>
+        <p class="note">{{ $p.counts.note }} <a href="{{ (site.GetPage $p.counts.routingPage).RelPermalink }}">{{ $p.counts.routingLink }}</a>.</p>
       </div>
     </section>
 
     <section class="band band-paper" id="features" aria-labelledby="feat-h">
       <div class="shell">
-        <div class="head"><h2 id="feat-h">{{ $p.features.heading }}</h2><p class="lede">{{ $p.features.lede }}</p></div>
+        <div class="head"><h2 id="feat-h">{{ $p.features.heading }}</h2><div><p class="lede">{{ $p.features.lede }}</p><p><a class="button button-line" href="{{ (site.GetPage $p.catalogPage).RelPermalink }}">{{ $p.seeFeatures }}</a></p></div></div>
         {{- range hugo.Data.features.sections }}
         {{- $w := index . $lang }}{{ $phone := eq .kind "phone" }}
         <div class="feature{{ if $phone }} feature-phone{{ end }}">

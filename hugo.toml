@@ -43,7 +43,6 @@ identifier = "polku"
 name = "Polku"
 weight = 3
 [[languages.en.menus.main]]
-parent = "polku"
 name = "Features"
 pageRef = "/features"
 weight = 0
@@ -118,7 +117,6 @@ identifier = "polku"
 name = "Polku"
 weight = 3
 [[languages.fi.menus.main]]
-parent = "polku"
 name = "Ominaisuudet"
 pageRef = "/ominaisuudet"
 weight = 0

@@ -46,7 +46,8 @@ h1 span,h2 span{color:var(--lakka)}
 .button{display:inline-flex;align-items:center;gap:.6rem;min-height:2.9rem;padding:.65rem 1.05rem;border-radius:.7rem;font-weight:700;text-decoration:none;line-height:1.2;transition:background-color .2s var(--ease),transform .16s var(--ease)}
 .button:active{transform:scale(.97)}
 .button-lakka{background:var(--lakka);color:var(--ink);border:1px solid #d9a21a}.button-lakka:hover{background:var(--lakka-2)}
-.button-line{border:1px solid #8cc0ae;color:var(--tuohi)}.button-line:hover{background:var(--kuusi-3)}
+.button-line{border:1px solid var(--kuusi);color:var(--kuusi)}.button-line:hover{background:var(--tuohi)}
+.band-green .button-line{border-color:var(--tuohi);background:var(--tuohi);color:var(--kuusi)}.band-green .button-line:hover{background:var(--paper)}
 .button-small{min-height:2.5rem;padding:.45rem .85rem;font-size:.94rem}
 /* Masthead: the logo, the menu and Open the map. It stays at the top while there's room for it (not at 200 % zoom or on a phone on
    its side). The menu is <details>: on a big screen its groups are dropdowns in the bar, on a phone one Menu opens the sheet. */
