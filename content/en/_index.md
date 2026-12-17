@@ -26,7 +26,6 @@ counts:
       unit: "million"
       text: "linear trail map features across Finland, Sweden, Norway and Estonia, including paths, tracks, cycleways, fences and other terrain details."
     - fact: "route_notice_types_min"
-      unit: "+"
       text: "types of route warnings and notices, including steep climbs, fallen trees, access restrictions, thunderstorms and waterway hazards."
     - fact: "price_eur"
       unit: "€"
