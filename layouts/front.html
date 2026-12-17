@@ -79,16 +79,12 @@
     </section>
 
     <section class="band band-green" aria-labelledby="priv-h">
-      <div class="shell head">
+      <div class="shell head front-cta">
         <h2 id="priv-h">{{ $p.privacy.heading }}<span aria-hidden="true">.</span></h2>
-        <p class="lede">{{ $p.privacy.lede }}</p>
-      </div>
-    </section>
-
-    <section class="band" aria-labelledby="end-h">
-      <div class="shell teaser">
-        <h2 id="end-h">{{ $p.end.heading }}</h2>
-        {{ partial "open-map.html" . }}
+        <div>
+          <p class="lede">{{ $p.privacy.lede }}</p>
+          <div class="actions">{{ partial "open-map.html" . }}</div>
+        </div>
       </div>
     </section>
 {{ end }}

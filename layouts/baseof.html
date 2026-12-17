@@ -35,7 +35,21 @@
   <main id="content" data-layout="{{ .Layout }}">
 {{ block "main" . }}{{ end }}
   </main>
-  <footer class="shell footer"><span>{{ replaceRE `^Polku \(polkumap\.com\)` `<a href="https://polkumap.com/">$0</a>` (T "footer" | htmlEscape) 1 | safeHTML }}</span><span>{{ T "credits" }}</span>
-    {{- with site.Menus.footer }}<ul class="footer-links">{{ range . }}<li><a href="{{ .URL }}"{{ if $.IsMenuCurrent "footer" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>{{ end }}</ul>{{ end }}</footer>
+  <footer class="shell footer">
+    <div class="footer-brand">
+      <p>{{ replaceRE `^Polku \(polkumap\.com\)` `<a href="https://polkumap.com/">$0</a>` (T "footer" | htmlEscape) 1 | safeHTML }}</p>
+      {{- with site.Language.Params.alternateDomains }}
+      <p class="footer-addresses">{{ T "otherAddresses" }} {{ range $i, $domain := . }}{{ if $i }} · {{ end }}<a href="https://{{ $domain }}/">{{ $domain }}</a>{{ end }}</p>
+      {{- end }}
+      <p class="footer-addresses">{{ T "shortLinks" }} <a href="https://polku.me/">polku.me</a> · <a href="https://polku.si/">polku.si</a></p>
+    </div>
+    {{- with site.Menus.footer }}
+    <nav aria-label="{{ T "footerNav" }}">
+      <p class="footer-heading">{{ T "footerNav" }}</p>
+      <ul class="footer-links">{{ range . }}<li><a href="{{ .URL }}"{{ if $.IsMenuCurrent "footer" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>{{ end }}</ul>
+    </nav>
+    {{- end }}
+    <p class="footer-credits">{{ T "credits" }}</p>
+  </footer>
 </body>
 </html>

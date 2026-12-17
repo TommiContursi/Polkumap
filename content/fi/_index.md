@@ -48,7 +48,5 @@ features:
   lede: "Tutki maastoa, löydä uusia reittejä ja tarkista olosuhteet ennen lähtöä. Polku toimii puhelimen ja tietokoneen selaimessa ilman asennusta."
 privacy:
   heading: "Maksuton ja ilman käyttäjätiliä"
-  lede: "Tallennetut reitit ja asetukset säilyvät laitteellasi. Polku hyödyntää esimerkiksi OpenStreetMapin, Maanmittauslaitoksen, Ilmatieteen laitoksen, Väyläviraston ja Suomen ympäristökeskuksen avoimia aineistoja."
-end:
-  heading: "Mihin lähdet seuraavaksi?"
+  lede: "Löydä uusia paikkoja, suunnittele usean päivän retki tai tarkista sää matkan varrelta. Kaikki ominaisuudet ovat käytettävissä maksutta, ilman rekisteröitymistä tai sovelluksen asentamista. Tallennetut reitit ja asetukset säilyvät laitteellasi."
 ---

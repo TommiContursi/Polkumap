@@ -48,7 +48,5 @@ features:
   lede: "Explore the terrain, discover new routes and check conditions before leaving. Polku works directly in your browser on a phone or computer."
 privacy:
   heading: "Free to use, no account required"
-  lede: "Saved routes and settings stay on your device. Polku uses open data from sources such as OpenStreetMap, the National Land Survey of Finland, the Finnish Meteorological Institute, the Finnish Transport Infrastructure Agency and the Finnish Environment Institute."
-end:
-  heading: "Where to next?"
+  lede: "Discover new places, plan a multi-day adventure or check the weather along your route. All the tools are available for free, with no subscription, sign-up or installation. Your saved routes and settings stay on your device."
 ---

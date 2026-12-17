@@ -1,5 +1,5 @@
 {
- "_note": "The data and services Polku uses, as the About and credits page lists them: copied on 2026-12-10 from Polku’s README (its Data & credits table, and the sources its Maps and trails and Weather sections name), with the app’s own attribution where a licence asks for more. Each source has its name in English (and in Finnish where it differs), a link and a licence where the README gives them, and a note on what it’s used for. tools/check.mjs fails a credits page that leaves a source out. When the README’s list changes, change this file.",
+ "_note": "The data and services Polku uses, as the data, credits and licences page lists them: copied on 2026-12-10 from Polku’s README (its Data & credits table, and the sources its Maps and trails and Weather sections name), with the app’s own attribution where a licence asks for more. Each source has its name in English (and in Finnish where it differs), a link and a licence where the README gives them, and a note on what it’s used for. tools/check.mjs fails a credits page that leaves a source out. When the README’s list changes, change this file.",
  "licences": {
   "ODbL": "https://opendatacommons.org/licenses/odbl/1-0/",
   "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/"
