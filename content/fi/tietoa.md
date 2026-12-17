@@ -1,7 +1,7 @@
 ---
 title: "Tietoa Polusta | Maksuton ulkoilukartta ja reittisuunnittelija"
 description: "Tutustu maksuttoman ulkoilukartan ja reittisuunnittelijan ominaisuuksiin, Polun syntytarinaan ja Tommi Contursin ajatuksiin sen kehittämisestä."
-translationKey: "credits"
+translationKey: "about"
 layout: "plain"
 kind: "Polku"
 h1: "Tietoa Polusta"
@@ -104,7 +104,7 @@ Polun taustalla on myös paljon avoimen lähdekoodin teknologiaa, kuten [MapLibr
 
 On hyvä muistaa, kuinka valtavan monen ihmisen työtä Polun kaltainen palvelu lopulta sisältää. Vaikka kehitän itse sovellusta, sen rakentaminen on mahdollista pitkälti siksi, että lukemattomat muut ihmiset ovat tehneet vuosien ajan työtä avoimien kartta-aineistojen, tutkimuksen ja teknologioiden parissa.
 
-Tarkemmat tiedot Polussa käytettävistä aineistoista, teknologioista ja niiden lisensseistä löytyvät tämän sivun lopusta.
+Tarkemmat tiedot Polussa käytettävistä aineistoista, teknologioista ja niiden lisensseistä löytyvät [aineistot ja lisenssit -sivulta](/fi/aineistot-ja-lisenssit/).
 
 ## Mihin haluan viedä Polkua?
 
@@ -119,6 +119,8 @@ Haluan kehittää edelleen offline-käyttöä, navigointia, kolmiulotteisia kart
 Yksi kansainvälisen karttapalvelun kehittämisen mielenkiintoisimmista puolista on tutkia, millaisia avoimia aineistoja eri maissa on saatavilla. En halua tyytyä siihen, että sama maailmanlaajuinen kartta näytetään kaikkialla, jos paikallisista aineistoista voidaan saada tarkempaa ja hyödyllisempää tietoa. Eri puolilla maailmaa on hyvin erilaisia maastoja, olosuhteita ja tapoja liikkua luonnossa. Juuri näiden erityispiirteiden huomioiminen tekee kehittämisestä mielenkiintoista.
 
 Polussa on jo nyt paljon sellaisia ominaisuuksia ja ominaisuuksien yhdistelmiä, joita olen itse aikaisemmin kaivannut käyttämissäni karttapalveluissa. Samalla tuntuu siltä, että olen vasta päässyt tutustumaan siihen, mitä kaikkea tällaisella palvelulla voisi tehdä. Mitä enemmän opin eri aineistoista, teknologioista ja ihmisten tavoista liikkua luonnossa, sitä enemmän syntyy uusia ideoita. Se onkin yksi tämän projektin hienoimmista puolista.
+
+Jos haluat tutustua tarkemmin siihen, mitä kaikkea Polulla voi tehdä, katso [Polun kaikki ominaisuudet](/fi/ominaisuudet/).
 
 ## Palautetta ja ajatuksia
 
@@ -135,15 +137,3 @@ Toivottavasti Polusta on sinulle yhtä paljon iloa luonnossa liikkuessasi kuin m
 **[Lähde tutkimaan Polkua](/?lang=fi)**
 
 Löysitkö virheen tai onko sinulla idea? [Anna palautetta]({{< relref "palaute" >}}).
-
-## Data, jota Polku käyttää
-
-Polku yhdistää avointa dataa ja maksuttomia julkisia palveluja. Jokaisella lähteellä on omat käyttöehtonsa ja omat vaatimuksensa siitä, miten lähde mainitaan. Näiden sivujen kuvien karttadata on samoista lähteistä.
-
-{{< credits >}}
-
-## Nämä sivut
-
-Näiden sivujen tekstit ja kuvat ovat [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fi) -lisenssillä ja koodi MIT-lisenssillä. Poju sekä Polun nimi ja logo eivät kuulu kumpaankaan. [Sivujen lähdekoodi](https://github.com/TommiContursi/Polkumap) on julkinen.
-
-Polun oma sovelluskoodi ei ole avointa. Polun palvelimet, kuten data.polkumap.com ja route.polkumap.com, palvelevat vain Polkua. Avoimen datan saat sen omista lähteistä, jotka on lueteltu yllä.

@@ -34,7 +34,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Strips | `.strips`, `.strip` with `.cells` | one recorded drag, a cell a move, lit where a line was drawn |
 | Stats | `.stats` | three measured figures, each with its range and a line on it |
 | Notes | `.lede`, `.note` | under a heading, sources |
-| Footer | `.footer`, `.footer-links` | the foot of every page: what Polku is, the pictures' credits, and its links from `hugo.toml` (`menus.footer`) |
+| Footer | `.footer`, `.footer-links` | two columns (one on phones): what Polku is and its alternative addresses, links from `hugo.toml` (`menus.footer`), visible social links and a separate copyright and licences line; imagery credits beside the maps |
 
 ## Structure
 
@@ -45,7 +45,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
   action again.
 - **Poju's guides** take one trip from start to finish, for searches like "melontareitin suunnittelu".
 - **Feature pages** show one thing Polku does and let the reader try it, such as the drag bench on Routing.
-- **Plain pages** (About and credits, Privacy) are a heading on the green and their words in Markdown. The credits list comes
+- **Plain pages** (About, Data and credits, Privacy) are a heading on the green and their words in Markdown. The credits list comes
   from `data/credits.json` through the `credits` shortcode, and `tools/check.mjs` fails a credits page that leaves a source out.
 
 ## Rules

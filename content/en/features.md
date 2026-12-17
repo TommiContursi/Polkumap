@@ -14,4 +14,4 @@ lede: "Everything you can do with Polku, organised by topic. Explore individual 
 
 {{< feature-catalog >}}
 
-[Open the map](/) · [About Polku](/en/credits/) · [What's new](/en/changelog/)
+[Open the map](/) · [About Polku](/en/about/) · [What's new](/en/changelog/)

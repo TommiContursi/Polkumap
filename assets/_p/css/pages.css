@@ -98,12 +98,21 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .sheet-lang .lang{min-height:2.75rem;font-size:1.06rem;color:var(--tuohi);text-decoration-color:var(--lakka)}
 [data-kbd] *{transition:none!important} /* opened from the keyboard: no motion */
 @media(max-width:70em){.nav{display:none}.menu{display:block}}
-.footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding-block:1rem 1.4rem;border-top:1px solid var(--edge);color:var(--muted);font-size:.88rem}
-.footer-links{display:flex;flex-wrap:wrap;gap:0 1.2rem;margin:0;padding:0;list-style:none}.footer-links a{display:inline-block;padding-block:.6rem}
+.footer{display:grid;grid-template-columns:1.15fr 1fr;gap:1.6rem 4rem;padding-block:2.5rem 1.5rem;color:var(--muted);font-size:.92rem}
+.footer p{margin:0;line-height:1.6}.footer-brand{max-width:54ch}.footer-brand>p:first-child a{color:var(--kuusi);font-weight:700}
+.footer .footer-addresses{margin-top:.65rem}
+.footer-heading{font-weight:700;color:var(--kuusi)}
+.footer-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.2rem;margin:.5rem 0 0;padding:0;list-style:none}
+.footer-links a{display:inline-block;padding-block:.5rem}
+.footer-credits{grid-column:1/-1;border-top:1px solid var(--edge);padding-top:1rem;font-size:.84rem}
+.front-cta{margin-bottom:0;align-items:center}
+.front-cta .actions{margin-top:1.5rem}
+@media(max-width:640px){.footer{grid-template-columns:1fr;gap:1.5rem;padding-block:1.7rem 1.5rem}}
 
 /* A page's hero: words and a picture side by side on the green */
 .hero{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
 .hero-shot{position:relative;margin:0;min-width:0}
+.map-credit{display:block;color:var(--on-green-2);font-size:.8rem;line-height:1.4;margin-bottom:.5rem}.bench-note .map-credit{margin:.5rem 0 0}
 .screen{padding:.55rem;border:1px solid #8cc0ae;border-radius:1.2rem;background:#1f5146;box-shadow:0 1.6rem 3rem -1.2rem rgba(0,0,0,.55)}
 .screen img{border-radius:.75rem}
 .phone{position:absolute;left:-7%;bottom:-3rem;width:24%;border:.4rem solid #122420;border-radius:1.4rem;box-shadow:0 1.2rem 2rem -.8rem rgba(0,0,0,.6)}
