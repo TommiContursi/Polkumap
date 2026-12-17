@@ -112,6 +112,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 /* A page's hero: words and a picture side by side on the green */
 .hero{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
 .hero-shot{position:relative;margin:0;min-width:0}
+.map-credit{display:block;color:var(--on-green-2);font-size:.8rem;line-height:1.4;margin-bottom:.5rem}.bench-note .map-credit{margin:.5rem 0 0}
 .screen{padding:.55rem;border:1px solid #8cc0ae;border-radius:1.2rem;background:#1f5146;box-shadow:0 1.6rem 3rem -1.2rem rgba(0,0,0,.55)}
 .screen img{border-radius:.75rem}
 .phone{position:absolute;left:-7%;bottom:-3rem;width:24%;border:.4rem solid #122420;border-radius:1.4rem;box-shadow:0 1.2rem 2rem -.8rem rgba(0,0,0,.6)}

@@ -34,7 +34,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Strips | `.strips`, `.strip` with `.cells` | one recorded drag, a cell a move, lit where a line was drawn |
 | Stats | `.stats` | three measured figures, each with its range and a line on it |
 | Notes | `.lede`, `.note` | under a heading, sources |
-| Footer | `.footer`, `.footer-links` | two columns (one on phones): what Polku is and its alternative addresses, links from `hugo.toml` (`menus.footer`), and a separate attribution line |
+| Footer | `.footer`, `.footer-links` | two columns (one on phones): what Polku is and its alternative addresses, links from `hugo.toml` (`menus.footer`), visible social links and a separate copyright and licences line; imagery credits beside the maps |
 
 ## Structure
 

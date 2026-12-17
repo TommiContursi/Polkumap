@@ -1,0 +1,3 @@
+{{- $pages := where site.RegularPages "TranslationKey" "credits" -}}
+{{- if not $pages }}{{ $pages = where hugo.Sites.Default.RegularPages "TranslationKey" "credits" }}{{ end -}}
+{{- return (index $pages 0).RelPermalink -}}

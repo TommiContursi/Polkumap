@@ -1,9 +1,24 @@
 {
   "accounts": [
-    "https://www.youtube.com/@polkumap",
-    "https://www.instagram.com/polkumap/",
-    "https://www.threads.com/@polkumap",
-    "https://x.com/polkumap",
-    "https://www.reddit.com/r/Polku/"
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@polkumap"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/polkumap/"
+    },
+    {
+      "name": "Threads",
+      "url": "https://www.threads.com/@polkumap"
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/polkumap"
+    },
+    {
+      "name": "Reddit",
+      "url": "https://www.reddit.com/r/Polku/"
+    }
   ]
 }
