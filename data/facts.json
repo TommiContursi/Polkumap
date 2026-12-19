@@ -55,6 +55,7 @@
  "routing_area_deg": {"value": 1, "counted": "2026-12-10", "source": "Polku's README, privacy: the routing data is fetched 1° of latitude and longitude at a time"},
  "routing_area_w_km": {"value": 55, "counted": "2026-12-10", "source": "Polku's README, privacy: an area of routing data is about 55 × 111 km"},
  "routing_area_h_km": {"value": 111, "counted": "2026-12-10", "source": "Polku's README, privacy: an area of routing data is about 55 × 111 km"},
+ "route_count_months": {"value": 3, "counted": "2026-12-19", "source": "Polku's README, privacy: Cloudflare counts each request to the routing server, in Polku's Workers Analytics Engine data for three months"},
  "search_area_km": {"value": 150, "counted": "2026-12-10", "source": "Polku's README, privacy: for a very common word, search tells the map's area to about 150 km"},
  "osm_tile_min_km": {"value": 1, "counted": "2026-12-10", "source": "Polku's README, privacy: QLever and Overpass receive a map tile's area, about 1 to 20 km across"},
  "osm_tile_max_km": {"value": 20, "counted": "2026-12-10", "source": "Polku's README, privacy: QLever and Overpass receive a map tile's area, about 1 to 20 km across"},
