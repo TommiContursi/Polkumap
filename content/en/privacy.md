@@ -29,4 +29,4 @@ Polku asks the data services on [About Polku]({{< relref "credits" >}}) directly
 
 ## Your position
 
-Your position is used on your device and sent only when you ask for something from where you are. A round trip from **Where I am** starts there, rounded to about a metre, so that start is routed like any other waypoint, and it stays with the route if you take one of the loops. Nearby search and ship information use an approximate map centre instead.
+Your exact position is used on your device and sent only when you ask for something from where you are. A round trip from **Where I am** starts there, rounded to about a metre, so that start is routed like any other waypoint, and it stays with the route if you take one of the loops. In Polku’s next design, the top bar shows the weather in the area on the map. The weather service gets the middle of the map rounded to about {weather_area_km} km, which is the area you’re in while the map follows you. You can turn it off in Settings. Nearby search and ship information use an approximate map centre instead.

@@ -29,4 +29,4 @@ Polku kysyy tietoja suoraan datapalveluilta, jotka on lueteltu [Tietoa Polusta](
 
 ## Sijaintisi
 
-Sijaintiasi käytetään laitteellasi, ja se lähetetään vain, kun pyydät jotain sieltä, missä olet. Lenkki kohdasta **Where I am** alkaa sijainnistasi noin metrin tarkkuudella, jotta lähtö reititetään kuten mikä tahansa reittipiste, ja sijainti jää reittiin, jos valitset jonkin lenkeistä. Lähihaku ja laivojen tiedot käyttävät sen sijaan kartan likimääräistä keskipistettä.
+Tarkkaa sijaintiasi käytetään laitteellasi, ja se lähetetään vain, kun pyydät jotain sieltä, missä olet. Lenkki kohdasta **Where I am** alkaa sijainnistasi noin metrin tarkkuudella, jotta lähtö reititetään kuten mikä tahansa reittipiste, ja sijainti jää reittiin, jos valitset jonkin lenkeistä. Polun uudessa ulkoasussa yläpalkki näyttää kartalla olevan alueen sään. Sääpalvelu saa kartan keskipisteen noin {weather_area_km} kilometrin tarkkuudella, ja kun kartta seuraa sinua, se on alue, jossa olet. Sään saa pois päältä asetuksista. Lähihaku ja laivojen tiedot käyttävät sen sijaan kartan likimääräistä keskipistettä.
