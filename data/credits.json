@@ -74,7 +74,8 @@
    "sources": [
     {"name": "Geofabrik’s OpenStreetMap extracts", "fi": "Geofabrikin OpenStreetMap-otteet", "url": "https://download.geofabrik.de/", "note": {"en": "hosted by Polku on data.polkumap.com", "fi": "Polun omalla data.polkumap.com-palvelimella"}},
     {"name": "QLever’s OpenStreetMap planet, University of Freiburg", "fi": "QLeverin OpenStreetMap-aineisto koko maailmasta, Freiburgin yliopisto", "url": "https://qlever.dev"},
-    {"name": "Overpass API", "url": "https://overpass-api.de"}
+    {"name": "Overpass API", "url": "https://overpass-api.de"},
+    {"name": "Overture Maps Foundation, © OpenStreetMap contributors", "fi": "Overture Maps Foundation, © OpenStreetMapin tekijät", "url": "https://overturemaps.org", "licence": "ODbL", "note": {"en": "beyond Polku’s own OpenStreetMap data", "fi": "Polun oman OpenStreetMap-datan ulkopuolella"}}
    ]
   },
   {
