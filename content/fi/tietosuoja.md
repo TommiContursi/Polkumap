@@ -18,7 +18,7 @@ Cloudflare Web Analytics laskee polkumap.comissa sivujen lataukset ja niiden nop
 
 ## Vikojen laskeminen
 
-Polku laskee polkumap.comissa, kuinka usein kukin datapalvelu vastasi tai epäonnistui, jotta sen tekijä näkee, mikä ei toimi. Kun poistut sivulta, enintään kymmenen minuutin välein, yksi pieni pyyntö vie luvut ja sovelluksen version Polun omaan palveluseurantaan (status.polkumap.com, Cloudflaressa), joka lisää niihin maan, josta pyyntö tuli. Pyynnössä ei ole sijaintia eikä reittiä. IP-osoitettasi käytetään vain rajaamaan, montako tällaista pyyntöä samasta osoitteesta voi tulla minuutissa, eikä sitä tallenneta. Päivän summat palvelun, maan ja version mukaan säilyvät {source_watch_days} päivää.
+Polku laskee polkumap.comissa, kuinka usein kukin datapalvelu vastasi tai epäonnistui, jotta sen tekijä näkee, mikä ei toimi. Kun poistut sivulta, enintään kymmenen minuutin välein sivun ollessa auki, yksi pieni pyyntö vie luvut ja sovelluksen version Polun omaan palveluseurantaan (status.polkumap.com, Cloudflaressa), joka lisää niihin maan, josta pyyntö tuli. Pyynnössä ei ole sijaintia eikä reittiä. IP-osoitettasi käytetään vain rajaamaan, montako tällaista pyyntöä samasta osoitteesta voi tulla minuutissa, eikä sitä tallenneta. Päivän summat palvelun, maan ja version mukaan säilyvät {source_watch_days} päivää.
 
 ## Datapalvelut
 

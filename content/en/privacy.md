@@ -18,7 +18,7 @@ On polkumap.com, Cloudflare Web Analytics counts page loads and how fast they ar
 
 ## Counting what doesn’t work
 
-On polkumap.com, Polku counts how often each data service answered or failed, so that its maker sees what doesn’t work. When you leave the page, at most every ten minutes, one small request takes the counts and the app’s version to Polku’s own source watch (status.polkumap.com, on Cloudflare), which adds the country the request came from. It carries no position and no route. Your IP address is used only to limit how many of these one address can send a minute, and isn’t kept. What is kept, for {source_watch_days} days, is each day’s sums by service, country and version.
+On polkumap.com, Polku counts how often each data service answered or failed, so that its maker sees what doesn’t work. When you leave the page, at most every ten minutes while it stays open, one small request takes the counts and the app’s version to Polku’s own source watch (status.polkumap.com, on Cloudflare), which adds the country the request came from. It carries no position and no route. Your IP address is used only to limit how many of these one address can send a minute, and isn’t kept. What is kept, for {source_watch_days} days, is each day’s sums by service, country and version.
 
 ## The data services
 
