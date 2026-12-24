@@ -16,6 +16,10 @@ Your settings, your saved routes, the route on the planner, cached data and offl
 
 On polkumap.com, Cloudflare Web Analytics counts page loads and how fast they are. It receives the page’s address without the route or the map’s position, the load timings and the browser’s version, and keeps nothing on your device.
 
+## Counting what doesn’t work
+
+On polkumap.com, Polku counts how often each data service answered or failed, so that its maker sees what doesn’t work. When you leave the page, at most every ten minutes, one small request takes the counts and the app’s version to Polku’s own source watch (status.polkumap.com, on Cloudflare), which adds the country the request came from. It carries no position and no route. Your IP address is used only to limit how many of these one address can send a minute, and isn’t kept. What is kept, for {source_watch_days} days, is each day’s sums by service, country and version.
+
 ## The data services
 
 Polku asks the data services on [About Polku]({{< relref "credits" >}}) directly. They receive your IP address, and the map area or the route’s coordinates they need to answer.

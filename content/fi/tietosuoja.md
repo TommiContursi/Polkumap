@@ -16,6 +16,10 @@ Asetuksesi, tallennetut reittisi, suunnittelijassa oleva reitti, välimuistiin h
 
 Cloudflare Web Analytics laskee polkumap.comissa sivujen lataukset ja niiden nopeuden. Se saa sivun osoitteen ilman reittiä ja kartan sijaintia, latausajat ja selaimen version, eikä tallenna laitteellesi mitään.
 
+## Vikojen laskeminen
+
+Polku laskee polkumap.comissa, kuinka usein kukin datapalvelu vastasi tai epäonnistui, jotta sen tekijä näkee, mikä ei toimi. Kun poistut sivulta, enintään kymmenen minuutin välein, yksi pieni pyyntö vie luvut ja sovelluksen version Polun omaan palveluseurantaan (status.polkumap.com, Cloudflaressa), joka lisää niihin maan, josta pyyntö tuli. Pyynnössä ei ole sijaintia eikä reittiä. IP-osoitettasi käytetään vain rajaamaan, montako tällaista pyyntöä samasta osoitteesta voi tulla minuutissa, eikä sitä tallenneta. Päivän summat palvelun, maan ja version mukaan säilyvät {source_watch_days} päivää.
+
 ## Datapalvelut
 
 Polku kysyy tietoja suoraan datapalveluilta, jotka on lueteltu [Tietoa Polusta]({{< relref "tietoa" >}}) -sivulla. Ne saavat IP-osoitteesi sekä kartan alueen tai reitin koordinaatit, joita ne tarvitsevat vastatakseen.
