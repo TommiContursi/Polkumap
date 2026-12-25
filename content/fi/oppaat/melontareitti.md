@@ -8,7 +8,7 @@ kind: "Melonta"
 h1: "Suunnittele melontareitti"
 lede: "Polku vetää reitin vesitse, vie sinut laivaväylien yli suoraan ja etsii tunnit, jolloin tuuli on suopein."
 hero:
-  shot: "vesi-hero.webp"
+  shot: "water.webp"
   alt: "Melontareitti Polun kartalla Kaivopuistosta Suomenlinnaan, suoraan saarten välisen väylän yli."
 steps:
   heading: "Neljä vaihetta"
@@ -16,43 +16,46 @@ steps:
   items:
     - shot: "vesi-kartta.webp"
       name: "Piirrä reitti rannasta alkaen"
-      line: "Valitse **Melonta** ja paina **Piirrä reitti**. Napauta rantaa, josta lähdet, ja sitten paikkaa, johon olet menossa. Reitti kiertää maat, kaislikot, kivet ja matalikot ja vie patojen ja koskien ohi maitse."
+      line: "Valitse **Melonta** ja paina **Piirrä reitti**. Napauta vettä lähtörannan edustalla ja sitten paikkaa, johon olet menossa. Reitti kiertää maat, kaislikot, kivet ja matalikot ja vie patojen ja koskien ohi maitse."
       items:
+        - "Jos osut paikan kuvakkeeseen, sen kortti aukeaa: paina siitä **Aloita reitti tästä** tai **Lisää reittiin**"
         - "Aluksesi valitset lajin valikosta: merikajakki, kanootti tai SUP"
         - "Vedä viivaa mistä tahansa, niin reitti etsii uuden tien"
-        - "Kun reitti on mieleisesi, paina **Valmis**"
+        - "Kun reitti on mieleisesi, paina **Valmis** (puhelimessa keltainen ✓)"
       pins:
-        - [30.8, 44.7, "Reitti alkaa tästä. Varmista ennen lähtöä, että rannasta pääsee vesille."]
-        - [55.3, 47, "Merimerkit ovat Väylävirastolta. Napauta merkkiä kartalla, niin näet, mikä se on."]
+        - [6.9, 16.7, "Reitti alkaa tästä. Varmista ennen lähtöä, että rannasta pääsee vesille."]
+        - [66.7, 37.8, "Merimerkit ovat Väylävirastolta. Napauta merkkiä kartalla, niin näet, mikä se on."]
     - shot: "vesi-heads-up.webp"
+      card: true
       name: "Katso, mitä reitti ylittää"
-      line: "Paina reitin kortista **Huomiot**. Kun laivaväylä on pakko ylittää, Polku vie reitin suoraan yli ja kertoo, missä kohdassa. Hetken valitset itse: seuraa liikennettä ja väistä."
+      line: "Avaa reitin kortista **huomiot**. Kun laivaväylä on pakko ylittää, Polku vie reitin suoraan yli ja kertoo, missä kohdassa. Hetken valitset itse: seuraa liikennettä ja väistä."
       items:
         - "Jokainen huomio on merkitty myös reitille"
         - "Napauta huomiota, niin näet paikan ja ohjeen"
         - "**Mitä Polku tarkisti** luettelee kaiken, mitä on katsottu"
       pins:
-        - [81.5, 76.7, "Reitti ylittää Särkän väylän {paddle_fairway_km} km:n kohdalla. Ylitä nopeasti ja suoraan."]
+        - [79.5, 73.9, "Reitti ylittää Särkän väylän {paddle_fairway_km} km:n kohdalla. Ylitä nopeasti ja suoraan."]
     - shot: "vesi-saa.webp"
+      card: true
       name: "Valitse lähtöaika"
-      line: "Paina **Lähtö** ja sitten **Paras lähtöaika**. Jokainen palkki on yksi lähtöaika, ja mitä lyhyempi palkki, sitä parempi retki. Napauta palkkia, niin lähdet silloin."
+      line: "Paina reitin kortista lähtöaikaa ja sitten **Paras lähtöaika**. Jokainen palkki on yksi lähtöaika, ja mitä lyhyempi palkki, sitä parempi retki. Napauta palkkia, niin lähdet silloin."
       items:
         - "**Perillä viimeistään…** laskee toisin päin, siitä milloin haluat olla perillä"
         - "Tuuli matkan varrella ja se, paljonko siitä on vastaista"
         - "Tunnit, jolloin selän yli pääsee pienessä aallokossa"
       pins:
-        - [53.6, 62.5, "Tuuli reitin varrella juuri silloin, kun olet kussakin kohdassa."]
+        - [88, 73, "Kello 18 sade on mennyt ohi ja tuuli heikentynyt, joten palkki on lyhimmillään."]
     - shot: "saa-kartta.webp"
       name: "Katso, miten tuuli ja sade liikkuvat"
       line: "Paina **Sää** ja vedä aikajanaa jopa {timeline_h} tuntia eteenpäin. **Retkesi** näyttää, missä olet minäkin tuntina."
       items:
         - "Ilmatieteen laitoksen sadetutka"
         - "Aallot ja virtaukset liikkuvat vedessä ennusteen mukaan"
-        - "Laita **Paikat** päälle ja napauta paikkaa, niin näet sen oman ennusteen"
+        - "Loitonna karttaa, laita **Paikat** päälle ja napauta paikkakuntaa, niin näet sen oman ennusteen"
       pins:
 before:
   heading: "Entä paluumatka?"
-  lede: "Menomatkan myötätuuli on usein paluulla vastassa. Paina **Palaa lähtöön**, niin näet koko retken tuulen. Katso ennen lähtöä vielä Ilmatieteen laitoksen tuulivaroitukset ja kerro jollekulle reittisi ja paluuaikasi."
+  lede: "Menomatkan myötätuuli on usein paluulla vastassa. Paina reitin kortista **Lisää** ja sitten **Palaa lähtöön**, niin näet koko retken tuulen. Katso ennen lähtöä vielä Ilmatieteen laitoksen tuulivaroitukset ja kerro jollekulle reittisi ja paluuaikasi."
 device:
   label: "Poju, oppaasi"
   name: "POJU · KENTTÄOPAS"

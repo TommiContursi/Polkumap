@@ -18,7 +18,7 @@
           </div>
           <div class="pad">
             {{- range $i, $pl := $b.places }}
-            {{ partial "shot.html" (dict "src" (printf "routing-%s.webp" .id) "alt" .alt "sizes" "(max-width: 640px) 84vw, (max-width: 1100px) 46vw, 560px" "widths" (slice 640 960 1334) "first" (eq $i 0) "class" (printf "pad-map%s" (cond (eq $i 0) "" " is-hidden"))) }}
+            {{ partial "shot.html" (dict "src" (printf "routing-%s.webp" .id) "alt" .alt "sizes" "(max-width: 640px) 84vw, (max-width: 1100px) 46vw, 560px" "widths" (slice 640 960 1334) "first" (eq $i 0) "class" (printf "pad-map%s" (cond (eq $i 0) "" " is-hidden")) "page" $ "decor" true) }}
             {{- end }}
             <svg viewBox="67 0 667 500" aria-hidden="true">
               {{- range slice "web" "old" "new" }}<path class="halo halo-{{ . }}" data-halo="{{ . }}" d=""/><path class="r-{{ . }}" data-line="{{ . }}" d=""/>{{ end }}

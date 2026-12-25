@@ -29,7 +29,7 @@ counts:
       text: "kinds of things Alerts looks for on your route, from steep climbs and fallen trees to thunder and thin ice."
     - fact: "price_eur"
       unit: "€"
-      text: "for route planning, offline maps and GPX export. No subscription, no account."
+      text: "for route planning, offline maps and sending routes to your watch. No subscription, no account."
     - fact: "sports"
       text: "sports, from mountain biking and hiking to paddling and swimming, all on the same route if you like."
     - fact: "forecast_days"

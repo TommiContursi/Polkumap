@@ -38,6 +38,8 @@ The colour of a trail tells how hard it is to ride, and the arrows how hard it i
 - **Official maps.** The official topographic map of the country you look at, from Finland and Norway to Switzerland and Japan
 - **Finland’s own terrain.** In Finland, the National Land Survey’s bogs, rock, stones and buildings on Polku’s own map
 - **The shape of the land.** Hillshade, 3D terrain and contour lines every 1 m up close
+- **Sun and shadows.** Hills, trees and buildings cast their shadows for the hour you pick
+- **Buildings in 3D.** They stand up at their mapped or estimated heights.
 - **Lit streets and trails.** See which streets and trails are lit after dark, and where nobody has mapped it.
 - **Cycleways.** The cycleways, which of them are paved, and the paths where bikes aren’t allowed.
 - **Hiking difficulty.** Colour the trails by their hiking grade, from T1 to T6.
@@ -53,7 +55,7 @@ The colour of a trail tells how hard it is to ride, and the arrows how hard it i
 
 ### Draw a route with your finger
 
-Tap the map and the route follows the trails from point to point. Drag it anywhere, or draw along the paths you mean. The bar at the foot of the map keeps the distance, the time and the climb in sight.
+Tap the map and the route follows the trails from point to point. Drag it anywhere, or draw along the paths you mean. The bar at the foot of the map keeps the distance, the time and your arrival in sight.
 
 - **The kind of route you like.** Route styles for each sport: flowing trails, technical riding, paved roads, nature paths or close to the shore
 - **Round a place you don’t want.** Avoid an area: draw round it, and see the new route beside the old one before you take it
@@ -73,15 +75,6 @@ Tap the map and the route follows the trails from point to point. Drag it anywhe
 - **Any road or trail.** Tap one to see its length, climb, profile and surface.
 - **What the route is made of.** How much of it is trail, gravel or asphalt, and where on the map.
 - **Where your routes are worked out.** Choose On this device, and the points of a route on land aren’t sent to any routing server.
-
-### Fly the route before you go
-
-Press Fly on a finished route and the camera follows it over the hills, in the light of the hour you’ll be there.
-
-- **Look closer.** Drag along the profile to look at any part of the way
-- **Send the flight.** Send a link that opens in the flight to whoever’s coming along
-- **Sun and shadows.** Hills, trees and buildings cast their shadows for the hour you pick
-- **Buildings in 3D.** They stand up at their mapped or estimated heights.
 
 ### The weather on the map
 
@@ -124,7 +117,7 @@ Say how far or how long, and which way. You get three routes to compare: round t
 
 - **What the weather services warn about.** Official weather warnings in Finland, Sweden, Norway, Germany, Austria, France, Ireland, Canada and the United States
 - **Traffic and roads.** Busy roads, road works, accidents and slippery roads
-- **Closed for wildlife.** Areas closed for nesting birds and other wildlife in Switzerland, Norway and Sweden, on the day you’re there
+- **Closed for wildlife.** Areas closed for nesting birds and other wildlife in Switzerland, Norway and Sweden, on the day you’re there. They’re on the map too
 - **Dark stretches.** How much of the trip is in the dark, and how much of that is lit
 - **What isn’t known.** What couldn’t be checked, and why
 - **Steep and technical parts.** Steep climbs and descents, steps and technical trails.
@@ -161,11 +154,12 @@ Say how far or how long, and which way. You get three routes to compare: round t
 
 - **Your routes.** A picture of each of your routes, and the last ten you drew and forgot to save
 - **A link to share.** A link opens your route, or a single spot, for anyone
-- **FIT and GPX.** A FIT course for a Garmin or a Wahoo, or a GPX file, with no account
-- **GPX and KML files.** Open several GPX or KML files at once and pick which tracks to keep
+- **To your watch or bike computer.** Pick your watch or bike computer, and Polku makes the file it takes: Garmin, Wahoo, Suunto, COROS, Polar, Karoo or Strava
+- **Files from other apps.** Open a GPX, KML, FIT or TCX file as your route. From several GPX or KML files, pick which tracks to keep
 - **Earlier versions.** Changed your mind? Go back to the original or to one of up to five earlier versions.
 - **Your departure goes along.** The link has the time you leave, so whoever opens it sees the same weather.
-- **What’s on the way.** A FIT course has the heights, your time, and a point at each ford, dam and carry on the way.
+- **The turns, by name.** For Garmin, Suunto and Wahoo the turns go along, with the names of the streets and trails.
+- **The whole plan in a file.** A GPX file from Polku opens in Polku just as you made it: the stops, the sports, the areas to avoid and when you leave.
 - **To another device.** Put your routes and settings in one file and open it on another phone or computer.
 
 ### In bright sun and in the dark

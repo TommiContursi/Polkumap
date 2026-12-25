@@ -29,7 +29,7 @@ counts:
       text: "asiaa, joita Huomiot etsii reitiltäsi: esimerkiksi jyrkät nousut, kaatuneet puut, ukkonen ja heikot jäät."
     - fact: "price_eur"
       unit: "€"
-      text: "Reittisuunnittelu, offline-kartat ja GPX-vienti. Ei tilausta, ei käyttäjätiliä."
+      text: "Reittisuunnittelu, offline-kartat ja reitin lähetys kelloon. Ei tilausta, ei käyttäjätiliä."
     - fact: "sports"
       text: "lajia maastopyöräilystä ja retkeilystä melontaan ja uintiin, vaikka kaikki samalla reitillä."
     - fact: "forecast_days"

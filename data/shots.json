@@ -1,5 +1,5 @@
 {
- "_note": "Each screenshot's map: the link that opens the map as the picture shows it, from every page the picture is on (an entry link with its view, or a shared route); the one step a visitor takes there to see what the picture shows, if any; and the hour the sun is at (at) and the map's settings (look: 3D, the hills' shadows, trail colours, base map), which the link doesn't carry yet; and its frame: a phone's screen (390 × 844), else a computer's (1440 × 900), of which rows keeps the top rows. A step that names a part of the screen keeps only that part. The pictures are retaken from these entries by a script, so a picture and its link stay the same map: change an entry and take its picture again. A picture not listed here is no link into the map.",
+ "_note": "Each screenshot's map: the link that opens the map as the picture shows it, from every page the picture is on (an entry link with its view, or a shared route); the one step a visitor takes there to see what the picture shows, if any; and the hour the sun is at (at) and the map's settings (look: 3D, the hills' shadows, trail colours, base map), which the link doesn't carry yet; and its frame: a phone's screen (390 × 844), else a computer's (1440 × 900), or only a part of it (part, in the screen's pixels). The pictures are retaken from these entries by a script, so a picture and its link stay the same map: change an entry and take its picture again. A picture not listed here is no link into the map.",
  "uphill.webp": {
   "open": "/?sport=mtb#15/62.258/25.69/-30/60",
   "at": "2026-07-10T20:00+03:00",
@@ -19,60 +19,132 @@
  },
  "phone-planner.webp": {
   "open": "/?v=1&r=gklvJoigpCix%40qpBnFm%7CB&m=aa&a=mtb",
-  "frame": "phone"
+  "frame": "phone",
+  "at": "2026-07-10T13:00+03:00",
+  "look": {
+   "livingWater": false
+  },
+  "step": "drawing"
  },
  "phone-roundtrip.webp": {
-  "open": "/?sport=mtb#12/61.498/23.761",
+  "open": "/?sport=trailrun#12/60.307/24.523",
   "step": "loops",
-  "frame": "phone"
+  "frame": "phone",
+  "at": "2026-07-10T13:00+03:00"
  },
  "roundtrip.webp": {
-  "open": "/?sport=mtb#12.3/63.08/29.80/0/45",
-  "at": "2026-07-10T20:00+03:00",
+  "open": "/?sport=mtb#12.2/68.425/27.43",
+  "at": "2026-07-10T18:30+03:00",
   "look": {
-   "terrain3d": true,
    "hillShadows": true
   },
   "step": "loops"
  },
  "weather.webp": {
-  "open": "/?v=1&r=kfjvJkgbpCb%60%40juEfaAfcEzJfh%40&m=awa&a=gravel&s=gpu",
+  "open": "/?v=1&r=%7B%7DrxJoxhoDzfU__cB&m=aa&a=gravel",
+  "at": "2026-07-10T13:00+03:00",
   "step": "routeweather"
  },
+ "alerts.webp": {
+  "open": "/?v=1&r=mi_%60K%7Bj%7BtDslE%60uNdyBu%7CSlrArfD&m=aaa&a=mtb",
+  "at": "2026-07-10T13:00+03:00",
+  "step": "alerts",
+  "look": {
+   "hillShadows": true
+  }
+ },
  "water.webp": {
-  "open": "/?v=1&r=oycnJsuiwCnd%40keC&m=w&a=paddle"
- },
- "traffic.webp": {
-  "open": "/?sport=road#12.4/61.4985/23.77"
- },
- "vesi-hero.webp": {
   "open": "/?v=1&r=oycnJsuiwCnd%40keC&m=w&a=paddle",
-  "rows": 700
+  "at": "2026-07-10T13:00+03:00",
+  "step": "folded",
+  "look": {
+   "livingWater": false
+  }
+ },
+ "multisport.webp": {
+  "open": "/?v=1&r=_%7ChnJorpvCvlDomRjdAbhAfOw%5B&m=awa&a=gravel&s=gpu",
+  "frame": "phone",
+  "at": "2026-07-10T13:00+03:00",
+  "step": "points",
+  "look": {
+   "livingWater": false
+  }
+ },
+ "saa-kartta.webp": {
+  "open": "/?sport=paddle#5.9/60.9/21.4",
+  "step": "weather"
+ },
+ "depths.webp": {
+  "open": "/?sport=paddle&layers=depthAreas#12/60.205/23.97",
+  "at": "2026-07-10T13:00+03:00"
+ },
+ "mtb-weather.webp": {
+  "open": "/?v=1&r=mi_%60K%7Bj%7BtDslE%60uNdyBu%7CSlrArfD&m=aaa&a=mtb",
+  "at": "2026-07-10T13:00+03:00",
+  "step": "routeweather"
  },
  "vesi-kartta.webp": {
   "open": "/?v=1&r=oycnJsuiwCnd%40keC&m=w&a=paddle",
-  "rows": 436
+  "at": "2026-07-10T13:00+03:00",
+  "step": "drawing",
+  "look": {
+   "livingWater": false
+  }
  },
  "vesi-heads-up.webp": {
   "open": "/?v=1&r=oycnJsuiwCnd%40keC&m=w&a=paddle",
-  "step": "crossing"
+  "at": "2026-07-10T13:00+03:00",
+  "step": "alerts",
+  "part": {
+   "x": 17,
+   "y": 136,
+   "width": 356,
+   "height": 468
+  },
+  "look": {
+   "livingWater": false
+  },
+  "frame": "phone"
  },
  "vesi-saa.webp": {
   "open": "/?v=1&r=oycnJsuiwCnd%40keC&m=w&a=paddle",
-  "step": "conditions"
- },
- "saa-kartta.webp": {
-  "open": "/?sport=paddle#8.2/60.75/24.6",
-  "step": "weather"
- },
- "multisport.webp": {
-  "open": "/?v=1&r=wxdnJwdzvCvhAf%40~f%40onE~H%7BfA&m=awa&s=mpu&a=mtb",
-  "frame": "phone"
- },
- "besttime.webp": {
-  "open": "/?v=1&r=oycnJsuiwCnd%40keC&m=w&a=paddle",
-  "at": "2026-07-10T08:00+03:00",
+  "at": "2026-07-10T13:00+03:00",
   "step": "besttime",
+  "part": {
+   "x": 17,
+   "y": 380,
+   "width": 356,
+   "height": 396
+  },
+  "look": {
+   "livingWater": false
+  },
   "frame": "phone"
+ },
+ "routing-hki.webp": {
+  "open": "/?sport=mtb#12.6996/60.24102/24.91131",
+  "step": "bench",
+  "part": {
+   "x": 387,
+   "y": 200,
+   "width": 667,
+   "height": 500
+  },
+  "look": {
+   "trailColors": "off"
+  }
+ },
+ "routing-jkl.webp": {
+  "open": "/?sport=mtb#13.3509/62.25799/25.68223",
+  "step": "bench",
+  "part": {
+   "x": 387,
+   "y": 200,
+   "width": 667,
+   "height": 500
+  },
+  "look": {
+   "trailColors": "off"
+  }
  }
 }

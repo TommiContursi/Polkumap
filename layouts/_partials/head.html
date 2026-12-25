@@ -16,7 +16,7 @@
 <meta property="og:description" content="{{ .Description }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:locale" content="{{ .Language.Lang }}">
-<link rel="icon" href="{{ (resources.Get "_p/img/mark.svg" | fingerprint).RelPermalink }}" type="image/svg+xml">
+<link rel="icon" href="{{ (resources.Get "_p/img/icon.svg" | fingerprint).RelPermalink }}" type="image/svg+xml">
 <link rel="preload" href="{{ (resources.Get "_p/fonts/bricolage-grotesque-700.woff2" | fingerprint).RelPermalink }}" as="font" type="font/woff2" crossorigin>
 {{- with resources.Get "_p/css/pages.css" | resources.ExecuteAsTemplate "_p/css/pages.css" . | minify }}
 <style>{{ .Content | safeCSS }}</style>

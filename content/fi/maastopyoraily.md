@@ -5,7 +5,7 @@ translationKey: "sport-mtb"
 layout: "sport"
 open: "/?sport=mtb"
 kind: "Maastopyöräily"
-h1: "Maastopyöräilykartta, jossa näkyy polkujen vaikeus"
+h1: "Maastopyöräily\u00ADkartta, jossa näkyy polkujen vaikeus"
 lede: "Piirrä lenkki sormella, niin reitti seuraa polkuja, ja näet tuulen ja sään juuri sille ajalle, kun olet matkalla. Polku värittää polut sen mukaan, kuinka vaikeita niitä on ajaa ja kuinka vaikeaa niissä on nousta."
 hero:
   shot: "trails.webp"

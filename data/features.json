@@ -68,13 +68,13 @@
     "sell": "One trip, many sports",
     "exact": "Ride to the shore, paddle to an island and run on the other side, all on one route. Each leg has its own sport, route style and speed, and the changeovers are in the schedule. Polku also warns you if your bike or boat would be left somewhere you don’t come back to.",
     "button": "Open a ride, a paddle and a run",
-    "alt": "A ride, a paddle and a run as one route on a phone, each leg in its own colour."
+    "alt": "A ride, a paddle and a run as one route on a phone, with the change from the bike to the kayak in the list."
    },
    "fi": {
     "sell": "Yksi retki, monta lajia",
     "exact": "Pyöräile rantaan, melo saareen ja jatka juosten, kaikki samalla reitillä. Jokaisella osuudella on oma lajinsa, reittityylinsä ja vauhtinsa, ja lajin vaihto on mukana aikataulussa. Polku myös varoittaa, jos pyörä tai vene jäisi paikkaan, johon et palaa.",
     "button": "Avaa monen lajin reitti",
-    "alt": "Pyöräily, melonta ja juoksu yhtenä reittinä puhelimessa, jokainen osuus omalla värillään."
+    "alt": "Pyöräily, melonta ja juoksu yhtenä reittinä puhelimessa. Listassa näkyy vaihto pyörästä kajakkiin."
    },
    "proof": {
     "readme": "Route planning",
@@ -167,6 +167,35 @@
      "proof": {
       "readme": "Maps and trails",
       "anchor": "1 m by default"
+     }
+    },
+    {
+     "en": {
+      "sell": "Sun and shadows",
+      "exact": "Hills, trees and buildings cast their shadows for the hour you pick"
+     },
+     "fi": {
+      "sell": "Aurinko ja varjot",
+      "exact": "Mäet, puut ja rakennukset heittävät varjonsa valitsemasi kellonajan mukaan"
+     },
+     "proof": {
+      "readme": "Maps and trails",
+      "anchor": "the shadows that hills, and trees and buildings, cast"
+     }
+    },
+    {
+     "detailOnly": true,
+     "en": {
+      "sell": "Buildings in 3D",
+      "exact": "They stand up at their mapped or estimated heights."
+     },
+     "fi": {
+      "sell": "Rakennukset 3D:nä",
+      "exact": "Rakennukset nousevat kartasta kartoitetun tai arvioidun korkeutensa mukaan."
+     },
+     "proof": {
+      "readme": "Maps and trails",
+      "anchor": "the buildings stand up at their heights"
      }
     },
     {
@@ -361,7 +390,7 @@
    },
    "en": {
     "name": "Draw a route with your finger",
-    "line": "Tap the map and the route follows the trails from point to point. Drag it anywhere, or draw along the paths you mean. The bar at the foot of the map keeps the distance, the time and the climb in sight.",
+    "line": "Tap the map and the route follows the trails from point to point. Drag it anywhere, or draw along the paths you mean. The bar at the foot of the map keeps the distance, the time and your arrival in sight.",
     "link": {
      "page": "/routing",
      "text": "See how fast it is"
@@ -369,7 +398,7 @@
    },
    "fi": {
     "name": "Piirrä reitti sormella",
-    "line": "Napauta karttaa, niin reitti kulkee polkuja pitkin pisteestä toiseen. Vedä reittiä mistä tahansa tai piirrä haluamiasi polkuja pitkin. Matka, aika ja nousu näkyvät koko ajan kartan alareunassa.",
+    "line": "Napauta karttaa, niin reitti kulkee polkuja pitkin pisteestä toiseen. Vedä reittiä mistä tahansa tai piirrä haluamiasi polkuja pitkin. Matka, aika ja saapumisaika näkyvät koko ajan kartan alareunassa.",
     "link": {
      "page": "/reititys",
      "text": "Katso, miten nopeaa se on"
@@ -644,81 +673,6 @@
    ]
   },
   {
-   "shot": "fly.webp",
-   "kind": "plain",
-   "en": {
-    "name": "Fly the route before you go",
-    "line": "Press Fly on a finished route and the camera follows it over the hills, in the light of the hour you’ll be there."
-   },
-   "fi": {
-    "name": "Lennä reitti ennen lähtöä",
-    "line": "Paina valmiin reitin kortista Lennä, niin kamera seuraa reittiä mäkien yli juuri siinä valossa, joka paikalla silloin on."
-   },
-   "proof": {
-    "readme": "Maps and trails",
-    "anchor": "flies the camera along the route in 3D"
-   },
-   "items": [
-    {
-     "en": {
-      "sell": "Look closer",
-      "exact": "Drag along the profile to look at any part of the way"
-     },
-     "fi": {
-      "sell": "Katso tarkemmin",
-      "exact": "Vedä profiilia pitkin, niin voit katsoa mitä tahansa kohtaa"
-     },
-     "proof": {
-      "readme": "Maps and trails",
-      "anchor": "The route's profile moves the flight back and forth"
-     }
-    },
-    {
-     "en": {
-      "sell": "Send the flight",
-      "exact": "Send a link that opens in the flight to whoever’s coming along"
-     },
-     "fi": {
-      "sell": "Lähetä lento",
-      "exact": "Lähetä retkikavereille linkki, joka aukeaa suoraan lentoon"
-     },
-     "proof": {
-      "readme": "Maps and trails",
-      "anchor": "a link can open Polku in it"
-     }
-    },
-    {
-     "en": {
-      "sell": "Sun and shadows",
-      "exact": "Hills, trees and buildings cast their shadows for the hour you pick"
-     },
-     "fi": {
-      "sell": "Aurinko ja varjot",
-      "exact": "Mäet, puut ja rakennukset heittävät varjonsa valitsemasi kellonajan mukaan"
-     },
-     "proof": {
-      "readme": "Maps and trails",
-      "anchor": "the shadows that hills, and trees and buildings, cast"
-     }
-    },
-    {
-     "detailOnly": true,
-     "en": {
-      "sell": "Buildings in 3D",
-      "exact": "They stand up at their mapped or estimated heights."
-     },
-     "fi": {
-      "sell": "Rakennukset 3D:nä",
-      "exact": "Rakennukset nousevat kartasta kartoitetun tai arvioidun korkeutensa mukaan."
-     },
-     "proof": {
-      "readme": "Maps and trails",
-      "anchor": "the buildings stand up at their heights"
-     }
-    }
-   ]
-  },
-  {
    "shot": "saa-kartta.webp",
    "kind": "plain",
    "proof": {
@@ -982,7 +936,7 @@
   },
   {
    "shot": "roundtrip.webp",
-   "kind": "crop",
+   "kind": "plain",
    "proof": {
     "readme": "Route planning",
     "anchor": "Polku generates three loops to compare"
@@ -1140,15 +1094,15 @@
     {
      "en": {
       "sell": "Closed for wildlife",
-      "exact": "Areas closed for nesting birds and other wildlife in Switzerland, Norway and Sweden, on the day you’re there"
+      "exact": "Areas closed for nesting birds and other wildlife in Switzerland, Norway and Sweden, on the day you’re there. They’re on the map too"
      },
      "fi": {
       "sell": "Suljettu eläinten takia",
-      "exact": "Lintujen pesinnän ja muiden eläinten takia suljetut alueet Sveitsissä, Norjassa ja Ruotsissa sinä päivänä, kun olet paikalla"
+      "exact": "Lintujen pesinnän ja muiden eläinten takia suljetut alueet Sveitsissä, Norjassa ja Ruotsissa sinä päivänä, kun olet paikalla. Näet ne myös kartalta"
      },
      "proof": {
-      "readme": "Weather and conditions",
-      "anchor": "areas closed for wildlife in Switzerland, Norway and Sweden on the day you get there"
+      "readme": "Maps and trails",
+      "anchor": "that are closed to people for nesting birds, seals and other wildlife: tinted while they're closed on the day your route leaves"
      }
     },
     {
@@ -1539,30 +1493,30 @@
     },
     {
      "en": {
-      "sell": "FIT and GPX",
-      "exact": "A FIT course for a Garmin or a Wahoo, or a GPX file, with no account"
+      "sell": "To your watch or bike computer",
+      "exact": "Pick your watch or bike computer, and Polku makes the file it takes: Garmin, Wahoo, Suunto, COROS, Polar, Karoo or Strava"
      },
      "fi": {
-      "sell": "FIT ja GPX",
-      "exact": "FIT-reitti Garminiin tai Wahooseen tai GPX-tiedosto, ilman käyttäjätiliä"
+      "sell": "Kelloon tai pyörätietokoneeseen",
+      "exact": "Valitse kellosi tai pyörätietokoneesi, niin Polku tekee sille sopivan tiedoston: Garmin, Wahoo, Suunto, COROS, Polar, Karoo tai Strava"
      },
      "proof": {
       "readme": "Offline and sharing",
-      "anchor": "made on your device with no account"
+      "anchor": "makes the file your watch, bike computer or other app takes"
      }
     },
     {
      "en": {
-      "sell": "GPX and KML files",
-      "exact": "Open several GPX or KML files at once and pick which tracks to keep"
+      "sell": "Files from other apps",
+      "exact": "Open a GPX, KML, FIT or TCX file as your route. From several GPX or KML files, pick which tracks to keep"
      },
      "fi": {
-      "sell": "GPX- ja KML-tiedostot",
-      "exact": "Avaa monta GPX- tai KML-tiedostoa kerralla ja valitse, mitkä jäljet säilytät"
+      "sell": "Tiedostot muista sovelluksista",
+      "exact": "Avaa GPX-, KML-, FIT- tai TCX-tiedosto reittinä. Jos GPX- tai KML-tiedostoja on monta, valitse, mitkä jäljet säilytät"
      },
      "proof": {
       "readme": "Route planning",
-      "anchor": "you choose which to save as routes"
+      "anchor": "a GPX, KML, FIT or TCX file; from several GPX or KML files at once, or one with several tracks, you choose which to save as routes"
      }
     },
     {
@@ -1598,16 +1552,31 @@
     {
      "detailOnly": true,
      "en": {
-      "sell": "What’s on the way",
-      "exact": "A FIT course has the heights, your time, and a point at each ford, dam and carry on the way."
+      "sell": "The turns, by name",
+      "exact": "For Garmin, Suunto and Wahoo the turns go along, with the names of the streets and trails."
      },
      "fi": {
-      "sell": "Matkan varsi mukana",
-      "exact": "FIT-reitissä ovat korkeudet, aikasi ja piste jokaisella kahlaamolla, padolla ja kantotaipaleella."
+      "sell": "Käännökset nimineen",
+      "exact": "Garminiin, Suuntoon ja Wahoohon menevät myös käännökset katujen ja polkujen nimineen."
      },
      "proof": {
       "readme": "Offline and sharing",
-      "anchor": "course points at the waypoints between the start and the end"
+      "anchor": "the file has the turns too, with the names of the streets and trails"
+     }
+    },
+    {
+     "detailOnly": true,
+     "en": {
+      "sell": "The whole plan in a file",
+      "exact": "A GPX file from Polku opens in Polku just as you made it: the stops, the sports, the areas to avoid and when you leave."
+     },
+     "fi": {
+      "sell": "Koko suunnitelma tiedostossa",
+      "exact": "Polusta tallennettu GPX-tiedosto aukeaa Polussa juuri sellaisena kuin sen teit: tauot, lajit, vältettävät alueet ja lähtöaika."
+     },
+     "proof": {
+      "readme": "Offline and sharing",
+      "anchor": "it holds the whole plan, so someone who opens it in Polku gets the route as you made it"
      }
     },
     {
@@ -1948,27 +1917,27 @@
     "en": {
      "name": "Three rides to compare",
      "line": "Give a distance or a time and a direction, into the wind first if you like, and Suggest routes gives you three rides to compare by distance, time, climbing, share of trails and what’s ridden twice. Pick a place on the map to go through, or end somewhere else.",
-     "alt": "Three suggested rides on Polku’s map in 3D, to compare."
+     "alt": "Three suggested rides on Polku’s map, to compare."
     },
     "fi": {
      "name": "Kolme lenkkiä vertailuun",
      "line": "Kerro matka tai aika ja suunta, halutessasi ensin vastatuuleen, niin Ehdota reittejä antaa kolme lenkkiä vertailtavaksi: matka, aika, nousu, polkujen osuus ja kahteen kertaan ajettavat pätkät. Lenkin saa kulkemaan valitsemasi paikan kautta tai päättymään muualle.",
-     "alt": "Kolme ehdotettua lenkkiä Polun kartalla 3D:nä vertailtavaksi."
+     "alt": "Kolme ehdotettua lenkkiä Polun kartalla vertailtavaksi."
     },
     "items": []
    },
    {
     "proof": {
      "readme": "Offline and sharing",
-     "anchor": "made on your device with no account"
+     "anchor": "the file has the turns too, with the names of the streets and trails"
     },
     "en": {
      "name": "On your bike computer",
-     "line": "Take the ride to your Garmin or Wahoo as a FIT course, or as a GPX file, with no account. Save the map along it too, and it works with no signal."
+     "line": "Send the ride to your bike computer: a Garmin, a Wahoo or a Karoo. For Garmin and Wahoo the turns go along, with the names of the trails. Save the map along the route on your phone too, and it works with no signal."
     },
     "fi": {
-     "name": "Pyöräilytietokoneeseen",
-     "line": "Vie lenkki FIT-reittinä Garminiin tai Wahooseen tai GPX-tiedostona, ilman tiliä. Tallenna myös reitin varren kartta, niin se toimii ilman kenttää."
+     "name": "Pyörätietokoneeseen",
+     "line": "Lähetä lenkki pyörätietokoneeseesi, oli se sitten Garmin, Wahoo tai Karoo. Garminiin ja Wahoohon menevät myös käännökset polkujen nimineen. Tallenna puhelimeen myös reitin varren kartta, niin se toimii ilman kenttää."
     },
     "items": []
    }

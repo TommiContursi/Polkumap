@@ -8,7 +8,7 @@ kind: "Paddling"
 h1: "Plan a paddling route"
 lede: "Polku draws the route over the water, takes you straight across the shipping lanes and finds you the hours when the wind is at its kindest."
 hero:
-  shot: "vesi-hero.webp"
+  shot: "water.webp"
   alt: "A paddling route from Kaivopuisto to Suomenlinna on Polku’s map, straight across the fairway between the islands."
 steps:
   heading: "Four steps"
@@ -16,43 +16,46 @@ steps:
   items:
     - shot: "vesi-kartta.webp"
       name: "Draw the route from the shore"
-      line: "Choose **Paddle** and press **Draw route**. Tap the shore where you start, then the place you’re going to. The route goes round land, reeds, rocks and shallows, and carries round dams and rapids."
+      line: "Choose **Paddle** and press **Draw route**. Tap the water by the shore you leave from, then the place you’re going to. The route goes round land, reeds, rocks and shallows, and carries round dams and rapids."
       items:
+        - "If you hit a place’s icon, its card opens: press **Start a route here** or **Add to my route** on it"
         - "Your craft is in the sport’s menu: sea kayak, canoe or SUP"
         - "Drag the line anywhere, and it finds a new way"
-        - "Press **Done** when the route is the way you want it"
+        - "When the route is the way you want it, press **Done** (the yellow ✓ on a phone)"
       pins:
-        - [30.8, 44.7, "The route starts here. Before you go, make sure you can get on the water from the shore."]
-        - [55.3, 47, "The sea marks are from the Finnish Transport Infrastructure Agency. Tap one on the map to see what it is."]
+        - [6.9, 16.7, "The route starts here. Before you go, make sure you can get on the water from the shore."]
+        - [66.7, 37.8, "The sea marks are from the Finnish Transport Infrastructure Agency. Tap one on the map to see what it is."]
     - shot: "vesi-heads-up.webp"
+      card: true
       name: "See what you’ll cross"
-      line: "Press **Alerts** on the route’s card. When the route has to cross a shipping lane, Polku takes it straight over and tells you where. When to go is up to you: watch the traffic and give way."
+      line: "Open the **alerts** on the route’s card. When the route has to cross a shipping lane, Polku takes it straight over and tells you where. When to go is up to you: watch the traffic and give way."
       items:
         - "Every alert is marked on the route too"
         - "Tap one to see where it is and what to do about it"
         - "**What Polku looked at** lists everything that was checked"
       pins:
-        - [81.5, 76.7, "The route crosses the Särkkä fairway at {paddle_fairway_km} km. Cross quickly and straight."]
+        - [79.5, 73.9, "The route crosses the Särkkä fairway at {paddle_fairway_km} km. Cross quickly and straight."]
     - shot: "vesi-saa.webp"
+      card: true
       name: "Choose when to leave"
-      line: "Press **Departure**, then **Best time to leave**. Each bar is a time to go, and the shorter it is, the better your trip. Tap one to leave then."
+      line: "Press your departure time on the route’s card, then **Best time to leave**. Each bar is a time to go, and the shorter it is, the better your trip. Tap one to leave then."
       items:
         - "**Arrive by…** works it out the other way round, from when you want to be there"
         - "The wind on the way, and how much of it is against you"
         - "The hours when the waves are small on the crossing"
       pins:
-        - [53.6, 62.5, "The wind along the route, for the time you’re at each part of it."]
+        - [88, 73, "At six the rain has passed and the wind has dropped, so the bar is at its shortest."]
     - shot: "saa-kartta.webp"
       name: "Watch the wind and the rain move"
       line: "Press **Weather** and drag the timeline up to {timeline_h} hours ahead. **Your trip** shows where you’ll be at each hour."
       items:
         - "The Finnish Meteorological Institute’s rain radar"
         - "Waves and currents moving on the water as forecast"
-        - "Turn on **Places** and tap one for its own forecast"
+        - "Zoom out, turn on **Places** and tap a town for its own forecast"
       pins:
 before:
   heading: "And the way back?"
-  lede: "A tailwind on the way out is often a headwind home. Press **Back to start** to see the wind for the whole trip. Before you go, check the Finnish Meteorological Institute’s wind warnings, and tell someone your route and when you’ll be back."
+  lede: "A tailwind on the way out is often a headwind home. Press **More** on the route’s card and then **Back to start** to see the wind for the whole trip. Before you go, check the Finnish Meteorological Institute’s wind warnings, and tell someone your route and when you’ll be back."
 device:
   label: "Poju, your guide"
   name: "POJU · FIELD GUIDE"

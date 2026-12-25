@@ -22,7 +22,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Section head | `.head` (h2 beside its `.lede`) | a section's opening |
 | Hero | `.hero`, `.hero-shot`, `.screen`, `.phone`, `.crumbs` (the page's kind); on the front page `.ticks` under the lede | a page's first band; the front page's list is the four firsts, each a link into the map |
 | Buttons | `.button-lakka` (the one action), `.button-line` (secondary action, light fill on green, dark outline on paper), `.button-small` | actions |
-| Feature | `.feature` (`.feature-phone`), `.shot` (`.shot-crop`, `.shot-phone`), `.ticks` | a feature with its picture and list |
+| Feature | `.feature` (`.feature-phone`), `.shot` (`.shot-phone`, `.shot-card`), `.ticks` | a feature with its picture and list; `.shot-card` (a guide step's `card: true`) is one card of the map, as wide as the phone, so its words stay as big as on the map |
 | Picture link | `.shot-open` with its `.open-tag` (`.open-word`) | a screenshot that opens the map in the state it shows |
 | Words | `.prose`, `.credits` | a sport page's or a plain page's Markdown: headings, paragraphs, lists as ticks, its pictures; the credits' list |
 | Dated list | `.dated` on a `.prose` | What's new: each date a small label in the words' face over a line, so the changes under it lead |
@@ -67,7 +67,6 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
   state it shows, with Open the map ↗ in its top right corner (the arrow alone on a phone, clear of a guide's pins), and
   `tools/check.mjs` fails one that isn't;
   Routing's bench pictures stay a replay, with their own "Drag this route yourself in Polku" under them.
-- **A desktop screenshot never shows the planner at the bottom:** use `.shot-crop`, which keeps the map's top.
 - **Lakka is for the one action, the winning number and the marks that point the way:** a guide's step numbers and pins, the device's light.
 - **Poju appears where he helps:** in a page's hero, beside the picture he acts out, and on a guide as the field guide in
   the corner, which folds away. He is a still picture until someone reaches for him; without his sprite the page reads the
