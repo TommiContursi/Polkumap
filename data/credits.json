@@ -579,6 +579,7 @@
      "name": "Valhalla, on FOSSGIS’s servers",
      "fi": "Valhalla FOSSGISin palvelimilla",
      "url": "https://www.fossgis.de",
+     "licence": "MIT",
      "note": {
       "en": "It works out the route when BRouter doesn’t answer or can’t find one.",
       "fi": "Se laskee reitin silloin, kun BRouter ei vastaa tai ei löydä reittiä."
