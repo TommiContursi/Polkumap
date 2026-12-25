@@ -71,7 +71,7 @@ Näiden neljän maan ulkopuolella Overture Maps antaa aidat, portit ja polkujen 
 
 ### Sää ja liikkuva vesi
 
-Reittisi säätä varten sääpalvelut saavat pisteitä reitin varrelta.
+Reittisi ja Polun ehdottamien reittien säätä varten sääpalvelut saavat pisteitä niiden varrelta.
 
 Yläpalkki näyttää kartalla olevan alueen sään, ja sitä varten sääpalvelu saa kartan keskipisteen noin {weather_area_km} kilometrin tarkkuudella. Kun kartta seuraa sinua, se on alue, jossa olet. Kerran päivässä Open-Meteo saa saman pisteen myös alueen aikavyöhykettä varten, paitsi Suomessa ja joissakin muissa Euroopan maissa. Sään saa pois kohdasta **Asetukset → Kartta ja suunnittelu → Sää yläpalkissa**.
 
@@ -91,7 +91,7 @@ Kun **Julkiset maat** on päällä, ArcGIS saa kartan alueen ja kohdan, jota nap
 
 ## Sijaintisi
 
-Tarkkaa sijaintiasi käytetään laitteellasi, ja se lähetetään vain, kun pyydät jotakin sieltä, missä olet. Lenkki kohdasta **Oma sijainti** alkaa sijainnistasi noin metrin tarkkuudella, jotta lähtö voidaan reitittää kuten mikä tahansa reittipiste. Se jää reittiin, jos valitset jonkin lenkeistä. Open-Meteo saa saman lähdön noin kilometrin tarkkuudella, jotta Polku tietää, onko siellä satanut.
+Tarkkaa sijaintiasi käytetään laitteellasi, ja se lähetetään vain, kun pyydät jotakin sieltä, missä olet. Lenkki kohdasta **Oma sijainti** alkaa sijainnistasi noin metrin tarkkuudella, jotta lähtö voidaan reitittää kuten mikä tahansa reittipiste. Jos olet laittanut reittisi syrjään ja olet itse kartalla näkyvällä alueella, myös **Ehdota reittejä** aloittaa sijainnistasi, ellet valitse muuta paikkaa. Se jää reittiin, jos valitset jonkin lenkeistä. Open-Meteo saa saman lähdön noin kilometrin tarkkuudella, jotta Polku tietää, onko siellä satanut.
 
 Kun kartta seuraa sinua, kartan ja sään palvelut näkevät alueen, jolla olet, mutta eivät koskaan tarkkaa kohtaa. Lähihaku ja laivojen tiedot käyttävät kartan likimääräistä keskipistettä.
 

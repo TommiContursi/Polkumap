@@ -68,7 +68,7 @@ Tap the map where you want to go, and the route follows the trails from point to
 - **Your own speed.** You can set your own speed for each sport, and the times and the weather follow it. If you’ve added your activities and you’ve done the route before, Polku also tells you how long it usually takes you.
 - **Trails to avoid.** The route can keep off trails that are hard to see, overgrown or muddy, and off fallen trees. After rain it can also steer clear of mud and wet roots.
 - **Ways marked private.** Routes keep off ways marked as private. If you may use one of them, you can let the route take the short cut.
-- **Ferries.** A route usually goes round by land, but you can also let it take a ferry. The crossing gets a time of its own. Polku doesn’t know the timetables, so check those yourself.
+- **Ferries.** A route usually goes round by land, but you can also let it take a ferry. The crossing gets a time of its own. Polku doesn’t know the timetables, so check those yourself, but in Finland Alerts tells you if the ferry isn’t running at the moment.
 - **Any road or trail.** Tap a road, a trail or a cycleway, and you get the whole of it at once: its length, climbing, elevation profile and surface.
 - **What the route is made of.** The finished route’s card tells you how much of it is trail, gravel or asphalt. Pick one of them, and those stretches light up on the map.
 - **Highlights.** A finished route has up to four highlights on its profile, such as the hardest climb, a lake on the way or the place where it gets dark. Swipe through them and the map moves along.
@@ -107,15 +107,15 @@ If you haven’t got a particular destination in mind, Polku can suggest somethi
 
 - **Start into the wind.** On a bike ride you can start into the wind, so that it helps you on the way home.
 - **By way of a café.** You can also have the route go through a place you pick on the map, such as a café or a lookout.
+- **Where you’ve been.** Add your activities as GPX, FIT or TCX files, or as the whole zip you get from Strava or Garmin, and the map shows where you’ve been and which trails you haven’t tried yet. The ways you use most glow the brightest. Your activities stay on your device.
 - **Trails that are new to you.** If you add your own activities to Polku, it can suggest trails and roads you haven’t been on yet.
-- **Round trips on the water.** Round trips work on the water too, for example along the shore or round a lake.
+- **Round trips on the water.** Round trips work on the water too, for example along the shore or round a lake. If they’re about as long, the first one is the one that crosses the fewest shipping lanes.
 - **Comparing the suggestions.** You can compare them by distance, time, climbing, how much of each one is trail and how much of it you’d do twice. If none of them feels right, ask for more.
-- **Where you’ve been.** Add your activities as GPX, FIT or TCX files, or as the whole zip you get from Strava or Garmin, and the map shows where you’ve been and which trails you haven’t tried yet. They stay on your device.
 
 ### What Polku checks on your route
 
 - **Weather warnings.** You see the official weather warnings on your way in Finland, Sweden, Norway, Germany, Austria, France, Ireland, Canada and the United States.
-- **Roads and traffic.** Alerts warns you about busy roads, and in Finland also about road works, accidents and slippery surfaces.
+- **Roads and traffic.** Alerts tells you about the busy roads on your route, and in Finland also about road works, accidents, closed roads and slippery surfaces.
 - **Areas closed for wildlife.** In Switzerland, Norway and Sweden you see if an area is closed for nesting birds or other wildlife on the day you’re there.
 - **Dark stretches.** If part of the trip is after dark, you see how much of it, and how much of that is lit.
 - **Steep and technical parts.** You’ll know in advance about steep climbs and descents, steps, technical trails and paths where bikes aren’t allowed.

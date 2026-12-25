@@ -573,11 +573,11 @@
     {
      "en": {
       "sell": "Ferries",
-      "exact": "A route usually goes round by land, but you can also let it take a ferry. The crossing gets a time of its own. Polku doesn’t know the timetables, so check those yourself."
+      "exact": "A route usually goes round by land, but you can also let it take a ferry. The crossing gets a time of its own. Polku doesn’t know the timetables, so check those yourself, but in Finland Alerts tells you if the ferry isn’t running at the moment."
      },
      "fi": {
       "sell": "Lautat ja lossit",
-      "exact": "Reitti kulkee yleensä maitse, mutta voit antaa sen mennä myös lautalla. Ylitykselle lasketaan oma aikansa. Aikataulut kannattaa tarkistaa itse, sillä Polku ei tunne niitä."
+      "exact": "Reitti kulkee yleensä maitse, mutta voit antaa sen mennä myös lautalla. Ylitykselle lasketaan oma aikansa. Aikataulut kannattaa tarkistaa itse, sillä Polku ei tunne niitä. Suomessa näet kuitenkin Huomioista, jos lautta ei juuri nyt kulje."
      },
      "proof": {
       "readme": "Route planning",
@@ -988,6 +988,20 @@
     },
     {
      "en": {
+      "sell": "Where you’ve been",
+      "exact": "Add your activities as GPX, FIT or TCX files, or as the whole zip you get from Strava or Garmin, and the map shows where you’ve been and which trails you haven’t tried yet. The ways you use most glow the brightest. Your activities stay on your device."
+     },
+     "fi": {
+      "sell": "Missä olen käynyt",
+      "exact": "Lisää lenkkisi GPX-, FIT- tai TCX-tiedostoina tai koko zip-paketti, jonka saat Stravasta tai Garminilta. Sen jälkeen näet kartalta, missä olet käynyt ja mitkä polut ovat vielä kokeilematta. Reitit, joilla kuljet useimmin, hehkuvat kirkkaimmin. Lenkkisi pysyvät laitteellasi."
+     },
+     "proof": {
+      "readme": "Route planning",
+      "anchor": "Where you've been reads your own activities from Strava's or Garmin's zip, or from GPX, FIT and TCX files, and keeps them on your device"
+     }
+    },
+    {
+     "en": {
       "sell": "Trails that are new to you",
       "exact": "If you add your own activities to Polku, it can suggest trails and roads you haven’t been on yet."
      },
@@ -1003,11 +1017,11 @@
     {
      "en": {
       "sell": "Round trips on the water",
-      "exact": "Round trips work on the water too, for example along the shore or round a lake."
+      "exact": "Round trips work on the water too, for example along the shore or round a lake. If they’re about as long, the first one is the one that crosses the fewest shipping lanes."
      },
      "fi": {
       "sell": "Lenkit vesillä",
-      "exact": "Lenkkiehdotuksia saa myös vesille, esimerkiksi rantaa pitkin tai järven ympäri."
+      "exact": "Lenkkiehdotuksia saa myös vesille, esimerkiksi rantaa pitkin tai järven ympäri. Jos ne ovat suunnilleen yhtä pitkiä, ensimmäisenä on se, joka ylittää vähiten laivaväyliä."
      },
      "proof": {
       "readme": "Route planning",
@@ -1026,21 +1040,6 @@
      "proof": {
       "readme": "Route planning",
       "anchor": "three loops to compare by distance, time, climbing, trail share, repeated stretches"
-     },
-     "detailOnly": true
-    },
-    {
-     "en": {
-      "sell": "Where you’ve been",
-      "exact": "Add your activities as GPX, FIT or TCX files, or as the whole zip you get from Strava or Garmin, and the map shows where you’ve been and which trails you haven’t tried yet. They stay on your device."
-     },
-     "fi": {
-      "sell": "Missä olen käynyt",
-      "exact": "Lisää lenkkisi GPX-, FIT- tai TCX-tiedostoina tai koko zip-paketti, jonka saat Stravasta tai Garminilta. Sen jälkeen näet kartalta, missä olet käynyt ja mitkä polut ovat vielä kokeilematta. Tiedot pysyvät laitteellasi."
-     },
-     "proof": {
-      "readme": "Route planning",
-      "anchor": "Where you've been reads your own activities from Strava's or Garmin's zip, or from GPX, FIT and TCX files, and keeps them on your device"
      },
      "detailOnly": true
     }
@@ -1074,11 +1073,11 @@
     {
      "en": {
       "sell": "Roads and traffic",
-      "exact": "Alerts warns you about busy roads, and in Finland also about road works, accidents and slippery surfaces."
+      "exact": "Alerts tells you about the busy roads on your route, and in Finland also about road works, accidents, closed roads and slippery surfaces."
      },
      "fi": {
       "sell": "Tiet ja liikenne",
-      "exact": "Polku varoittaa vilkkaista teistä, Suomessa myös tietöistä, onnettomuuksista ja liukkaudesta."
+      "exact": "Huomioista näet reitin vilkkaat tiet, Suomessa myös tietyöt, onnettomuudet, suljetut tiet ja liukkaat kohdat."
      },
      "proof": {
       "readme": "Weather and conditions",

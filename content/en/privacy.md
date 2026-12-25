@@ -71,7 +71,7 @@ Outside those four countries, Overture Maps gives fences, gates and the names of
 
 ### Weather and moving water
 
-For the weather on your route, the weather services get points along it.
+For the weather on your route, and on the routes Polku suggests to you, the weather services get points along them.
 
 The top bar shows the weather in the area on the map, and for that the weather service gets the middle of the map rounded to about {weather_area_km} km. While the map follows you, that’s the area you’re in. Once a day Open-Meteo also gets that point for the time zone there, except in Finland and some other countries in Europe. You can turn the weather off in **Settings → Map and planner → Weather in the top bar**.
 
@@ -91,7 +91,7 @@ When **Public lands** is on, ArcGIS gets the area on the map and a spot you tap.
 
 ## Your position
 
-Your exact position is used on your device and sent only when you ask for something from where you are. A round trip from **Where I am** starts from your position to about a metre, so that the start can be routed like any other waypoint. It stays with the route if you take one of the round trips. Open-Meteo gets the same start to about a kilometre, to tell whether it has rained there.
+Your exact position is used on your device and sent only when you ask for something from where you are. A round trip from **Where I am** starts from your position to about a metre, so that the start can be routed like any other waypoint. If you’ve put your route away and you’re in the area on the map, **Suggest routes** starts there too, unless you pick another place. It stays with the route if you take one of the round trips. Open-Meteo gets the same start to about a kilometre, to tell whether it has rained there.
 
 While the map follows you, the services behind the map and the weather see the area you’re in, never the exact spot. Nearby search and ship information use an approximate map centre.
 
