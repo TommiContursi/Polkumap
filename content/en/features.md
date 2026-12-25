@@ -10,7 +10,7 @@ hero:
   shot: "weather.webp"
   alt: "A gravel ride on Polku’s map. The weather card shows the rain, the wind and the temperature hour by hour for where you’ll be."
 topicsLabel: "Topics"
-topics: [weather, planning, maps, alerts, water, offline, places, suggestions, winter, files, light]
+topics: [weather, planning, following, maps, alerts, water, offline, places, suggestions, winter, files, light]
 end: "Plan your first route"
 ---
 

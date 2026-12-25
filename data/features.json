@@ -7,13 +7,13 @@
    "kind": "plain",
    "en": {
     "sell": "Weather where you’ll be, when you’ll be there",
-    "exact": "Polku works out when you’ll reach each part of your route and shows the forecast for that place and time, up to {forecast_days} days ahead. A headwind slows you down and a tailwind helps, so Polku counts the wind in your travel time too. What if you left an hour later? Best time to leave compares the hours of the day for you. You can also say when you want to be there, and Polku tells you when to set off.",
+    "exact": "Polku works out when you’ll reach each part of your route and shows the forecast for that place and time, up to {forecast_days} days ahead. A headwind slows you down and a tailwind helps, so Polku counts the wind in your travel time too. What if you left an hour later? Drag the hours of the day back and forth under your route, and you see how the rain, the wind and the dark move along the way. You can also say when you want to be there, and Polku tells you when to set off.",
     "button": "See the weather on a ride",
     "alt": "The weather card beside a gravel ride on Polku’s map: the rain, the wind and the temperature hour by hour for where you’ll be."
    },
    "fi": {
     "sell": "Retken sää ja paras lähtöaika",
-    "exact": "Polku laskee, milloin olet missäkin kohdassa reittiä, ja näyttää ennusteen juuri siihen paikkaan ja kellonaikaan, jopa {forecast_days} päivää eteenpäin. Vastatuuli hidastaa ja myötätuuli auttaa, joten tuuli vaikuttaa myös matka-aikaan. Entä jos lähtisikin tuntia myöhemmin? Paras lähtöaika vertailee päivän tunteja puolestasi. Voit myös kertoa, milloin haluat olla perillä, niin Polku laskee, milloin pitää lähteä.",
+    "exact": "Polku laskee, milloin olet missäkin kohdassa reittiä, ja näyttää ennusteen juuri siihen paikkaan ja kellonaikaan, jopa {forecast_days} päivää eteenpäin. Vastatuuli hidastaa ja myötätuuli auttaa, joten tuuli vaikuttaa myös matka-aikaan. Entä jos lähtisikin tuntia myöhemmin? Paina Lähtö, niin päivä aukeaa reittisi alle. Kun vedät sitä sivusuunnassa, näet, miten sade, tuuli ja pimeä siirtyvät matkan varrella. Voit myös kertoa, milloin haluat olla perillä, niin Polku laskee, milloin pitää lähteä.",
     "button": "Katso lenkin sää",
     "alt": "Sääkortti gravel-lenkin vieressä Polun kartalla: sade, tuuli ja lämpötila tunti tunnilta siellä, missä silloin olet."
    },
@@ -663,6 +663,109 @@
    ]
   },
   {
+   "id": "following",
+   "shot": "phone-follow.webp",
+   "kind": "phone",
+   "en": {
+    "name": "Following your route",
+    "line": "When it’s time to set off, press Go on your phone. You see in big figures how far there is to go, how much climbing is left and when you’ll arrive. After the first few minutes, the arrival time is worked out from the pace you’re actually going at."
+   },
+   "fi": {
+    "name": "Reitin seuraaminen",
+    "line": "Kun on aika lähteä, paina puhelimessa Matkaan. Näet isoin numeroin, paljonko matkaa ja nousua on jäljellä ja milloin olet perillä. Ensimmäisten minuuttien jälkeen saapumisaika lasketaan siitä vauhdista, jota oikeasti kuljet."
+   },
+   "proof": {
+    "readme": "Maps and trails",
+    "anchor": "what's left, when you arrive at your own pace and the climb left in big figures"
+   },
+   "items": [
+    {
+     "en": {
+      "sell": "What’s next",
+      "exact": "You see the next turn and the next place on the way, such as a ford, a shelter, drinking water or a point you’ve named. If rain, a headwind or the dark is less than an hour away, you see that too."
+     },
+     "fi": {
+      "sell": "Mitä seuraavaksi",
+      "exact": "Näet seuraavan käännöksen ja seuraavan paikan matkan varrella, esimerkiksi kahlaamon, vesipisteen, laavun tai itse nimeämäsi pisteen. Jos sade, vastatuuli tai pimeä on alle tunnin päässä, näet senkin."
+     },
+     "proof": {
+      "readme": "Maps and trails",
+      "anchor": "the next turn, ford, water, shelter or named point"
+     }
+    },
+    {
+     "en": {
+      "sell": "Back to the route",
+      "exact": "If you stray off the route, an arrow points towards it and you see how far away it is. Press Route from here, and Polku draws you a way back."
+     },
+     "fi": {
+      "sell": "Takaisin reitille",
+      "exact": "Jos poikkeat reitiltä, nuoli näyttää, missä suunnassa reitti on, ja näet, kuinka kaukana siitä olet. Paina Reitti tästä, niin Polku piirtää sinulle reitin takaisin."
+     },
+     "proof": {
+      "readme": "Maps and trails",
+      "anchor": "Off the route it says how far and which way the route is"
+     }
+    },
+    {
+     "en": {
+      "sell": "If you need help",
+      "exact": "While you’re following a route, pull up the card at the bottom of the screen and you’ll find your coordinates. You can send them to someone or call 112 from there, or 911 in the United States and Canada."
+     },
+     "fi": {
+      "sell": "Jos tarvitset apua",
+      "exact": "Kun seuraat reittiä ja vedät näytön alareunan kortin ylös, näet koordinaattisi. Siitä voit lähettää ne jollekulle tai soittaa suoraan hätänumeroon."
+     },
+     "proof": {
+      "readme": "Maps and trails",
+      "anchor": "a key that calls 112, or 911 in the United States and Canada"
+     }
+    },
+    {
+     "en": {
+      "sell": "Without a connection",
+      "exact": "If you’ve saved the area on your phone, you can follow your route without a connection too."
+     },
+     "fi": {
+      "sell": "Ilman verkkoa",
+      "exact": "Jos olet tallentanut alueen puhelimeen, seuraaminen toimii ilman verkkoakin."
+     },
+     "proof": {
+      "readme": "Maps and trails",
+      "anchor": "It works offline in a saved area"
+     }
+    },
+    {
+     "en": {
+      "sell": "Keep the screen on",
+      "exact": "With the phone locked, a web page can’t see where you are, so Polku can’t follow you until you unlock it. It doesn’t read the turns aloud or record your track. If you’d like to keep a track, use a watch for that."
+     },
+     "fi": {
+      "sell": "Pidä näyttö päällä",
+      "exact": "Kun puhelin on lukossa, selain ei näe sijaintiasi, eikä Polkukaan silloin voi seurata sinua. Polku ei myöskään kerro ääneen, mistä käännytään, eikä tallenna kulkemaasi reittiä. Jos haluat lenkin talteen, käytä siihen vaikka kelloa."
+     },
+     "proof": {
+      "readme": "Maps and trails",
+      "anchor": "since a web page isn't told your position while the phone is locked. It doesn't read the turns aloud or record your track"
+     }
+    },
+    {
+     "en": {
+      "sell": "From your computer to your phone",
+      "exact": "If you’ve planned the route on a computer, press To your phone. It copies a link, which you can send to yourself and open on your phone."
+     },
+     "fi": {
+      "sell": "Tietokoneelta puhelimeen",
+      "exact": "Jos suunnittelit reitin tietokoneella, paina Puhelimeen. Polku kopioi linkin, jonka voit lähettää itsellesi ja avata puhelimessa."
+     },
+     "proof": {
+      "readme": "Maps and trails",
+      "anchor": "To your phone instead, which copies a link to open there"
+     }
+    }
+   ]
+  },
+  {
    "id": "weather",
    "shot": "saa-kartta.webp",
    "kind": "plain",
@@ -753,15 +856,30 @@
     {
      "en": {
       "sell": "Best time to leave",
-      "exact": "You see a day at a time how much of the trip would be in the rain, the heat, a headwind or the dark if you left at a certain hour, and up to three good times to go. Hours with thunder or a severe official warning are left out."
+      "exact": "There’s a bar for each hour of the day, with the best time to leave marked, and one press takes you to it. You can say what matters to you, such as staying dry, daylight, a tailwind or cool air, and the best time changes with it. Polku doesn’t suggest an hour when thunder is forecast on your way or a severe official warning is in force there."
      },
      "fi": {
       "sell": "Paras lähtöaika",
-      "exact": "Näet päivä kerrallaan, kuinka suuri osa retkestä osuisi eri lähtöajoilla sateeseen, helteeseen, vastatuuleen tai pimeään. Lisäksi saat enintään kolme hyvää lähtöaikaa. Polku ei ehdota lähtöä, jos matkalle osuisi ukkosta tai vakava säävaroitus."
+      "exact": "Päivän paras lähtöaika on merkitty valmiiksi, ja pääset siihen yhdellä painalluksella. Voit kertoa, mikä sinulle on tärkeää, esimerkiksi pouta, päivänvalo, myötätuuli tai viileys, ja paras aika vaihtuu sen mukaan. Polku ei ehdota lähtöä, jos matkalle on ennustettu ukkosta tai siellä on voimassa vakava säävaroitus."
      },
      "proof": {
       "readme": "Weather and conditions",
-      "anchor": "names up to three times to pick"
+      "anchor": "The day's hours stand under it by how good a start they are, the best one marked"
+     },
+     "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "The other way round",
+      "exact": "A headwind can turn into a tailwind if you go round the other way. Press Reverse under the day, and you see the same day with the route turned round, and whether there’s less headwind. Your own route stays as it is until you choose to use the new one."
+     },
+     "fi": {
+      "sell": "Reitti toisin päin",
+      "exact": "Vastatuuli voi muuttua myötätuuleksi, jos kierrät lenkin toisin päin. Paina päivän alta Käännä reitti, niin näet saman päivän sään toiseen suuntaan kuljettuna ja sen, onko vastatuulta vähemmän. Reittisi muuttuu vasta, kun otat uuden suunnan käyttöön."
+     },
+     "proof": {
+      "readme": "Weather and conditions",
+      "anchor": "Reverse shows the other way round and what it gains"
      },
      "detailOnly": true
     },
@@ -1042,6 +1160,21 @@
       "anchor": "three loops to compare by distance, time, climbing, trail share, repeated stretches"
      },
      "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "Trips you do often",
+      "exact": "With your activities on the map, press a spot where you’ve been, and you see how often and when. The card that opens also shows the two trips you do most often there, and one press turns either of them into your route."
+     },
+     "fi": {
+      "sell": "Tutut lenkit",
+      "exact": "Kun lenkkisi ovat kartalla, paina kohtaa, jossa olet käynyt, niin näet kortista, montako kertaa olet ollut siellä ja milloin. Kortissa ovat myös ne kaksi lenkkiä, jotka kuljet siellä useimmin, ja kummasta tahansa saa taas reitin yhdellä painalluksella."
+     },
+     "proof": {
+      "readme": "Route planning",
+      "anchor": "its card says how often and when you've been there, with the trips you do there the most"
+     },
+     "detailOnly": true
     }
    ]
   }
@@ -1251,8 +1384,7 @@
      "proof": {
       "readme": "Maps and trails",
       "anchor": "OSM outdoor places shows campsites"
-     },
-     "detailOnly": true
+     }
     }
    ]
   },
@@ -1713,15 +1845,15 @@
      {
       "en": {
        "sell": "Best time to leave",
-       "exact": "Best time to leave compares the hours of the day and shows how much of the ride would be in the rain, the heat, a headwind or the dark."
+       "exact": "Drag the hours of the day back and forth under your route, and you see which parts of the ride would be in the rain, a headwind or the dark. The best time to leave is marked."
       },
       "fi": {
        "sell": "Paras lähtöaika",
-       "exact": "Paras lähtöaika vertaa päivän tunteja ja näyttää, kuinka suuri osa lenkistä osuisi sateeseen, helteeseen, vastatuuleen tai pimeään."
+       "exact": "Paina Lähtö ja vedä päivää sivusuunnassa reittisi alla, niin näet, mitkä osat lenkistä osuisivat sateeseen, vastatuuleen tai pimeään. Paras lähtöaika on merkitty valmiiksi."
       },
       "proof": {
        "readme": "Weather and conditions",
-       "anchor": "Best time to leave"
+       "anchor": "puts the day under the route's profile"
       }
      },
      {

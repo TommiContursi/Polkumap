@@ -67,7 +67,7 @@ Kun napautat karttaa ja paikan kortti aukeaa, LIPAS saa pienen alueen kohdan ymp
 
 **Yöpaikkoja lähellä** lähettää LIPASille alueen {sleep_radius_km} kilometrin säteellä yöpymispaikasta, ja näiden neljän maan ulkopuolella sen saa myös QLever tai Overpass. **Kaikki OpenStreetMapin tiedot** lähettää kortilla olevan tien tai paikan OpenStreetMap-numeron tai kohdan, jota napautit.
 
-**Reitin varrella** lähettää näiden neljän maan ulkopuolella QLeverille tai Overpassille ne noin {along_square_km} kilometrin levyiset karttaruudut, joiden läpi reitti kulkee. Suomessa LIPAS saa alueen reitin ympäriltä, kun olet vesillä tai kun Polun oma kopio laavuista ei aukea. Itse reittiä ei lähetetä kummallekaan.
+**Reitin varrella** ja reitin seuraaminen **Matkaan**-painikkeella lähettävät näiden neljän maan ulkopuolella QLeverille tai Overpassille ne noin {along_square_km} kilometrin levyiset karttaruudut, joiden läpi reitti kulkee. Suomessa LIPAS saa alueen reitin ympäriltä, kun olet vesillä tai kun Polun oma kopio laavuista ei aukea. Itse reittiä ei lähetetä kummallekaan.
 
 Näiden neljän maan ulkopuolella Overture Maps antaa aidat, portit ja polkujen nimet jo ennen muita tietoja. Sen palvelimet, Amazon ja Cloudflare, näkevät, mitä osia sen tiedostoista selaimesi lukee. Siitä selviää muutaman kilometrin levyinen alue, ei koskaan sijaintiasi.
 
@@ -94,6 +94,8 @@ Kun **Julkiset maat** on päällä, ArcGIS saa kartan alueen ja kohdan, jota nap
 ## Sijaintisi
 
 Tarkkaa sijaintiasi käytetään laitteellasi, ja se lähetetään vain, kun pyydät jotakin sieltä, missä olet. Lenkki kohdasta **Oma sijainti** alkaa sijainnistasi noin metrin tarkkuudella, jotta lähtö voidaan reitittää kuten mikä tahansa reittipiste. Jos olet laittanut reittisi syrjään ja olet itse kartalla näkyvällä alueella, myös **Ehdota reittejä** aloittaa sijainnistasi, ellet valitse muuta paikkaa. Se jää reittiin, jos valitset jonkin lenkeistä. Open-Meteo saa saman lähdön noin kilometrin tarkkuudella, jotta Polku tietää, onko siellä satanut.
+
+Kun seuraat reittiä **Matkaan**-painikkeella, sijaintiasi verrataan reittiin omalla laitteellasi. Selaimesi muistaa, miten pitkälle olet päässyt reitillä ja milloin, jotta Polku voi jatkaa siitä, jos lataat sivun uudelleen. Koordinaattejasi ei tallenneta. Jos poikkeat reitiltä ja painat **Reitti tästä**, reitityspalvelin saa tarkan sijaintisi ja kohdan, jossa palaat reitille. Kumpaakaan ei lähetetä, jos olet valinnut asetuksista, että reitit lasketaan **Tällä laitteella**. **Jaa sijaintisi** laittaa koordinaattisi viestiin, ja valitset itse, kenelle sen lähetät.
 
 Kun kartta seuraa sinua, kartta- ja sääpalvelut näkevät alueen, jolla olet, mutta eivät koskaan tarkkaa kohtaa. Lähihaku ja laivojen tiedot käyttävät kartan likimääräistä keskipistettä.
 

@@ -38,13 +38,13 @@ steps:
     - shot: "vesi-saa.webp"
       card: true
       name: "Valitse lähtöaika"
-      line: "Paina reitin kortista lähtöaikaa ja sitten **Paras lähtöaika**. Jokainen palkki on yksi lähtöaika, ja mitä lyhyempi palkki, sitä parempi retki. Napauta palkkia, niin lähdet silloin."
+      line: "Paina reitin kortista **Lähtö**, niin päivä aukeaa reittisi alle. Kun vedät sitä sivusuunnassa, sade ja tuuli siirtyvät matkan varrella. Alla jokainen palkki on yksi tunti, ja mitä korkeampi palkki, sitä parempi hetki lähteä."
       items:
-        - "**Perillä viimeistään…** laskee lähtöajan toisin päin: siitä, milloin haluat olla perillä"
-        - "Näet tuulen matkan varrella ja sen, paljonko siitä on vastatuulta"
-        - "Näet myös tunnit, jolloin selän yli pääsee pienessä aallokossa"
+        - "**Paras** vie päivän parhaaseen lähtöaikaan"
+        - "Voit asettaa myös ajan, jolloin haluat olla perillä, ja Polku laskee siitä lähtöajan"
+        - "Punainen palkki on tunti, jota Polku ei suosittele, esimerkiksi ukkosen tai liian kovan aallokon takia"
       pins:
-        - [88, 73, "Kello 18 sade on mennyt ohi ja tuuli heikentynyt, joten palkki on lyhimmillään."]
+        - [84, 80, "Kello 20 tuuli on tyyntynyt ja aallokko pientä, joten palkki on korkeimmillaan."]
     - shot: "saa-kartta.webp"
       name: "Katso, miten tuuli ja sade liikkuvat"
       line: "Paina **Sää** ja vedä aikajanaa jopa {timeline_h} tuntia eteenpäin. **Retkesi** näyttää, missä olet minäkin tuntina."

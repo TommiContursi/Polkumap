@@ -38,13 +38,13 @@ steps:
     - shot: "vesi-saa.webp"
       card: true
       name: "Choose when to leave"
-      line: "Press your departure time on the route’s card, then **Best time to leave**. Each bar is a time to go, and the shorter it is, the better your trip. Tap one to leave then."
+      line: "Press **Departure** on the route’s card, and the day opens under your route. Drag it sideways, and the rain and the wind move along the way. Each bar below is an hour, and the taller it is, the better the time to leave."
       items:
-        - "**Arrive by…** works it out the other way round, from when you want to be there"
-        - "You see the wind on the way, and how much of it is a headwind"
-        - "You also see the hours when the waves are small on the crossing"
+        - "**Best** takes you to the best time to leave that day"
+        - "You can also set when you want to be there, and Polku works out when to leave"
+        - "A red bar is an hour Polku advises against, for example because of thunder or waves that are too high"
       pins:
-        - [88, 73, "At six the rain has passed and the wind has dropped, so the bar is at its shortest."]
+        - [84, 80, "At eight in the evening the wind has dropped and the waves are small, so the bar is at its tallest."]
     - shot: "saa-kartta.webp"
       name: "Watch the wind and the rain move"
       line: "Press **Weather** and drag the timeline up to {timeline_h} hours ahead. **Your trip** shows where you’ll be at each hour."

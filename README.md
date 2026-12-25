@@ -15,7 +15,7 @@ The code is under the [MIT licence](LICENSE), the words and pictures under
 
 ### Weather where you’ll be, when you’ll be there
 
-Polku works out when you’ll reach each part of your route and shows the forecast for that place and time, up to 10 days ahead. A headwind slows you down and a tailwind helps, so Polku counts the wind in your travel time too. What if you left an hour later? Best time to leave compares the hours of the day for you. You can also say when you want to be there, and Polku tells you when to set off.
+Polku works out when you’ll reach each part of your route and shows the forecast for that place and time, up to 10 days ahead. A headwind slows you down and a tailwind helps, so Polku counts the wind in your travel time too. What if you left an hour later? Drag the hours of the day back and forth under your route, and you see how the rain, the wind and the dark move along the way. You can also say when you want to be there, and Polku tells you when to set off.
 
 ### Alerts on your route before you set off
 
@@ -75,6 +75,17 @@ Tap the map where you want to go, and the route follows the trails from point to
 - **A flight over your route.** Fly takes you along the finished route in 3D in a minute and a half at most. It’s lit as it will be when you’re there, so you also see where the sun will be low.
 - **Routes on your own device.** If you choose On this device in the settings, your routes on land are worked out on your own phone or computer, and their points aren’t sent to any routing server.
 
+### Following your route
+
+When it’s time to set off, press Go on your phone. You see in big figures how far there is to go, how much climbing is left and when you’ll arrive. After the first few minutes, the arrival time is worked out from the pace you’re actually going at.
+
+- **What’s next.** You see the next turn and the next place on the way, such as a ford, a shelter, drinking water or a point you’ve named. If rain, a headwind or the dark is less than an hour away, you see that too.
+- **Back to the route.** If you stray off the route, an arrow points towards it and you see how far away it is. Press Route from here, and Polku draws you a way back.
+- **If you need help.** While you’re following a route, pull up the card at the bottom of the screen and you’ll find your coordinates. You can send them to someone or call 112 from there, or 911 in the United States and Canada.
+- **Without a connection.** If you’ve saved the area on your phone, you can follow your route without a connection too.
+- **Keep the screen on.** With the phone locked, a web page can’t see where you are, so Polku can’t follow you until you unlock it. It doesn’t read the turns aloud or record your track. If you’d like to keep a track, use a watch for that.
+- **From your computer to your phone.** If you’ve planned the route on a computer, press To your phone. It copies a link, which you can send to yourself and open on your phone.
+
 ### Weather on the map
 
 Is that rain coming this way? Move the timeline and you see the rain, wind, clouds, thunder, temperature and snow for the next 48 hours. Once you’ve drawn a route, the same timeline also shows where you’ll be at each moment.
@@ -84,7 +95,8 @@ Is that rain coming this way? Move the timeline and you see the rain, wind, clou
 - **Rain and lightning now.** The radar shows where it’s raining right now, and in Finland you also see the lightning of the last hour.
 - **Road weather cameras.** In Finland, the road weather cameras show what it looks like out there right now, and you can play back the last 24 hours.
 - **Hour by hour.** The weather card goes through your trip hour by hour: how warm it feels, how hard the gusts are, when it rains and how high the waves may be where you’ll be then.
-- **Best time to leave.** You see a day at a time how much of the trip would be in the rain, the heat, a headwind or the dark if you left at a certain hour, and up to three good times to go. Hours with thunder or a severe official warning are left out.
+- **Best time to leave.** There’s a bar for each hour of the day, with the best time to leave marked, and one press takes you to it. You can say what matters to you, such as staying dry, daylight, a tailwind or cool air, and the best time changes with it. Polku doesn’t suggest an hour when thunder is forecast on your way or a severe official warning is in force there.
+- **The other way round.** A headwind can turn into a tailwind if you go round the other way. Press Reverse under the day, and you see the same day with the route turned round, and whether there’s less headwind. Your own route stays as it is until you choose to use the new one.
 - **Weather at places.** Towns and villages on the map can show their sky and temperature, and a tap opens the place’s own forecast.
 - **Daylight.** Sunrise, sunset and twilight are worked out for the place and the day, also in the polar night and under the midnight sun.
 
@@ -111,6 +123,7 @@ If you haven’t got a particular destination in mind, Polku can suggest somethi
 - **Trails that are new to you.** If you add your own activities to Polku, it can suggest trails and roads you haven’t been on yet.
 - **Round trips on the water.** Round trips work on the water too, for example along the shore or round a lake. Of the ones about as long as you asked for, the first is the one that crosses the fewest shipping lanes.
 - **Comparing the suggestions.** You can compare them by distance, time, climbing, how much of each one is trail and how much of it you’d do twice. If none of them feels right, ask for more.
+- **Trips you do often.** With your activities on the map, press a spot where you’ve been, and you see how often and when. The card that opens also shows the two trips you do most often there, and one press turns either of them into your route.
 
 ### What Polku checks on your route
 

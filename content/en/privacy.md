@@ -67,7 +67,7 @@ When you tap the map and the spot’s card opens, LIPAS gets a small area around
 
 **Places to sleep nearby** sends LIPAS the area within {sleep_radius_km} km of the night’s stop, and outside those four countries QLever or Overpass gets it too. **All OpenStreetMap details** sends the OpenStreetMap number of the way or place on the card, or the spot you tapped.
 
-Outside those four countries, **Along the way** sends QLever or Overpass the map squares your route goes through, each about {along_square_km} kilometres wide. In Finland, LIPAS gets an area around the route when you’re on the water, or when Polku’s own copy of the shelters doesn’t open. Neither gets the route itself.
+Outside those four countries, both **Along the way** and following your route with **Go** send QLever or Overpass the map squares your route goes through, each about {along_square_km} kilometres wide. In Finland, LIPAS gets an area around the route when you’re on the water, or when Polku’s own copy of the shelters doesn’t open. Neither gets the route itself.
 
 Outside those four countries, Overture Maps gives fences, gates and the names of trails before the rest is there. Its hosts, Amazon and Cloudflare, see which parts of its files your browser reads. That tells them an area a few kilometres across, never your position.
 
@@ -94,6 +94,8 @@ When **Public lands** is on, ArcGIS gets the area on the map and a spot you tap.
 ## Your position
 
 Your exact position is used on your device and sent only when you ask for something from where you are. A round trip from **Where I am** starts from your position to about a metre, so that the start can be routed like any other waypoint. If you’ve put your route away and you’re in the area on the map, **Suggest routes** starts there too, unless you pick another place. It stays with the route if you take one of the round trips. Open-Meteo gets the same start to about a kilometre, to tell whether it has rained there.
+
+When you follow a route with **Go**, your position is compared with the route on your device. Your browser keeps how far along the route you are and when you were there, so that Polku can carry on if you reload the page. Your coordinates aren’t saved. If you leave the route and press **Route from here**, a routing server gets your exact position and the spot where you come back to the route. Neither is sent if you’ve chosen in Settings to have your routes worked out **On this device**. **Share where you are** puts your coordinates in a message, and you choose who gets it.
 
 While the map follows you, the services behind the map and the weather see the area you’re in, never the exact spot. Nearby search and ship information use an approximate map centre.
 

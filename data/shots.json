@@ -26,6 +26,12 @@
   },
   "step": "drawing"
  },
+ "phone-follow.webp": {
+  "open": "/?v=1&r=%7B%7DrxJoxhoDzfU__cB&m=aa&a=gravel",
+  "step": "follow",
+  "frame": "phone",
+  "at": "2026-07-10T13:00+03:00"
+ },
  "phone-roundtrip.webp": {
   "open": "/?sport=trailrun#12/60.307/24.523",
   "step": "loops",
@@ -112,7 +118,7 @@
   "step": "besttime",
   "part": {
    "x": 17,
-   "y": 380,
+   "y": 288,
    "width": 356,
    "height": 396
   },

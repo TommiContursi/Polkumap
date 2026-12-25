@@ -10,7 +10,7 @@ hero:
   shot: "weather.webp"
   alt: "Gravel-lenkki Polun kartalla. Sääkortti kertoo tunti tunnilta sateen, tuulen ja lämpötilan siellä, missä silloin olet."
 topicsLabel: "Aiheet"
-topics: [weather, planning, maps, alerts, water, offline, places, suggestions, winter, files, light]
+topics: [weather, planning, following, maps, alerts, water, offline, places, suggestions, winter, files, light]
 end: "Suunnittele ensimmäinen reittisi"
 ---
 
