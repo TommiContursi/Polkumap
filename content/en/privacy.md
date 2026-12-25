@@ -30,7 +30,7 @@ Polku asks the services listed on [Data, credits and licences]({{< relref "credi
 
 ### Routes
 
-A route worked out on your device sends nothing at all. For it, your browser fetches the routing data by area, {routing_area_deg}° of latitude and longitude at a time (about {routing_area_w_km} × {routing_area_h_km} km), never with a position.
+When a route is worked out on your device, nothing is sent to work it out. Your browser only fetches the routing data by area, {routing_area_deg}° of latitude and longitude at a time (about {routing_area_w_km} × {routing_area_h_km} km), never with a position.
 
 Other routes are worked out on Polku’s own routing server (route.polkumap.com, through Cloudflare). It receives the route’s points and the places it avoids, as the public BRouter would. The server keeps no log of routes or addresses, and nothing is cached on the way. If it’s slow, full or can’t take the route, Polku asks brouter.de for the same route, and Valhalla when BRouter doesn’t answer or can’t find a route. If you choose **Settings → Data sources → Where routes are worked out → On this device**, no route on land is sent to a routing server.
 
