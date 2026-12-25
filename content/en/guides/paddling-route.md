@@ -41,16 +41,16 @@ steps:
       line: "Press your departure time on the route’s card, then **Best time to leave**. Each bar is a time to go, and the shorter it is, the better your trip. Tap one to leave then."
       items:
         - "**Arrive by…** works it out the other way round, from when you want to be there"
-        - "The wind on the way, and how much of it is against you"
-        - "The hours when the waves are small on the crossing"
+        - "You see the wind on the way, and how much of it is a headwind"
+        - "You also see the hours when the waves are small on the crossing"
       pins:
         - [88, 73, "At six the rain has passed and the wind has dropped, so the bar is at its shortest."]
     - shot: "saa-kartta.webp"
       name: "Watch the wind and the rain move"
       line: "Press **Weather** and drag the timeline up to {timeline_h} hours ahead. **Your trip** shows where you’ll be at each hour."
       items:
-        - "The Finnish Meteorological Institute’s rain radar"
-        - "Waves and currents moving on the water as forecast"
+        - "The rain radar comes from the Finnish Meteorological Institute"
+        - "Waves and currents move on the water as forecast"
         - "Zoom out, turn on **Places** and tap a town for its own forecast"
       pins:
 before:

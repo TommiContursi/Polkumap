@@ -50,7 +50,7 @@ I've developed a separate routing engine for travelling on water, which takes in
 
 You can also draw a route freehand or trace existing trails with your finger. Different legs can have different route styles, and you can compare alternatives or reshape the route by dragging it on the map. If you haven't got a particular destination in mind, you can ask [Polku to suggest round trips](/en/routing/#routing-results) based on your preferred length, duration, terrain and other preferences. I particularly like the idea that a tool like this can help you discover new trails even in an area you've been exploring for years.
 
-You can save planned routes on your device, share them with a link or export them as GPX files for other apps and sports devices. Polku also supports importing KML files and exporting FIT courses. Maps, routes and routing data can be downloaded to your device for use in areas without a connection.
+You can save planned routes on your device or share them with a link. For a watch or a bike computer, Polku makes a file that suits it, and the file for a Garmin, a Suunto or a Wahoo has the turns in it too. You can bring in GPX, KML, FIT and TCX files from other apps. Maps, routes and routing data can be downloaded to your device for use in areas without a connection.
 
 ## A map that's interesting to explore
 
@@ -110,11 +110,11 @@ You'll find the details of the datasets, technologies and their licences on the 
 
 In the long run I'd like to build one service you can use at every stage of spending time outdoors. From the moment you start wondering where you might go next, through discovering places, planning a route, checking the conditions, navigating and recording your activity, to exploring your own trips and experiences afterwards.
 
-I'm interested in things like using your past trips to discover areas you haven't explored yet, or using your actual speeds in different terrain and conditions to plan future routes. It would be great if the service could gradually learn the sorts of routes you like and what a realistic pace for you is in different terrain. Exploring your previous trips on a personal heatmap might also inspire you to explore somewhere new.
+I'm interested in things like using your past trips to discover areas you haven't explored yet, or using your actual speeds in different terrain and conditions to plan future routes. It would be great if the service could gradually learn the sorts of routes you like and what a realistic pace for you is in different terrain. You can already add your own activities to Polku, see on the map where you've been, and ask for routes on trails you haven't tried yet.
 
 I want to develop offline use, navigation, three-dimensional maps, water sports, winter sports, mobile apps and integrations with Garmin, Strava and other outdoor services further. There's still a lot of interesting potential in water sports in particular, such as tides, currents, worldwide bathymetry and different weather models.
 
-[Polku already works worldwide](/). I've put particular effort into the availability, detail and performance of map data in Finland, Sweden, Norway and Estonia. Polku distributes geospatial datasets for those countries from its own servers, making the map faster and less dependent on outside services. Alongside worldwide datasets, Polku also draws on national and local sources, such as the National Land Survey's topographic map in Finland and [Kartverket's maps](https://www.kartverket.no/) in Norway.
+[Polku already works worldwide](/). I've put particular effort into the availability, detail and performance of map data in Finland, Sweden, Norway and Estonia. Polku distributes geospatial datasets for those countries from its own servers, making the map faster and less dependent on outside services. Alongside worldwide datasets, Polku also draws on national and local sources, such as the National Land Survey's topographic map in Finland, [Kartverket's maps](https://www.kartverket.no/) in Norway and the official maps of many other countries.
 
 One of the most interesting aspects of developing a worldwide mapping service is exploring what open datasets are available in different countries. I don't want to simply display the same global map everywhere if local sources can provide much more detailed and useful information. Terrain, conditions and ways of spending time outdoors vary enormously around the world. It's precisely these differences that make the development interesting.
 

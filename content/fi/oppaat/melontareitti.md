@@ -41,15 +41,15 @@ steps:
       line: "Paina reitin kortista lähtöaikaa ja sitten **Paras lähtöaika**. Jokainen palkki on yksi lähtöaika, ja mitä lyhyempi palkki, sitä parempi retki. Napauta palkkia, niin lähdet silloin."
       items:
         - "**Perillä viimeistään…** laskee toisin päin, siitä milloin haluat olla perillä"
-        - "Tuuli matkan varrella ja se, paljonko siitä on vastaista"
-        - "Tunnit, jolloin selän yli pääsee pienessä aallokossa"
+        - "Näet tuulen matkan varrella ja sen, paljonko siitä on vastatuulta"
+        - "Näet myös tunnit, jolloin selän yli pääsee pienessä aallokossa"
       pins:
         - [88, 73, "Kello 18 sade on mennyt ohi ja tuuli heikentynyt, joten palkki on lyhimmillään."]
     - shot: "saa-kartta.webp"
       name: "Katso, miten tuuli ja sade liikkuvat"
       line: "Paina **Sää** ja vedä aikajanaa jopa {timeline_h} tuntia eteenpäin. **Retkesi** näyttää, missä olet minäkin tuntina."
       items:
-        - "Ilmatieteen laitoksen sadetutka"
+        - "Sadetutka on Ilmatieteen laitokselta"
         - "Aallot ja virtaukset liikkuvat vedessä ennusteen mukaan"
         - "Loitonna karttaa, laita **Paikat** päälle ja napauta paikkakuntaa, niin näet sen oman ennusteen"
       pins:
