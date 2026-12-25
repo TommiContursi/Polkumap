@@ -5,7 +5,7 @@
    "shot": "weather.webp",
    "kind": "plain",
    "en": {
-    "sell": "The weather where you’ll be, when you’ll be there",
+    "sell": "Weather where you’ll be, when you’ll be there",
     "exact": "Polku works out when you’ll reach each part of your route and shows the forecast for that place and time, up to {forecast_days} days ahead. A headwind slows you down and a tailwind helps, so the wind counts in your travel time too. What if you left an hour later? Best time to leave compares the hours of the day for you. You can also say when you want to be there, and Polku tells you when to set off.",
     "button": "See the weather on a ride",
     "alt": "The weather card beside a gravel ride on Polku’s map: the rain, the wind and the temperature hour by hour for where you’ll be."
@@ -158,11 +158,11 @@
     {
      "en": {
       "sell": "The shape of the land",
-      "exact": "Hillshade and contour lines, {contours_m} m apart up close, make the shape of the land easy to read."
+      "exact": "Hillshade and contour lines make the shape of the land easy to read, and when you zoom in the lines are {contours_m} m apart."
      },
      "fi": {
       "sell": "Maaston muodot",
-      "exact": "Rinnevarjostus ja korkeuskäyrät, jotka ovat lähellä {contours_m} metrin välein, tuovat maaston muodot hyvin esiin."
+      "exact": "Rinnevarjostus ja korkeuskäyrät tuovat maaston muodot hyvin esiin, ja läheltä katsottuna käyriä on {contours_m} metrin välein."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -374,15 +374,15 @@
     "anchor": "drag a waypoint or the route line"
    },
    "en": {
-    "name": "Draw a route with your finger",
-    "line": "Tap the map where you want to go, and the route follows the trails from point to point. Drag it from anywhere to change it, or draw along the paths you have in mind. The distance, the time and your arrival stay in sight at the foot of the map.",
+    "name": "Planning and changing your route",
+    "line": "Tap the map where you want to go, and the route follows the trails from point to point. You can drag the line from any spot to change it, or draw along the paths you have in mind with your finger. The distance, the time and your arrival stay in sight at the foot of the map.",
     "link": {
      "page": "/routing",
      "text": "See how fast it is"
     }
    },
    "fi": {
-    "name": "Piirrä reitti sormella",
+    "name": "Reitin suunnittelu ja muokkaus",
     "line": "Napauta karttaa siitä, minne haluat mennä, niin reitti kulkee polkuja pitkin pisteestä toiseen. Voit muuttaa sitä vetämällä mistä kohdasta tahansa tai piirtää sormella juuri ne polut, joita aiot kulkea. Matka, aika ja saapumisaika näkyvät koko ajan kartan alareunassa.",
     "link": {
      "page": "/reititys",
@@ -665,7 +665,7 @@
     "anchor": "A 48-hour map timeline"
    },
    "en": {
-    "name": "The weather on the map",
+    "name": "Weather on the map",
     "line": "Is that rain coming this way? Move the timeline and you see the rain, wind, clouds, thunder, temperature and snow for the next {timeline_h} hours. When there’s a route on the map, your trip moves along on the same timeline."
    },
    "fi": {
@@ -722,7 +722,7 @@
      },
      "fi": {
       "sell": "Kelikamerat",
-      "exact": "Kelikameroista näkee, miltä tiellä näyttää juuri nyt, ja viimeisen vuorokauden voi katsoa videona."
+      "exact": "Suomen kelikameroista näkee, miltä teillä näyttää juuri nyt, ja viimeisen vuorokauden voi katsoa videona."
      },
      "proof": {
       "readme": "Weather and conditions",
@@ -942,11 +942,11 @@
     "anchor": "Polku generates three loops to compare"
    },
    "en": {
-    "name": "Ask Polku for a route",
+    "name": "Route suggestions",
     "line": "If you haven’t got a particular destination in mind, Polku can suggest something. Say how far or how long you want to go and which way, and you get three routes to compare. They can come back to where you started or end somewhere else."
    },
    "fi": {
-    "name": "Pyydä reittiehdotuksia",
+    "name": "Reittiehdotukset",
     "line": "Jos mielessä ei ole vielä mitään tiettyä määränpäätä, Polku voi ehdottaa jotakin. Kerro, miten pitkälle tai kauanko haluat kulkea ja mihin suuntaan, niin saat kolme reittiä vertailtavaksi. Ne voivat palata lähtöpaikkaan tai päättyä jonnekin muualle."
    },
    "items": [
@@ -980,11 +980,11 @@
     },
     {
      "en": {
-      "sell": "New trails for you",
+      "sell": "Trails that are new to you",
       "exact": "If you add your own activities to Polku, it can suggest trails and roads you haven’t been along yet."
      },
      "fi": {
-      "sell": "Sinulle uusia polkuja",
+      "sell": "Sinulle uudet polut",
       "exact": "Jos lisäät Polkuun omat lenkkisi, se voi ehdottaa polkuja ja teitä, joilla et ole vielä käynyt."
      },
      "proof": {
@@ -1008,12 +1008,12 @@
     },
     {
      "en": {
-      "sell": "Three to compare",
-      "exact": "You can compare the suggestions by distance, time, climbing, how much of them is trail and how much you’d go along twice. If none of them feels right, ask for more."
+      "sell": "Comparing the suggestions",
+      "exact": "You can compare them by distance, time, climbing, how much of them is trail and how much you’d go along twice. If none of them feels right, ask for more."
      },
      "fi": {
-      "sell": "Kolmen vertailu",
-      "exact": "Ehdotuksia voi vertailla matkan, ajan, nousun, polkujen osuuden ja kahteen kertaan kuljettavien pätkien mukaan. Jos mikään ei tunnu sopivalta, pyydä lisää."
+      "sell": "Ehdotusten vertailu",
+      "exact": "Reittejä voi vertailla matkan, ajan, nousun, polkujen osuuden ja kahteen kertaan kuljettavien pätkien mukaan. Jos mikään ei tunnu sopivalta, pyydä lisää."
      },
      "proof": {
       "readme": "Route planning",
@@ -1042,7 +1042,7 @@
  "cards": [
   {
    "en": {
-    "name": "What Alerts looks for"
+    "name": "What Alerts checks"
    },
    "fi": {
     "name": "Mitä Huomiot tarkistaa"
@@ -1121,11 +1121,11 @@
     {
      "en": {
       "sell": "Steep and technical parts",
-      "exact": "You know in advance about steep climbs and descents, steps, technical trails and paths where bikes aren’t allowed."
+      "exact": "You’ll know in advance about steep climbs and descents, steps, technical trails and paths where bikes aren’t allowed."
      },
      "fi": {
       "sell": "Jyrkät ja tekniset kohdat",
-      "exact": "Jyrkistä nousuista ja laskuista, portaista, teknisistä poluista ja pyöräilykielloista tiedät jo etukäteen."
+      "exact": "Saat jo etukäteen tietää jyrkistä nousuista ja laskuista, portaista, teknisistä poluista ja pyöräilykielloista."
      },
      "proof": {
       "readme": "Weather and conditions",
@@ -1139,7 +1139,7 @@
       "exact": "Nobody has mapped the surface of every path. You see how much of your route’s surface is on the map, how much Polku has estimated and how much nobody knows."
      },
      "fi": {
-      "sell": "Pinta: tiedossa vai arvio",
+      "sell": "Tunnettu ja arvioitu pinta",
       "exact": "Kaikkien polkujen pintaa ei ole kartoitettu. Näet, miltä osin reitin pinta on kartalla, miltä osin se on Polun arvio ja mistä ei ole tietoa."
      },
      "proof": {
@@ -1242,7 +1242,7 @@
    "items": [
     {
      "en": {
-      "sell": "Winter ways",
+      "sell": "Winter routes",
       "exact": "You see which paths are ploughed, and where the ski tracks, skating routes and snowmobile routes go."
      },
      "fi": {
@@ -1427,10 +1427,10 @@
   },
   {
    "en": {
-    "name": "Save, share and take along"
+    "name": "Saving, sharing and files"
    },
    "fi": {
-    "name": "Tallenna, jaa ja ota mukaan"
+    "name": "Tallennus, jakaminen ja tiedostot"
    },
    "items": [
     {

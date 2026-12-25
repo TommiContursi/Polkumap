@@ -4,13 +4,13 @@ description: "Mitä kaikkea Polku osaa: polkukartat ja viralliset kartat, reitit
 translationKey: "features"
 layout: "plain"
 kind: "Ominaisuudet"
-h1: "Mitä kaikkea Polku osaa"
-lede: "Aiheittain, polkujen väreistä siihen, mikä toimii ilman kenttää."
+h1: "Polun ominaisuudet"
+lede: "Tässä on aiheittain, mitä kaikkea Polulla voi tehdä."
 ---
 
-**Polku kehittyy nopeasti.** Tämä lista on tehty 2026-12-25, ja sen jälkeen tullut löytyy [muutoslokista (englanniksi)](/en/changelog/).
+Jos mieluummin kokeilet kuin luet, [avaa kartta](/?lang=fi) ja piirrä reitti. Voit myös lukea lisää [reitityksen nopeudesta](/fi/reititys/), [maastopyöräilystä](/fi/maastopyoraily/) ja [melontareitin suunnittelusta](/fi/oppaat/melontareitti/).
 
-[Avaa kartta](/?lang=fi) ja kokeile, tai lue lisää [reitityksen nopeudesta](/fi/reititys/), [maastopyöräilystä](/fi/maastopyoraily/) ja [melontareitin suunnittelusta](/fi/oppaat/melontareitti/).
+**Polku kehittyy nopeasti.** Tämä sivu on päivitetty 2026-12-25, ja sen jälkeen tulleet muutokset löydät [muutoslokista (englanniksi)](/en/changelog/).
 
 {{< feature-catalog >}}
 

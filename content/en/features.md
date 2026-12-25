@@ -4,13 +4,13 @@ description: "Everything Polku does: trail maps and official maps, routes on lan
 translationKey: "features"
 layout: "plain"
 kind: "Features"
-h1: "Everything Polku does"
-lede: "By topic, from the colours of the trails to what works with no signal."
+h1: "Polku features"
+lede: "This is what you can do with Polku, topic by topic."
 ---
 
-**Polku changes fast.** This list is from 2026-12-25, and [What’s new](/en/changelog/) has what came after it.
+If you’d rather try than read, [open the map](/) and draw a route. You can also read more about [how fast the routes are](/en/routing/), [mountain biking](/en/mtb-map/) and [planning a paddle](/en/guides/paddling-route/).
 
-[Open the map](/) and try, or read more about [how fast the routes are](/en/routing/), [mountain biking](/en/mtb-map/) and [planning a paddle](/en/guides/paddling-route/).
+**Polku changes fast.** This page is from 2026-12-25, and what has come since then is in [What’s new](/en/changelog/).
 
 {{< feature-catalog >}}
 
