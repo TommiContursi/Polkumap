@@ -41,7 +41,7 @@ import { gzipSync } from 'node:zlib';
 const PREFIX = '/_p/';
 const RESERVED = ['js', 'css', 'img', 'data', 'fonts', 'profiles', 'sw.js', 'index.html', 'sitemap.xml', 'robots.txt',
   'llms.txt', 'tdmrep.json', 'manifest.webmanifest', 'LICENSE', '_headers', '_redirects'];
-const PRIVATE = /github(?:usercontent)?\.com\/TommiContursi\/Polku(?![\w-])|\.github\.io/i; // the private repository, and pages outside polkumap.com
+const PRIVATE = /github(?:usercontent)?\.com\/TommiContursi\/Polku(?![\w-])|(?<!\/eccc-msc)\.github\.io/i; // the private repository, and pages outside polkumap.com (Canada's weather service keeps its data licence on github.io)
 const IMAGE_MAX = 250 * 1024;
 const BUDGET = 110 * 1024;
 const SLOT = /<div\b[^>]*\sdata-slot="whats-new"[^>]*>/g, WHATS_NEW = '/en/changelog/index.html'; // filled by the map's build

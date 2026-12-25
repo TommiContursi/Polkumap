@@ -1,209 +1,1060 @@
 {
- "_note": "The data and services Polku uses, as the data, credits and licences page lists them: copied on 2026-12-25 from Polku’s README (its Data & credits table, and the sources its Maps and trails and Weather sections name), with the app’s own attribution where a licence asks for more. Each source has its name in English (and in Finnish where it differs), a link and a licence where the README gives them, and a note on what it’s used for. tools/check.mjs fails a credits page that leaves a source out. When the README’s list changes, change this file.",
+ "_note": "The data, services and code Polku uses, as the data, credits and licences page lists them. Checked on 2026-12-25 against Polku’s README (its Data & credits table), its THIRD_PARTY_NOTICES.md, the credits the app shows on the map and the sources its code asks. A group can start with a line. A source has its name in English (and in Finnish where it differs), a link, a licence and a note on what it’s used for; `where` is the country it’s for. A credit that a licence gives word for word stays word for word in both languages, and `lang` is the language it’s in. A note and a line may have Markdown in them. tools/check.mjs fails a credits page that leaves a source out. When a source changes in Polku, change this file.",
  "licences": {
   "ODbL": "https://opendatacommons.org/licenses/odbl/1-0/",
-  "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/"
+  "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/",
+  "CC BY 3.0 AU": "https://creativecommons.org/licenses/by/3.0/au/",
+  "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "CC BY-SA 3.0 DE": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+  "CC0 1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "dl-de/by-2-0": "https://www.govdata.de/dl-de/by-2-0",
+  "Licence Ouverte 2.0": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+  "NLOD": "https://data.norge.no/nlod/en/2.0",
+  "Open Government Data License, version 1.0": "https://data.gov.tw/license",
+  "Custom Open Data Licence": "https://data.gov.ie/en_GB/dataset/weather-warnings",
+  "ECCC Data Servers End-use Licence": "https://eccc-msc.github.io/open-data/en/licence/"
  },
  "rows": [
   {
-   "en": "Map and trail data",
-   "fi": "Kartta- ja polkuaineisto",
+   "en": "The map and its trails",
+   "fi": "Kartta ja polut",
+   "line": {
+    "en": "Trails, roads, lakes and place names come mostly from OpenStreetMap, a map of the world that anyone can add to.",
+    "fi": "Polut, tiet, järvet ja paikannimet ovat enimmäkseen peräisin OpenStreetMapista, maailmankartasta, jota kuka tahansa voi täydentää."
+   },
    "sources": [
-    {"name": "© OpenStreetMap contributors", "fi": "© OpenStreetMapin tekijät", "url": "https://www.openstreetmap.org/copyright", "licence": "ODbL"},
-    {"name": "OpenFreeMap vector tiles (© OpenMapTiles)", "fi": "OpenFreeMapin vektoritiilet (© OpenMapTiles)", "url": "https://openfreemap.org"}
+    {
+     "name": "© OpenStreetMap contributors",
+     "fi": "© OpenStreetMapin tekijät",
+     "url": "https://www.openstreetmap.org/copyright",
+     "licence": "ODbL"
+    },
+    {
+     "name": "OpenFreeMap © OpenMapTiles",
+     "url": "https://openfreemap.org",
+     "note": {
+      "en": "It makes the base map out of OpenStreetMap’s data, and the base map’s icons are from there too.",
+      "fi": "Se tekee OpenStreetMapin aineistosta pohjakartan, ja pohjakartan kuvakkeetkin ovat sieltä."
+     }
+    },
+    {
+     "name": "Geofabrik",
+     "url": "https://download.geofabrik.de/",
+     "note": {
+      "en": "Polku makes its own trail map of Finland, Sweden, Norway and Estonia from Geofabrik’s OpenStreetMap files.",
+      "fi": "Sen OpenStreetMap-tiedostoista Polku tekee oman polkukarttansa Suomesta, Ruotsista, Norjasta ja Virosta."
+     }
+    },
+    {
+     "name": "QLever, University of Freiburg",
+     "fi": "QLever, Freiburgin yliopisto",
+     "url": "https://qlever.dev",
+     "note": {
+      "en": "It finds OpenStreetMap’s details of trails and places elsewhere in the world, and its pistes, ski lifts and mountain huts everywhere.",
+      "fi": "Se hakee OpenStreetMapista tiedot poluista ja paikoista muualla maailmassa sekä laskettelurinteet, hissit ja vuoristomajat kaikkialla."
+     }
+    },
+    {
+     "name": "Overpass API",
+     "url": "https://overpass-api.de",
+     "note": {
+      "en": "It answers the same questions when QLever doesn’t.",
+      "fi": "Se vastaa samoihin kysymyksiin silloin, kun QLever ei vastaa."
+     }
+    },
+    {
+     "name": "© OpenStreetMap contributors, Overture Maps Foundation",
+     "fi": "© OpenStreetMapin tekijät, Overture Maps Foundation",
+     "url": "https://overturemaps.org",
+     "licence": "ODbL",
+     "note": {
+      "en": "Outside those four countries, you see fences, gates and the names of trails from here first, until OpenStreetMap’s own answer arrives.",
+      "fi": "Näiden neljän maan ulkopuolella näet aidat, portit ja polkujen nimet ensin täältä, kunnes OpenStreetMapin oma vastaus ehtii perille."
+     }
+    }
    ]
   },
   {
-   "en": "Terrain and base maps",
-   "fi": "Maasto ja taustakartat",
+   "en": "Terrain, aerial photos and other base maps",
+   "fi": "Maasto, ilmakuvat ja muut taustakartat",
    "sources": [
-    {"name": "Mapterhorn", "url": "https://mapterhorn.com"},
-    {"name": "© National Land Survey of Finland (Maanmittauslaitos), via Kapsi ry", "fi": "© Maanmittauslaitos, Kapsi ry:n kautta", "url": "https://kartat.kapsi.fi", "licence": "CC BY 4.0"},
-    {"name": "Esri World Imagery (Imagery © Esri, Maxar, Earthstar Geographics)", "fi": "Esri World Imagery (ilmakuvat © Esri, Maxar, Earthstar Geographics)"},
-    {"name": "© Kartverket", "url": "https://www.kartverket.no", "licence": "CC BY 4.0", "note": {"en": "Norgeskart and Sjøkart, Norway", "fi": "Norgeskart ja Sjøkart, Norja"}},
-    {"name": "OpenTopoMap", "url": "https://opentopomap.org", "licence": "CC BY-SA"},
-    {"name": "OpenStreetMap’s standard map, from the OSM Foundation’s tile servers", "fi": "OpenStreetMapin peruskartta OSM Foundationin palvelimilta", "url": "https://operations.osmfoundation.org/policies/tiles/"},
-    {"name": "© ESA WorldCover project 2020, modified Copernicus Sentinel data (2020) processed by the ESA WorldCover consortium", "fi": "© ESA WorldCover -hanke 2020, muokattua Copernicus Sentinel -aineistoa (2020), käsitellyt ESA WorldCover -konsortio", "url": "https://esa-worldcover.org", "licence": "CC BY 4.0", "note": {"en": "the land’s colours far out, by way of the Daylight Map Distribution and Protomaps", "fi": "maan värit kaukaa katsottuna, Daylight Map Distributionin ja Protomapsin kautta"}}
+    {
+     "name": "© Mapterhorn",
+     "url": "https://mapterhorn.com/attribution",
+     "note": {
+      "en": "Hills, contour lines and climbs are worked out from its heights. They come from the open elevation models of many countries, all listed on Mapterhorn’s page.",
+      "fi": "Sen korkeustiedoista lasketaan mäet, korkeuskäyrät ja nousut. Tiedot ovat peräisin monen maan avoimista korkeusmalleista, jotka on lueteltu Mapterhornin sivulla."
+     }
+    },
+    {
+     "name": "© National Land Survey of Finland, Topographic Database",
+     "fi": "© Maanmittauslaitos, Maastotietokanta",
+     "url": "https://www.maanmittauslaitos.fi/en/maps-and-spatial-data",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "Much of what you see on the map in Finland is from here: the shores, bogs and rock, the buildings, the stones and rapids, and the depths of many lakes. The lakes’ depth contours are made by the Finnish Environment Institute (Syke).",
+      "fi": "Suuri osa siitä, mitä näet kartalla Suomessa, on täältä: rannat, suot ja kalliot, rakennukset, kivet ja kosket sekä monen järven syvyydet. Järvien syvyyskäyrät tekee Suomen ympäristökeskus (Syke)."
+     }
+    },
+    {
+     "name": "© National Land Survey of Finland, Kapsi ry",
+     "fi": "© Maanmittauslaitos, Kapsi ry",
+     "url": "https://kartat.kapsi.fi",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "Finland’s topographic map and aerial photos.",
+      "fi": "Suomen maastokartta ja ilmakuvat."
+     }
+    },
+    {
+     "name": "Imagery © Esri, Maxar, Earthstar Geographics",
+     "lang": "en",
+     "note": {
+      "en": "World Imagery, with aerial and satellite photos of the whole world.",
+      "fi": "World Imagery eli ilma- ja satelliittikuvat koko maailmasta."
+     }
+    },
+    {
+     "name": "© OpenTopoMap",
+     "url": "https://opentopomap.org",
+     "licence": "CC BY-SA 3.0",
+     "note": {
+      "en": "A topographic map of the world, made from OpenStreetMap’s data and SRTM’s heights.",
+      "fi": "Koko maailman maastokartta, joka on tehty OpenStreetMapin aineistosta ja SRTM:n korkeuksista."
+     }
+    },
+    {
+     "name": "OpenStreetMap’s own map",
+     "fi": "OpenStreetMapin oma kartta",
+     "url": "https://operations.osmfoundation.org/policies/tiles/",
+     "note": {
+      "en": "It comes from the OpenStreetMap Foundation’s servers.",
+      "fi": "Se haetaan OpenStreetMap Foundationin palvelimilta."
+     }
+    },
+    {
+     "name": "© ESA WorldCover project 2020 / Contains modified Copernicus Sentinel data (2020) processed by ESA WorldCover consortium",
+     "lang": "en",
+     "url": "https://esa-worldcover.org",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "These are the colours of the land when you look at it from far away. They were simplified in the [Daylight Map Distribution](https://daylightmap.org) and cut into map tiles by [Protomaps](https://protomaps.com).",
+      "fi": "Nämä ovat maan värit, kun karttaa katsoo kaukaa. Ne on yksinkertaistettu [Daylight Map Distributionissa](https://daylightmap.org), ja [Protomaps](https://protomaps.com) on leikannut ne karttatiiliksi."
+     }
+    }
    ]
   },
   {
    "en": "Other countries’ official maps",
    "fi": "Muiden maiden viralliset kartat",
+   "line": {
+    "en": "When you choose **National map**, Polku gets the map of the country you’re looking at from that country’s own service.",
+    "fi": "Kun valitset kartaksi **Maan oma kartta**, Polku hakee katsomasi maan kartan sen omasta palvelusta."
+   },
    "sources": [
-    {"name": "© IGN · Plan IGN", "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_PLAN-IGN", "licence": "Licence Ouverte 2.0", "note": {"en": "France", "fi": "Ranska"}},
-    {"name": "basemap.at", "url": "https://basemap.at/", "licence": "CC BY 4.0", "note": {"en": "Austria", "fi": "Itävalta"}},
-    {"name": "© BKG (2026)", "url": "https://www.bkg.bund.de", "licence": "dl-de/by-2-0", "note": {"en": "Germany", "fi": "Saksa"}},
-    {"name": "Bayerische Vermessungsverwaltung, GeoBasis-DE / BKG 2021/2023, data changed", "fi": "Bayerische Vermessungsverwaltung, GeoBasis-DE / BKG 2021/2023, muokattu", "url": "https://www.ldbv.bayern.de/", "licence": "CC BY 4.0", "note": {"en": "Bavaria", "fi": "Baijeri"}},
-    {"name": "© swisstopo", "url": "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices", "licence": "Open Government Data", "note": {"en": "Switzerland", "fi": "Sveitsi"}},
-    {"name": "ign.es", "url": "https://www.ign.es/", "licence": "CC BY 4.0", "note": {"en": "Spain", "fi": "Espanja"}},
-    {"name": "ČÚZK – on-line", "url": "https://cuzk.gov.cz/English/Practical-Information/Conditions-of-Provision-for-Spatial-Data-and-Netwo/Conditions-for-Provision-of-CUZK-Network-Services.aspx", "note": {"en": "Czechia", "fi": "Tšekki"}},
-    {"name": "Republic of Estonia Land and Spatial Development Board 2026", "fi": "Viron Maa- ja Ruumiamet 2026", "url": "https://geoportaal.maaruum.ee/opendata-licence", "note": {"en": "Estonia, under its open data licence", "fi": "Viro, sen avoimen datan lisenssillä"}},
-    {"name": "© Norwegian Polar Institute", "fi": "© Norjan napainstituutti", "url": "https://geodata.npolar.no/bruksvilkar", "licence": "CC BY 4.0", "note": {"en": "Svalbard", "fi": "Huippuvuoret"}},
-    {"name": "USGS The National Map", "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer", "licence": "public domain", "note": {"en": "the United States", "fi": "Yhdysvallat"}},
-    {"name": "Contains information licensed under the Open Government Licence – Canada", "fi": "Sisältää tietoa, jonka lisenssi on Open Government Licence – Canada", "url": "https://open.canada.ca/en/open-government-licence-canada", "note": {"en": "Canada", "fi": "Kanada"}},
-    {"name": "© State of Queensland 2026", "url": "https://www.data.qld.gov.au/dataset/queensland-basemap-topographic-web-service-json", "licence": "CC BY 4.0"},
-    {"name": "© State of Tasmania", "url": "https://www.thelist.tas.gov.au/", "licence": "CC BY 3.0 AU"},
-    {"name": "地理院タイル (GSI Tiles)", "url": "https://maps.gsi.go.jp/development/ichiran.html", "note": {"en": "Japan", "fi": "Japani"}},
-    {"name": "內政部國土測繪中心 (NLSC)", "url": "https://data.gov.tw/dataset/17214", "licence": "Open Government Data License", "note": {"en": "Taiwan", "fi": "Taiwan"}}
+    {
+     "where": {
+      "en": "Norway",
+      "fi": "Norja"
+     },
+     "name": "© Kartverket, Geovekst",
+     "url": "https://www.kartverket.no",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "The topographic map Norgeskart and the sea chart Sjøkart. Kartverket has also given permission to save them for offline use.",
+      "fi": "Maastokartta Norgeskart ja merikartta Sjøkart. Kartverket on antanut luvan tallentaa ne myös offline-käyttöön."
+     }
+    },
+    {
+     "where": {
+      "en": "Svalbard",
+      "fi": "Huippuvuoret"
+     },
+     "name": "© Norwegian Polar Institute",
+     "url": "https://geodata.npolar.no/bruksvilkar",
+     "licence": "CC BY 4.0"
+    },
+    {
+     "where": {
+      "en": "Estonia",
+      "fi": "Viro"
+     },
+     "name": "Map: Republic of Estonia Land and Spatial Development Board 2026",
+     "lang": "en",
+     "url": "https://geoportaal.maaruum.ee/opendata-licence",
+     "note": {
+      "en": "The link opens the Board’s own open data licence.",
+      "fi": "Linkistä aukeaa viraston oma avoimen datan lisenssi."
+     }
+    },
+    {
+     "where": {
+      "en": "Germany",
+      "fi": "Saksa"
+     },
+     "name": "© BKG (2026)",
+     "url": "https://www.bkg.bund.de",
+     "licence": "dl-de/by-2-0",
+     "note": {
+      "en": "The map’s own sources are listed in its [Datenquellen](https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html).",
+      "fi": "Kartan omat lähteet on lueteltu sivulla [Datenquellen](https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen.html)."
+     }
+    },
+    {
+     "where": {
+      "en": "Bavaria",
+      "fi": "Baijeri"
+     },
+     "name": "© Datenquellen: Bayerische Vermessungsverwaltung, GeoBasis-DE / BKG 2021/2023 – Daten verändert",
+     "lang": "de",
+     "url": "https://www.ldbv.bayern.de/",
+     "licence": "CC BY 4.0"
+    },
+    {
+     "where": {
+      "en": "Austria",
+      "fi": "Itävalta"
+     },
+     "name": "Grundkarte: basemap.at",
+     "lang": "de",
+     "url": "https://basemap.at/",
+     "licence": "CC BY 4.0"
+    },
+    {
+     "where": {
+      "en": "Switzerland",
+      "fi": "Sveitsi"
+     },
+     "name": "© swisstopo",
+     "url": "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices",
+     "licence": "Open Government Data"
+    },
+    {
+     "where": {
+      "en": "France",
+      "fi": "Ranska"
+     },
+     "name": "© IGN · Plan IGN",
+     "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_PLAN-IGN",
+     "licence": "Licence Ouverte 2.0",
+     "note": {
+      "en": "The credits on the map say when it was last updated.",
+      "fi": "Kartan lähdetiedoissa lukee, milloin se on viimeksi päivitetty."
+     }
+    },
+    {
+     "where": {
+      "en": "Spain",
+      "fi": "Espanja"
+     },
+     "name": "CC BY 4.0 ign.es",
+     "url": "https://www.ign.es/"
+    },
+    {
+     "where": {
+      "en": "Czechia",
+      "fi": "Tšekki"
+     },
+     "name": "ČÚZK – on-line",
+     "url": "https://cuzk.gov.cz/English/Practical-Information/Conditions-of-Provision-for-Spatial-Data-and-Netwo/Conditions-for-Provision-of-CUZK-Network-Services.aspx"
+    },
+    {
+     "where": {
+      "en": "United States",
+      "fi": "Yhdysvallat"
+     },
+     "name": "USGS The National Map",
+     "url": "https://www.usgs.gov/programs/national-geospatial-program/national-map",
+     "licence": "public domain"
+    },
+    {
+     "where": {
+      "en": "Canada",
+      "fi": "Kanada"
+     },
+     "name": "Contains information licensed under the Open Government Licence – Canada",
+     "lang": "en",
+     "url": "https://open.canada.ca/en/open-government-licence-canada",
+     "note": {
+      "en": "The map is Toporama, by Natural Resources Canada.",
+      "fi": "Kartta on Natural Resources Canadan Toporama."
+     }
+    },
+    {
+     "where": {
+      "en": "Japan",
+      "fi": "Japani"
+     },
+     "name": "地理院タイル (GSI Tiles)",
+     "lang": "ja",
+     "url": "https://maps.gsi.go.jp/development/ichiran.html",
+     "licence": "Public Data License 1.0"
+    },
+    {
+     "where": {
+      "en": "The depths on Japan’s small-scale map",
+      "fi": "Japanin pienimittakaavaisen kartan syvyydet"
+     },
+     "name": "The bathymetric contours are derived from those contained within the GEBCO Digital Atlas, published by the BODC on behalf of IOC and IHO (2003), 海上保安庁許可第292502号（水路業務法第25条に基づく類似刊行物）",
+     "lang": "en",
+     "url": "https://www.gebco.net"
+    },
+    {
+     "where": {
+      "en": "The shoreline on the same map",
+      "fi": "Saman kartan rantaviiva"
+     },
+     "name": "The shoreline data from United States. National Imagery and Mapping Agency. “Vector Map Level 0 (VMAP0).” Bethesda, MD: Denver, CO: The Agency; USGS Information Services, 1997",
+     "lang": "en"
+    },
+    {
+     "where": {
+      "en": "Taiwan",
+      "fi": "Taiwan"
+     },
+     "name": "內政部國土測繪中心 (NLSC)",
+     "lang": "zh-Hant",
+     "url": "https://data.gov.tw/dataset/17214",
+     "licence": "Open Government Data License, version 1.0"
+    },
+    {
+     "where": {
+      "en": "Queensland, Australia",
+      "fi": "Queensland, Australia"
+     },
+     "name": "© State of Queensland 2026",
+     "url": "https://www.data.qld.gov.au/dataset/queensland-basemap-topographic-web-service-json",
+     "licence": "CC BY 4.0"
+    },
+    {
+     "where": {
+      "en": "Tasmania, Australia",
+      "fi": "Tasmania, Australia"
+     },
+     "name": "© State of Tasmania",
+     "url": "https://www.thelist.tas.gov.au/",
+     "licence": "CC BY 3.0 AU"
+    }
    ]
   },
   {
    "en": "Property boundaries",
    "fi": "Kiinteistörajat",
+   "line": {
+    "en": "Polku has coloured the boundaries of Austria, Czechia, Estonia, France and the Netherlands in its own orange.",
+    "fi": "Itävallan, Tšekin, Viron, Ranskan ja Alankomaiden rajat Polku on värittänyt omalla oranssillaan."
+   },
    "sources": [
-    {"name": "The National Land Survey of Finland’s property map, from its open vector tiles", "fi": "Maanmittauslaitoksen kiinteistökartta sen avoimista vektoritiilistä", "licence": "CC BY 4.0"},
-    {"name": "Kartverket’s cadastre map, Matrikkelkart", "fi": "Kartverketin kiinteistökartta Matrikkelkart", "licence": "CC BY 4.0"},
-    {"name": "BEV’s Katasterservice", "fi": "BEV:n Katasterservice", "url": "https://www.bev.gv.at/", "licence": "CC BY 4.0", "note": {"en": "Austria", "fi": "Itävalta"}},
-    {"name": "ČÚZK’s cadastral map", "fi": "ČÚZK:n kiinteistökartta", "url": "https://www.cuzk.gov.cz/Predpisy/Podminky-poskytovani-prostor-dat-a-sitovych-sluzeb/Podminky-poskytovani-sitovych-sluzeb-CUZK.aspx", "note": {"en": "Czechia", "fi": "Tšekki"}},
-    {"name": "Republic of Estonia Land and Spatial Development Board’s cadastral units", "fi": "Viron Maa- ja Ruumiametin kiinteistöt", "url": "https://geoportaal.maaruum.ee/eng/spatial-data/cadastral-data-p310.html", "note": {"en": "Estonia, under its open data licence", "fi": "Viro, sen avoimen datan lisenssillä"}},
-    {"name": "IGN’s Parcellaire cadastral", "fi": "IGN:n Parcellaire cadastral", "licence": "Licence Ouverte 2.0", "note": {"en": "mainland France and Corsica", "fi": "Manner-Ranska ja Korsika"}},
-    {"name": "Kadaster / PDOK", "url": "https://www.pdok.nl/introductie/-/article/kadastrale-kaart", "licence": "CC0 1.0", "note": {"en": "the Netherlands", "fi": "Alankomaat"}}
+    {
+     "where": {
+      "en": "Finland",
+      "fi": "Suomi"
+     },
+     "name": "© National Land Survey of Finland, property register",
+     "fi": "© Maanmittauslaitos, kiinteistörekisteri",
+     "url": "https://www.maanmittauslaitos.fi/en/maps-and-spatial-data",
+     "licence": "CC BY 4.0"
+    },
+    {
+     "where": {
+      "en": "Norway",
+      "fi": "Norja"
+     },
+     "name": "© Kartverket, Matrikkelkart",
+     "url": "https://www.kartverket.no",
+     "licence": "CC BY 4.0"
+    },
+    {
+     "where": {
+      "en": "Austria",
+      "fi": "Itävalta"
+     },
+     "name": "© BEV, Katasterservice",
+     "url": "https://www.bev.gv.at/",
+     "licence": "CC BY 4.0"
+    },
+    {
+     "where": {
+      "en": "Czechia",
+      "fi": "Tšekki"
+     },
+     "name": "ČÚZK – on-line",
+     "url": "https://www.cuzk.gov.cz/Predpisy/Podminky-poskytovani-prostor-dat-a-sitovych-sluzeb/Podminky-poskytovani-sitovych-sluzeb-CUZK.aspx"
+    },
+    {
+     "where": {
+      "en": "Estonia",
+      "fi": "Viro"
+     },
+     "name": "Cadastral units: Republic of Estonia Land and Spatial Development Board 2026",
+     "lang": "en",
+     "url": "https://geoportaal.maaruum.ee/eng/spatial-data/cadastral-data-p310.html",
+     "note": {
+      "en": "The Board has [its own open data licence](https://geoportaal.maaruum.ee/opendata-licence).",
+      "fi": "Virastolla on [oma avoimen datan lisenssi](https://geoportaal.maaruum.ee/opendata-licence)."
+     }
+    },
+    {
+     "where": {
+      "en": "France",
+      "fi": "Ranska"
+     },
+     "name": "© IGN · Parcellaire cadastral",
+     "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_PARCELLAIRE-EXPRESS-PCI",
+     "licence": "Licence Ouverte 2.0"
+    },
+    {
+     "where": {
+      "en": "Netherlands",
+      "fi": "Alankomaat"
+     },
+     "name": "Kadaster / PDOK",
+     "url": "https://www.pdok.nl/introductie/-/article/kadastrale-kaart",
+     "licence": "CC0 1.0"
+    }
    ]
   },
   {
-   "en": "Lakes, rivers and the sea’s shores, bogs, rock, cliffs, reeds, power lines, stones, shoals and rapids, and lake depths (Finland)",
-   "fi": "Järvet, joet ja merenranta, suot, kalliot, jyrkänteet, kaislikot, voimalinjat, kivet, karikot ja kosket sekä järvien syvyydet (Suomi)",
+   "en": "Marked routes and places to stop",
+   "fi": "Merkityt reitit ja retkikohteet",
    "sources": [
-    {"name": "The National Land Survey of Finland’s topographic database, from its open vector tiles", "fi": "Maanmittauslaitoksen maastotietokanta sen avoimista vektoritiilistä", "licence": "CC BY 4.0"},
-    {"name": "Finnish Environment Institute (Syke)", "fi": "Suomen ympäristökeskus (Syke)", "note": {"en": "makes the lake depth contours and delivers them to the National Land Survey", "fi": "tekee järvien syvyyskäyrät ja toimittaa ne Maanmittauslaitokselle"}}
-   ]
-  },
-  {
-   "en": "Routes and outdoor places",
-   "fi": "Reitit ja ulkoilupaikat",
-   "sources": [
-    {"name": "LIPAS, University of Jyväskylä", "fi": "LIPAS, Jyväskylän yliopisto", "url": "https://lipas.fi", "licence": "CC BY 4.0"},
-    {"name": "Waymarked Trails", "url": "https://waymarkedtrails.org"},
-    {"name": "Signed hiking trails © swisstopo, Suisse Rando", "fi": "Merkityt vaellusreitit © swisstopo, Suisse Rando", "url": "https://www.geo.admin.ch/en/general-terms-of-use-fsdi", "note": {"en": "Switzerland and Liechtenstein", "fi": "Sveitsi ja Liechtenstein"}},
-    {"name": "Mountain bike and cycling routes © Federal Roads Office FEDRO, SwitzerlandMobility", "fi": "Maastopyörä- ja pyöräreitit © Federal Roads Office FEDRO, SwitzerlandMobility", "note": {"en": "Switzerland, with every route’s closures", "fi": "Sveitsi, myös reittien sulut"}},
-    {"name": "USDA Forest Service", "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW", "licence": "public domain", "note": {"en": "trails and recreation sites in the United States", "fi": "polut ja retkikohteet Yhdysvalloissa"}}
+    {
+     "name": "© LIPAS, University of Jyväskylä",
+     "fi": "© LIPAS, Jyväskylän yliopisto",
+     "url": "https://lipas.fi",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "Finland’s official routes, and lean-tos, huts and other outdoor places.",
+      "fi": "Suomen viralliset reitit sekä laavut, tuvat ja muut ulkoilupaikat."
+     }
+    },
+    {
+     "name": "© waymarkedtrails.org",
+     "url": "https://waymarkedtrails.org",
+     "licence": "CC BY-SA 3.0 DE",
+     "note": {
+      "en": "OpenStreetMap’s marked routes, drawn on the map.",
+      "fi": "OpenStreetMapin merkityt reitit kartalle piirrettyinä."
+     }
+    },
+    {
+     "name": "© swisstopo, Suisse Rando",
+     "url": "https://www.geo.admin.ch/en/general-terms-of-use-fsdi",
+     "licence": "Open Government Data",
+     "note": {
+      "en": "The signed hiking trails of Switzerland and Liechtenstein.",
+      "fi": "Sveitsin ja Liechtensteinin merkityt vaellusreitit."
+     }
+    },
+    {
+     "name": "© FEDRO, SwitzerlandMobility",
+     "url": "https://www.geo.admin.ch/en/general-terms-of-use-fsdi",
+     "licence": "Open Government Data",
+     "note": {
+      "en": "Switzerland’s mountain bike and cycling routes, and which of its routes are closed.",
+      "fi": "Sveitsin maastopyörä- ja pyöräreitit sekä tieto siitä, mitkä reiteistä ovat suljettuina."
+     }
+    },
+    {
+     "name": "USDA Forest Service",
+     "url": "https://www.fs.usda.gov/",
+     "licence": "public domain",
+     "note": {
+      "en": "Trails and recreation sites in the national forests of the United States.",
+      "fi": "Yhdysvaltojen kansallismetsien polut ja retkikohteet."
+     }
+    }
    ]
   },
   {
    "en": "Protected areas and areas closed for wildlife",
    "fi": "Suojelualueet ja eläinten takia suljetut alueet",
    "sources": [
-    {"name": "© Federal Office for the Environment FOEN and the cantons", "fi": "© Sveitsin ympäristövirasto FOEN ja kantonit", "url": "https://www.geo.admin.ch/en/general-terms-of-use-fsdi", "note": {"en": "Switzerland", "fi": "Sveitsi"}},
-    {"name": "Miljødirektoratet’s Naturbase", "fi": "Miljødirektoratetin Naturbase", "url": "https://www.miljodirektoratet.no/tjenester/naturbase/", "licence": "NLOD", "note": {"en": "Norway", "fi": "Norja"}},
-    {"name": "Naturvårdsverket’s register of protected nature", "fi": "Naturvårdsverketin suojelualuerekisteri", "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/", "licence": "CC0", "note": {"en": "Sweden", "fi": "Ruotsi"}},
-    {"name": "USGS Gap Analysis Project, Protected Areas Database of the United States (PAD-US) 4.1", "url": "https://doi.org/10.5066/P96WBCHS", "licence": "public domain"}
+    {
+     "where": {
+      "en": "Switzerland",
+      "fi": "Sveitsi"
+     },
+     "name": "© Federal Office for the Environment FOEN and the cantons",
+     "lang": "en",
+     "url": "https://www.geo.admin.ch/en/general-terms-of-use-fsdi",
+     "licence": "Open Government Data"
+    },
+    {
+     "where": {
+      "en": "Norway",
+      "fi": "Norja"
+     },
+     "name": "Kilde: Miljødirektoratet",
+     "lang": "no",
+     "url": "https://www.miljodirektoratet.no/tjenester/naturbase/",
+     "licence": "NLOD",
+     "note": {
+      "en": "The areas are in the Naturbase register.",
+      "fi": "Alueet ovat Naturbase-rekisterissä."
+     }
+    },
+    {
+     "where": {
+      "en": "Sweden",
+      "fi": "Ruotsi"
+     },
+     "name": "Naturvårdsverket",
+     "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/",
+     "licence": "CC0 1.0",
+     "note": {
+      "en": "From the register of protected nature, Polku has taken the areas you mustn’t enter and simplified their borders.",
+      "fi": "Polku on ottanut suojelualuerekisteristä ne alueet, joille ei saa mennä, ja yksinkertaistanut niiden rajat."
+     }
+    },
+    {
+     "where": {
+      "en": "United States",
+      "fi": "Yhdysvallat"
+     },
+     "name": "U.S. Geological Survey (USGS) Gap Analysis Project (GAP), 2025, Protected Areas Database of the United States (PAD-US) 4.1",
+     "lang": "en",
+     "url": "https://doi.org/10.5066/P96WBCHS",
+     "licence": "public domain",
+     "note": {
+      "en": "Public lands and who looks after them, and Wilderness Areas.",
+      "fi": "Yleiset maat ja niiden hoitajat sekä erämaa-alueet."
+     }
+    }
    ]
   },
   {
-   "en": "Routing on land",
-   "fi": "Reititys maalla",
+   "en": "Routing",
+   "fi": "Reititys",
+   "line": {
+    "en": "Routes on land are worked out on your own device or on Polku’s server, and routes on the water in your browser.",
+    "fi": "Maareitit lasketaan omalla laitteellasi tai Polun palvelimella ja vesireitit selaimessasi."
+   },
    "sources": [
-    {"name": "BRouter", "url": "https://brouter.de", "note": {"en": "on your device or Polku’s own server, from Polku’s weekly copy of its routing data, or on brouter.de’s own server", "fi": "laitteellasi tai Polun omalla palvelimella, Polun viikoittain päivittämällä kopiolla sen reititysaineistosta, tai brouter.de:n omalla palvelimella"}},
-    {"name": "Sonny’s LiDAR elevation models", "fi": "Sonnyn LiDAR-korkeusmallit", "licence": "CC BY 4.0", "note": {"en": "heights in the routing data", "fi": "korkeudet reititysaineistossa"}},
-    {"name": "CIAT’s SRTM", "fi": "CIAT:n SRTM", "note": {"en": "heights in the routing data", "fi": "korkeudet reititysaineistossa"}},
-    {"name": "Valhalla, on FOSSGIS servers", "fi": "Valhalla FOSSGIS:n palvelimilla", "url": "https://www.fossgis.de", "note": {"en": "as a fallback", "fi": "varareitittimenä"}}
+    {
+     "name": "BRouter",
+     "url": "https://brouter.de",
+     "licence": "MIT",
+     "note": {
+      "en": "The routing engine and its data, which Polku fetches every week. If Polku’s own server doesn’t answer, Polku asks brouter.de for the route.",
+      "fi": "Reititin ja sen aineisto, jonka Polku hakee viikoittain. Jos Polun oma palvelin ei vastaa, Polku kysyy reittiä brouter.de-palvelimelta."
+     }
+    },
+    {
+     "name": "Sonny’s LiDAR digital terrain models",
+     "fi": "Sonnyn LiDAR-korkeusmallit",
+     "url": "https://sonny.4lima.de",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "BRouter’s heights north of 60° N.",
+      "fi": "BRouterin korkeudet 60. leveyspiirin pohjoispuolella."
+     }
+    },
+    {
+     "name": "Jarvis A., H.I. Reuter, A. Nelson, E. Guevara, 2008, Hole-filled seamless SRTM data V4, International Centre for Tropical Agriculture (CIAT)",
+     "lang": "en",
+     "url": "https://srtm.csi.cgiar.org",
+     "note": {
+      "en": "BRouter’s heights south of 60° N.",
+      "fi": "BRouterin korkeudet 60. leveyspiirin eteläpuolella."
+     }
+    },
+    {
+     "name": "Valhalla, on FOSSGIS’s servers",
+     "fi": "Valhalla FOSSGISin palvelimilla",
+     "url": "https://www.fossgis.de",
+     "note": {
+      "en": "It works out the route when neither Polku’s server nor brouter.de answers.",
+      "fi": "Se laskee reitin silloin, kun Polun palvelin ja brouter.de eivät vastaa."
+     }
+    }
    ]
   },
   {
    "en": "Search",
    "fi": "Haku",
    "sources": [
-    {"name": "Photon", "url": "https://photon.komoot.io", "note": {"en": "Polku’s own index is built weekly from its OpenStreetMap dump for Finland, and Photon is asked where the index’s answer isn’t complete", "fi": "Polun oma hakemisto kootaan viikoittain sen Suomen OpenStreetMap-aineistosta, ja Photonilta kysytään, kun hakemiston vastaus ei ole täydellinen"}},
-    {"name": "The National Land Survey of Finland’s Geographic Names Register", "fi": "Maanmittauslaitoksen paikannimirekisteri", "url": "https://www.maanmittauslaitos.fi/en/maps-and-spatial-data/datasets-and-interfaces/product-descriptions/geographic-names", "licence": "CC BY 4.0"},
-    {"name": "GeoNames’ towns", "fi": "GeoNamesin kaupungit", "url": "https://www.geonames.org", "licence": "CC BY 4.0"}
+    {
+     "name": "Photon",
+     "url": "https://photon.komoot.io",
+     "note": {
+      "en": "It finds places in OpenStreetMap. Polku makes its own index of Finland from Photon’s files every week, and asks Photon when that isn’t enough.",
+      "fi": "Se etsii paikkoja OpenStreetMapista. Suomesta Polku tekee Photonin tiedostoista viikoittain oman hakemiston ja kysyy Photonilta silloin, kun se ei riitä."
+     }
+    },
+    {
+     "name": "© National Land Survey of Finland, Geographic Names Register",
+     "fi": "© Maanmittauslaitos, paikannimirekisteri",
+     "url": "https://www.maanmittauslaitos.fi/en/maps-and-spatial-data/datasets-and-interfaces/product-descriptions/geographic-names",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "Finland’s place names.",
+      "fi": "Suomen paikannimet."
+     }
+    },
+    {
+     "name": "GeoNames",
+     "url": "https://www.geonames.org",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "Towns and cities around the world.",
+      "fi": "Kaupungit eri puolilta maailmaa."
+     }
+    }
    ]
   },
   {
-   "en": "Detailed map features",
-   "fi": "Kartan tarkemmat tiedot",
+   "en": "Lakes, rivers and the sea",
+   "fi": "Järvet, joet ja meri",
    "sources": [
-    {"name": "Geofabrik’s OpenStreetMap extracts", "fi": "Geofabrikin OpenStreetMap-otteet", "url": "https://download.geofabrik.de/", "note": {"en": "hosted by Polku on data.polkumap.com", "fi": "Polun omalla data.polkumap.com-palvelimella"}},
-    {"name": "QLever’s OpenStreetMap planet, University of Freiburg", "fi": "QLeverin OpenStreetMap-aineisto koko maailmasta, Freiburgin yliopisto", "url": "https://qlever.dev"},
-    {"name": "Overpass API", "url": "https://overpass-api.de"},
-    {"name": "Overture Maps Foundation, © OpenStreetMap contributors", "fi": "Overture Maps Foundation, © OpenStreetMapin tekijät", "url": "https://overturemaps.org", "licence": "ODbL", "note": {"en": "beyond Polku’s own OpenStreetMap data", "fi": "Polun oman OpenStreetMap-datan ulkopuolella"}}
+    {
+     "name": "© Väylävirasto",
+     "url": "https://vayla.fi/en/transport-network/data/open-data",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "The Finnish Transport Infrastructure Agency’s fairways, buoys and lights.",
+      "fi": "Suomen väylät, poijut ja loistot."
+     }
+    },
+    {
+     "name": "© OpenSeaMap",
+     "url": "https://openseamap.org",
+     "licence": "ODbL",
+     "note": {
+      "en": "Sea marks outside Finland.",
+      "fi": "Merimerkit Suomen ulkopuolella."
+     }
+    },
+    {
+     "name": "Finnish Environment Institute (Syke), soundings",
+     "fi": "Suomen ympäristökeskus (Syke), luotaukset",
+     "url": "https://www.syke.fi/en",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "The depths of Finnish lakes, which Polku has made into files of its own.",
+      "fi": "Suomalaisten järvien syvyydet, joista Polku on tehnyt omat tiedostonsa."
+     }
+    },
+    {
+     "name": "© Traficom nautical chart data",
+     "fi": "© Traficomin merikartta-aineisto",
+     "note": {
+      "en": "Depths at sea and on charted lakes in Finland. The data isn’t for navigational purposes and isn’t an official nautical chart.",
+      "fi": "Syvyydet Suomen merialueilla ja kartoitetuilla järvillä. Aineistoa ei ole tarkoitettu navigointiin, eikä se ole virallinen merikartta."
+     }
+    },
+    {
+     "name": "© Kartverket, Sjøkart – Dybdedata",
+     "url": "https://www.kartverket.no",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "Depths in Norway’s sea. They haven’t been approved for navigation.",
+      "fi": "Norjan merialueiden syvyydet. Niitä ei ole hyväksytty navigointiin."
+     }
+    },
+    {
+     "name": "© Open Waters, Seascape",
+     "url": "https://openwaters.io/charts/seascape",
+     "licence": "ODbL",
+     "note": {
+      "en": "Depths elsewhere in the world, from the many surveys listed on Seascape’s page. They aren’t meant for navigation.",
+      "fi": "Syvyydet muualla maailmassa. Ne on koottu monesta mittauksesta, jotka on lueteltu Seascapen sivulla, eikä niitä ole tarkoitettu navigointiin."
+     }
+    },
+    {
+     "name": "© EMODnet Bathymetry",
+     "url": "https://emodnet.ec.europa.eu/en/bathymetry",
+     "note": {
+      "en": "Depths in Europe’s seas when Seascape doesn’t answer. They aren’t meant for navigation either.",
+      "fi": "Euroopan merten syvyydet silloin, kun Seascape ei vastaa. Niitäkään ei ole tarkoitettu navigointiin."
+     }
+    },
+    {
+     "name": "Contains information licensed under the Open Government Licence – Ontario",
+     "lang": "en",
+     "url": "https://www.ontario.ca/page/open-government-licence-ontario",
+     "note": {
+      "en": "Depth contours of Ontario’s lakes, from the province’s [Bathymetry Line](https://data.ontario.ca/dataset/bathymetry-lines) data.",
+      "fi": "Ontarion järvien syvyyskäyrät provinssin [Bathymetry Line](https://data.ontario.ca/dataset/bathymetry-lines) -aineistosta."
+     }
+    }
    ]
   },
   {
-   "en": "Fairways and navigation marks",
-   "fi": "Väylät ja merimerkit",
+   "en": "Roads, traffic and ships",
+   "fi": "Tiet, liikenne ja laivat",
    "sources": [
-    {"name": "© Finnish Transport Infrastructure Agency (Väylävirasto)", "fi": "© Väylävirasto", "licence": "CC BY 4.0"},
-    {"name": "OpenSeaMap’s seamarks", "fi": "OpenSeaMapin merimerkit", "url": "https://openseamap.org", "licence": "ODbL", "note": {"en": "beyond Finland", "fi": "Suomen ulkopuolella"}}
+    {
+     "name": "© Fintraffic / Digitraffic",
+     "url": "https://www.digitraffic.fi/en/",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "Traffic, road conditions and weather cameras in Finland, and ships in the northern Baltic.",
+      "fi": "Suomen liikennetilanne, ajokelit ja kelikamerat sekä pohjoisen Itämeren laivat."
+     }
+    },
+    {
+     "name": "© Fintraffic / Digiroad",
+     "url": "https://vayla.fi/en/transport-network/data/digiroad",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "Finland’s busy, paved and private roads, and speed limits.",
+      "fi": "Suomen vilkkaat, päällystetyt ja yksityiset tiet sekä nopeusrajoitukset."
+     }
+    },
+    {
+     "name": "Inneholder data under norsk lisens for offentlige data (NLOD) tilgjengeliggjort av Statens vegvesen",
+     "lang": "no",
+     "url": "https://nvdbapiles.atlas.vegvesen.no/",
+     "note": {
+      "en": "How much traffic there is on Norway’s roads.",
+      "fi": "Tieto siitä, miten paljon Norjan teillä on liikennettä."
+     }
+    }
    ]
   },
   {
-   "en": "Lake depths, stones, shoals and rapids for routing",
-   "fi": "Järvien syvyydet, kivet, karikot ja kosket reitityksessä",
+   "en": "Weather, snow and moving water",
+   "fi": "Sää, lumi ja liikkuva vesi",
    "sources": [
-    {"name": "Finnish Environment Institute (Syke), lake and river soundings and depth areas", "fi": "Suomen ympäristökeskus (Syke), järvien ja jokien luotaukset ja syvyysalueet", "licence": "CC BY 4.0"},
-    {"name": "The National Land Survey of Finland’s topographic database", "fi": "Maanmittauslaitoksen maastotietokanta", "licence": "CC BY 4.0", "note": {"en": "stones, shoals and rapids in Finland", "fi": "kivet, karikot ja kosket Suomessa"}}
-   ]
-  },
-  {
-   "en": "Water depths on the map",
-   "fi": "Kartan vesisyvyydet",
-   "sources": [
-    {"name": "© Traficom nautical chart data", "fi": "© Traficomin merikarttatiedot", "note": {"en": "at sea and on charted lakes; not for navigational purposes, not an official nautical chart", "fi": "merellä ja kartoitetuilla järvillä; ei navigointiin, ei virallinen merikartta"}},
-    {"name": "Kartverket’s Sjøkart – Dybdedata", "fi": "Kartverketin Sjøkart – Dybdedata", "url": "https://www.kartverket.no", "licence": "CC BY 4.0", "note": {"en": "Norway’s sea; not approved for navigation", "fi": "Norjan merialueet; ei hyväksytty navigointiin"}},
-    {"name": "Open Waters’ Seascape", "fi": "Open Watersin Seascape", "url": "https://openwaters.io/charts/seascape", "licence": "ODbL", "note": {"en": "elsewhere; not for navigation", "fi": "muualla; ei navigointiin"}},
-    {"name": "EMODnet Bathymetry", "url": "https://emodnet.ec.europa.eu/en/bathymetry", "note": {"en": "Europe’s seas when Seascape isn’t answering; not for navigation", "fi": "Euroopan merialueet, kun Seascape ei vastaa; ei navigointiin"}},
-    {"name": "Bathymetry Line, contains information licensed under the Open Government Licence – Ontario", "fi": "Bathymetry Line, sisältää tietoa, jonka lisenssi on Open Government Licence – Ontario", "url": "https://data.ontario.ca/dataset/bathymetry-lines", "note": {"en": "Ontario’s lakes", "fi": "Ontarion järvet"}}
-   ]
-  },
-  {
-   "en": "Traffic, road conditions and ships",
-   "fi": "Liikenne, kelit ja laivat",
-   "sources": [
-    {"name": "© Fintraffic / Digitraffic", "url": "https://www.digitraffic.fi/en/", "licence": "CC BY 4.0", "note": {"en": "including ships’ positions (AIS)", "fi": "myös laivojen sijainnit (AIS)"}},
-    {"name": "© Fintraffic / Digiroad", "licence": "CC BY 4.0"},
-    {"name": "Statens vegvesen’s road database, NVDB", "fi": "Statens vegvesenin tietokanta NVDB", "url": "https://nvdbapiles.atlas.vegvesen.no/", "licence": "NLOD", "note": {"en": "busy roads in Norway", "fi": "vilkkaat tiet Norjassa"}}
+    {
+     "name": "Finnish Meteorological Institute (FMI), open data",
+     "fi": "Ilmatieteen laitos (FMI), avoin data",
+     "url": "https://en.ilmatieteenlaitos.fi/open-data",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "The forecast in Finland, Scandinavia and the Baltic countries. The rain radar, lightning, measured snow and the Baltic Sea’s waves and currents are from here too.",
+      "fi": "Ennuste Suomessa, Skandinaviassa ja Baltiassa. Täältä ovat myös sadetutka, salamat, mitattu lumi ja Itämeren aallot ja virtaukset."
+     }
+    },
+    {
+     "name": "Open-Meteo",
+     "url": "https://open-meteo.com",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "The forecast in the rest of the world, usually as the average of several weather models, and the depth of the snow.",
+      "fi": "Ennuste muualla maailmassa, yleensä usean säämallin keskiarvona, sekä lumen syvyys."
+     }
+    },
+    {
+     "name": "Weather data by RainViewer",
+     "lang": "en",
+     "url": "https://www.rainviewer.com/",
+     "note": {
+      "en": "The rain radar where FMI’s doesn’t reach.",
+      "fi": "Sadetutka siellä, minne Ilmatieteen laitoksen tutka ei yllä."
+     }
+    },
+    {
+     "name": "Deutscher Wetterdienst, through Open-Meteo",
+     "fi": "Deutscher Wetterdienst Open-Meteon kautta",
+     "url": "https://www.dwd.de/EN/ourservices/opendata/opendata.html",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "The waves in Europe’s seas.",
+      "fi": "Euroopan merten aallot."
+     }
+    },
+    {
+     "name": "Generated using E.U. Copernicus Marine Service Information",
+     "lang": "en",
+     "url": "https://marine.copernicus.eu/",
+     "note": {
+      "en": "The currents in Europe’s seas outside the Baltic, and the Baltic’s sea ice from FMI’s ice charts. The products’ DOIs are [10.48670/moi-00054](https://doi.org/10.48670/moi-00054), [10.48670/moi-00027](https://doi.org/10.48670/moi-00027), [10.48670/mds-00359](https://doi.org/10.48670/mds-00359), [10.48670/moi-00005](https://doi.org/10.48670/moi-00005), [10.48670/moi-00132](https://doi.org/10.48670/moi-00132).",
+      "fi": "Euroopan merten virtaukset Itämeren ulkopuolella ja Itämeren jää Ilmatieteen laitoksen jääkartoista. Tuotteiden DOI-tunnukset ovat [10.48670/moi-00054](https://doi.org/10.48670/moi-00054), [10.48670/moi-00027](https://doi.org/10.48670/moi-00027), [10.48670/mds-00359](https://doi.org/10.48670/mds-00359), [10.48670/moi-00005](https://doi.org/10.48670/moi-00005), [10.48670/moi-00132](https://doi.org/10.48670/moi-00132)."
+     }
+    },
+    {
+     "name": "Finnish Environment Institute (Syke), hydrology",
+     "fi": "Suomen ympäristökeskus (Syke), hydrologia",
+     "url": "https://www.syke.fi/en",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "The flow of Finland’s rivers.",
+      "fi": "Suomen jokien virtaamat."
+     }
+    },
+    {
+     "name": "SMHI, hydrology",
+     "fi": "SMHI, hydrologia",
+     "url": "https://opendata.smhi.se/",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "The flow of Sweden’s rivers.",
+      "fi": "Ruotsin jokien virtaamat."
+     }
+    },
+    {
+     "name": "U.S. Geological Survey",
+     "url": "https://api.waterdata.usgs.gov/",
+     "licence": "public domain",
+     "note": {
+      "en": "The flow of rivers in the United States. The readings are provisional.",
+      "fi": "Yhdysvaltojen jokien virtaamat. Lukemat ovat alustavia."
+     }
+    },
+    {
+     "name": "Snow stations © Land Tirol",
+     "fi": "Lumiasemat © Land Tirol",
+     "url": "https://wiski.tirol.gv.at/lawine/produkte/ogd.geojson",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "Snow depths in the Austrian Tyrol, rounded. The stations’ graphs are by [Avalanche.report](https://avalanche.report/weather/measurements).",
+      "fi": "Lumen syvyydet Itävallan Tirolissa pyöristettyinä. Asemien käyrät tekee [Avalanche.report](https://avalanche.report/weather/measurements)."
+     }
+    },
+    {
+     "name": "© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved",
+     "lang": "en",
+     "note": {
+      "en": "The heights of FMI’s snow stations, from the Copernicus DEM GLO-90 through Open-Meteo.",
+      "fi": "Ilmatieteen laitoksen lumiasemien korkeudet Copernicus DEM GLO-90 -aineistosta Open-Meteon kautta."
+     }
+    }
    ]
   },
   {
    "en": "Warnings",
    "fi": "Varoitukset",
+   "line": {
+    "en": "Polku shows the warnings of Sweden, Ireland and Canada exactly as they’re given, as their licences ask.",
+    "fi": "Ruotsin, Irlannin ja Kanadan varoitukset Polku näyttää juuri sellaisina kuin ne annetaan, koska niiden lisenssit edellyttävät sitä."
+   },
    "sources": [
-    {"name": "Finnish Meteorological Institute (FMI) and the Flood Centre", "fi": "Ilmatieteen laitos ja Tulvakeskus", "url": "https://en.ilmatieteenlaitos.fi/warnings", "note": {"en": "weather and floods in Finland", "fi": "sää ja tulvat Suomessa"}},
-    {"name": "SMHI", "url": "https://opendata.smhi.se/warnings/introduction", "note": {"en": "Sweden", "fi": "Ruotsi"}},
-    {"name": "MET Norway’s MetAlerts", "fi": "MET Norwayn MetAlerts", "url": "https://api.met.no/weatherapi/metalerts/2.0/documentation", "licence": "CC BY 4.0", "note": {"en": "Norway", "fi": "Norja"}},
-    {"name": "Deutscher Wetterdienst, © GeoBasis-DE / BKG 2021 (data changed)", "fi": "Deutscher Wetterdienst, © GeoBasis-DE / BKG 2021 (muokattu)", "url": "https://www.dwd.de/EN/ourservices/opendata/opendata.html", "licence": "CC BY 4.0", "note": {"en": "Germany", "fi": "Saksa"}},
-    {"name": "GeoSphere Austria", "url": "https://warnungen.zamg.at/", "licence": "CC BY 4.0", "note": {"en": "Austria", "fi": "Itävalta"}},
-    {"name": "Météo-France’s Vigilance", "fi": "Météo-Francen Vigilance", "url": "https://vigilance.meteofrance.fr/", "licence": "Licence Ouverte 2.0", "note": {"en": "mainland France and Corsica", "fi": "Manner-Ranska ja Korsika"}},
-    {"name": "Met Éireann", "url": "https://www.met.ie/warnings", "note": {"en": "Ireland; its counties from Ordnance Survey Ireland by geoBoundaries, CC BY 4.0", "fi": "Irlanti; kreivikunnat Ordnance Survey Irelandilta geoBoundariesin kautta, CC BY 4.0"}},
-    {"name": "Environment and Climate Change Canada", "url": "https://weather.gc.ca/?layers=alert", "note": {"en": "Canada", "fi": "Kanada"}},
-    {"name": "NOAA National Weather Service", "url": "https://www.weather.gov/documentation/services-web-alerts", "licence": "public domain", "note": {"en": "the United States", "fi": "Yhdysvallat"}},
-    {"name": "National Interagency Fire Center", "url": "https://data-nifc.opendata.arcgis.com/", "licence": "public domain", "note": {"en": "wildfires in the United States", "fi": "maastopalot Yhdysvalloissa"}},
-    {"name": "EAWS and the avalanche services, via avalanche.report", "fi": "EAWS ja lumivyörypalvelut avalanche.reportin kautta", "url": "https://www.avalanches.org/", "note": {"en": "avalanche danger; the EAWS regions are CC0", "fi": "lumivyöryvaara; EAWS-alueiden lisenssi on CC0"}},
-    {"name": "AINEVA", "url": "https://bollettini-en.aineva.it/more/open-data", "licence": "CC BY 4.0", "note": {"en": "avalanche danger in Italy", "fi": "lumivyöryvaara Italiassa"}},
-    {"name": "Tyrol, South Tyrol, Trentino and Carinthia", "fi": "Tiroli, Etelä-Tiroli, Trentino ja Kärnten", "url": "https://lawinen.report/more/open-data", "licence": "CC BY 4.0", "note": {"en": "avalanche danger", "fi": "lumivyöryvaara"}}
+    {
+     "where": {
+      "en": "Finland",
+      "fi": "Suomi"
+     },
+     "name": "Finnish Meteorological Institute and the Flood Centre",
+     "fi": "Ilmatieteen laitos ja Tulvakeskus",
+     "url": "https://en.ilmatieteenlaitos.fi/warnings",
+     "note": {
+      "en": "The municipalities’ borders are © National Land Survey of Finland, CC BY 4.0, simplified.",
+      "fi": "Kuntien rajat ovat Maanmittauslaitoksen (©, CC BY 4.0), ja Polku on yksinkertaistanut ne."
+     }
+    },
+    {
+     "where": {
+      "en": "Sweden",
+      "fi": "Ruotsi"
+     },
+     "name": "SMHI",
+     "url": "https://opendata.smhi.se/warnings/introduction"
+    },
+    {
+     "where": {
+      "en": "Norway",
+      "fi": "Norja"
+     },
+     "name": "Data from MET Norway",
+     "lang": "en",
+     "url": "https://api.met.no/weatherapi/metalerts/2.0/documentation",
+     "licence": "CC BY 4.0"
+    },
+    {
+     "where": {
+      "en": "Germany",
+      "fi": "Saksa"
+     },
+     "name": "Deutscher Wetterdienst, © GeoBasis-DE / BKG 2021 (data changed)",
+     "fi": "Deutscher Wetterdienst, © GeoBasis-DE / BKG 2021 (muokattu)",
+     "url": "https://www.dwd.de/EN/ourservices/opendata/opendata.html",
+     "licence": "CC BY 4.0"
+    },
+    {
+     "where": {
+      "en": "Austria",
+      "fi": "Itävalta"
+     },
+     "name": "GeoSphere Austria",
+     "url": "https://www.geosphere.at/en",
+     "licence": "CC BY 4.0"
+    },
+    {
+     "where": {
+      "en": "France",
+      "fi": "Ranska"
+     },
+     "name": "Météo-France",
+     "url": "https://vigilance.meteofrance.fr/",
+     "licence": "Licence Ouverte 2.0",
+     "note": {
+      "en": "The départements are from [data.gouv.fr](https://www.data.gouv.fr/datasets/contours-administratifs), © OpenStreetMap contributors, ODbL, simplified.",
+      "fi": "Departementtien rajat ovat [data.gouv.fr-palvelusta](https://www.data.gouv.fr/datasets/contours-administratifs) (© OpenStreetMapin tekijät, ODbL), ja Polku on yksinkertaistanut ne."
+     }
+    },
+    {
+     "where": {
+      "en": "Ireland",
+      "fi": "Irlanti"
+     },
+     "name": "Met Éireann",
+     "url": "https://www.met.ie/warnings",
+     "licence": "Custom Open Data Licence",
+     "note": {
+      "en": "The counties are Ordnance Survey Ireland’s, by [geoBoundaries](https://www.geoboundaries.org/), CC BY 4.0, simplified.",
+      "fi": "Kreivikuntien rajat ovat Ordnance Survey Irelandin, [geoBoundariesin](https://www.geoboundaries.org/) kautta (CC BY 4.0), ja Polku on yksinkertaistanut ne."
+     }
+    },
+    {
+     "where": {
+      "en": "Canada",
+      "fi": "Kanada"
+     },
+     "name": "Data Source: Environment and Climate Change Canada",
+     "lang": "en",
+     "url": "https://weather.gc.ca/?layers=alert",
+     "licence": "ECCC Data Servers End-use Licence"
+    },
+    {
+     "where": {
+      "en": "United States",
+      "fi": "Yhdysvallat"
+     },
+     "name": "NOAA National Weather Service",
+     "url": "https://www.weather.gov/documentation/services-web-alerts",
+     "licence": "public domain"
+    },
+    {
+     "where": {
+      "en": "Wildfires in the United States",
+      "fi": "Maastopalot Yhdysvalloissa"
+     },
+     "name": "National Interagency Fire Center",
+     "url": "https://data-nifc.opendata.arcgis.com/",
+     "licence": "public domain"
+    },
+    {
+     "where": {
+      "en": "Avalanches in Europe",
+      "fi": "Lumivyöryt Euroopassa"
+     },
+     "name": "EAWS and the service named in each bulletin, via avalanche.report",
+     "fi": "EAWS ja kussakin tiedotteessa mainittu palvelu avalanche.reportin kautta",
+     "url": "https://www.avalanches.org/",
+     "note": {
+      "en": "The [EAWS regions](https://gitlab.com/eaws/eaws-regions) are CC0 1.0, simplified. The bulletins of [AINEVA](https://bollettini-en.aineva.it/more/open-data) and of [Tyrol, South Tyrol, Trentino and Carinthia](https://lawinen.report/more/open-data) are CC BY 4.0, and the others stay under their own services’ terms.",
+      "fi": "[EAWS-alueet](https://gitlab.com/eaws/eaws-regions) ovat CC0 1.0 -lisenssillä, ja Polku on yksinkertaistanut ne. [AINEVAn](https://bollettini-en.aineva.it/more/open-data) sekä [Tirolin, Etelä-Tirolin, Trentinon ja Kärntenin](https://lawinen.report/more/open-data) tiedotteet ovat CC BY 4.0 -lisenssillä, ja muita koskevat niiden omien palvelujen ehdot."
+     }
+    }
    ]
   },
   {
-   "en": "Weather, radar, snow, sea ice and moving water",
-   "fi": "Sää, tutka, lumi, merijää ja liikkuva vesi",
+   "en": "Forests and shadows",
+   "fi": "Metsät ja varjot",
    "sources": [
-    {"name": "Finnish Meteorological Institute (FMI) open data", "fi": "Ilmatieteen laitoksen (FMI) avoin data", "url": "https://en.ilmatieteenlaitos.fi/open-data", "licence": "CC BY 4.0", "note": {"en": "the forecast in Scandinavia, Finland and the Baltics, radar, lightning, measured snow and sea-ice charts (with the E.U. Copernicus Marine Service)", "fi": "ennuste Skandinaviassa, Suomessa ja Baltiassa, tutka, salamat, mitattu lumi ja jääkartat (yhdessä EU:n Copernicus Marine Servicen kanssa)"}},
-    {"name": "Open-Meteo", "url": "https://open-meteo.com", "note": {"en": "the forecast beyond them and where FMI doesn’t answer, and the snow depth", "fi": "ennuste niiden ulkopuolella ja kun FMI ei vastaa, sekä lumen syvyys"}},
-    {"name": "RainViewer", "url": "https://www.rainviewer.com/api.html"},
-    {"name": "Copernicus Marine", "url": "https://marine.copernicus.eu", "note": {"en": "waves and currents", "fi": "aallot ja virtaukset"}},
-    {"name": "Deutscher Wetterdienst’s waves, through Open-Meteo", "fi": "Deutscher Wetterdienstin aaltoennuste Open-Meteon kautta", "licence": "CC BY 4.0"},
-    {"name": "Syke and SMHI", "fi": "Syke ja SMHI", "licence": "CC BY 4.0", "note": {"en": "the flow of rivers in Finland and Sweden", "fi": "jokien virtaamat Suomessa ja Ruotsissa"}},
-    {"name": "U.S. Geological Survey", "url": "https://api.waterdata.usgs.gov/", "licence": "public domain", "note": {"en": "the flow of rivers in the United States, provisional", "fi": "jokien virtaamat Yhdysvalloissa, alustavia tietoja"}},
-    {"name": "Land Tirol", "url": "https://wiski.tirol.gv.at/lawine/produkte/ogd.geojson", "licence": "CC BY 4.0", "note": {"en": "snow stations, their depths rounded; graphs by Avalanche.report", "fi": "lumiasemat, syvyydet pyöristetty; käyrät Avalanche.reportilta"}}
+    {
+     "name": "Finnish Environment Institute (Syke), CORINE Land Cover 2024",
+     "fi": "Suomen ympäristökeskus (Syke), CORINE Land Cover 2024",
+     "url": "https://www.syke.fi/en",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "The kinds of forest in Finland, which Polku has worked out from it.",
+      "fi": "Suomen metsätyypit, jotka Polku on muokannut siitä."
+     }
+    },
+    {
+     "name": "Generated using European Union’s Copernicus Land Monitoring Service information",
+     "lang": "en",
+     "url": "https://land.copernicus.eu",
+     "note": {
+      "en": "The kinds of forest in Sweden, Norway and Estonia. Polku has modified this data too.",
+      "fi": "Ruotsin, Norjan ja Viron metsätyypit. Polku on muokannut tätäkin aineistoa."
+     }
+    },
+    {
+     "name": "Tree heights © Meta & WRI, via TGE Labs",
+     "lang": "en",
+     "url": "https://registry.opendata.aws/dataforgood-fb-forests/",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "The shadows of the trees are worked out from these heights.",
+      "fi": "Puiden varjot lasketaan näistä korkeuksista."
+     }
+    }
    ]
   },
   {
-   "en": "Shadows and forest types",
-   "fi": "Varjot ja metsätyypit",
+   "en": "Software",
+   "fi": "Ohjelmistot",
+   "line": {
+    "en": "Polku also uses open-source software. The licences are in full in the [third-party notices](https://polkumap.com/THIRD_PARTY_NOTICES.md).",
+    "fi": "Polku käyttää myös avoimen lähdekoodin ohjelmistoja. Niiden lisenssit ovat kokonaisina [kolmansien osapuolten lisensseissä](https://polkumap.com/THIRD_PARTY_NOTICES.md)."
+   },
    "sources": [
-    {"name": "Tree heights © Meta and WRI, via TGE Labs", "fi": "Puiden korkeudet © Meta ja WRI, TGE Labsin kautta"},
-    {"name": "Syke’s CORINE Land Cover", "fi": "Syken CORINE-maanpeite", "note": {"en": "Finland", "fi": "Suomi"}},
-    {"name": "Copernicus’s Forest Type", "fi": "Copernicuksen Forest Type", "note": {"en": "Sweden, Norway and Estonia", "fi": "Ruotsi, Norja ja Viro"}}
-   ]
-  },
-  {
-   "en": "Drawing the map",
-   "fi": "Kartan piirto",
-   "sources": [
-    {"name": "MapLibre GL JS", "url": "https://maplibre.org"},
-    {"name": "maplibre-contour", "url": "https://github.com/onthegomap/maplibre-contour"},
-    {"name": "Noto Sans (the labels’ typeface)", "fi": "Noto Sans (kartan nimien kirjasin)", "licence": "SIL Open Font License"},
-    {"name": "OpenFreeMap’s icons", "fi": "OpenFreeMapin kuvakkeet", "url": "https://openfreemap.org"}
+    {
+     "name": "MapLibre GL JS",
+     "url": "https://maplibre.org",
+     "licence": "BSD-3-Clause",
+     "note": {
+      "en": "It draws the map.",
+      "fi": "Se piirtää kartan."
+     }
+    },
+    {
+     "name": "maplibre-contour",
+     "url": "https://github.com/onthegomap/maplibre-contour",
+     "licence": "BSD-3-Clause",
+     "note": {
+      "en": "It works out the contour lines.",
+      "fi": "Se laskee korkeuskäyrät."
+     }
+    },
+    {
+     "name": "PMTiles",
+     "url": "https://github.com/protomaps/PMTiles",
+     "licence": "BSD-3-Clause",
+     "note": {
+      "en": "It reads Polku’s map files, together with fflate (MIT).",
+      "fi": "Se lukee Polun karttatiedostoja yhdessä fflaten (MIT) kanssa."
+     }
+    },
+    {
+     "name": "TeaVM",
+     "url": "https://teavm.org",
+     "licence": "Apache-2.0",
+     "note": {
+      "en": "It lets BRouter run in your browser.",
+      "fi": "Sen ansiosta BRouter toimii selaimessasi."
+     }
+    },
+    {
+     "name": "God’s Eye View",
+     "url": "https://github.com/bilawalsidhu/gods-eye-view",
+     "licence": "MIT",
+     "note": {
+      "en": "When you search with coordinates, Polku reads them with code adapted from it.",
+      "fi": "Kun haet koordinaateilla, Polku lukee ne siitä muokatulla koodilla."
+     }
+    },
+    {
+     "name": "trail-flyover",
+     "url": "https://github.com/zpracny/trail-flyover",
+     "licence": "MIT",
+     "note": {
+      "en": "The camera follows your route in Polku’s flight the way it does there.",
+      "fi": "Polun lennossa kamera seuraa reittiäsi samalla tavalla kuin siinä."
+     }
+    },
+    {
+     "name": "Noto Sans",
+     "url": "https://openfreemap.org",
+     "licence": "SIL Open Font License 1.1",
+     "note": {
+      "en": "The typeface of the names on the map, as OpenFreeMap publishes it.",
+      "fi": "Kartan nimien kirjasin sellaisena kuin OpenFreeMap sen julkaisee."
+     }
+    },
+    {
+     "name": "Maki",
+     "url": "https://github.com/mapbox/maki",
+     "licence": "CC0 1.0",
+     "note": {
+      "en": "The base map’s icons, by way of OpenFreeMap (MIT).",
+      "fi": "Pohjakartan kuvakkeet OpenFreeMapin (MIT) kautta."
+     }
+    }
    ]
   }
  ]

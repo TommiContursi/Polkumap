@@ -129,6 +129,10 @@ test('a credits page that leaves a source, its link or its licence out, or whose
   assert.ok(rules(site({ '/fi/index.html': { list: '' }, '/about/index.html': { list: '' } })).includes('credits'));
 });
 
+test('the Canadian weather data licence is the one github.io page a page may link to', () => {
+  assert.ok(!rules(site({ '/about/index.html': { body: '<a href="https://eccc-msc.github.io/open-data/en/licence/">licence</a>' } })).includes('private'));
+});
+
 test('an empty link fails open-link', () => {
   assert.ok(rules(site({ '/about/index.html': { body: '<a href="">MTB</a>' } })).includes('open-link'));
 });

@@ -47,6 +47,8 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 - **Feature pages** show one thing Polku does and let the reader try it, such as the drag bench on Routing.
 - **Plain pages** (About, Data and credits, Privacy) are a heading on the green and their words in Markdown. The credits list comes
   from `data/credits.json` through the `credits` shortcode, and `tools/check.mjs` fails a credits page that leaves a source out.
+  A source says in a sentence what Polku has from it. A credit whose words a licence sets stays in its own language on every
+  page, marked with `lang`.
 
 ## Rules
 
