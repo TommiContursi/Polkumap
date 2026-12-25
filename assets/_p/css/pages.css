@@ -143,6 +143,16 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .prose p{margin:.9rem 0 0;color:var(--muted);font-size:1.1rem;line-height:1.6;max-width:62ch}
 .prose figure{margin:clamp(1.6rem,4vw,2.4rem) 0}
 
+/* The features page: its topics in a row, then each point's name over its words, two side by side; the rest fold */
+.prose .topics{display:flex;flex-wrap:wrap;gap:.2rem 1.4rem;margin-top:1.6rem}
+.prose .topics li,.prose .points li{padding-left:0}.prose .topics li::before,.prose .points li::before{content:none}
+.topics a{display:inline-block;padding-block:.45rem;font-weight:700}
+.prose .points{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem 2.4rem;margin-top:1.6rem}
+.prose .points li{color:var(--muted);line-height:1.55}.prose .points .lead{grid-column:1/-1;font-size:1.1rem;line-height:1.6;max-width:62ch}
+.prose .points h3{margin:0 0 .25rem;font:700 1.05rem/1.35 var(--face-text);letter-spacing:0;color:var(--ink)}
+.prose .shot-phone{margin-inline:auto}
+.more{margin-top:1.6rem}.more[open] summary{margin-bottom:.2rem}
+
 /* Cards: the features without a picture */
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:clamp(1.8rem,4vw,2.8rem)}
 .card{padding:1.3rem 1.3rem 1.4rem;border:1px solid var(--edge);border-radius:var(--radius);background:var(--paper)}
@@ -239,7 +249,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
   .masthead-inner{min-height:3.75rem;gap:.5rem .6rem}
   .wordmark{font-size:1.8rem;gap:.45rem}.wordmark img{width:2.1rem;height:2.1rem;border-radius:.6rem}
   .tally .t-big{grid-row:auto}
-  .cards{grid-template-columns:1fr}
+  .cards,.prose .points{grid-template-columns:1fr}
   .device{left:.5rem;right:.5rem;bottom:.5rem;width:auto;border-radius:1rem}
   .device-head{padding-block:.35rem .25rem}
   .device-screen{grid-template-columns:3.6rem 1fr;padding:.35rem .5rem .35rem .2rem}

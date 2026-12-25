@@ -1,0 +1,65 @@
+{{- /* The features page: what Polku is with a picture, then each topic with its picture, what people ask for first, and the
+  rest of data/features.json's items folded under it. The front matter's topics give the order. */ -}}
+{{ define "main" }}
+{{- $p := .Params }}{{ $lang := .Language.Lang }}{{ $f := hugo.Data.features }}{{ $groups := $f.sections | append $f.cards }}
+    <section class="band band-green" aria-labelledby="h1">
+      <div class="shell hero">
+        <div>
+          {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
+          <div class="actions">{{ partial "open-map.html" . }}</div>
+        </div>
+        <figure class="hero-shot">
+          <figcaption class="map-credit">{{ partial "map-credit.html" . }}</figcaption>
+          <div class="screen">{{ partial "shot.html" (dict "page" . "src" $p.hero.shot "alt" $p.hero.alt "first" true "sizes" "(max-width: 900px) calc(100vw - 3.6rem), 43rem") }}</div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="band" aria-label="{{ $p.kind }}">
+      <div class="shell prose" data-feature-reference>
+{{ partial "facts.html" (dict "s" .Content) | safeHTML }}
+        <nav aria-label="{{ $p.topicsLabel }}"><ul class="topics">
+          {{- range $p.topics }}{{ range where $groups "id" . }}
+          <li><a href="#{{ .id }}">{{ (index . $lang).name }}</a></li>
+          {{- end }}{{ end }}
+        </ul></nav>
+        {{- range $id := $p.topics }}{{ range where $groups "id" $id }}
+        {{- $w := index . $lang }}{{ $lead := index (where $f.firsts "topic" $id) 0 | default dict }}{{ $shot := .shot | default $lead.shot }}{{ $phone := eq .kind "phone" }}
+        <h2 id="{{ $id }}">{{ $w.name }}</h2>
+        {{- with $w.line }}
+        <p>{{ partial "facts.html" (dict "s" .) }}</p>
+        {{- end }}
+        {{- with $shot }}
+        <figure class="shot{{ if $phone }} shot-phone{{ end }}">{{ partial "shot.html" (dict "page" $ "src" . "alt" (or (index $lead $lang).alt $w.name) "widths" (cond $phone (slice 300 480 600) (slice 480 640 960 1440)) "sizes" (cond $phone "17rem" "(max-width: 48rem) calc(100vw - 3rem), 46rem")) }}</figure>
+        {{- end }}
+        <ul class="points">
+          {{- with index $lead $lang }}
+          <li class="lead" data-feature-item><h3>{{ .sell }}</h3>{{ partial "facts.html" (dict "s" .exact) }}</li>
+          {{- end }}
+          {{- range where .items "detailOnly" "ne" true }}{{ $i := index . $lang }}
+          <li data-feature-item><h3>{{ $i.sell }}</h3>{{ partial "facts.html" (dict "s" $i.exact) }}</li>
+          {{- end }}
+        </ul>
+        {{- with $w.link }}
+        <p><a href="{{ (site.GetPage .page).RelPermalink }}">{{ .text }}</a></p>
+        {{- end }}
+        {{- with where .items "detailOnly" true }}
+        <details class="more"><summary class="button button-line button-small">{{ T "moreFeatures" (dict "n" (len .)) }}</summary>
+          <ul class="points">
+            {{- range . }}{{ $i := index . $lang }}
+            <li data-feature-item><h3>{{ $i.sell }}</h3>{{ partial "facts.html" (dict "s" $i.exact) }}</li>
+            {{- end }}
+          </ul>
+        </details>
+        {{- end }}
+        {{- end }}{{ end }}
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="end-h">
+      <div class="shell teaser">
+        <h2 id="end-h">{{ $p.end }}</h2>
+        {{ partial "open-map.html" . }}
+      </div>
+    </section>
+{{ end }}

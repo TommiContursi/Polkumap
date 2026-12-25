@@ -2,6 +2,7 @@
  "_note": "Every claim on the pages about what Polku does, in English and Finnish: each item a short selling line (sell) and an exact line (exact), and each item and section its proof, a section of Polku’s README (readme) and a phrase that stands in it (anchor). Polku’s tests check every phrase against its README, so a claim the README stops making fails there; tools/check.mjs checks the shape here. The front page, its JSON-LD featureList and this repository’s README are made from this file. detailOnly items appear in the full feature reference and generated README, but not in the homepage highlights or its featureList JSON-LD.",
  "firsts": [
   {
+   "topic": "weather",
    "shot": "weather.webp",
    "kind": "plain",
    "en": {
@@ -22,6 +23,7 @@
    }
   },
   {
+   "topic": "alerts",
    "shot": "alerts.webp",
    "kind": "plain",
    "en": {
@@ -42,6 +44,7 @@
    }
   },
   {
+   "topic": "water",
    "shot": "water.webp",
    "kind": "plain",
    "en": {
@@ -62,6 +65,7 @@
    }
   },
   {
+   "topic": "planning",
    "shot": "multisport.webp",
    "kind": "phone",
    "en": {
@@ -84,6 +88,7 @@
  ],
  "sections": [
   {
+   "id": "maps",
    "shot": "trails.webp",
    "kind": "plain",
    "proof": {
@@ -380,6 +385,7 @@
    ]
   },
   {
+   "id": "planning",
    "shot": "phone-planner.webp",
    "kind": "phone",
    "scene": "bike",
@@ -657,6 +663,7 @@
    ]
   },
   {
+   "id": "weather",
    "shot": "saa-kartta.webp",
    "kind": "plain",
    "proof": {
@@ -791,6 +798,7 @@
    ]
   },
   {
+   "id": "water",
    "shot": "depths.webp",
    "kind": "plain",
    "scene": "paddle",
@@ -934,6 +942,7 @@
    ]
   },
   {
+   "id": "suggestions",
    "shot": "roundtrip.webp",
    "kind": "plain",
    "proof": {
@@ -1040,6 +1049,7 @@
  ],
  "cards": [
   {
+   "id": "alerts",
    "en": {
     "name": "What Alerts checks"
    },
@@ -1151,6 +1161,7 @@
    ]
   },
   {
+   "id": "places",
    "en": {
     "name": "Marked routes and places to stop"
    },
@@ -1218,6 +1229,7 @@
    ]
   },
   {
+   "id": "winter",
    "en": {
     "name": "Winter"
    },
@@ -1315,6 +1327,7 @@
    ]
   },
   {
+   "id": "offline",
    "en": {
     "name": "Without a connection"
    },
@@ -1411,6 +1424,7 @@
    ]
   },
   {
+   "id": "files",
    "en": {
     "name": "Saving, sharing and files"
    },
@@ -1567,6 +1581,7 @@
    ]
   },
   {
+   "id": "light",
    "en": {
     "name": "In bright sun and in the dark"
    },
