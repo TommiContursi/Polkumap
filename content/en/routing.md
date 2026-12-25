@@ -67,7 +67,7 @@ speed:
     - label: "routes as good as BRouter’s"
       figure: "{compare_legs}<small> / {compare_legs}</small>"
       sub: "{compare_same_line} of them were exactly the same, and the rest were just as good by BRouter’s own measure"
-    - label: "to prepare the map in Helsinki"
+    - label: "preparing the map in Helsinki"
       figure: "{prepare_hki_lo}–{prepare_hki_hi}<small> s</small>"
       sub: "It happens in the background. In Jyväskylä it took {prepare_jkl_lo}–{prepare_jkl_hi} s"
   foot: "The measurements were made on 2026-12-10 with Polku as it was then, in Chrome on a Mac, run without a window. The sport was mountain biking and the data Finland’s routing data. The routes were compared with BRouter’s round Tampere."
