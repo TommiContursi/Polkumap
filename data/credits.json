@@ -518,7 +518,7 @@
      "licence": "public domain",
      "note": {
       "en": "Public lands and who looks after them, and Wilderness Areas.",
-      "fi": "Yleiset maat ja niiden hoitajat sekä erämaa-alueet."
+      "fi": "Julkiset maat ja niiden hoitajat sekä erämaa-alueet."
      }
     }
    ]
@@ -831,7 +831,7 @@
      "url": "https://en.ilmatieteenlaitos.fi/warnings",
      "note": {
       "en": "The municipalities’ borders are © National Land Survey of Finland, CC BY 4.0, simplified.",
-      "fi": "Kuntien rajat ovat Maanmittauslaitoksen (©, CC BY 4.0), ja Polku on yksinkertaistanut ne."
+      "fi": "Kuntien rajat ovat peräisin Maanmittauslaitokselta (CC BY 4.0), ja Polku on yksinkertaistanut ne."
      }
     },
     {
@@ -950,8 +950,8 @@
      "url": "https://www.syke.fi/en",
      "licence": "CC BY 4.0",
      "note": {
-      "en": "The kinds of forest in Finland, which Polku has worked out from it.",
-      "fi": "Suomen metsätyypit, jotka Polku on muokannut siitä."
+      "en": "The kinds of forest in Finland, which Polku has worked out from this data.",
+      "fi": "Suomen metsätyypit, jotka Polku on tehnyt tästä aineistosta."
      }
     },
     {
