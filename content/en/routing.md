@@ -88,7 +88,7 @@ where:
     - "Automatic: uses preprocessed local routing data whenever it can return a route immediately. Otherwise, your waypoints are sent to Polku’s routing server, with local calculation starting as well if the server is slow and the required data is available. Drag previews, alternative routes and round-trip suggestions use local routing wherever the necessary data is available"
     - "On this device: all land routes are calculated locally, without sending waypoints to a routing server. An internet connection is needed to download new routing data, with the browser’s data saver disabled. If a route is too long for the data your device can download, add waypoints closer together or switch to Automatic"
     - "On the server: leaves every route to Polku’s routing server. Local routing is used only if no server responds in time and the required data is already on your device"
-    - "When server routing is allowed, the public BRouter service can take over if Polku’s server is unavailable and local data is missing. Valhalla provides an additional fallback when BRouter cannot return a route. The Check section indicates when a fallback service was used"
+    - "When server routing is allowed, the public BRouter service can take over if Polku’s server is unavailable and local data is missing. Valhalla provides an additional fallback when BRouter cannot return a route. Alerts tells you when that happened"
 end: "Try route planning in Polku"
 endLede: "Free to use, directly in your browser. No installation or account required."
 ---

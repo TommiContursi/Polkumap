@@ -83,12 +83,12 @@ how:
       items: ["Nopea paikallinen reitinlaskenta, kiertoreittien suunnittelu ja reitin muokkaaminen", "Hyödyntää BRouterin omaa hakualgoritmia ja kustannusmallia. Reitin muokkauksen aikana käytetään nopeampaa hakua, joten lopullinen reitti voi hieman poiketa esikatselusta", "BRouter tarkistaa lopullisen reitin laitteellasi ja valitsee tarvittaessa vaihtoehdon, joka vastaa laskennallisesti paremmin reititysprofiilia"]
 where:
   heading: "Valitse, missä reittisi lasketaan"
-  lede: "Reititystavan voit valita sovelluksen asetuksista kohdasta Settings → Data sources → Where routes are worked out. Oletusarvo on Automatic (automaattinen reititys)."
+  lede: "Valinta on kohdassa Asetukset → Tietolähteet → Missä reitit lasketaan. Oletuksena on Automaattinen."
   items:
-    - "Automatic (automaattinen): Polku hyödyntää esikäsiteltyä reititysaineistoa aina, kun reitti voidaan laskea heti omalla laitteellasi. Muussa tapauksessa reittipisteet lähetetään Polun reitityspalvelimelle. Jos palvelin vastaa hitaasti, laskenta käynnistyy myös laitteellasi, mikäli tarvittava aineisto on saatavilla. Reitin esikatselu muokkauksen aikana, vaihtoehtoiset reitit ja kiertoreittiehdotukset lasketaan paikallisesti silloin, kun tarvittava aineisto on laitteella"
-    - "On this device (omalla laitteella): kaikki maalla kulkevat reitit lasketaan paikallisesti ilman, että reittipisteitä lähetetään reitityspalvelimelle. Uuden alueen reititysaineiston lataaminen vaatii verkkoyhteyden, eikä selaimen tiedonsäästötila saa estää latausta. Jos reitti on liian pitkä laskettavaksi laitteelle ladattavalla aineistolla, lisää reittipisteitä lähemmäs toisiaan tai valitse Automatic"
-    - "On the server (palvelimella): kaikki reitit jätetään Polun reitityspalvelimen laskettavaksi. Laskenta omalla laitteella toimii vararatkaisuna vain, jos mikään palvelin ei vastaa ajoissa ja tarvittava aineisto on jo laitteella"
-    - "Kun palvelinreititys on sallittu, Polku voi käyttää BRouterin julkista palvelinta, mikäli oma palvelin ei vastaa eikä tarvittavaa aineistoa ole laitteella. Valhalla toimii varareitittimenä, jos BRouter ei pysty laskemaan reittiä. Reitin tarkistusnäkymä (Check) kertoo, jos reitti on laskettu varapalvelussa"
+    - "Automaattinen: Polku laskee reitin omalla laitteellasi, kun esikäsitelty aineisto antaa sen heti. Muuten reittipisteet lähetetään Polun reitityspalvelimelle. Jos palvelin on hidas, laskenta käynnistyy myös laitteellasi, kunhan aineisto on siellä. Reitin esikatselu sitä vetäessäsi, vaihtoehtoiset reitit ja reittiehdotukset lasketaan laitteellasi aina, kun aineisto on ladattu"
+    - "Tällä laitteella: kaikki maareitit lasketaan laitteellasi, eikä reittipisteitä lähetetä reitityspalvelimelle. Uuden alueen aineiston lataamiseen tarvitaan verkkoyhteys, ja selaimen tiedonsäästötilan pitää olla pois päältä. Jos reitti on liian pitkä laitteelle mahtuvalle aineistolle, lisää pisteitä matkan varrelle tai valitse Automaattinen"
+    - "Palvelimella: kaikki reitit lasketaan Polun reitityspalvelimella. Oma laite laskee reitin vain, jos mikään palvelin ei vastaa ajoissa ja aineisto on jo laitteella"
+    - "Kun palvelin on sallittu, Polku voi käyttää BRouterin julkista palvelinta, jos oma palvelin ei vastaa eikä aineistoa ole laitteella. Jos BRouter ei löydä reittiä, sitä kysytään vielä Valhallalta. Huomiot kertoo, milloin näin on käynyt"
 end: "Kokeile reittisuunnittelua Polussa"
 endLede: "Maksuton palvelu toimii suoraan selaimessasi ilman asennusta tai käyttäjätiliä."
 ---

@@ -1,16 +1,16 @@
 ---
 title: "Polun ominaisuudet | Maastokartat, reittisuunnittelu, sää ja offline-käyttö"
-description: "Tutustu Polun ominaisuuksiin: maasto- ja merikartat, monilajireitit, reittikohtainen sää, offline-kartat, GPX- ja FIT-tiedostot sekä karttatasot."
+description: "Mitä kaikkea Polku osaa: polkukartat ja viralliset kartat, reitit maalla ja vesillä, retken sää, reitin huomiot, offline-kartat sekä GPX- ja FIT-tiedostot."
 translationKey: "features"
 layout: "plain"
 kind: "Ominaisuudet"
-h1: "Polun ominaisuudet"
-lede: "Tutustu Polun mahdollisuuksiin aiheittain. Ominaisuusluettelosta löydät karttatasot, reittisuunnittelun työkalut, sää- ja vesireitityksen, offline-käytön ja paljon muuta."
+h1: "Mitä kaikkea Polku osaa"
+lede: "Aiheittain, polkujen väreistä siihen, mikä toimii ilman kenttää."
 ---
 
-**Polku kehittyy nopeasti.** Tämä ominaisuusluettelo perustuu 2026-10-12–2026-12-16 tehtyyn kehitystyöhön. Uusimmat ominaisuudet, parannukset ja korjaukset löydät [muutoslokista (englanniksi)](/en/changelog/).
+**Polku kehittyy nopeasti.** Tämä lista on tehty 2026-12-25, ja sen jälkeen tullut löytyy [muutoslokista (englanniksi)](/en/changelog/).
 
-[Avaa Polku](https://polkumap.com/) ja kokeile ominaisuuksia käytännössä. Tutustu myös tarkemmin [reititysteknologiaan](/fi/reititys/), [maastopyöräilykarttaan](/fi/maastopyoraily/) ja [melontareitin suunnitteluun](/fi/oppaat/melontareitti/).
+[Avaa kartta](/?lang=fi) ja kokeile, tai lue lisää [reitityksen nopeudesta](/fi/reititys/), [maastopyöräilystä](/fi/maastopyoraily/) ja [melontareitin suunnittelusta](/fi/oppaat/melontareitti/).
 
 {{< feature-catalog >}}
 

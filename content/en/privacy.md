@@ -10,7 +10,7 @@ lede: "Polku runs in your browser, with no account or cookies. Here is what stay
 
 ## What stays on your device
 
-Your settings, your saved routes, the route on the planner, cached data and offline areas stay in your browser’s storage.
+Your settings, your saved routes, the route on the map, the last ten you drew and didn’t save, cached data and offline areas stay in your browser’s storage. So do the activities you add to **Where you’ve been**: Polku reads them on your device and sends them nowhere.
 
 ## Counting page loads
 

@@ -27,7 +27,7 @@
             {{- range $k, $pin := .pins }}<button class="pin" type="button" style="--x:{{ index $pin 0 }}%;--y:{{ index $pin 1 }}%" {{ $tip := partial "facts.html" (dict "s" (index $pin 2)) }}data-tip="{{ $tip }}" aria-label="{{ add $k 1 }}: {{ $tip }}">{{ add $k 1 }}</button>{{ end }}
             {{- if eq $n 1 }}{{ partial "poju-scene.html" (dict "kind" "map" "placement" "step") }}{{ end -}}
           </div>
-          <div><span class="step-n" aria-hidden="true">{{ $n }}</span><h3>{{ .name }}</h3><p>{{ partial "facts.html" (dict "s" .line) }}</p><ul class="ticks">{{ range .items }}<li>{{ partial "facts.html" (dict "s" .) }}</li>{{ end }}</ul></div>
+          <div><span class="step-n" aria-hidden="true">{{ $n }}</span><h3>{{ .name }}</h3><p>{{ partial "facts.html" (dict "s" .line) | markdownify }}</p><ul class="ticks">{{ range .items }}<li>{{ partial "facts.html" (dict "s" .) | markdownify }}</li>{{ end }}</ul></div>
         </div>
         {{- end }}
       </div>
@@ -36,7 +36,7 @@
     <section class="band band-green" aria-labelledby="before-h" data-step="lahto">
       <div class="shell head">
         <h2 id="before-h">{{ $p.before.heading }}</h2>
-        <p class="lede">{{ $p.before.lede }}</p>
+        <p class="lede">{{ $p.before.lede | markdownify }}</p>
       </div>
     </section>
 

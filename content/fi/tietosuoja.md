@@ -10,7 +10,7 @@ lede: "Polku toimii selaimessasi ilman tiliä ja evästeitä. Tässä kerrotaan,
 
 ## Mitä jää laitteellesi
 
-Asetuksesi, tallennetut reittisi, suunnittelijassa oleva reitti, välimuistiin haettu data ja offline-alueet pysyvät selaimesi tallennustilassa.
+Asetuksesi, tallennetut reittisi, kartalla oleva reitti, viimeiset kymmenen, jotka piirsit mutta et tallentanut, välimuistiin haettu data ja offline-alueet pysyvät selaimesi tallennustilassa. Samoin lenkit, jotka lisäät kohtaan **Missä olen käynyt**: Polku lukee ne laitteellasi eikä lähetä niitä minnekään.
 
 ## Sivulatausten laskeminen
 
