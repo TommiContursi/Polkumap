@@ -49,7 +49,7 @@ What kind of trail is it, and could you ride up it too? A trail’s colour tells
 - **Aerial photos.** Sometimes a photo tells you more than a map. You choose which names, roads, trails and borders are drawn on top of it, if any.
 - **Steep slopes.** You can colour slopes of 30° or more anywhere in the world, so the steepest sides of a fell are easy to see in advance.
 - **Search.** You can look up places, marked routes, lean-tos and huts, or paste in coordinates, whether they’re plain degrees, UTM, MGRS or a plus code.
-- **In the United States.** In the US the map can also show public lands by who manages them, the uses the Forest Service allows on its trails, and the wildfires mapped right now.
+- **Extra layers in the US.** In the United States the map can also show public lands by who manages them, the uses the Forest Service allows on its trails, and the wildfires mapped right now.
 - **Improving the map.** The trails come from OpenStreetMap, which anyone can add to. Polku can mark the paths that have no surface or MTB grade yet, and from any path or place you can go to OpenStreetMap to correct it or to see how it has changed over the years.
 
 ### Planning and changing your route

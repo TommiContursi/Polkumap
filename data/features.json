@@ -335,12 +335,12 @@
     },
     {
      "en": {
-      "sell": "In the United States",
-      "exact": "In the US the map can also show public lands by who manages them, the uses the Forest Service allows on its trails, and the wildfires mapped right now."
+      "sell": "Extra layers in the US",
+      "exact": "In the United States the map can also show public lands by who manages them, the uses the Forest Service allows on its trails, and the wildfires mapped right now."
      },
      "fi": {
-      "sell": "Yhdysvalloissa",
-      "exact": "Yhdysvalloissa kartalle saa lisäksi yleiset maat hoitajineen, Forest Servicen polut ja niillä sallitut kulkutavat sekä tämänhetkiset maastopalot."
+      "sell": "Yhdysvaltojen lisätasot",
+      "exact": "Yhdysvalloissa kartalle saa myös yleiset maat hoitajineen, Forest Servicen polut ja niillä sallitut kulkutavat sekä tämänhetkiset maastopalot."
      },
      "proof": {
       "readme": "Maps and trails",
