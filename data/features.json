@@ -6,13 +6,13 @@
    "kind": "plain",
    "en": {
     "sell": "The weather where you’ll be, when you’ll be there",
-    "exact": "Polku works out when you reach each part of the route and shows the forecast for that place and hour, up to {forecast_days} days ahead. The wind slows you down or speeds you up, so your times count it too. Best time to leave compares the hours of the day for you. Or say when you want to be there, and Polku says when to go.",
+    "exact": "Polku works out when you’ll reach each part of your route and shows the forecast for that place and time, up to {forecast_days} days ahead. A headwind slows you down and a tailwind helps, so the wind counts in your travel time too. What if you left an hour later? Best time to leave compares the hours of the day for you. You can also say when you want to be there, and Polku tells you when to set off.",
     "button": "See the weather on a ride",
     "alt": "The weather card beside a gravel ride on Polku’s map: the rain, the wind and the temperature hour by hour for where you’ll be."
    },
    "fi": {
     "sell": "Retken sää ja paras lähtöaika",
-    "exact": "Polku laskee, milloin olet missäkin reitin kohdassa, ja näyttää ennusteen juuri siihen paikkaan ja kellonaikaan, jopa {forecast_days} päivää eteenpäin. Vastatuuli hidastaa ja myötätuuli vauhdittaa, joten tuuli lasketaan mukaan myös matka-aikaan. Paras lähtöaika vertailee päivän tunnit puolestasi. Voit myös kertoa, milloin haluat olla perillä, niin Polku laskee lähtöajan.",
+    "exact": "Polku laskee, milloin olet missäkin kohdassa reittiä, ja näyttää ennusteen juuri siihen paikkaan ja kellonaikaan, jopa {forecast_days} päivää eteenpäin. Vastatuuli hidastaa ja myötätuuli auttaa, joten tuuli vaikuttaa myös matka-aikaan. Entä jos lähtisikin tuntia myöhemmin? Paras lähtöaika vertailee päivän tunteja puolestasi. Voit myös kertoa, milloin haluat olla perillä, niin Polku laskee, milloin pitää lähteä.",
     "button": "Katso lenkin sää",
     "alt": "Sääkortti gravel-lenkin vieressä Polun kartalla: sade, tuuli ja lämpötila tunti tunnilta siellä, missä silloin olet."
    },
@@ -25,14 +25,14 @@
    "shot": "alerts.webp",
    "kind": "plain",
    "en": {
-    "sell": "What’s in the way, before you set off",
-    "exact": "Alerts goes through the route for you, for the time you’ll be at each spot: weather warnings, fallen trees, access restrictions, road works, shooting ranges, rough water. Press Avoid it and the route goes round the place. If a source doesn’t answer, Alerts tells you what wasn’t checked.",
+    "sell": "Alerts on your route before you set off",
+    "exact": "Alerts goes through your route and tells you what’s on it at the time you’ll be there: for example weather warnings, fallen trees, road works, shooting ranges or rough water. You can go round many of these by pressing Avoid it. If a source doesn’t answer, you’ll see that too, so you know what’s left to check yourself.",
     "button": "Open a route with alerts",
     "alt": "A mountain bike route on Polku’s map with its alerts listed beside it, each of them marked on the route."
    },
    "fi": {
-    "sell": "Tiedät etukäteen, mitä reitillä on vastassa",
-    "exact": "Polku käy reitin läpi puolestasi juuri siltä ajalta, kun olet paikalla: säävaroitukset, kaatuneet puut, kulkurajoitukset, tietyöt, ampuma-alueet ja kova aallokko. Kaikki löytyy Huomioista. Paina Vältä tätä, niin reitti kiertää paikan. Jos jokin lähde ei vastaa, näet senkin.",
+    "sell": "Reitin huomiot jo ennen lähtöä",
+    "exact": "Polku käy reitin läpi ja kertoo, mitä matkalla on vastassa juuri silloin, kun olet paikalla: esimerkiksi säävaroituksia, kaatuneita puita, tietöitä, ampumaratoja tai kovaa aallokkoa. Monen paikan voi kiertää painamalla Vältä tätä. Jos jokin tietolähde ei vastaa, näet senkin, joten tiedät, mitä kannattaa vielä tarkistaa itse.",
     "button": "Avaa reitti ja sen huomiot",
     "alt": "Maastopyöräreitti Polun kartalla. Vieressä on lista reitin huomioista, jotka on merkitty myös reitille."
    },
@@ -45,14 +45,14 @@
    "shot": "water.webp",
    "kind": "plain",
    "en": {
-    "sell": "Routes over water, not just round it",
-    "exact": "Sea kayak, canoe, SUP or open-water swimming: Polku has a water router of its own, and it works anywhere in the world. It goes round land, reeds, rocks and shallows, crosses shipping lanes straight and carries round dams and rapids. It also estimates the waves for your craft from the wind.",
+    "sell": "Routes across lakes, rivers and the sea",
+    "exact": "Plan a route by sea kayak, canoe or SUP, or for an open-water swim. Polku goes round reeds, mapped rocks and shallows, crosses shipping lanes directly and carries round dams and rapids. It also estimates the waves for your craft from the wind, so you can see in advance which crossing might get rough. The water routes work anywhere in the world.",
     "button": "Open a paddling route",
     "alt": "A paddling route on Polku’s map from Kaivopuisto to Suomenlinna, straight across the fairway between the islands."
    },
    "fi": {
-    "sell": "Reitit myös vesille",
-    "exact": "Merikajakki, kanootti, SUP-lauta tai avovesiuinti: Polussa on oma vesireititin, ja se toimii kaikkialla maailmassa. Reitti kiertää maat, kaislikot, kivet ja matalikot, ylittää laivaväylät suoraan ja vie patojen ja koskien ohi maitse. Aallokon Polku arvioi tuulesta kulkupelisi mukaan.",
+    "sell": "Reitit myös vesillä",
+    "exact": "Suunnittele reitti merikajakilla, kanootilla tai SUP-laudalla tai vaikka avovesiuintia varten. Polku kiertää kaislikot, kartoitetut kivet ja matalikot, ylittää laivaväylät suoraan ja ohittaa padot ja kosket maitse. Se arvioi tuulesta myös aallokon, joten näet jo etukäteen, mikä ylitys voi käydä kulkuvälineellesi kovaksi. Vesireitit toimivat kaikkialla maailmassa.",
     "button": "Avaa melontareitti",
     "alt": "Melontareitti Polun kartalla Kaivopuistosta Suomenlinnaan, suoraan saarten välisen väylän yli."
    },
@@ -66,13 +66,13 @@
    "kind": "phone",
    "en": {
     "sell": "One trip, many sports",
-    "exact": "Ride to the shore, paddle to an island and run on the other side, all on one route. Each leg has its own sport, route style and speed, and the changeovers are in the schedule. Polku also warns you if your bike or boat would be left somewhere you don’t come back to.",
+    "exact": "Cycle to the shore, paddle to an island and continue on foot, all on one route. Each leg has its own route style and speed, and the changeovers are in the schedule as well. If your bike or boat would be left somewhere you don’t come back to, Polku warns you about it.",
     "button": "Open a ride, a paddle and a run",
     "alt": "A ride, a paddle and a run as one route on a phone, with the change from the bike to the kayak in the list."
    },
    "fi": {
     "sell": "Yksi retki, monta lajia",
-    "exact": "Pyöräile rantaan, melo saareen ja jatka juosten, kaikki samalla reitillä. Jokaisella osuudella on oma lajinsa, reittityylinsä ja vauhtinsa, ja lajin vaihto on mukana aikataulussa. Polku myös varoittaa, jos pyörä tai vene jäisi paikkaan, johon et palaa.",
+    "exact": "Pyöräile rantaan, melo saareen ja jatka siitä juosten tai kävellen, kaikki samalla reitillä. Jokaisella osuudella on oma reittityylinsä ja vauhtinsa, ja lajin vaihtokin on mukana aikataulussa. Jos pyörä tai vene olisi jäämässä paikkaan, johon et palaa, Polku varoittaa siitä.",
     "button": "Avaa monen lajin reitti",
     "alt": "Pyöräily, melonta ja juoksu yhtenä reittinä puhelimessa. Listassa näkyy vaihto pyörästä kajakkiin."
    },
@@ -91,22 +91,22 @@
     "anchor": "Trail colours show mountain biking difficulty"
    },
    "en": {
-    "name": "A map made for trails",
-    "line": "The colour of a trail tells how hard it is to ride, and the arrows how hard it is to climb. Tilt the map and the hills rise, lit by the sun at the hour you pick."
+    "name": "Detailed terrain and trail maps",
+    "line": "What kind of trail is it, and could you ride up it too? A trail’s colour tells you how hard it is to ride, and the arrows how hard it is to climb. When you tilt the map, the hills rise and the sun lights them for the hour you choose."
    },
    "fi": {
-    "name": "Kartta, joka on tehty poluille",
-    "line": "Polun väri kertoo, miten vaikea se on ajaa, ja nuolet, miten raskas se on nousta. Kallista karttaa, niin mäet kohoavat ja aurinko valaisee ne valitsemasi kellonajan mukaan."
+    "name": "Yksityiskohtaiset maasto- ja polkukartat",
+    "line": "Millainen polku tuolla on, ja pääseekö sitä pyörällä myös ylöspäin? Polun väri kertoo, miten vaikea se on ajaa, ja nuolet, miten raskas nousu on. Kun karttaa kallistaa, mäet kohoavat ja aurinko valaisee ne valitsemasi kellonajan mukaan."
    },
    "items": [
     {
      "en": {
       "sell": "MTB and uphill difficulty",
-      "exact": "Mountain biking difficulty from S0− to S6 and uphill difficulty from ↑S0 to ↑S5"
+      "exact": "The colours go from the easiest path (S0−) to the hardest (S6), and climbs have a scale of their own, from ↑S0 to ↑S5."
      },
      "fi": {
-      "sell": "Ajon ja ylämäen vaikeus",
-      "exact": "Maastopyöräilyn vaikeus S0−:sta S6:een ja ylämäen vaikeus ↑S0:sta ↑S5:een"
+      "sell": "MTB- ja nousuvaikeus",
+      "exact": "Värit kulkevat helpoimmasta polusta (S0−) vaikeimpaan (S6), ja nousuille on oma asteikkonsa ↑S0:sta ↑S5:een."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -116,11 +116,11 @@
     {
      "en": {
       "sell": "Trail details",
-      "exact": "Trail width and visibility, wet and overgrown stretches, fallen trees and gates"
+      "exact": "Tap a trail to see how wide and how easy to follow it is, and whether it’s wet, overgrown or blocked by a fallen tree, as long as somebody has mapped it."
      },
      "fi": {
       "sell": "Millainen polku on",
-      "exact": "Polun leveys ja näkyvyys, märät ja umpeenkasvaneet kohdat, kaatuneet puut ja portit"
+      "exact": "Napauta polkua, niin näet, miten leveä ja selvä se on ja onko se märkä, umpeenkasvanut tai kaatuneen puun tukkima, kunhan joku on merkinnyt sen karttaan."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -130,11 +130,11 @@
     {
      "en": {
       "sell": "Official maps",
-      "exact": "The official topographic map of the country you look at, from Finland and Norway to Switzerland and Japan"
+      "exact": "You can switch to the official topographic map of the country you’re looking at, for example in Norway, Switzerland or Japan."
      },
      "fi": {
       "sell": "Viralliset kartat",
-      "exact": "Katsomasi maan virallinen maastokartta, Suomesta ja Norjasta Sveitsiin ja Japaniin"
+      "exact": "Voit vaihtaa kartaksi katsomasi maan oman virallisen maastokartan, esimerkiksi Norjassa, Sveitsissä tai Japanissa."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -144,11 +144,11 @@
     {
      "en": {
       "sell": "Finland’s own terrain",
-      "exact": "In Finland, the National Land Survey’s bogs, rock, stones and buildings on Polku’s own map"
+      "exact": "In Finland the map also has the National Land Survey’s bogs, rock, stones and buildings."
      },
      "fi": {
       "sell": "Suomen maasto",
-      "exact": "Suomessa Maanmittauslaitoksen suot, kalliot, kivet ja rakennukset Polun omalla kartalla"
+      "exact": "Suomessa kartalla näkyvät myös Maanmittauslaitoksen aineiston suot, kalliot, kivet ja rakennukset."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -158,11 +158,11 @@
     {
      "en": {
       "sell": "The shape of the land",
-      "exact": "Hillshade, 3D terrain and contour lines every {contours_m} m up close"
+      "exact": "Hillshade and contour lines, {contours_m} m apart up close, make the shape of the land easy to read."
      },
      "fi": {
       "sell": "Maaston muodot",
-      "exact": "Rinnevarjostus, 3D-maasto ja lähellä {contours_m} metrin korkeuskäyrät"
+      "exact": "Rinnevarjostus ja korkeuskäyrät, jotka ovat lähellä {contours_m} metrin välein, tuovat maaston muodot hyvin esiin."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -172,11 +172,11 @@
     {
      "en": {
       "sell": "Sun and shadows",
-      "exact": "Hills, trees and buildings cast their shadows for the hour you pick"
+      "exact": "You can also see where hills, trees and buildings cast their shadows at each hour, which helps when you’re choosing a place for a break or a photo."
      },
      "fi": {
       "sell": "Aurinko ja varjot",
-      "exact": "Mäet, puut ja rakennukset heittävät varjonsa valitsemasi kellonajan mukaan"
+      "exact": "Kartalta näkee myös, mihin mäkien, puiden ja talojen varjot osuvat eri kellonaikoina, mistä on apua vaikka taukopaikkaa valitessa."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -184,199 +184,184 @@
      }
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "Buildings in 3D",
-      "exact": "They stand up at their mapped or estimated heights."
+      "sell": "3D view",
+      "exact": "The 3D button raises the hills, and the buildings stand up at their mapped or estimated heights. When you zoom all the way out, the map turns into a globe."
      },
      "fi": {
-      "sell": "Rakennukset 3D:nä",
-      "exact": "Rakennukset nousevat kartasta kartoitetun tai arvioidun korkeutensa mukaan."
+      "sell": "3D-näkymä",
+      "exact": "3D-painike nostaa mäet esiin, ja rakennukset kohoavat niin korkeina kuin ne on kartoitettu tai arvioitu. Kun karttaa loitontaa tarpeeksi, se muuttuu maapalloksi."
      },
      "proof": {
       "readme": "Maps and trails",
       "anchor": "the buildings stand up at their heights"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
       "sell": "Lit streets and trails",
-      "exact": "See which streets and trails are lit after dark, and where nobody has mapped it."
+      "exact": "If you’re out after dark, you can see which streets and trails have lights, which don’t, and where nobody has mapped it."
      },
      "fi": {
-      "sell": "Valaistut kadut ja polut",
-      "exact": "Näet, mitkä kadut ja polut on valaistu pimeällä ja mistä valaistusta ei tiedetä."
+      "sell": "Valaistut tiet ja polut",
+      "exact": "Jos liikut pimeällä, kartalta näkee, millä teillä ja poluilla on valot, millä ei ja mistä tieto puuttuu."
      },
      "proof": {
       "readme": "Maps and trails",
       "anchor": "Lit ways shows the paths and streets"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
       "sell": "Cycleways",
-      "exact": "The cycleways, which of them are paved, and the paths where bikes aren’t allowed."
+      "exact": "You can make the cycleways stand out from the other streets, and the line tells you whether they’re paved. Paths where bikes aren’t allowed are marked in red."
      },
      "fi": {
       "sell": "Pyörätiet",
-      "exact": "Pyörätiet ja niiden pinta sekä polut, joilla pyöräily on kielletty."
+      "exact": "Pyörätiet voi korostaa muiden katujen joukosta, ja viivasta näkee, onko pyörätie päällystetty. Polut, joilla pyöräily on kielletty, on merkitty punaisella."
      },
      "proof": {
       "readme": "Maps and trails",
       "anchor": "Cycling paths use blue strokes"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
       "sell": "Hiking difficulty",
-      "exact": "Colour the trails by their hiking grade, from T1 to T6."
+      "exact": "If you’re hiking, you can colour the trails by their hiking grade instead, from T1 to T6."
      },
      "fi": {
       "sell": "Vaelluspolkujen vaikeus",
-      "exact": "Väritä polut vaellusluokan mukaan, T1:stä T6:een."
+      "exact": "Vaeltaja voi värittää polut vaellusluokan mukaan, T1:stä T6:een."
      },
      "proof": {
       "readme": "Maps and trails",
       "anchor": "A hiking trail's grade, T1 to T6"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
-     "en": {
-      "sell": "Where the uphill grade comes from",
-      "exact": "Polku works it out from the elevation along the trail, its surface and its technical difficulty. Where OpenStreetMap has a grade, that one counts."
-     },
-     "fi": {
-      "sell": "Mistä ylämäen vaikeus tulee",
-      "exact": "Polku laskee sen polun varren korkeuksista, pinnasta ja teknisestä vaikeudesta. Jos OpenStreetMapissa on luokka, se ratkaisee."
-     },
-     "proof": {
-      "readme": "Maps and trails",
-      "anchor": "samples the elevation model along trails"
-     }
-    },
-    {
-     "detailOnly": true,
      "en": {
       "sell": "Forests and bogs",
-      "exact": "Coniferous, mixed and deciduous forest in Finland, Sweden, Norway and Estonia, and Finland’s bogs by kind."
+      "exact": "In Finland, Sweden, Norway and Estonia the map can show whether a forest is coniferous, mixed or deciduous. In Finland it also tells the different kinds of bog apart."
      },
      "fi": {
       "sell": "Metsät ja suot",
-      "exact": "Havu-, seka- ja lehtimetsät Suomessa, Ruotsissa, Norjassa ja Virossa sekä Suomen suot tyypeittäin."
+      "exact": "Suomessa, Ruotsissa, Norjassa ja Virossa kartalta näkee, onko metsä havu-, seka- vai lehtimetsää. Suomessa erottuvat myös erilaiset suot."
      },
      "proof": {
       "readme": "Maps and trails",
       "anchor": "Forest types shades coniferous, mixed and deciduous forest"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "Property boundaries",
-      "exact": "Where one property ends and the next begins in Finland, Norway, Austria, Czechia, Estonia, France and the Netherlands."
+      "sell": "Gates, fences and fords",
+      "exact": "Gates, barriers, fences, fords and boardwalks are on the map too, and the colour of a gate tells you who may pass."
      },
      "fi": {
-      "sell": "Kiinteistöjen rajat",
-      "exact": "Tilojen ja tonttien rajat Suomessa, Norjassa, Itävallassa, Tšekissä, Virossa, Ranskassa ja Alankomaissa."
+      "sell": "Portit, aidat ja kahlaamot",
+      "exact": "Kartalla näkyvät myös portit, puomit, aidat, kahlaamot ja pitkospuut, ja portin väri kertoo, kuka siitä saa kulkea."
+     },
+     "proof": {
+      "readme": "Maps and trails",
+      "anchor": "coloured by who may pass"
+     },
+     "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "Property boundaries",
+      "exact": "You can see where one property ends and the next begins in Finland, Norway, Austria, Czechia, Estonia, France and the Netherlands."
+     },
+     "fi": {
+      "sell": "Kiinteistörajat",
+      "exact": "Kiinteistöjen rajat saa näkyviin Suomessa, Norjassa, Itävallassa, Tšekissä, Virossa, Ranskassa ja Alankomaissa."
      },
      "proof": {
       "readme": "Maps and trails",
       "anchor": "it draws each country's own"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
       "sell": "Aerial photos",
-      "exact": "The ground from above, with the names, roads, trails and borders you choose on top, or none."
+      "exact": "Sometimes a photo tells you more than a map. You choose which names, roads, trails and borders are drawn on top of it, if any."
      },
      "fi": {
       "sell": "Ilmakuvat",
-      "exact": "Maasto ylhäältä päin. Valitse itse, näkyvätkö kuvan päällä nimet, tiet, polut ja rajat."
+      "exact": "Joskus kuva kertoo maastosta enemmän kuin kartta. Voit itse valita, näkyvätkö ilmakuvan päällä nimet, tiet, polut ja rajat."
      },
      "proof": {
       "readme": "Maps and trails",
       "anchor": "so a photo can be seen clean"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "Gates, fences and fords",
-      "exact": "Gates, fences, barriers, fords and boardwalks, and who may pass."
+      "sell": "Steep slopes",
+      "exact": "You can colour slopes of 30° or more anywhere in the world, so the steepest sides of a fell are easy to see in advance."
      },
      "fi": {
-      "sell": "Portit, aidat ja kahlaamot",
-      "exact": "Portit, aidat, puomit, kahlaamot ja pitkospuut sekä se, kuka niistä saa kulkea."
-     },
-     "proof": {
-      "readme": "Maps and trails",
-      "anchor": "boardwalks, fallen trees, fences and fords"
-     }
-    },
-    {
-     "detailOnly": true,
-     "en": {
-      "sell": "Slope",
-      "exact": "Steep ground coloured in four bands, anywhere in the world."
-     },
-     "fi": {
-      "sell": "Rinteen jyrkkyys",
-      "exact": "Jyrkkä maasto neljänä värinä, kaikkialla maailmassa."
+      "sell": "Rinteiden jyrkkyys",
+      "exact": "Vähintään 30 asteen rinteet voi värittää kaikkialla maailmassa, joten tunturin jyrkimmät kohdat näkee jo etukäteen."
      },
      "proof": {
       "readme": "Maps and trails",
       "anchor": "Slope shows estimated ground angles from 30° in four bands worldwide"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "A globe",
-      "exact": "Zoom all the way out and the map turns into a globe."
+      "sell": "Search",
+      "exact": "You can look up places, marked routes, lean-tos and huts, or paste in coordinates, whether they’re plain degrees, UTM, MGRS or a plus code."
      },
      "fi": {
-      "sell": "Maapallo",
-      "exact": "Kun loitonnat tarpeeksi, kartta muuttuu maapalloksi."
+      "sell": "Haku",
+      "exact": "Haulla löytyvät paikkojen lisäksi merkityt reitit, laavut ja tuvat. Hakuun voi myös liittää koordinaatit, olivatpa ne asteina, UTM- tai MGRS-muodossa tai plus-koodina."
      },
      "proof": {
       "readme": "Maps and trails",
-      "anchor": "Zooming out turns the map into a globe"
-     }
+      "anchor": "Search reads decimal degrees, degrees and decimal minutes"
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "What’s missing from the map",
-      "exact": "The paths that have no surface or MTB grade in OpenStreetMap yet."
+      "sell": "In the United States",
+      "exact": "In the US the map can also show public lands by who manages them, the uses the Forest Service allows on its trails, and the wildfires mapped right now."
      },
      "fi": {
-      "sell": "Mitä kartalta puuttuu",
-      "exact": "Polut, joilta puuttuu OpenStreetMapista pinta tai MTB-luokka."
+      "sell": "Yhdysvalloissa",
+      "exact": "Yhdysvalloissa kartalle saa lisäksi yleiset maat hoitajineen, Forest Servicen polut ja niillä sallitut kulkutavat sekä tämänhetkiset maastopalot."
      },
      "proof": {
       "readme": "Maps and trails",
-      "anchor": "Missing surface and Missing MTB grade"
-     }
+      "anchor": "colours protected land by manager"
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "Put it right",
-      "exact": "Open a path or a place in OpenStreetMap and correct it there, or see how it has changed over the years."
+      "sell": "Improving the map",
+      "exact": "The trails come from OpenStreetMap, which anyone can add to. Polku can mark the paths that have no surface or MTB grade yet, and from any path or place you can go to OpenStreetMap to correct it or to see how it has changed over the years."
      },
      "fi": {
-      "sell": "Korjaa itse",
-      "exact": "Avaa polku tai paikka OpenStreetMapissa ja korjaa se siellä, tai katso, miten se on vuosien varrella muuttunut."
+      "sell": "Kartan parantaminen",
+      "exact": "Polut tulevat OpenStreetMapista, jota kuka tahansa voi täydentää. Polku voi merkitä kartalle polut, joilta puuttuu tieto pinnasta tai MTB-luokka, ja mistä tahansa polusta tai paikasta pääsee OpenStreetMapiin korjaamaan sitä tai katsomaan, miten se on vuosien varrella muuttunut."
      },
      "proof": {
       "readme": "Maps and trails",
       "anchor": "a link to help correct the map"
-     }
+     },
+     "detailOnly": true
     }
    ]
   },
@@ -390,7 +375,7 @@
    },
    "en": {
     "name": "Draw a route with your finger",
-    "line": "Tap the map and the route follows the trails from point to point. Drag it anywhere, or draw along the paths you mean. The bar at the foot of the map keeps the distance, the time and your arrival in sight.",
+    "line": "Tap the map where you want to go, and the route follows the trails from point to point. Drag it from anywhere to change it, or draw along the paths you have in mind. The distance, the time and your arrival stay in sight at the foot of the map.",
     "link": {
      "page": "/routing",
      "text": "See how fast it is"
@@ -398,7 +383,7 @@
    },
    "fi": {
     "name": "Piirrä reitti sormella",
-    "line": "Napauta karttaa, niin reitti kulkee polkuja pitkin pisteestä toiseen. Vedä reittiä mistä tahansa tai piirrä haluamiasi polkuja pitkin. Matka, aika ja saapumisaika näkyvät koko ajan kartan alareunassa.",
+    "line": "Napauta karttaa siitä, minne haluat mennä, niin reitti kulkee polkuja pitkin pisteestä toiseen. Voit muuttaa sitä vetämällä mistä kohdasta tahansa tai piirtää sormella juuri ne polut, joita aiot kulkea. Matka, aika ja saapumisaika näkyvät koko ajan kartan alareunassa.",
     "link": {
      "page": "/reititys",
      "text": "Katso, miten nopeaa se on"
@@ -407,26 +392,26 @@
    "items": [
     {
      "en": {
-      "sell": "The kind of route you like",
-      "exact": "Route styles for each sport: flowing trails, technical riding, paved roads, nature paths or close to the shore"
+      "sell": "Route styles",
+      "exact": "Each sport has its own route styles, so you can ask for example for flowing trails, technical riding, paved roads or nature paths."
      },
      "fi": {
-      "sell": "Mieleisesi reitti",
-      "exact": "Reittityylit joka lajille: sujuvat polut, tekninen ajo, päällystetyt tiet, luontopolut tai rannan tuntuma"
+      "sell": "Reittityylit",
+      "exact": "Joka lajilla on omat reittityylinsä, joten voit pyytää esimerkiksi sujuvia polkuja, teknistä ajoa, päällystettyjä teitä tai luontopolkuja."
      },
      "proof": {
       "readme": "Route planning",
-      "anchor": "Route style"
+      "anchor": "Route styles change the router's preferences"
      }
     },
     {
      "en": {
-      "sell": "Round a place you don’t want",
-      "exact": "Avoid an area: draw round it, and see the new route beside the old one before you take it"
+      "sell": "Avoid an area",
+      "exact": "If there’s a place you’d rather stay away from, draw round it on the map and compare the new route with the old one before you take it."
      },
      "fi": {
-      "sell": "Kierrä se, mitä et halua",
-      "exact": "Vältä aluetta: piirrä alue, niin näet uuden reitin vanhan rinnalla ennen kuin otat sen käyttöön"
+      "sell": "Vältä aluetta",
+      "exact": "Jos jonkin paikan haluaa kiertää, sen voi rajata kartalta ja verrata uutta reittiä vanhaan ennen kuin ottaa sen käyttöön."
      },
      "proof": {
       "readme": "Route planning",
@@ -436,11 +421,11 @@
     {
      "en": {
       "sell": "Elevation profile",
-      "exact": "A profile coloured by gradient, surface, trail width or the weather"
+      "exact": "The profile shows where the climbs are, and you can colour it by gradient, surface, trail width or the weather."
      },
      "fi": {
       "sell": "Korkeusprofiili",
-      "exact": "Profiili, jonka saat väritettyä jyrkkyyden, pinnan, polun leveyden tai sään mukaan"
+      "exact": "Profiilista näkee, missä nousut ovat, ja sen voi värittää jyrkkyyden, pinnan, polun leveyden tai sään mukaan."
      },
      "proof": {
       "readme": "Route planning",
@@ -450,11 +435,11 @@
     {
      "en": {
       "sell": "Breaks and nights",
-      "exact": "Breaks and nights on the way, and the lean-tos, huts and campsites near by"
+      "exact": "Add a break or a night on the way, and Polku finds the lean-tos, huts and campsites close to where you’ll sleep."
      },
      "fi": {
       "sell": "Tauot ja yöpymiset",
-      "exact": "Tauot ja yöt matkan varrelle sekä lähistön laavut, tuvat ja leirintäalueet"
+      "exact": "Lisää matkan varrelle tauko tai yöpyminen, niin Polku etsii yöpaikan läheltä laavut, tuvat ja leirintäalueet."
      },
      "proof": {
       "readme": "Route planning",
@@ -464,11 +449,11 @@
     {
      "en": {
       "sell": "Anywhere in the world",
-      "exact": "The same routing, speeds and route styles in any country"
+      "exact": "Routes, speeds and route styles work the same way in every country, so you can plan next summer’s trip to the Alps as easily as tonight’s ride from home."
      },
      "fi": {
       "sell": "Kaikkialla maailmassa",
-      "exact": "Sama reititys, samat vauhdit ja samat reittityylit joka maassa"
+      "exact": "Reitit, vauhdit ja reittityylit toimivat samalla tavalla joka maassa, joten ensi kesän Alppien-matkan voi suunnitella siinä missä illan lenkin kotiovelta."
      },
      "proof": {
       "readme": "Route planning",
@@ -476,199 +461,199 @@
      }
     },
     {
-     "detailOnly": true,
      "en": {
       "sell": "Three ways to draw",
-      "exact": "Follow the paths, trace the ones you mean with your finger, or draw straight across a gap. Mix them on one route."
+      "exact": "A route can follow the paths, follow the line you draw with your finger, or go straight where there’s no path. If you put a point far from any path, such as on a hilltop, Polku tells you how far it is and can take the route straight there."
      },
      "fi": {
       "sell": "Kolme tapaa piirtää",
-      "exact": "Kulje polkuja pitkin, jäljitä haluamasi polut sormella tai vedä suoraan aukean yli. Tapoja voi yhdistellä samalla reitillä."
+      "exact": "Reitti voi kulkea polkuja pitkin, seurata sormella piirtämääsi viivaa tai mennä suoraan siitä, missä polkua ei ole. Jos piste jää kauas polusta, vaikka mäen päälle, Polku kertoo etäisyyden ja voi viedä reitin suoraan sinne."
      },
      "proof": {
       "readme": "Route planning",
-      "anchor": "Draw the next leg along paths, freehand or over water"
-     }
+      "anchor": "When a waypoint is 50 m or more off the path"
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "Other ways there",
-      "exact": "Other ways to the same place, with how much farther they are and how much of them is trail."
+      "sell": "Alternative routes",
+      "exact": "For any part of the route you can ask for up to two other ways to the same place. You see how much longer they are and how much of them is trail, and the way you had stays to go back to."
      },
      "fi": {
-      "sell": "Muut reitit samaan paikkaan",
-      "exact": "Paljonko matkaa tulee lisää ja kuinka iso osa siitä on polkua."
+      "sell": "Vaihtoehtoiset reitit",
+      "exact": "Mille tahansa osuudelle voi pyytää enintään kaksi muuta reittiä samaan paikkaan. Näet, paljonko matkaa tulee lisää ja kuinka suuri osa siitä on polkua, ja entiseen reittiin pääsee takaisin."
      },
      "proof": {
       "readme": "Route planning",
-      "anchor": "alternative routes to it can appear on the map"
-     }
+      "anchor": "Any part of the route offers Alternative routes"
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "Points",
-      "exact": "Move, name and reorder them, stop at one, or change the sport or the route style from there on."
+      "sell": "Waypoints",
+      "exact": "Every waypoint has a card of its own. There you can name it, stop for a break or the night, or change the sport from there on."
      },
      "fi": {
-      "sell": "Pisteet",
-      "exact": "Siirrä, nimeä ja järjestä pisteitä, pidä niissä taukoja tai vaihda lajia tai reittityyliä siitä eteenpäin."
+      "sell": "Reittipisteet",
+      "exact": "Jokaisella reittipisteellä on oma korttinsa. Siinä pisteen voi nimetä, siihen voi lisätä tauon tai yöpymisen, ja siitä eteenpäin voi vaihtaa lajia."
      },
      "proof": {
       "readme": "Route planning",
-      "anchor": "change the sport or style for any leg"
-     }
+      "anchor": "whether you pass by, stop or stay the night, the sport from there on"
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
       "sell": "Trips of several days",
-      "exact": "Say where you spend the night and when you go on. Each day has its own distance, climb, time and breaks."
+      "exact": "When you add a night, the trip is split into days, and each day gets its own distance, climbing, time and breaks. You decide when to go on in the morning."
      },
      "fi": {
       "sell": "Usean päivän retket",
-      "exact": "Kerro, missä yövyt ja milloin jatkat. Jokaisella päivällä on oma matkansa, nousunsa, aikansa ja taukonsa."
+      "exact": "Kun lisäät yöpymisen, retki jakautuu päiviin, ja joka päivälle lasketaan oma matkansa, nousunsa, aikansa ja taukonsa. Aamun lähtöajan päätät itse."
      },
      "proof": {
       "readme": "Route planning",
       "anchor": "A trip with nights is split into days"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "Your speed",
-      "exact": "Set your own speed for each sport. The times and the weather follow it."
+      "sell": "Your own speed",
+      "exact": "You can set your own speed for each sport, and the times and the weather follow it. If you’ve added your activities and been along the route before, Polku also tells you how long it usually takes you."
      },
      "fi": {
-      "sell": "Oma nopeus",
-      "exact": "Aseta oma nopeutesi joka lajille. Ajat ja sää lasketaan sen mukaan."
-     },
-     "proof": {
-      "readme": "Route planning",
-      "anchor": "Time estimates use preset or personal speeds"
-     }
-    },
-    {
-     "detailOnly": true,
-     "en": {
-      "sell": "Your own pace",
-      "exact": "If you’ve been along a route before, Polku also says how long it takes you, from your own trips on your device."
-     },
-     "fi": {
-      "sell": "Oma vauhtisi",
-      "exact": "Jos olet kulkenut reitin ennenkin, Polku kertoo myös, kauanko siihen menee sinulta. Aika lasketaan omista retkistäsi laitteellasi."
+      "sell": "Oma vauhti",
+      "exact": "Voit asettaa joka lajille oman nopeutesi, ja ajat ja sää lasketaan sen mukaan. Jos olet lisännyt lenkkisi Polkuun ja kulkenut reitin ennenkin, näet myös, kauanko siihen sinulta yleensä menee."
      },
      "proof": {
       "readme": "Route planning",
       "anchor": "A finished route you've been along also says how long it takes you at your own pace"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "Faint trails and fallen trees",
-      "exact": "The route can keep off paths that are hard to see, overgrown or muddy, and off trees that have fallen across them."
+      "sell": "Trails to avoid",
+      "exact": "The route can keep off trails that are hard to see, overgrown or muddy, and off fallen trees. After rain it can also steer clear of mud and wet roots."
      },
      "fi": {
-      "sell": "Huonot polut ja kaatuneet puut",
-      "exact": "Reitti voi kiertää huonosti näkyvät, umpeenkasvaneet ja mutaiset polut sekä polun yli kaatuneet puut."
+      "sell": "Vältettävät polut",
+      "exact": "Reitti voi kiertää huonosti erottuvat, umpeenkasvaneet ja mutaiset polut sekä polun yli kaatuneet puut. Sateen jälkeen se voi vältellä myös märkiä juurakoita."
      },
      "proof": {
       "readme": "Route planning",
       "anchor": "Faint trails & obstacles: Avoid"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
-     "en": {
-      "sell": "Wet ground",
-      "exact": "After rain, the route can keep off muddy paths and wet roots."
-     },
-     "fi": {
-      "sell": "Märkä maasto",
-      "exact": "Sateen jälkeen reitti voi kiertää mutaiset polut ja märät juurakot."
-     },
-     "proof": {
-      "readme": "Route planning",
-      "anchor": "Wet ground"
-     }
-    },
-    {
-     "detailOnly": true,
      "en": {
       "sell": "Private roads",
-      "exact": "Routes keep off roads marked private. If you have permission, you can let them take the short cut."
+      "exact": "Routes keep off ways marked as private. If you may use one of them, you can let the route take the short cut."
      },
      "fi": {
       "sell": "Yksityistiet",
-      "exact": "Reitit pysyvät poissa yksityisiksi merkityiltä teiltä. Jos sinulla on lupa, voit sallia oikoreitin."
+      "exact": "Reitit kiertävät yksityisiksi merkityt tiet. Jos saat kulkea jotakin niistä, voit sallia reitille oikaisun."
      },
      "proof": {
       "readme": "Route planning",
       "anchor": "Short cuts ok lets a route through such a way"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
       "sell": "Ferries",
-      "exact": "Go round by land or take the ferry. The crossing has its own time, whatever your speed."
+      "exact": "A route usually goes round by land, but you can also let it take a ferry. The crossing gets a time of its own. Polku doesn’t know the timetables, so check those yourself."
      },
      "fi": {
       "sell": "Lautat ja lossit",
-      "exact": "Kierrä maitse tai mene lautalla. Ylitykselle on oma aikansa, kuljit miten lujaa tahansa."
+      "exact": "Reitti kulkee yleensä maitse, mutta voit antaa sen mennä myös lautalla. Ylitykselle lasketaan oma aikansa. Aikataulut kannattaa tarkistaa itse, sillä Polku ei tunne niitä."
      },
      "proof": {
       "readme": "Route planning",
       "anchor": "A crossing's time is an estimate from its length"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
       "sell": "Any road or trail",
-      "exact": "Tap one to see its length, climb, profile and surface."
+      "exact": "Tap a road, a trail or a cycleway, and you get the whole of it at once: its length, climbing, elevation profile and surface."
      },
      "fi": {
       "sell": "Mikä tahansa tie tai polku",
-      "exact": "Napauta, niin näet pituuden, nousun, profiilin ja pinnan."
+      "exact": "Napauta tietä, polkua tai pyörätietä, niin saat kerralla koko väylän pituuden, nousun, korkeusprofiilin ja pinnan."
      },
      "proof": {
       "readme": "Route planning",
       "anchor": "A tap on a street, a trail or a cycleway picks the whole of it"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
       "sell": "What the route is made of",
-      "exact": "How much of it is trail, gravel or asphalt, and where on the map."
+      "exact": "The finished route’s card tells you how much of it is trail, gravel or asphalt. Pick one of them, and those stretches light up on the map."
      },
      "fi": {
       "sell": "Mistä reitti koostuu",
-      "exact": "Paljonko on polkua, soraa ja asfalttia, ja missä kohdassa karttaa."
+      "exact": "Valmiin reitin kortista näkee, kuinka suuri osa siitä on polkua, soraa tai asfalttia. Kun valitset jonkin niistä, sen osuudet korostuvat kartalla."
      },
      "proof": {
       "readme": "Route planning",
       "anchor": "Hover a bar segment or legend row to highlight matching stretches on the map"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "Where your routes are worked out",
-      "exact": "Choose On this device, and the points of a route on land aren’t sent to any routing server."
+      "sell": "Highlights",
+      "exact": "A finished route has up to four highlights on its profile, such as the hardest climb, a lake on the way or the place where it gets dark. Swipe through them and the map moves along."
      },
      "fi": {
-      "sell": "Missä reittisi lasketaan",
-      "exact": "Kun valitset Tällä laitteella, maareitin pisteitä ei lähetetä millekään reitityspalvelimelle."
+      "sell": "Kohokohdat",
+      "exact": "Valmiin reitin profiilissa on enintään neljä kohokohtaa, esimerkiksi rankin nousu, järvi matkan varrella tai paikka, jossa tulee pimeä. Kun selaat niitä, kartta siirtyy mukana."
+     },
+     "proof": {
+      "readme": "Route planning",
+      "anchor": "Highlights, on a finished route's profile, are four places at most"
+     },
+     "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "A flight over your route",
+      "exact": "Fly takes you along the finished route in 3D in a minute and a half at most. The light is the light of your own trip, so you also see where the sun will be low."
+     },
+     "fi": {
+      "sell": "Lento reitin yli",
+      "exact": "Valmiin reitin yli voi lentää 3D:nä, eikä lento kestä puoltatoista minuuttia kauempaa. Valo on sama kuin omalla retkelläsi, joten näet myös, missä aurinko paistaa matalalta."
+     },
+     "proof": {
+      "readme": "Maps and trails",
+      "anchor": "flies the camera along the route in 3D"
+     },
+     "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "Routes on your own device",
+      "exact": "If you choose On this device in the settings, your routes on land are worked out on your own phone or computer, and their points aren’t sent to any routing server."
+     },
+     "fi": {
+      "sell": "Reititys omalla laitteella",
+      "exact": "Jos valitset asetuksista Tällä laitteella, maareitit lasketaan omalla puhelimellasi tai tietokoneellasi, eikä reitin pisteitä lähetetä millekään reitityspalvelimelle."
      },
      "proof": {
       "readme": "Offline and sharing",
       "anchor": "no route on land is sent to a routing server"
-     }
+     },
+     "detailOnly": true
     }
    ]
   },
@@ -681,21 +666,21 @@
    },
    "en": {
     "name": "The weather on the map",
-    "line": "Move through {timeline_h} hours of rain, wind, clouds, thunder, temperature and snow. With a route on the map, your trip is on the same timeline."
+    "line": "Is that rain coming this way? Move the timeline and you see the rain, wind, clouds, thunder, temperature and snow for the next {timeline_h} hours. When there’s a route on the map, your trip moves along on the same timeline."
    },
    "fi": {
     "name": "Sää kartalla",
-    "line": "Selaa {timeline_h} tunnin sadetta, tuulta, pilviä, ukkosta, lämpötilaa ja lunta. Kun kartalla on reitti, retkesi näkyy samalla aikajanalla."
+    "line": "Onko tuo sade tulossa tännepäin? Aikajanaa siirtämällä näet sateen, tuulen, pilvet, ukkosen, lämpötilan ja lumen seuraavien {timeline_h} tunnin ajalta. Kun kartalla on reitti, retkesi kulkee mukana samalla aikajanalla."
    },
    "items": [
     {
      "en": {
       "sell": "Moving water",
-      "exact": "The water moves too: waves as the forecast has them, and rivers and currents going their way"
+      "exact": "The water moves on the map as well, with waves as the forecast has them and rivers and currents going their own way."
      },
      "fi": {
       "sell": "Liikkuva vesi",
-      "exact": "Vesikin liikkuu: aallot ennusteen mukaan, joet ja virtaukset omaan suuntaansa"
+      "exact": "Vesikin liikkuu kartalla. Aallot ovat ennusteen mukaisia, ja joet ja merivirrat kulkevat omaan suuntaansa."
      },
      "proof": {
       "readme": "Weather and conditions",
@@ -705,11 +690,11 @@
     {
      "en": {
       "sell": "Wind on the route",
-      "exact": "The headwind, crosswind and tailwind along your route"
+      "exact": "Along your route you see where the wind will be against you, from the side or behind you."
      },
      "fi": {
       "sell": "Tuuli reitillä",
-      "exact": "Vasta-, sivu- ja myötätuuli reitin varrella"
+      "exact": "Reitin varrelta näet, missä tuuli on vastassa, sivulla tai selän takana."
      },
      "proof": {
       "readme": "Weather and conditions",
@@ -719,11 +704,11 @@
     {
      "en": {
       "sell": "Rain and lightning now",
-      "exact": "The Finnish Meteorological Institute’s rain radar and the last hour’s lightning"
+      "exact": "The radar shows where it’s raining right now, and in Finland you also see the lightning of the last hour."
      },
      "fi": {
       "sell": "Sade ja salamat nyt",
-      "exact": "Ilmatieteen laitoksen sadetutka ja viimeisen tunnin salamat"
+      "exact": "Sadetutka näyttää, missä juuri nyt sataa, ja Suomessa näkyvät myös viimeisen tunnin salamat."
      },
      "proof": {
       "readme": "Weather and conditions",
@@ -732,12 +717,12 @@
     },
     {
      "en": {
-      "sell": "How the road looks",
-      "exact": "Road weather cameras in Finland: the picture now, and the last {camera_history_h} hours as a film"
+      "sell": "Road weather cameras",
+      "exact": "In Finland, the road weather cameras show what it looks like out there right now, and you can play back the last {camera_history_h} hours."
      },
      "fi": {
-      "sell": "Miltä tiellä näyttää",
-      "exact": "Kelikamerat: kuva juuri nyt ja viimeinen vuorokausi videona"
+      "sell": "Kelikamerat",
+      "exact": "Kelikameroista näkee, miltä tiellä näyttää juuri nyt, ja viimeisen vuorokauden voi katsoa videona."
      },
      "proof": {
       "readme": "Weather and conditions",
@@ -745,49 +730,64 @@
      }
     },
     {
-     "detailOnly": true,
      "en": {
       "sell": "Hour by hour",
-      "exact": "The temperature and how it feels, the gusts, the rain and the waves for every hour of your trip, where you’ll be then."
+      "exact": "The weather card goes through your trip hour by hour: how warm it feels, how hard the gusts are, when it rains and how high the waves may be where you’ll be then."
      },
      "fi": {
       "sell": "Tunti tunnilta",
-      "exact": "Lämpötila ja miltä se tuntuu, puuskat, sade ja aallot retken joka tunnille, siellä missä silloin olet."
+      "exact": "Sääkortti käy retken läpi tunti tunnilta: miltä lämpötila tuntuu, miten kovaa puuskissa tuulee, milloin sataa ja millaista aallokkoa on luvassa siellä, missä silloin olet."
      },
      "proof": {
       "readme": "Weather and conditions",
       "anchor": "the temperature with how it feels"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
+     "en": {
+      "sell": "Best time to leave",
+      "exact": "You see a day at a time how much of the trip would be in the rain, the heat, a headwind or the dark if you left at a certain hour, and up to three good times to go. Hours with thunder or a severe official warning are left out."
+     },
+     "fi": {
+      "sell": "Paras lähtöaika",
+      "exact": "Näet päivä kerrallaan, kuinka suuri osa retkestä osuisi eri lähtöajoilla sateeseen, helteeseen, vastatuuleen tai pimeään, ja enintään kolme hyvää lähtöaikaa. Ukkosen ja vakavien säävaroitusten tunnit jäävät pois."
+     },
+     "proof": {
+      "readme": "Weather and conditions",
+      "anchor": "names up to three times to pick"
+     },
+     "detailOnly": true
+    },
+    {
      "en": {
       "sell": "Weather at places",
-      "exact": "The sky and the temperature at places on the map. Tap one for its wind, gusts, rain and snow."
+      "exact": "Towns and villages on the map can show their sky and temperature, and a tap opens the place’s own forecast."
      },
      "fi": {
       "sell": "Paikkojen sää",
-      "exact": "Sää ja lämpötila kartan paikoissa. Napauta paikkaa, niin näet myös tuulen, puuskat, sateen ja lumen."
+      "exact": "Kartan paikkakunnille saa näkyviin sään ja lämpötilan, ja napauttamalla aukeaa paikan oma ennuste."
      },
      "proof": {
       "readme": "Weather and conditions",
       "anchor": "a tap opens that place’s forecast"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
       "sell": "Daylight",
-      "exact": "Sunrise, sunset and twilight for the place and the day, also in the polar night and under the midnight sun."
+      "exact": "Sunrise, sunset and twilight are worked out for the place and the day, also in the polar night and under the midnight sun."
      },
      "fi": {
       "sell": "Valoisa aika",
-      "exact": "Auringonnousu, auringonlasku ja hämärä paikan ja päivän mukaan, myös kaamoksessa ja yöttömässä yössä."
+      "exact": "Auringonnousu, auringonlasku ja hämärä lasketaan paikan ja päivän mukaan, myös kaamoksessa ja yöttömän yön aikaan."
      },
      "proof": {
       "readme": "Weather and conditions",
       "anchor": "polar day and night included"
-     }
+     },
+     "detailOnly": true
     }
    ]
   },
@@ -800,16 +800,16 @@
     "anchor": "Syke's depth areas on about 1,900 lakes in four shades"
    },
    "en": {
-    "name": "See how deep the water is",
-    "line": "Shades of blue show the depth of about {lakes} lakes in Finland. The sea has its depths, fairways and sea marks, there and far beyond.",
+    "name": "Lakes, rivers and the sea",
+    "line": "How deep is it there, and where do the boats go? Shades of blue show the depth of about {lakes} lakes in Finland. At sea you see the depths, the fairways and the sea marks, in Finland and far beyond.",
     "link": {
      "page": "/guides/paddling-route",
      "text": "Guide: plan a paddling route"
     }
    },
    "fi": {
-    "name": "Näet, miten syvää on",
-    "line": "Noin {lakes} suomalaisen järven syvyys näkyy sinisen sävyinä. Merellä näet syvyydet, väylät ja merimerkit, myös kaukana Suomen rajojen ulkopuolella.",
+    "name": "Järvet, joet ja meri",
+    "line": "Miten syvää tuolla on, ja missä veneet kulkevat? Noin {lakes} suomalaisen järven syvyys näkyy kartalla sinisen sävyinä. Merellä näkyvät syvyydet, väylät ja merimerkit, myös kaukana Suomen ulkopuolella.",
     "link": {
      "page": "/oppaat/melontareitti",
      "text": "Opas: suunnittele melontareitti"
@@ -819,11 +819,11 @@
     {
      "en": {
       "sell": "Route styles on water",
-      "exact": "Sheltered, near the shore or straight across: the choice is yours in a kayak, a canoe or on a SUP"
+      "exact": "You can ask for a route that keeps near the shore, stays sheltered from the wind or goes straight across open water."
      },
      "fi": {
       "sell": "Reittityylit vesillä",
-      "exact": "Suojassa, rannan lähellä tai suoraan yli: valitse itse, miten kuljet kajakilla, kanootilla tai SUP-laudalla"
+      "exact": "Voit pyytää reittiä, joka pysyy lähellä rantaa, kulkee tuulelta suojassa tai menee suoraan selän yli."
      },
      "proof": {
       "readme": "Water routes",
@@ -833,11 +833,11 @@
     {
      "en": {
       "sell": "Sea marks",
-      "exact": "Fairways, buoys, lights and their sectors, and a tap tells more about each"
+      "exact": "Fairways, buoys and lights are on the map, and in Finland a tap tells you more about each of them."
      },
      "fi": {
       "sell": "Merimerkit",
-      "exact": "Väylät, poijut, loistot ja niiden sektorit, ja napautus kertoo kustakin lisää"
+      "exact": "Kartalla näkyvät väylät, poijut ja loistot, ja Suomessa niistä saa napauttamalla lisätietoa."
      },
      "proof": {
       "readme": "Water routes",
@@ -846,12 +846,12 @@
     },
     {
      "en": {
-      "sell": "Who else is on the water",
-      "exact": "Ships on the map where they are right now"
+      "sell": "Ships nearby",
+      "exact": "In the northern Baltic you see the ships where they are right now, and a tap tells you a ship’s name, speed and destination."
      },
      "fi": {
-      "sell": "Kuka muu on vesillä",
-      "exact": "Laivat kartalla siinä, missä ne nyt kulkevat"
+      "sell": "Lähistön laivat",
+      "exact": "Pohjoisella Itämerellä näet, missä laivat juuri nyt kulkevat, ja napauttamalla saat selville laivan nimen, nopeuden ja määränpään."
      },
      "proof": {
       "readme": "Water routes",
@@ -861,11 +861,11 @@
     {
      "en": {
       "sell": "Portages and locks",
-      "exact": "Carries round dams and rapids, and the locks you can paddle through"
+      "exact": "The route carries round dams and rapids, and goes through locks by water."
      },
      "fi": {
       "sell": "Kantotaipaleet ja sulut",
-      "exact": "Kantomatkat patojen ja koskien ohi sekä sulut, joista pääsee melomalla läpi"
+      "exact": "Padot ja kosket reitti ohittaa maitse, mutta sulkujen läpi se kulkee vesitse."
      },
      "proof": {
       "readme": "Water routes",
@@ -873,64 +873,64 @@
      }
     },
     {
-     "detailOnly": true,
      "en": {
       "sell": "Waves on your route",
-      "exact": "Worked out from the wind and how much open water it blows over."
+      "exact": "Polku estimates the waves from the wind and from how much open water it has blown over. Alerts tells you where they may be too rough for your kayak, canoe or SUP."
      },
      "fi": {
-      "sell": "Aallot reitillä",
-      "exact": "Arvio tuulesta ja siitä, miten pitkän matkan se puhaltaa avoveden yli."
+      "sell": "Aallokko reitillä",
+      "exact": "Polku arvioi aallokon tuulesta ja siitä, miten pitkän matkan se on puhaltanut avovettä pitkin. Huomiot kertoo, missä aallot voivat olla kajakille, kanootille tai SUP-laudalle liikaa."
      },
      "proof": {
       "readme": "Water routes",
       "anchor": "Wave estimates use the length of open water upwind"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
       "sell": "Shallow water",
-      "exact": "On the lakes that have been surveyed, the route keeps off water under half a metre deep when the way round is short."
+      "exact": "On the lakes that have been surveyed, the route keeps off water less than half a metre deep when the way round is short. You can also have the shallows highlighted on the map."
      },
      "fi": {
-      "sell": "Matala vesi",
-      "exact": "Luodatuilla järvillä reitti pysyy poissa alle puolen metrin vedestä, kun kiertotie on lyhyt."
+      "sell": "Matalikot",
+      "exact": "Luodatuilla järvillä reitti välttää alle puolen metrin vettä, kun kiertotie on lyhyt. Matalikot saa myös korostettua kartalle."
      },
      "proof": {
       "readme": "Water routes",
       "anchor": "they keep off water its soundings found under half a metre deep"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
+     "en": {
+      "sell": "River flow",
+      "exact": "If there’s a measuring station on the river near your route, you see how much water is flowing. In Finland and Sweden Polku also tells you whether that’s high, normal or low for the date."
+     },
+     "fi": {
+      "sell": "Joen virtaama",
+      "exact": "Jos joella on mittausasema reittisi lähellä, näet, paljonko vettä siinä virtaa. Suomessa ja Ruotsissa Polku kertoo myös, onko virtaama ajankohtaan nähden suuri, tavallinen vai pieni."
+     },
+     "proof": {
+      "readme": "Route planning",
+      "anchor": "one says how much water flows there and whether that's high, normal or low for the date"
+     },
+     "detailOnly": true
+    },
+    {
      "en": {
       "sell": "Swimming across a fairway",
-      "exact": "Alerts tells a swimmer about every boat fairway on the way."
+      "exact": "If you’re swimming, Alerts tells you about every boat fairway you’d cross."
      },
      "fi": {
       "sell": "Uinti väylän yli",
-      "exact": "Huomiot kertoo uimarille jokaisesta veneväylästä matkan varrella."
+      "exact": "Uimarille Huomiot kertoo jokaisesta veneväylästä, jonka reitti ylittää."
      },
      "proof": {
       "readme": "Water routes",
       "anchor": "warns a swimmer at every boat fairway crossing"
-     }
-    },
-    {
-     "detailOnly": true,
-     "en": {
-      "sell": "A ship’s details",
-      "exact": "Tap a ship for its name, speed, course and destination, or let the map follow it."
      },
-     "fi": {
-      "sell": "Laivan tiedot",
-      "exact": "Napauta laivaa, niin näet sen nimen, nopeuden, kurssin ja määränpään. Kartta voi myös seurata sitä."
-     },
-     "proof": {
-      "readme": "Water routes",
-      "anchor": "Select a vessel for its name, type, speed, course, destination and position age"
-     }
+     "detailOnly": true
     }
    ]
   },
@@ -942,22 +942,22 @@
     "anchor": "Polku generates three loops to compare"
    },
    "en": {
-    "name": "Let Polku suggest a route",
-    "line": "Say how far or how long, and which way. You get three routes to compare: round trips, or one way to somewhere else."
+    "name": "Ask Polku for a route",
+    "line": "If you haven’t got a particular destination in mind, Polku can suggest something. Say how far or how long you want to go and which way, and you get three routes to compare. They can come back to where you started or end somewhere else."
    },
    "fi": {
-    "name": "Anna Polun ehdottaa reittiä",
-    "line": "Kerro matka tai aika ja suunta, niin saat kolme reittiä vertailtavaksi: lenkkejä takaisin lähtöpaikkaan tai reittejä yhteen suuntaan."
+    "name": "Pyydä reittiehdotuksia",
+    "line": "Jos mielessä ei ole vielä mitään tiettyä määränpäätä, Polku voi ehdottaa jotakin. Kerro, miten pitkälle tai kauanko haluat kulkea ja mihin suuntaan, niin saat kolme reittiä vertailtavaksi. Ne voivat palata lähtöpaikkaan tai päättyä jonnekin muualle."
    },
    "items": [
     {
      "en": {
       "sell": "Start into the wind",
-      "exact": "Into the wind first, so it helps you home"
+      "exact": "On a bike ride you can start into the wind, so that it helps you on the way home."
      },
      "fi": {
       "sell": "Alkuun vastatuuleen",
-      "exact": "Ensin vastatuuleen, niin myötätuuli auttaa kotimatkalla"
+      "exact": "Pyörälenkillä voi lähteä ensin vastatuuleen, jolloin myötätuuli auttaa kotimatkalla."
      },
      "proof": {
       "readme": "Route planning",
@@ -967,11 +967,11 @@
     {
      "en": {
       "sell": "By way of a café",
-      "exact": "Through a place you tap on the map, such as a café or a lookout"
+      "exact": "You can also have the route go through a place you pick on the map, such as a café or a lookout."
      },
      "fi": {
       "sell": "Kahvilan kautta",
-      "exact": "Kartalta valitsemasi paikan kautta, vaikka kahvilan tai näköalapaikan"
+      "exact": "Reitin voi myös ohjata kartalta valitsemasi paikan kautta, vaikka kahvilan tai näköalapaikan."
      },
      "proof": {
       "readme": "Route planning",
@@ -980,12 +980,12 @@
     },
     {
      "en": {
-      "sell": "New to you",
-      "exact": "On trails and roads that are new to you: Polku reads your own activities, and they stay on your device"
+      "sell": "New trails for you",
+      "exact": "If you add your own activities to Polku, it can suggest trails and roads you haven’t been along yet."
      },
      "fi": {
-      "sell": "Uusia polkuja sinulle",
-      "exact": "Teitä ja polkuja, joilla et ole vielä käynyt: Polku lukee omat lenkkisi, ja ne pysyvät laitteellasi"
+      "sell": "Sinulle uusia polkuja",
+      "exact": "Jos lisäät Polkuun omat lenkkisi, se voi ehdottaa polkuja ja teitä, joilla et ole vielä käynyt."
      },
      "proof": {
       "readme": "Route planning",
@@ -995,11 +995,11 @@
     {
      "en": {
       "sell": "Round trips on the water",
-      "exact": "On the water too, along the shore or round the lake"
+      "exact": "Round trips work on the water too, for example along the shore or round a lake."
      },
      "fi": {
       "sell": "Lenkit vesillä",
-      "exact": "Myös vesillä, rantaa pitkin tai järven ympäri"
+      "exact": "Lenkkejä saa myös vesille, esimerkiksi rantaa pitkin tai järven ympäri."
      },
      "proof": {
       "readme": "Route planning",
@@ -1007,49 +1007,34 @@
      }
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "Compare the three",
-      "exact": "By distance, time, climb, share of trails and what you’d go along twice."
+      "sell": "Three to compare",
+      "exact": "You can compare the suggestions by distance, time, climbing, how much of them is trail and how much you’d go along twice. If none of them feels right, ask for more."
      },
      "fi": {
-      "sell": "Vertaile kolmea",
-      "exact": "Matka, aika, nousu, polkujen osuus ja kahteen kertaan kuljettavat pätkät."
+      "sell": "Kolmen vertailu",
+      "exact": "Ehdotuksia voi vertailla matkan, ajan, nousun, polkujen osuuden ja kahteen kertaan kuljettavien pätkien mukaan. Jos mikään ei tunnu sopivalta, pyydä lisää."
      },
      "proof": {
       "readme": "Route planning",
       "anchor": "three loops to compare by distance, time, climbing, trail share, repeated stretches"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
-     "en": {
-      "sell": "By ferry too",
-      "exact": "A round trip by bike or on foot can cross by a ferry that carries cars. The suggestion says that its timetable isn’t checked."
-     },
-     "fi": {
-      "sell": "Myös lautalla",
-      "exact": "Pyörä- tai jalkalenkki voi ylittää vesistön lautalla, joka kuljettaa autoja. Ehdotus kertoo, ettei aikataulua ole tarkistettu."
-     },
-     "proof": {
-      "readme": "Route planning",
-      "anchor": "turned down unless OpenStreetMap says the ferry carries cars"
-     }
-    },
-    {
-     "detailOnly": true,
      "en": {
       "sell": "Where you’ve been",
-      "exact": "Add your activities as GPX, FIT or TCX files, or the whole zip from Strava or Garmin, and see the trails and roads you haven’t been along yet. They stay on your device."
+      "exact": "Add your activities as GPX, FIT or TCX files, or as the whole zip you get from Strava or Garmin, and the map shows where you’ve been and which trails you haven’t tried yet. They stay on your device."
      },
      "fi": {
       "sell": "Missä olen käynyt",
-      "exact": "Tuo lenkkisi GPX-, FIT- tai TCX-tiedostoina tai Stravan tai Garminin zip-pakettina, niin näet, millä teillä ja poluilla et ole vielä käynyt. Ne pysyvät laitteellasi."
+      "exact": "Lisää lenkkisi GPX-, FIT- tai TCX-tiedostoina tai koko siinä zip-paketissa, jonka saat Stravasta tai Garminilta, niin näet kartalta, missä olet käynyt ja mitkä polut ovat vielä kokeilematta. Tiedot pysyvät laitteellasi."
      },
      "proof": {
       "readme": "Route planning",
       "anchor": "Where you've been reads your own activities from Strava's or Garmin's zip, or from GPX, FIT and TCX files, and keeps them on your device"
-     }
+     },
+     "detailOnly": true
     }
    ]
   }
@@ -1065,12 +1050,12 @@
    "items": [
     {
      "en": {
-      "sell": "What the weather services warn about",
-      "exact": "Official weather warnings in Finland, Sweden, Norway, Germany, Austria, France, Ireland, Canada and the United States"
+      "sell": "Weather warnings",
+      "exact": "You see the official weather warnings on your way in Finland, Sweden, Norway, Germany, Austria, France, Ireland, Canada and the United States."
      },
      "fi": {
-      "sell": "Mistä ilmatieteen laitokset varoittavat",
-      "exact": "Viralliset säävaroitukset Suomessa, Ruotsissa, Norjassa, Saksassa, Itävallassa, Ranskassa, Irlannissa, Kanadassa ja Yhdysvalloissa"
+      "sell": "Säävaroitukset",
+      "exact": "Näet reittisi viralliset säävaroitukset Suomessa, Ruotsissa, Norjassa, Saksassa, Itävallassa, Ranskassa, Irlannissa, Kanadassa ja Yhdysvalloissa."
      },
      "proof": {
       "readme": "Weather and conditions",
@@ -1079,12 +1064,12 @@
     },
     {
      "en": {
-      "sell": "Traffic and roads",
-      "exact": "Busy roads, road works, accidents and slippery roads"
+      "sell": "Roads and traffic",
+      "exact": "Alerts warns you about busy roads, and in Finland also about road works, accidents and slippery surfaces."
      },
      "fi": {
       "sell": "Tiet ja liikenne",
-      "exact": "Vilkkaat tiet, tietyöt, onnettomuudet ja liukkaat tiet"
+      "exact": "Huomiot varoittaa vilkkaista teistä, Suomessa myös tietöistä, onnettomuuksista ja liukkaudesta."
      },
      "proof": {
       "readme": "Weather and conditions",
@@ -1093,12 +1078,12 @@
     },
     {
      "en": {
-      "sell": "Closed for wildlife",
-      "exact": "Areas closed for nesting birds and other wildlife in Switzerland, Norway and Sweden, on the day you’re there. They’re on the map too"
+      "sell": "Areas closed for wildlife",
+      "exact": "In Switzerland, Norway and Sweden you see if an area is closed for nesting birds or other wildlife on the day you’re there."
      },
      "fi": {
-      "sell": "Suljettu eläinten takia",
-      "exact": "Lintujen pesinnän ja muiden eläinten takia suljetut alueet Sveitsissä, Norjassa ja Ruotsissa sinä päivänä, kun olet paikalla. Näet ne myös kartalta"
+      "sell": "Eläinten takia suljetut alueet",
+      "exact": "Sveitsissä, Norjassa ja Ruotsissa näet, jos jokin alue on suljettu juuri sinä päivänä lintujen pesinnän tai muiden eläinten takia."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -1108,11 +1093,11 @@
     {
      "en": {
       "sell": "Dark stretches",
-      "exact": "How much of the trip is in the dark, and how much of that is lit"
+      "exact": "If part of the trip is after dark, you see how much of it, and how much of that is lit."
      },
      "fi": {
       "sell": "Pimeät osuudet",
-      "exact": "Kuinka iso osa matkasta on pimeällä ja paljonko siitä on valaistu"
+      "exact": "Jos osa retkestä osuu pimeään, näet, kuinka paljon sitä on ja mikä osa siitä on valaistu."
      },
      "proof": {
       "readme": "Weather and conditions",
@@ -1121,62 +1106,62 @@
     },
     {
      "en": {
-      "sell": "What isn’t known",
-      "exact": "What couldn’t be checked, and why"
+      "sell": "What couldn’t be checked",
+      "exact": "Alerts also tells you what it couldn’t check, and why."
      },
      "fi": {
-      "sell": "Mitä ei tiedetä",
-      "exact": "Mitä ei saatu tarkistettua, ja miksi"
+      "sell": "Mitä ei voitu tarkistaa",
+      "exact": "Huomiot kertoo myös, mitä se ei voinut tarkistaa ja miksi."
      },
      "proof": {
       "readme": "Weather and conditions",
-      "anchor": "Not checked"
+      "anchor": "Not checked for a source that didn't answer"
      }
     },
     {
-     "detailOnly": true,
      "en": {
       "sell": "Steep and technical parts",
-      "exact": "Steep climbs and descents, steps and technical trails."
+      "exact": "You know in advance about steep climbs and descents, steps, technical trails and paths where bikes aren’t allowed."
      },
      "fi": {
       "sell": "Jyrkät ja tekniset kohdat",
-      "exact": "Jyrkät nousut ja laskut, portaat ja tekniset polut."
+      "exact": "Jyrkistä nousuista ja laskuista, portaista, teknisistä poluista ja pyöräilykielloista tiedät jo etukäteen."
      },
      "proof": {
       "readme": "Weather and conditions",
       "anchor": "Check raises steep climbs"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "Mapped or estimated",
-      "exact": "How much of the route has its surface mapped, how much is an estimate and how much nobody knows."
+      "sell": "Known and estimated surfaces",
+      "exact": "Nobody has mapped the surface of every path. You see how much of your route’s surface is on the map, how much Polku has estimated and how much nobody knows."
      },
      "fi": {
-      "sell": "Tiedossa vai arvio",
-      "exact": "Kuinka paljon reitin pinnasta on kartoitettu, paljonko on arviota ja paljonko ei tiedetä."
+      "sell": "Pinta: tiedossa vai arvio",
+      "exact": "Kaikkien polkujen pintaa ei ole kartoitettu. Näet, miltä osin reitin pinta on kartalla, miltä osin se on Polun arvio ja mistä ei ole tietoa."
      },
      "proof": {
       "readme": "Route planning",
       "anchor": "Check's Surface data says how much of the route has a surface mapped"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "Legs with no route",
-      "exact": "If a leg can’t be routed, it’s a dashed straight line and Alerts says why."
+      "sell": "Legs without a route",
+      "exact": "If Polku can’t find a way for some part of the route, it draws a dashed straight line there, and Alerts tells you why."
      },
      "fi": {
-      "sell": "Osuudet, joille ei löydy reittiä",
-      "exact": "Jos osuudelle ei löydy reittiä, se on suora katkoviiva, ja Huomiot kertoo syyn."
+      "sell": "Osuudet ilman reittiä",
+      "exact": "Jos jollekin osuudelle ei löydy reittiä, Polku piirtää siihen suoran katkoviivan ja kertoo Huomioissa, mistä se johtuu."
      },
      "proof": {
       "readme": "Route planning",
       "anchor": "A leg neither can route is drawn as a dashed straight line"
-     }
+     },
+     "detailOnly": true
     }
    ]
   },
@@ -1191,11 +1176,11 @@
     {
      "en": {
       "sell": "Marked routes near you",
-      "exact": "The official routes near you on one list: {marked_route_kinds} kinds in Finland, from nature trails to ski tracks"
+      "exact": "You get the official routes near you on one list, in Finland {marked_route_kinds} kinds from nature trails to ski tracks."
      },
      "fi": {
       "sell": "Merkityt reitit lähellä",
-      "exact": "Lähistön viralliset reitit yhtenä listana: Suomessa {marked_route_kinds} reittityyppiä luontopoluista hiihtolatuihin"
+      "exact": "Näet lähistön viralliset reitit yhtenä luettelona, Suomessa {marked_route_kinds} reittityyppiä luontopoluista hiihtolatuihin."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -1204,12 +1189,12 @@
     },
     {
      "en": {
-      "sell": "Follow an official route",
-      "exact": "Follow one on its recorded line, or add it to your own route"
+      "sell": "Follow a marked route",
+      "exact": "You can follow an official route just as it is, or make it part of your own."
      },
      "fi": {
-      "sell": "Seuraa niitä",
-      "exact": "Seuraa reittiä sen virallista linjausta pitkin tai liitä se omaan reittiisi"
+      "sell": "Merkityn reitin seuraaminen",
+      "exact": "Virallista reittiä voi seurata sellaisenaan tai liittää osaksi omaa reittiä."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -1218,12 +1203,12 @@
     },
     {
      "en": {
-      "sell": "Where to stop",
-      "exact": "Lean-tos, huts, campfire sites and landing places"
+      "sell": "Lean-tos and huts",
+      "exact": "The map also shows good places to stop, such as lean-tos, huts, campfire sites and landing places."
      },
      "fi": {
-      "sell": "Mihin pysähtyä",
-      "exact": "Laavut, kodat, tulipaikat ja rantautumispaikat"
+      "sell": "Laavut ja tuvat",
+      "exact": "Kartalta löytyy myös paikkoja, joihin pysähtyä: laavuja, kotia, tulipaikkoja ja rantautumispaikkoja."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -1231,34 +1216,19 @@
      }
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "Places on the map",
-      "exact": "Campsites, shelters, picnic tables, drinking water, swimming spots, harbours, toilets and bike parking."
+      "sell": "Other places on the map",
+      "exact": "You can also find campsites, drinking water, swimming spots, toilets and bike parking. When you zoom in, shops, cafés, restaurants and pharmacies show up as well."
      },
      "fi": {
-      "sell": "Paikat kartalla",
-      "exact": "Leirintäalueet, laavut, taukopaikat, juomavesi, uimapaikat, satamat, vessat ja pyöräparkit."
+      "sell": "Muut paikat kartalla",
+      "exact": "Kartalta voi etsiä myös leirintäalueita, juomavettä, uimapaikkoja, vessoja ja pyöräparkkeja. Lähempää näkyvät kaupat, kahvilat, ravintolat ja apteekitkin."
      },
      "proof": {
       "readme": "Maps and trails",
       "anchor": "OSM outdoor places shows campsites"
-     }
-    },
-    {
-     "detailOnly": true,
-     "en": {
-      "sell": "Shops and food",
-      "exact": "Shops, cafés, restaurants, bars and pharmacies."
      },
-     "fi": {
-      "sell": "Kaupat ja ruoka",
-      "exact": "Kaupat, kahvilat, ravintolat, baarit ja apteekit."
-     },
-     "proof": {
-      "readme": "Maps and trails",
-      "anchor": "shows shops, cafés, restaurants, bars and pharmacies"
-     }
+     "detailOnly": true
     }
    ]
   },
@@ -1272,12 +1242,12 @@
    "items": [
     {
      "en": {
-      "sell": "Where to go in winter",
-      "exact": "Ploughed paths, ski tracks, skating and snowmobile routes"
+      "sell": "Winter ways",
+      "exact": "You see which paths are ploughed, and where the ski tracks, skating routes and snowmobile routes go."
      },
      "fi": {
-      "sell": "Missä talvella kuljetaan",
-      "exact": "Auratut reitit, ladut, luistelureitit ja moottorikelkkareitit"
+      "sell": "Talven reitit",
+      "exact": "Kartalta näkee, mitkä väylät aurataan ja missä kulkevat ladut, luistelureitit ja moottorikelkkareitit."
      },
      "proof": {
       "readme": "Weather and conditions",
@@ -1286,12 +1256,12 @@
     },
     {
      "en": {
-      "sell": "Snow",
-      "exact": "Snow depth, and the Finnish Meteorological Institute’s measurements"
+      "sell": "Snow depth",
+      "exact": "You can check how deep the snow is, from the forecast and from the Finnish Meteorological Institute’s measurements."
      },
      "fi": {
-      "sell": "Lumi",
-      "exact": "Lumensyvyys ja Ilmatieteen laitoksen lumimittaukset"
+      "sell": "Lumen syvyys",
+      "exact": "Lumen syvyyden voi katsoa sekä ennusteesta että Ilmatieteen laitoksen mittauksista."
      },
      "proof": {
       "readme": "Weather and conditions",
@@ -1301,11 +1271,11 @@
     {
      "en": {
       "sell": "Ice",
-      "exact": "Sea-ice charts, ice roads and warnings of thin ice"
+      "exact": "You can look at the sea ice and the ice roads, and Alerts warns you about thin ice."
      },
      "fi": {
       "sell": "Jää",
-      "exact": "Merijääkartat, jäätiet ja varoitukset heikoista jäistä"
+      "exact": "Kartalta näkee merijään ja jäätiet, ja Huomiot varoittaa heikoista jäistä."
      },
      "proof": {
       "readme": "Weather and conditions",
@@ -1313,68 +1283,68 @@
      }
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "Avalanche danger",
-      "exact": "The day’s highest avalanche danger level in Europe’s forecast regions."
+      "sell": "Snow on your way",
+      "exact": "Snow slows you down, and Polku counts that in your travel time. New snow in the forecast turns the landscape white on the map too."
      },
      "fi": {
-      "sell": "Lumivyöryvaara",
-      "exact": "Päivän korkein lumivyöryvaaran taso Euroopan ennustealueilla."
-     },
-     "proof": {
-      "readme": "Weather and conditions",
-      "anchor": "Avalanche danger shows the day’s highest reported level in European forecast regions"
-     }
-    },
-    {
-     "detailOnly": true,
-     "en": {
-      "sell": "Snow in your times",
-      "exact": "Snow slows you down, and your times count it."
-     },
-     "fi": {
-      "sell": "Lumi matka-ajassa",
-      "exact": "Lumi hidastaa matkaa, ja se lasketaan mukaan aikoihin."
+      "sell": "Lumi matkalla",
+      "exact": "Lumi hidastaa matkantekoa, ja Polku ottaa sen huomioon matka-ajassa. Ennusteen uusi lumi valkaisee maiseman kartallakin."
      },
      "proof": {
       "readme": "Weather and conditions",
       "anchor": "Route time estimates allow for snow"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "Snow on the hills",
-      "exact": "The forecast’s new snow whitens the map, in 3D too."
+      "sell": "Avalanche danger",
+      "exact": "In Europe’s forecast regions you see the day’s avalanche danger, and closer up the slopes the bulletin warns about. The bulletin is for a whole region, so judging a single slope is always up to you."
      },
      "fi": {
-      "sell": "Lumi maisemassa",
-      "exact": "Ennusteen uusi lumi valkaisee kartan, myös 3D:nä."
+      "sell": "Lumivyöryvaara",
+      "exact": "Euroopan ennustealueilla näet päivän lumivyöryvaaran ja lähempää myös rinteet, joista tiedote varoittaa. Tiedote koskee koko aluetta, joten yksittäinen rinne on aina arvioitava itse."
      },
      "proof": {
       "readme": "Weather and conditions",
-      "anchor": "Fresh forecast snow whitens the ground in 2D and 3D"
-     }
+      "anchor": "Avalanche danger shows the day’s highest reported level in European forecast regions"
+     },
+     "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "Pistes, lifts and mountain huts",
+      "exact": "Pistes, lifts, ski touring routes and mountain huts are on the map all over the world."
+     },
+     "fi": {
+      "sell": "Rinteet, hissit ja vuoristomajat",
+      "exact": "Laskettelurinteet, hissit, hiihtovaellusreitit ja vuoristomajat löytyvät kartalta kaikkialta maailmasta."
+     },
+     "proof": {
+      "readme": "Weather and conditions",
+      "anchor": "shows downhill pistes by difficulty, lifts, Nordic tracks and ski touring routes"
+     },
+     "detailOnly": true
     }
    ]
   },
   {
    "en": {
-    "name": "With no signal"
+    "name": "Without a connection"
    },
    "fi": {
-    "name": "Ilman kenttää"
+    "name": "Ilman verkkoa"
    },
    "items": [
     {
      "en": {
       "sell": "Along your route",
-      "exact": "Save the map, the terrain and the forecast along your route, and see the size first"
+      "exact": "You can save the map, the terrain and the forecast along your route, and you see the size of the download first."
      },
      "fi": {
       "sell": "Reitin varrelta",
-      "exact": "Tallenna reitin varren kartat, maasto ja sääennuste. Näet latauksen koon etukäteen"
+      "exact": "Reitin varren kartan, maaston ja sääennusteen voi tallentaa laitteelle, ja latauksen koon näkee etukäteen."
      },
      "proof": {
       "readme": "Offline and sharing",
@@ -1384,11 +1354,11 @@
     {
      "en": {
       "sell": "A whole region",
-      "exact": "Or save a whole region, or all of Finland"
+      "exact": "If you don’t know yet where you’ll go, you can save a whole region, or even all of Finland."
      },
      "fi": {
-      "sell": "Koko alue",
-      "exact": "Tallenna halutessasi kokonainen alue tai koko Suomi"
+      "sell": "Kokonaiset alueet",
+      "exact": "Jos reitti ei ole vielä selvillä, voit tallentaa kokonaisen alueen tai vaikka koko Suomen."
      },
      "proof": {
       "readme": "Offline and sharing",
@@ -1397,26 +1367,26 @@
     },
     {
      "en": {
-      "sell": "Routes too",
-      "exact": "Plan routes offline too: all of Finland’s routing data is {fi_routing_mb} MB"
+      "sell": "New routes too",
+      "exact": "With the routing data saved you can plan new routes offline as well, and for all of Finland it’s {fi_routing_mb} MB."
      },
      "fi": {
-      "sell": "Myös reitit",
-      "exact": "Suunnittele reittejä myös ilman verkkoa: koko Suomen reititysaineisto on {fi_routing_mb} Mt"
+      "sell": "Myös uudet reitit",
+      "exact": "Kun reititysaineisto on tallessa, uusiakin reittejä voi suunnitella ilman verkkoa, ja koko Suomen aineisto on {fi_routing_mb} Mt."
      },
      "proof": {
       "readme": "Offline and sharing",
-      "anchor": "all of Finland"
+      "anchor": "all of Finland's terrain about 2.6 GB, its routing data about 127 MB"
      }
     },
     {
      "en": {
-      "sell": "Try it at home",
-      "exact": "Check before you leave what works without a connection"
+      "sell": "A test at home",
+      "exact": "Before you leave, you can try at home what you’ll have when there’s no signal."
      },
      "fi": {
-      "sell": "Kokeile kotona",
-      "exact": "Tarkista ennen lähtöä, mitä sinulla on käytössä ilman verkkoa"
+      "sell": "Kokeilu kotona",
+      "exact": "Ennen lähtöä voit kokeilla kotona, mitä sinulla on käytössä, kun kenttää ei ole."
      },
      "proof": {
       "readme": "Offline and sharing",
@@ -1424,34 +1394,34 @@
      }
     },
     {
-     "detailOnly": true,
      "en": {
       "sell": "Official maps offline",
-      "exact": "Keep the official maps of Norway, France, Austria, Germany, Spain, the United States, Queensland and Tasmania on your device."
+      "exact": "You can also keep the official maps of Norway, France, Austria, Germany, Spain, the United States, Queensland and Tasmania on your device."
      },
      "fi": {
-      "sell": "Viralliset kartat ilman verkkoa",
-      "exact": "Tallenna laitteellesi Norjan, Ranskan, Itävallan, Saksan, Espanjan, Yhdysvaltojen, Queenslandin ja Tasmanian viralliset kartat."
+      "sell": "Viralliset kartat mukaan",
+      "exact": "Laitteelle voi tallentaa myös Norjan, Ranskan, Itävallan, Saksan, Espanjan, Yhdysvaltojen, Queenslandin ja Tasmanian viralliset kartat."
      },
      "proof": {
       "readme": "Offline and sharing",
       "anchor": "the official maps of Germany, Spain, Queensland and Tasmania"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "Pause a download",
-      "exact": "Stop a big one and go on later, also after a reload."
+      "sell": "Pausing a download",
+      "exact": "You can pause a big download and go on with it later, even if you’ve reloaded the page in between."
      },
      "fi": {
-      "sell": "Keskeytä lataus",
-      "exact": "Keskeytä iso lataus ja jatka myöhemmin, myös sivun uudelleenlatauksen jälkeen."
+      "sell": "Latauksen keskeytys",
+      "exact": "Ison latauksen voi keskeyttää ja jatkaa sitä myöhemmin, vaikka sivun olisi välillä ladannut uudelleen."
      },
      "proof": {
       "readme": "Offline and sharing",
       "anchor": "A download can be paused and resumed, after a reload too"
-     }
+     },
+     "detailOnly": true
     }
    ]
   },
@@ -1466,11 +1436,11 @@
     {
      "en": {
       "sell": "Your routes",
-      "exact": "A picture of each of your routes, and the last ten you drew and forgot to save"
+      "exact": "You see a picture of every route you’ve saved, and the last ten you drew but didn’t save are kept as well."
      },
      "fi": {
       "sell": "Omat reitit",
-      "exact": "Jokaisesta reitistäsi kuva, ja tallessa ovat myös viimeiset kymmenen, jotka unohdit tallentaa"
+      "exact": "Jokaisesta tallentamastasi reitistä on kuva, ja tallessa ovat myös viimeiset kymmenen, jotka jäivät tallentamatta."
      },
      "proof": {
       "readme": "Offline and sharing",
@@ -1480,25 +1450,25 @@
     {
      "en": {
       "sell": "A link to share",
-      "exact": "A link opens your route, or a single spot, for anyone"
+      "exact": "Send a friend a link, and they get your route with its departure time, or just a single spot, on their own map."
      },
      "fi": {
       "sell": "Linkki kaverille",
-      "exact": "Linkistä kuka tahansa saa auki reittisi tai yksittäisen paikan"
+      "exact": "Lähetä kaverille linkki, niin hän saa kartalleen reittisi lähtöaikoineen tai vaikka vain yhden paikan."
      },
      "proof": {
       "readme": "Offline and sharing",
-      "anchor": "shared with a link"
+      "anchor": "A share link carries when you leave, once it's set"
      }
     },
     {
      "en": {
       "sell": "To your watch or bike computer",
-      "exact": "Pick your watch or bike computer, and Polku makes the file it takes: Garmin, Wahoo, Suunto, COROS, Polar, Karoo or Strava"
+      "exact": "Pick your watch or bike computer, and Polku makes a file that suits it, whether it’s a Garmin, Wahoo, Suunto, COROS, Polar or Karoo."
      },
      "fi": {
       "sell": "Kelloon tai pyörätietokoneeseen",
-      "exact": "Valitse kellosi tai pyörätietokoneesi, niin Polku tekee sille sopivan tiedoston: Garmin, Wahoo, Suunto, COROS, Polar, Karoo tai Strava"
+      "exact": "Valitse kellosi tai pyörätietokoneesi, niin Polku tekee sille sopivan tiedoston, oli se sitten Garmin, Wahoo, Suunto, COROS, Polar tai Karoo."
      },
      "proof": {
       "readme": "Offline and sharing",
@@ -1508,91 +1478,106 @@
     {
      "en": {
       "sell": "Files from other apps",
-      "exact": "Open a GPX, KML, FIT or TCX file as your route. From several GPX or KML files, pick which tracks to keep"
+      "exact": "You can open GPX, KML, FIT and TCX files from other apps, and several GPX or KML files at once."
      },
      "fi": {
-      "sell": "Tiedostot muista sovelluksista",
-      "exact": "Avaa GPX-, KML-, FIT- tai TCX-tiedosto reittinä. Jos GPX- tai KML-tiedostoja on monta, valitse, mitkä jäljet säilytät"
+      "sell": "Muiden sovellusten tiedostot",
+      "exact": "Muiden sovellusten GPX-, KML-, FIT- ja TCX-tiedostot avautuvat reitteinä, ja GPX- ja KML-tiedostoja voi avata monta kerralla."
      },
      "proof": {
       "readme": "Route planning",
-      "anchor": "a GPX, KML, FIT or TCX file; from several GPX or KML files at once, or one with several tracks, you choose which to save as routes"
+      "anchor": "a GPX, KML, FIT or TCX file; from several GPX or KML files at once"
      }
     },
     {
-     "detailOnly": true,
-     "en": {
-      "sell": "Earlier versions",
-      "exact": "Changed your mind? Go back to the original or to one of up to five earlier versions."
-     },
-     "fi": {
-      "sell": "Aiemmat versiot",
-      "exact": "Muutitko mielesi? Pääset takaisin alkuperäiseen tai johonkin viidestä aiemmasta versiosta."
-     },
-     "proof": {
-      "readme": "Offline and sharing",
-      "anchor": "every later change to it is saved as you go, with the original and up to five earlier versions kept to go back to"
-     }
-    },
-    {
-     "detailOnly": true,
-     "en": {
-      "sell": "Your departure goes along",
-      "exact": "The link has the time you leave, so whoever opens it sees the same weather."
-     },
-     "fi": {
-      "sell": "Lähtöaika kulkee mukana",
-      "exact": "Linkissä on lähtöaikasi, joten sen avaaja näkee saman sään."
-     },
-     "proof": {
-      "readme": "Offline and sharing",
-      "anchor": "A share link carries when you leave, once it's set"
-     }
-    },
-    {
-     "detailOnly": true,
      "en": {
       "sell": "The turns, by name",
-      "exact": "For Garmin, Suunto and Wahoo the turns go along, with the names of the streets and trails."
+      "exact": "The file for a Garmin, Suunto or Wahoo also has the turns, with the names of the streets and trails."
      },
      "fi": {
       "sell": "Käännökset nimineen",
-      "exact": "Garminiin, Suuntoon ja Wahoohon menevät myös käännökset katujen ja polkujen nimineen."
+      "exact": "Garminin, Suunnon ja Wahoon tiedostoissa ovat mukana myös käännökset katujen ja polkujen nimineen."
      },
      "proof": {
       "readme": "Offline and sharing",
       "anchor": "the file has the turns too, with the names of the streets and trails"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
+     "en": {
+      "sell": "A recording on the paths",
+      "exact": "You can put a track you’ve recorded with a watch on the paths it goes along, and then you see its surface as well."
+     },
+     "fi": {
+      "sell": "Tallennettu jälki poluille",
+      "exact": "Kellolla tallentamasi jäljen voi siirtää niille poluille, joita pitkin se kulkee, jolloin näet myös sen pinnan."
+     },
+     "proof": {
+      "readme": "Route planning",
+      "anchor": "as recorded or put on the paths and roads they go along"
+     },
+     "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "Earlier versions",
+      "exact": "If you change your mind about a saved route, you can go back to the original or to one of up to five earlier versions."
+     },
+     "fi": {
+      "sell": "Aiemmat versiot",
+      "exact": "Jos muutat mielesi tallennetusta reitistä, voit palata alkuperäiseen tai johonkin enintään viidestä aiemmasta versiosta."
+     },
+     "proof": {
+      "readme": "Offline and sharing",
+      "anchor": "every later change to it is saved as you go, with the original and up to five earlier versions kept to go back to"
+     },
+     "detailOnly": true
+    },
+    {
      "en": {
       "sell": "The whole plan in a file",
-      "exact": "A GPX file from Polku opens in Polku just as you made it: the stops, the sports, the areas to avoid and when you leave."
+      "exact": "A GPX file saved from Polku opens in Polku again just as you made it, with its stops, sports, areas to avoid and departure time. You can also move all your routes and settings to another device in one file."
      },
      "fi": {
       "sell": "Koko suunnitelma tiedostossa",
-      "exact": "Polusta tallennettu GPX-tiedosto aukeaa Polussa juuri sellaisena kuin sen teit: tauot, lajit, vältettävät alueet ja lähtöaika."
+      "exact": "Polusta tallennettu GPX-tiedosto avautuu Polussa juuri sellaisena kuin sen teit, taukoineen, lajeineen, vältettävine alueineen ja lähtöaikoineen. Kaikki reittisi ja asetuksesi voi myös siirtää toiselle laitteelle yhdessä tiedostossa."
      },
      "proof": {
       "readme": "Offline and sharing",
       "anchor": "it holds the whole plan, so someone who opens it in Polku gets the route as you made it"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "To another device",
-      "exact": "Put your routes and settings in one file and open it on another phone or computer."
+      "sell": "Example routes",
+      "exact": "If you’d like to see what a finished route looks like, open one of the four examples, such as the hike in Koli or the paddle in Helsinki."
      },
      "fi": {
-      "sell": "Toiselle laitteelle",
-      "exact": "Vie reittisi ja asetuksesi yhteen tiedostoon ja avaa se toisella puhelimella tai tietokoneella."
+      "sell": "Esimerkkireitit",
+      "exact": "Jos haluat ensin nähdä, millainen valmis reitti on, avaa jokin neljästä esimerkistä, vaikka vaellus Kolilla tai melonta Helsingissä."
      },
      "proof": {
       "readme": "Offline and sharing",
-      "anchor": "exports your routes, the route on the planner and your settings as one file"
-     }
+      "anchor": "has four finished routes to look at"
+     },
+     "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "Polku on your home screen",
+      "exact": "Polku works in the browser, but you can also install it with an icon of its own. On Android you can then open a route in it straight from another app."
+     },
+     "fi": {
+      "sell": "Polku aloitusnäytölle",
+      "exact": "Polku toimii selaimessa, mutta sen voi myös asentaa, jolloin se saa oman kuvakkeen. Androidissa reittitiedoston voi sen jälkeen jakaa Polkuun suoraan toisesta sovelluksesta."
+     },
+     "proof": {
+      "readme": "Offline and sharing",
+      "anchor": "Polku can be installed from the browser on a phone or a computer"
+     },
+     "detailOnly": true
     }
    ]
   },
@@ -1606,12 +1591,12 @@
    "items": [
     {
      "en": {
-      "sell": "In bright sunlight",
-      "exact": "High contrast: thicker trails, clearer buttons and darker words"
+      "sell": "High contrast",
+      "exact": "In bright sunlight you can have thicker trails, and buttons and texts that stand out more clearly."
      },
      "fi": {
-      "sell": "Kirkkaassa auringossa",
-      "exact": "Suuri kontrasti: paksummat polut, selvemmät painikkeet ja tummemmat tekstit"
+      "sell": "Suuri kontrasti",
+      "exact": "Kirkkaassa auringossa polut saa paksummiksi ja painikkeet ja tekstit selvemmiksi."
      },
      "proof": {
       "readme": "Route planning",
@@ -1620,47 +1605,61 @@
     },
     {
      "en": {
-      "sell": "In the dark",
-      "exact": "Dark panels and a night map"
+      "sell": "Dark colours",
+      "exact": "In the evening you can switch to dark panels and a night map."
      },
      "fi": {
-      "sell": "Pimeässä",
-      "exact": "Tummat paneelit ja yökartta"
+      "sell": "Tummat värit",
+      "exact": "Illalla voi vaihtaa tummat paneelit ja yökartan."
      },
      "proof": {
       "readme": "Maps and trails",
-      "anchor": "Night map"
+      "anchor": "a Night map in dark colours"
      }
     },
     {
-     "detailOnly": true,
      "en": {
-      "sell": "By keyboard",
-      "exact": "Move the map and draw a route without a mouse."
+      "sell": "Only the map",
+      "exact": "One press hides all the menus, and the whole screen is map."
+     },
+     "fi": {
+      "sell": "Vain kartta",
+      "exact": "Yksi painallus piilottaa kaikki valikot, jolloin koko näyttö on karttaa."
+     },
+     "proof": {
+      "readme": "Maps and trails",
+      "anchor": "hides the search, the buttons and the route's card with one press"
+     }
+    },
+    {
+     "en": {
+      "sell": "With the keyboard",
+      "exact": "You can move the map and draw a route with the keyboard alone."
      },
      "fi": {
       "sell": "Näppäimistöllä",
-      "exact": "Liikuta karttaa ja piirrä reitti ilman hiirtä."
+      "exact": "Karttaa voi liikuttaa ja reitin piirtää pelkällä näppäimistöllä."
      },
      "proof": {
       "readme": "Route planning",
       "anchor": "The same by keyboard: Tab to the map for a crosshair"
-     }
+     },
+     "detailOnly": true
     },
     {
-     "detailOnly": true,
      "en": {
       "sell": "Less motion",
-      "exact": "If your device is set to reduce motion, the weather on the map stands still."
+      "exact": "If you’ve asked for less motion in your device’s settings, the weather on the map stays still."
      },
      "fi": {
       "sell": "Vähemmän liikettä",
-      "exact": "Jos laitteesi on asetettu vähentämään liikettä, kartan sää pysyy paikallaan."
+      "exact": "Jos olet vähentänyt liikettä laitteesi asetuksista, kartan sää pysyy paikallaan."
      },
      "proof": {
       "readme": "Weather and conditions",
       "anchor": "with reduced motion they stay still"
-     }
+     },
+     "detailOnly": true
     }
    ]
   }
