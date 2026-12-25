@@ -16,7 +16,7 @@ steps:
   items:
     - shot: "vesi-kartta.webp"
       name: "Piirrä reitti rannasta alkaen"
-      line: "Valitse **Melonta** ja paina **Piirrä reitti**. Napauta vettä lähtörannan edustalla ja sitten paikkaa, johon olet menossa. Reitti kiertää maat, kaislikot, kivet ja matalikot ja vie patojen ja koskien ohi maitse."
+      line: "Valitse **Melonta** ja paina **Piirrä reitti**. Napauta vettä lähtörannan edustalla ja sitten paikkaa, johon olet menossa. Reitti kiertää saaret, niemet, kaislikot, kivet ja matalikot ja vie patojen ja koskien ohi maitse."
       items:
         - "Jos osut paikan kuvakkeeseen, sen kortti aukeaa: paina siitä **Aloita reitti tästä** tai **Lisää reittiin**"
         - "Aluksesi valitset lajin valikosta: merikajakki, kanootti tai SUP"
@@ -40,7 +40,7 @@ steps:
       name: "Valitse lähtöaika"
       line: "Paina reitin kortista lähtöaikaa ja sitten **Paras lähtöaika**. Jokainen palkki on yksi lähtöaika, ja mitä lyhyempi palkki, sitä parempi retki. Napauta palkkia, niin lähdet silloin."
       items:
-        - "**Perillä viimeistään…** laskee toisin päin, siitä milloin haluat olla perillä"
+        - "**Perillä viimeistään…** laskee lähtöajan toisin päin: siitä, milloin haluat olla perillä"
         - "Näet tuulen matkan varrella ja sen, paljonko siitä on vastatuulta"
         - "Näet myös tunnit, jolloin selän yli pääsee pienessä aallokossa"
       pins:

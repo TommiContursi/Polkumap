@@ -10,9 +10,9 @@ lede: "Polku toimii selaimessasi ilman tiliä ja evästeitä. Tässä kerrotaan,
 
 ## Mitä jää laitteellesi
 
-Asetuksesi, tallennetut reittisi, kartalla oleva reitti, viimeiset kymmenen piirtämääsi mutta tallentamatonta reittiä, välimuistiin haettu data ja offline-alueet pysyvät selaimesi tallennustilassa.
+Asetuksesi, tallennetut reittisi, kartalla oleva reitti, kymmenen viimeisintä tallentamatonta reittiäsi, välimuistiin haettu data ja offline-alueet pysyvät selaimesi tallennustilassa.
 
-Siellä pysyvät myös aktiviteetit, jotka lisäät kohtaan **Missä olen käynyt**. Polku lukee ne laitteellasi eikä lähetä niitä minnekään. Kun lisäät ne ensimmäisen kerran, kartta siirtyy sinne, missä olet käynyt eniten, joten kartan ja sään palvelut näkevät sen alueen samoin kuin minkä tahansa muun, jota katsot. Myös aktiviteetteihisi perustuvat reittiehdotukset lasketaan laitteellasi. Open-Meteo saa lähtöpaikan, jotta Polku tietää, onko siellä satanut: noin {weather_area_km} kilometrin tarkkuudella, jos Polku ottaa sen aktiviteeteistasi, ja noin kilometrin tarkkuudella, jos valitset sen itse tai se on reittisi lähtö. Vesillä sääpalvelut saavat reitin alueen noin {weather_cell_km} kilometrin tarkkuudella. Aktiviteettejasi ne eivät saa koskaan. Vesillä myös kartan vesipalveluilta kysytään ne karttaruudut, joiden läpi ehdotukset kulkevat. Kun otat ehdotuksen käyttöön, se on reitti siinä missä muutkin, joten sen pisteet voivat mennä reitityspalvelimelle.
+Siellä pysyvät myös aktiviteetit, jotka lisäät kohtaan **Missä olen käynyt**. Polku lukee ne laitteellasi eikä lähetä niitä minnekään. Kun lisäät ne ensimmäisen kerran, kartta siirtyy sinne, missä olet käynyt eniten, joten kartta- ja sääpalvelut näkevät sen alueen samoin kuin minkä tahansa muun, jota katsot. Myös aktiviteetteihisi perustuvat reittiehdotukset lasketaan laitteellasi. Open-Meteo saa lähtöpaikan, jotta Polku tietää, onko siellä satanut: noin {weather_area_km} kilometrin tarkkuudella, jos Polku ottaa sen aktiviteeteistasi, ja noin kilometrin tarkkuudella, jos valitset sen itse tai se on reittisi lähtö. Vesillä sääpalvelut saavat reitin alueen noin {weather_cell_km} kilometrin tarkkuudella. Aktiviteettejasi ne eivät saa koskaan. Kun Polku ehdottaa vesireittejä, se hakee kartan vesipalveluista myös ne karttaruudut, joiden läpi ehdotukset kulkevat. Kun otat ehdotuksen käyttöön, se on reitti siinä missä muutkin, joten sen pisteet voivat mennä reitityspalvelimelle.
 
 Jos jaat reitin linkkinä, linkissä on koko reitti: sen pisteet ja viivat, tauot ja yöpymiset, vältettävät paikat ja aikasi. Paikan linkissä on paikan koordinaatit ja nimi. Ne näkee jokainen, jolla on linkki. Kun joku avaa linkin, osoitteen näkee myös Cloudflare, jonka kautta polkumap.com tulee selaimeen.
 
@@ -30,11 +30,11 @@ Polku kysyy tietoja suoraan palveluilta, jotka on lueteltu sivulla [Aineistot, l
 
 ### Reitit
 
-Laitteellasi laskettu reitti ei lähetä mitään. Sitä varten selaimesi hakee reititysdataa alue kerrallaan, {routing_area_deg}° leveyttä ja pituutta (noin {routing_area_w_km} × {routing_area_h_km} km), eikä pyynnössä ole koskaan sijaintia.
+Kun reitti lasketaan laitteellasi, laskemista varten ei lähetetä mitään. Selaimesi hakee vain reititysdataa alue kerrallaan, {routing_area_deg}° leveyttä ja pituutta (noin {routing_area_w_km} × {routing_area_h_km} km), eikä pyynnössä ole koskaan sijaintia.
 
 Muut reitit laskee Polun oma reitityspalvelin (route.polkumap.com, Cloudflaren kautta). Se saa reitin pisteet ja vältettävät paikat samalla tavalla kuin julkinen BRouter saisi. Palvelin ei pidä lokia reiteistä eikä osoitteista, eikä mitään tallennu matkalla välimuistiin. Jos se on hidas, täynnä tai ei voi laskea reittiä, Polku kysyy samaa reittiä brouter.de-palvelimelta, ja jos BRouter ei vastaa tai ei löydä reittiä, Valhallalta. Jos valitset **Asetukset → Tietolähteet → Missä reitit lasketaan → Tällä laitteella**, maareittejä ei lähetetä millekään reitityspalvelimelle.
 
-Jotta Polkua voi parantaa siellä, missä sitä käytetään, ja sen mukaan, miten reittejä suunnitellaan, Cloudflare laskee jokaisen reitityspalvelimelle menevän pyynnön ja säilyttää luvut {route_count_months} kuukautta. Se laskee nämä asiat:
+Polkua on helpompi parantaa, kun tietää, missä sitä käytetään ja miten sillä suunnitellaan reittejä. Siksi Cloudflare laskee jokaisen reitityspalvelimelle menevän pyynnön ja säilyttää luvut {route_count_months} kuukautta. Se laskee nämä asiat:
 
 - {routing_area_deg}°:n alue, jolta reitti alkaa
 - reitin profiili ja reittityyli
@@ -95,6 +95,6 @@ Kun **Julkiset maat** on päällä, ArcGIS saa kartan alueen ja kohdan, jota nap
 
 Tarkkaa sijaintiasi käytetään laitteellasi, ja se lähetetään vain, kun pyydät jotakin sieltä, missä olet. Lenkki kohdasta **Oma sijainti** alkaa sijainnistasi noin metrin tarkkuudella, jotta lähtö voidaan reitittää kuten mikä tahansa reittipiste. Jos olet laittanut reittisi syrjään ja olet itse kartalla näkyvällä alueella, myös **Ehdota reittejä** aloittaa sijainnistasi, ellet valitse muuta paikkaa. Se jää reittiin, jos valitset jonkin lenkeistä. Open-Meteo saa saman lähdön noin kilometrin tarkkuudella, jotta Polku tietää, onko siellä satanut.
 
-Kun kartta seuraa sinua, kartan ja sään palvelut näkevät alueen, jolla olet, mutta eivät koskaan tarkkaa kohtaa. Lähihaku ja laivojen tiedot käyttävät kartan likimääräistä keskipistettä.
+Kun kartta seuraa sinua, kartta- ja sääpalvelut näkevät alueen, jolla olet, mutta eivät koskaan tarkkaa kohtaa. Lähihaku ja laivojen tiedot käyttävät kartan likimääräistä keskipistettä.
 
 Kun avaat Polun ensimmäisen kerran, se arvaa laitteesi aikavyöhykkeestä tai kielestä, mistä kohdasta kartta avataan. Sitä varten ei lähetetä mitään.

@@ -63,7 +63,7 @@
      "url": "https://overpass-api.de",
      "licence": "ODbL",
      "note": {
-      "en": "It answers the same questions when QLever doesn’t, and tells which lake, park or nature area you’ve tapped. Polku asks the servers of FOSSGIS, Private.coffee and VK Maps.",
+      "en": "It answers the same questions when QLever doesn’t, and tells Polku which lake, park or nature area you’ve tapped. Polku asks the servers of FOSSGIS, Private.coffee and VK Maps.",
       "fi": "Se vastaa samoihin kysymyksiin silloin, kun QLever ei vastaa, ja kertoo, mitä järveä, puistoa tai luontoaluetta napautit. Polku kysyy FOSSGISin, Private.coffeen ja VK Mapsin palvelimilta."
      }
     },
@@ -839,7 +839,7 @@
    "fi": "Varoitukset",
    "line": {
     "en": "Polku doesn’t change the texts of Sweden’s, Ireland’s and Canada’s warnings, as their licences ask. It shows only part of Sweden’s, and in Finnish it translates a warning’s kind and level.",
-    "fi": "Ruotsin, Irlannin ja Kanadan varoitusten tekstejä Polku ei muuta, koska niiden lisenssit edellyttävät sitä. Ruotsin teksteistä se näyttää vain osan, ja varoituksen lajin ja tason se kääntää suomeksi."
+    "fi": "Ruotsin, Irlannin ja Kanadan varoitusten tekstit Polku jättää ennalleen, koska niiden lisenssit edellyttävät sitä. Ruotsin teksteistä se näyttää vain osan, ja varoituksen lajin ja tason se kääntää suomeksi."
    },
    "sources": [
     {

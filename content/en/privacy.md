@@ -10,9 +10,9 @@ lede: "Polku runs in your browser, with no account or cookies. Here is what stay
 
 ## What stays on your device
 
-Your settings, your saved routes, the route on the map, the last ten you drew and didn’t save, cached data and offline areas stay in your browser’s storage.
+Your settings, your saved routes, the route on the map, the last ten routes you drew and didn’t save, cached data and offline areas stay in your browser’s storage.
 
-So do the activities you add to **Where you’ve been**. Polku reads them on your device and sends them nowhere. When you first add them, the map goes to where you’ve been the most, so the services behind the map and the weather see that area as they see any other you look at. Suggestions based on your activities are worked out on your device too. Open-Meteo gets the start, so that Polku knows whether it has rained there: to about {weather_area_km} km if Polku takes it from your activities, and to about a kilometre if you choose it yourself or it’s where your route starts. On the water, the weather services get the area of the route to about {weather_cell_km} km. They never get your activities. On the water, the map’s water services are also asked for the map squares the suggestions go through. A suggestion you use is a route like any other, so its points can go to a routing server.
+So do the activities you add to **Where you’ve been**. Polku reads them on your device and sends them nowhere. When you first add them, the map goes to where you’ve been the most, so the services behind the map and the weather see that area as they see any other you look at. Suggestions based on your activities are worked out on your device too. Open-Meteo gets the start, so that Polku knows whether it has rained there. The start is rounded to about {weather_area_km} km if Polku takes it from your activities, and to about a kilometre if you choose it yourself or it’s where your route starts. On the water, the weather services get the area of the route to about {weather_cell_km} km, and the map’s water services are asked for the map squares the suggestions go through. The weather services never get your activities. A suggestion you use is a route like any other, so its points can go to a routing server.
 
 If you share a route as a link, the whole route is in it: its points and lines, your breaks and nights, the places it avoids and your times. A link to a spot has the spot’s coordinates and name. Anyone with the link can see them. When somebody opens the link, its address also goes to Cloudflare, which serves polkumap.com.
 
@@ -22,7 +22,7 @@ On polkumap.com, Cloudflare Web Analytics counts page loads and how fast they ar
 
 ## Counting what doesn’t work
 
-On polkumap.com, Polku counts how often each data service answered or failed, so that its maker sees what doesn’t work. One small request takes the counts and the app’s version to Polku’s own source watch (status.polkumap.com, on Cloudflare) when you leave the page or switch to another tab, at most every ten minutes. The source watch adds the country the request came from. The request carries no position and no route. Your IP address is used only to limit how many of these one address can send a minute, and isn’t kept. What is kept, for {source_watch_days} days, is each day’s sums by service, country and version.
+On polkumap.com, Polku counts how often each data service answered or failed, so that its maker sees what doesn’t work. One small request takes the counts and the app’s version to Polku’s own source watch (status.polkumap.com, on Cloudflare) when you leave the page or switch to another tab, at most every ten minutes. The source watch adds the country the request came from. The request carries no position and no route. Your IP address is used only to limit how many of these one address can send a minute, and isn’t kept. Only each day’s totals by service, country and version are kept, for {source_watch_days} days.
 
 ## The data services
 
@@ -34,16 +34,16 @@ A route worked out on your device sends nothing at all. For it, your browser fet
 
 Other routes are worked out on Polku’s own routing server (route.polkumap.com, through Cloudflare). It receives the route’s points and the places it avoids, as the public BRouter would. The server keeps no log of routes or addresses, and nothing is cached on the way. If it’s slow, full or can’t take the route, Polku asks brouter.de for the same route, and Valhalla when BRouter doesn’t answer or can’t find a route. If you choose **Settings → Data sources → Where routes are worked out → On this device**, no route on land is sent to a routing server.
 
-To make Polku better where and how people plan, Cloudflare counts each request to the routing server as it passes and keeps the counts for {route_count_months} months. This is what it counts:
+So that Polku’s maker can see where and how people plan, and improve Polku to suit, Cloudflare counts each request to the routing server as it passes and keeps the counts for {route_count_months} months. This is what it counts:
 
 - the {routing_area_deg}° area the route starts in
 - the route’s profile and route style
-- what kind of request it is: a route, its exact check, another way, or a drag’s or round trip’s line
+- what kind of request it is: a route, a closer check of that route, an alternative route, or a line worked out while you drag a route or plan a round trip
 - the route’s length in a straight line, and how many points and places to avoid it has
 - how long the server took, which of its routers answered and the answer’s status
 - whether the request came from polkumap.com, a copy being worked on, a script or another site
 
-No point finer than that area, no address and nothing else from your browser is counted, and nothing is read from your device for it. The counts are never used for marketing or to tell people apart.
+The counts don’t show any point of the route more exactly than that area, and they don’t include your address or anything else from your browser. Nothing is read from your device for them either. The counts are never used for marketing or to tell people apart.
 
 When you open the planner, or make the first route that needs the server, Polku asks it which areas it routes in, and asks again now and then, so that your first route needn’t wait for the connection. That question carries no position.
 
@@ -61,7 +61,7 @@ Search reads its index on your device. From the files your browser fetches for i
 
 ### Trails and places from OpenStreetMap
 
-In Finland, Sweden, Norway and Estonia, the details of trails and places come from Polku’s own copy. Elsewhere Polku asks QLever and Overpass, which get the area of each map tile asked for, about {osm_tile_min_km} to {osm_tile_max_km} km across. QLever can get up to {qlever_tiles_w} × {qlever_tiles_h} of them at a time. Pistes, ski lifts and mountain huts are asked of them everywhere. Overpass is run by several hosts: FOSSGIS in Germany, Private.coffee in Austria and VK Maps in Russia. Polku can ask all three at once.
+In Finland, Sweden, Norway and Estonia, the details of trails and places come from Polku’s own copy. Elsewhere Polku asks QLever and Overpass, which get the area of each map tile asked for, about {osm_tile_min_km} to {osm_tile_max_km} km across. QLever can get up to {qlever_tiles_w} × {qlever_tiles_h} of them at a time. Polku asks QLever and Overpass for pistes, ski lifts and mountain huts everywhere, in those four countries too. Overpass is run by several hosts: FOSSGIS in Germany, Private.coffee in Austria and VK Maps in Russia. Polku can ask all three at once.
 
 When you tap the map and the spot’s card opens, LIPAS gets a small area around the spot, and on the water Traficom gets the spot, for its depth. Outside those four countries, a tap on a lake, a park or a nature area sends the spot to Overpass.
 
@@ -79,7 +79,7 @@ The top bar shows the weather in the area on the map, and for that the weather s
 
 When **Weather** is open and you point at a place or stop the map over it, the weather service gets the forecast cell the place is in, not the exact spot. A cell is about {weather_cell_km} km across. Polku asks in the same way whether there’s snow where you’re looking, if there’s no snow station nearby. Lightning is fetched for the area on the screen, rounded to a tenth of a degree.
 
-**Moving water** asks for the waves, currents and rivers of the area on the map once the map has rested. The Finnish Meteorological Institute gets points spread over the view, Open-Meteo gets forecast cells and a few places in it, and in the United States USGS Water Data gets the view’s area rounded out to half a degree. The hosts of Open-Meteo’s wave forecasts and of Copernicus Marine see which parts of their files your browser reads, and that tells them roughly where the map is. The Finnish Environment Institute and SMHI each send all of their country’s river stations at once, and then get the numbers of the stations in view, as USGS Water Data does. When you finish a route on the water, the Finnish Environment Institute gets the area of that water, rounded out to about {paddle_area_km} km, and both get the numbers of the stations along it. You can turn **Moving water** off in **Layers**.
+**Moving water** asks for the waves, currents and rivers of the area on the map once the map has rested. The Finnish Meteorological Institute gets points spread over the view, Open-Meteo gets forecast cells and a few places in it, and in the United States USGS Water Data gets the view’s area rounded out to half a degree. The hosts of Open-Meteo’s wave forecasts and of Copernicus Marine see which parts of their files your browser reads, and that tells them roughly where the map is. The Finnish Environment Institute and SMHI each send all of their country’s river stations at once, and then get the numbers of the stations in view, as USGS Water Data does. When you finish a route on the water, the Finnish Environment Institute gets the area of that water, rounded out to about {paddle_area_km} km, and the institute and SMHI both get the numbers of the stations along the route. You can turn **Moving water** off in **Layers**.
 
 ### Warnings and closed areas
 

@@ -26,7 +26,7 @@ bench:
     new: "Polku"
     old: "BRouter on-device"
     web: "brouter.de"
-  note: "This is a measurement recorded on 2026-12-10, and no routes are worked out here again. The waypoint was moved {drag_per_second} times a second, and each route appears on the map at the moment it did in the measurement. The public server was asked for one route at a time, {drag_web_pause} seconds apart, and the replay shows them one after another."
+  note: "This is a replay of a measurement made on 2026-12-10, and no routes are being worked out as you watch. The waypoint was moved {drag_per_second} times a second, and each route appears on the map at the moment it did in the measurement. The public server was asked for one route at a time, {drag_web_pause} seconds apart, and the replay shows them one after another."
   credit: "is BRouter’s public routing service."
   places:
     - id: "hki"
@@ -70,7 +70,7 @@ speed:
     - label: "preparing the map in Helsinki"
       figure: "{prepare_hki_lo}–{prepare_hki_hi}<small> s</small>"
       sub: "It happens in the background. In Jyväskylä it took {prepare_jkl_lo}–{prepare_jkl_hi} s"
-  foot: "The measurements were made on 2026-12-10 with Polku as it was then, in Chrome on a Mac, run without a window. The sport was mountain biking and the data Finland’s routing data. The routes were compared with BRouter’s round Tampere."
+  foot: "The measurements were made on 2026-12-10 with Polku as it was then, in Chrome on a Mac, run without a window. The sport was mountain biking, and the data was Finland’s routing data. The routes were compared with BRouter’s in the Tampere area."
 how:
   heading: "How the routing works"
   lede: "Polku downloads and prepares the data for the area you’re planning in, and after that routes come quickly on your own device."
@@ -85,8 +85,8 @@ where:
   heading: "Choose where your routes are calculated"
   lede: "You can choose it in Settings → Data sources → Where routes are worked out. It’s on Automatic to begin with."
   items:
-    - "Automatic: your device works out the route when the prepared map gives it at once. Otherwise your waypoints go to Polku’s routing server, and if the server is slow, your device starts on the route too, as long as it has the data. The route you see while dragging, alternative routes and suggestions are worked out on your device whenever the data is there"
-    - "On this device: every route on land is worked out on your device, and no waypoints are sent to a routing server. You need a connection for the data of a new area, with the browser’s data saver off. If a route is too long for the data your device can hold, add waypoints along the way or switch to Automatic"
+    - "Automatic: your device works out the route if it can do so at once from the prepared map. Otherwise your waypoints go to Polku’s routing server, and if the server is slow, your device starts on the route too, as long as it has the data. The route you see while dragging, alternative routes and suggestions are worked out on your device whenever the data is there"
+    - "On this device: every route on land is worked out on your device, and no waypoints are sent to a routing server. You need a connection to download the data for a new area, and the browser’s data saver has to be off. If a route is too long for the data your device can hold, add waypoints along the way or switch to Automatic"
     - "On the server: Polku’s routing server works out every route. Your device does it only if no server answers in time and it already has the data"
     - "When a server is allowed, Polku can turn to BRouter’s public server if its own doesn’t answer and your device doesn’t have the data. If BRouter doesn’t answer or can’t find a route, Polku asks another open-source router, Valhalla. Alerts tells you when Valhalla has worked out part of your route"
 end: "Try route planning in Polku"
