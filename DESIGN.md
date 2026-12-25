@@ -26,6 +26,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Picture link | `.shot-open` with its `.open-tag` (`.open-word`) | a screenshot that opens the map in the state it shows |
 | Words | `.prose`, `.credits` | a sport page's or a plain page's Markdown: headings, paragraphs, lists as ticks, its pictures; the credits' list |
 | Dated list | `.dated` on a `.prose` | What's new: each date a small label in the words' face over a line, so the changes under it lead |
+| Topic | `.topics` (links to the headings), `.points` with `.lead`, `.more` | the Features page: a topic's picture, what people ask for first, and the rest folded in a `<details>` |
 | Card | `.cards`, `.card`, `.step-n` | features without a picture, a guide's steps |
 | Figures | `.tally` (`.t-big`, `.t-wide`), `.teaser` | what Polku has, a closing line with the action |
 | Poju | `.poju` (the sprite), `.poju-scene` (a scene beside a picture) | Poju |
@@ -40,6 +41,9 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 
 - **The front page** says what Polku is and does, and leads on: the four firsts (`firsts` in `data/features.json`) in the
   hero's list and then each with its picture, its exact line and a button into that map, before the counts and the rest.
+- **Features** (`layouts/features.html`) opens with what Polku is, a picture and one trip as an example. Then each topic in the
+  front matter's `topics` has its picture, its first of the four firsts, and its items. An item with `detailOnly` is folded under
+  Show more, so a topic is read in a few seconds. It works without JavaScript.
 - **Sport pages** say what Polku does for one sport, for searches like "maastopyöräilykartta": a hero, then its claims
   from `data/features.json`'s `sports` (the front matter's `features`) as headings, lines, ticks and pictures, then the
   action again.
