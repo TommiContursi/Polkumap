@@ -45,8 +45,8 @@ counts:
       text: "taustakarttaa: viralliset kartat Suomesta ja Norjasta Sveitsiin ja Japaniin, ilmakuvat, merikartta, talvikartta ja yökartta."
 features:
   heading: "Tutustu Polun ominaisuuksiin"
-  lede: "Tutki maastoa, löydä uusia reittejä ja tarkista olosuhteet ennen lähtöä. Polku toimii puhelimen ja tietokoneen selaimessa, joten sinun ei tarvitse asentaa mitään."
+  lede: "Polku toimii puhelimen ja tietokoneen selaimessa, joten sinun ei tarvitse asentaa mitään."
 privacy:
   heading: "Maksuton ja ilman käyttäjätiliä"
-  lede: "Kaikki Polun ominaisuudet ovat käytössäsi maksutta, eikä sinun tarvitse rekisteröityä. Tallentamasi reitit ja asetukset säilyvät omalla laitteellasi."
+  lede: "Tallentamasi reitit ja asetukset säilyvät omalla laitteellasi."
 ---

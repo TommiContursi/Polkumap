@@ -1069,11 +1069,11 @@
    },
    "en": {
     "name": "Route suggestions",
-    "line": "If you haven’t got a particular destination in mind, Polku can suggest something. Say how far or how long you want to go and which way, and you get three routes to compare. They can come back to where you started or end somewhere else."
+    "line": "If you haven’t got a particular destination in mind, Polku can suggest something. Say how far or how long you want to go and which way, and you get three routes to compare. They can come back to where you started or end somewhere else. Polku can’t suggest a trail that’s missing from OpenStreetMap."
    },
    "fi": {
     "name": "Reittiehdotukset",
-    "line": "Jos mielessä ei ole vielä mitään tiettyä määränpäätä, Polku voi ehdottaa jotakin. Kerro, miten pitkälle tai kauanko haluat kulkea ja mihin suuntaan, niin saat kolme reittiä vertailtavaksi. Ne voivat palata lähtöpaikkaan tai päättyä jonnekin muualle."
+    "line": "Jos mielessä ei ole vielä mitään tiettyä määränpäätä, Polku voi ehdottaa jotakin. Kerro, miten pitkälle tai kauanko haluat kulkea ja mihin suuntaan, niin saat kolme reittiä vertailtavaksi. Ne voivat palata lähtöpaikkaan tai päättyä jonnekin muualle. Polku ei osaa ehdottaa polkua, joka puuttuu OpenStreetMapista."
    },
    "items": [
     {

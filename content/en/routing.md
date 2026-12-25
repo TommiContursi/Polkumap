@@ -73,7 +73,6 @@ speed:
   foot: "The measurements were made on 2026-12-10 with Polku as it was then, in Chrome on a Mac, run without a window. The sport was mountain biking, and the data was Finland’s routing data. The routes were compared with BRouter’s in the Tampere area."
 how:
   heading: "How the routing works"
-  lede: "Polku downloads and prepares the data for the area you’re planning in, and after that routes come quickly on your own device."
   cards:
     - name: "Local routing data"
       items: ["The data has the area’s roads and trails, and what they’re like", "It’s downloaded in squares of one degree, and Polku updates it every week", "Once you have it, routes can be worked out without a connection"]

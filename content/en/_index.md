@@ -45,8 +45,8 @@ counts:
       text: "base maps: the official maps of countries from Finland and Norway to Switzerland and Japan, aerial photos, a sea chart, a winter map and a night map."
 features:
   heading: "What else you can do"
-  lede: "Get to know the terrain, find new routes and check the conditions before you leave. Polku works in the browser of your phone or computer, so you don’t have to install anything."
+  lede: "Polku works in the browser of your phone or computer, so you don’t have to install anything."
 privacy:
   heading: "Free, and no account needed"
-  lede: "You can use all of Polku for free, without signing up. The routes and settings you save stay on your own device."
+  lede: "The routes and settings you save stay on your own device."
 ---

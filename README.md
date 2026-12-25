@@ -115,7 +115,7 @@ Shades of blue show the depth of about 1,900 lakes in Finland, so the shallow ba
 
 ### Route suggestions
 
-If you haven’t got a particular destination in mind, Polku can suggest something. Say how far or how long you want to go and which way, and you get three routes to compare. They can come back to where you started or end somewhere else.
+If you haven’t got a particular destination in mind, Polku can suggest something. Say how far or how long you want to go and which way, and you get three routes to compare. They can come back to where you started or end somewhere else. Polku can’t suggest a trail that’s missing from OpenStreetMap.
 
 - **Start into the wind.** On a bike ride you can start into the wind, so that it helps you on the way home.
 - **By way of a café.** You can also have the route go through a place you pick on the map, such as a café or a lookout.

@@ -4,5 +4,4 @@ description: "What has changed in Polku, the free outdoor map and route planner:
 layout: "whats-new"
 kind: "Polku"
 h1: "What's new"
-lede: "What has changed in Polku, newest first."
 ---

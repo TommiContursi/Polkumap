@@ -73,7 +73,6 @@ speed:
   foot: "Mittaukset tehtiin 2026-12-10 Polun silloisella versiolla Macin Chrome-selaimessa, jota ajettiin ilman ikkunaa. Lajina oli maastopyöräily ja aineistona Suomen reititysaineisto. Reittejä verrattiin BRouterin reitteihin Tampereen seudulla."
 how:
   heading: "Näin reititys toimii"
-  lede: "Polku lataa ja valmistelee sen alueen aineiston, jolle suunnittelet reittiä, ja sen jälkeen reitit syntyvät nopeasti omalla laitteellasi."
   cards:
     - name: "Reititysaineisto omalla laitteella"
       items: ["Mukana ovat alueen tiet ja polut ja se, millaisia ne ovat", "Aineisto ladataan yhden asteen ruutuina, ja Polku päivittää sen viikoittain", "Kun aineisto on ladattu, reitit voi laskea ilman verkkoakin"]
