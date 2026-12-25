@@ -67,6 +67,8 @@ When you tap the map and the spot’s card opens, LIPAS gets a small area around
 
 **Places to sleep nearby** sends LIPAS the area within {sleep_radius_km} km of the night’s stop, and outside those four countries QLever or Overpass gets it too. **All OpenStreetMap details** sends the OpenStreetMap number of the way or place on the card, or the spot you tapped.
 
+Outside those four countries, **Along the way** sends QLever or Overpass the map squares your route goes through, each about {along_square_km} kilometres wide. In Finland, LIPAS gets an area around the route when you’re on the water, or when Polku’s own copy of the shelters doesn’t open. Neither gets the route itself.
+
 Outside those four countries, Overture Maps gives fences, gates and the names of trails before the rest is there. Its hosts, Amazon and Cloudflare, see which parts of its files your browser reads. That tells them an area a few kilometres across, never your position.
 
 ### Weather and moving water

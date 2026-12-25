@@ -67,6 +67,8 @@ Kun napautat karttaa ja paikan kortti aukeaa, LIPAS saa pienen alueen kohdan ymp
 
 **Yöpaikkoja lähellä** lähettää LIPASille alueen {sleep_radius_km} kilometrin säteellä yöpymispaikasta, ja näiden neljän maan ulkopuolella sen saa myös QLever tai Overpass. **Kaikki OpenStreetMapin tiedot** lähettää kortilla olevan tien tai paikan OpenStreetMap-numeron tai kohdan, jota napautit.
 
+**Reitin varrella** lähettää näiden neljän maan ulkopuolella QLeverille tai Overpassille ne noin {along_square_km} kilometrin levyiset karttaruudut, joiden läpi reitti kulkee. Suomessa LIPAS saa alueen reitin ympäriltä, kun olet vesillä tai kun Polun oma kopio laavuista ei aukea. Itse reittiä ei lähetetä kummallekaan.
+
 Näiden neljän maan ulkopuolella Overture Maps antaa aidat, portit ja polkujen nimet jo ennen muita tietoja. Sen palvelimet, Amazon ja Cloudflare, näkevät, mitä osia sen tiedostoista selaimesi lukee. Siitä selviää muutaman kilometrin levyinen alue, ei koskaan sijaintiasi.
 
 ### Sää ja liikkuva vesi

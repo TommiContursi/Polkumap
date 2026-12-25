@@ -62,6 +62,7 @@
  "track_square_h_km": {"value": 3.5, "counted": "2026-12-25", "source": "Polku's README, privacy: putting a recorded track on the paths fetches squares of the routing data, about 2 × 3.5 km each"},
  "paddle_area_km": {"value": 10, "counted": "2026-12-25", "source": "Polku's README, privacy: when you finish a paddle or a swim, Syke gets a box around its water, rounded out to about 10 km"},
  "military_square_km": {"value": 40, "counted": "2026-12-25", "source": "Polku's README, privacy: for military areas and shooting ranges, QLever or Overpass gets map squares about 40 km across in Finland"},
+ "along_square_km": {"value": 5, "counted": "2026-12-25", "source": "Polku's README, privacy: beyond the hosted countries, Along the way sends QLever or Overpass map squares about 5 km across"},
  "closed_square_w_km": {"value": 8, "counted": "2026-12-25", "source": "Polku's README, privacy: for areas closed for wildlife, Switzerland's service gets map squares of about 8 × 11 km"},
  "closed_square_h_km": {"value": 11, "counted": "2026-12-25", "source": "Polku's README, privacy: for areas closed for wildlife, Switzerland's service gets map squares of about 8 × 11 km"},
  "osm_tile_min_km": {"value": 1, "counted": "2026-12-10", "source": "Polku's README, privacy: QLever and Overpass receive a map tile's area, about 1 to 20 km across"},

@@ -1058,6 +1058,20 @@
    "items": [
     {
      "en": {
+      "sell": "Water and shops along the way",
+      "exact": "On a finished route you see the drinking water, shelters, food shops and toilets near it, in the order you come to them and with the time you’ll be there. You also see the longest stretch with no water or shop on the map, so you know where to fill your bottles."
+     },
+     "fi": {
+      "sell": "Vesi ja kaupat matkan varrella",
+      "exact": "Valmiista reitistä näet sen varren juomaveden, laavut, ruokakaupat ja vessat siinä järjestyksessä, jossa ne tulevat vastaan, ja kellonajan, jolloin olet kohdalla. Näet myös pisimmän osuuden, jolla kartalla ei ole vettä eikä kauppaa, joten tiedät, missä pullot kannattaa täyttää."
+     },
+     "proof": {
+      "readme": "Offline and sharing",
+      "anchor": "The longest stretch of 5 km or more with no water or shop mapped"
+     }
+    },
+    {
+     "en": {
       "sell": "Weather warnings",
       "exact": "You see the official weather warnings on your way in Finland, Sweden, Norway, Germany, Austria, France, Ireland, Canada and the United States."
      },
@@ -1111,6 +1125,21 @@
       "readme": "Weather and conditions",
       "anchor": "how much of the dark is lit"
      }
+    },
+    {
+     "en": {
+      "sell": "Shops that are open when you get there",
+      "exact": "If a shop’s opening hours are on the map, you see whether it’s open when you arrive. This works in Finland and ten other countries in Europe."
+     },
+     "fi": {
+      "sell": "Kauppojen aukiolo",
+      "exact": "Jos kaupan aukioloajat ovat kartalla, näet, onko se auki silloin, kun olet siellä. Tämä toimii Suomessa ja kymmenessä muussa Euroopan maassa."
+     },
+     "proof": {
+      "readme": "Offline and sharing",
+      "anchor": "whether a shop is open when you arrive"
+     },
+     "detailOnly": true
     },
     {
      "en": {

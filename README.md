@@ -114,10 +114,12 @@ If you haven’t got a particular destination in mind, Polku can suggest somethi
 
 ### What Polku checks on your route
 
+- **Water and shops along the way.** On a finished route you see the drinking water, shelters, food shops and toilets near it, in the order you come to them and with the time you’ll be there. You also see the longest stretch with no water or shop on the map, so you know where to fill your bottles.
 - **Weather warnings.** You see the official weather warnings on your way in Finland, Sweden, Norway, Germany, Austria, France, Ireland, Canada and the United States.
 - **Roads and traffic.** Alerts tells you about the busy roads on your route, and in Finland also about road works, accidents, closed roads and slippery surfaces.
 - **Areas closed for wildlife.** In Switzerland, Norway and Sweden you see if an area is closed for nesting birds or other wildlife on the day you’re there.
 - **Dark stretches.** If part of the trip is after dark, you see how much of it, and how much of that is lit.
+- **Shops that are open when you get there.** If a shop’s opening hours are on the map, you see whether it’s open when you arrive. This works in Finland and ten other countries in Europe.
 - **Steep and technical parts.** You’ll know in advance about steep climbs and descents, steps, technical trails and paths where bikes aren’t allowed.
 - **Known and estimated surfaces.** Nobody has mapped the surface of every path. You see how much of your route’s surface is on the map, how much Polku has estimated and how much nobody knows.
 - **Legs without a route.** If Polku can’t find a way for some part of the route, it draws a dashed straight line there, and Alerts tells you why.
