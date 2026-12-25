@@ -129,6 +129,10 @@ test('a credits page that leaves a source, its link or its licence out, or whose
   assert.ok(rules(site({ '/fi/index.html': { list: '' }, '/about/index.html': { list: '' } })).includes('credits'));
 });
 
+test('the Canadian weather data licence is the one github.io page a page may link to', () => {
+  assert.ok(!rules(site({ '/about/index.html': { body: '<a href="https://eccc-msc.github.io/open-data/en/licence/">licence</a>' } })).includes('private'));
+});
+
 test('an empty link fails open-link', () => {
   assert.ok(rules(site({ '/about/index.html': { body: '<a href="">MTB</a>' } })).includes('open-link'));
 });
@@ -172,7 +176,7 @@ test('a sport page or a guide whose link into the map opens no sport (nor a shar
 
 test('a screenshot (in a .screen or .shot) that isn\'t a link into the map fails entry', () => {
   const img = '<img src="/_p/shot.webp" width="10" height="10" alt="A map">';
-  assert.ok(rules(site({ '/about/index.html': { body: `<div class="shot shot-crop">${img}</div>` } })).includes('entry'));
+  assert.ok(rules(site({ '/about/index.html': { body: `<div class="shot">${img}</div>` } })).includes('entry'));
   assert.ok(rules(site({ '/about/index.html': { body: `<figure class="shot">${img}</figure>` } })).includes('entry'));
   assert.deepEqual(rules(site({ '/about/index.html': { body: `<div class="screen"><a class="shot-open" href="/">${img}</a></div>` } })), []);
 });

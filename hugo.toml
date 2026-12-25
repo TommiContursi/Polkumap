@@ -161,9 +161,14 @@ pageRef = "/tietosuoja"
 weight = 4
 [[languages.fi.menus.main]]
 parent = "polku"
+name = "Muutosloki (EN)"
+url = "/en/changelog/"
+weight = 5
+[[languages.fi.menus.main]]
+parent = "polku"
 name = "Palaute"
 pageRef = "/palaute"
-weight = 5
+weight = 6
 # The footer's links, on every page.
 [[languages.fi.menus.footer]]
 name = "Ominaisuudet"

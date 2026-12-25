@@ -122,8 +122,8 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .feature:nth-of-type(even){grid-template-columns:.8fr 1.2fr}.feature:nth-of-type(even)>:first-child{order:2}
 .feature p{margin:.6rem 0 0;color:var(--muted);font-size:1.06rem;max-width:42ch}
 .shot{position:relative;border-radius:var(--radius);border:1px solid #c9d3cc;box-shadow:var(--shadow);overflow:hidden}
-.shot-crop{aspect-ratio:1440/420}.shot-crop>.shot-open{height:100%}.shot-crop img{width:100%;height:100%;object-fit:cover;object-position:top}
 .shot-phone{max-width:17rem;justify-self:center;border:.4rem solid #122420;border-radius:1.6rem}
+.shot-card{width:min(26rem,100vw);margin-inline:calc(50% - min(13rem,50vw))} /* one card of the map: on a phone from edge to edge, so its words are as big as on the map */
 /* a picture that opens the map in the state it shows: its tag says so in words, not only by a pointer */
 .shot-open{display:block;position:relative;color:var(--ink);text-decoration:none;border-radius:inherit}
 .open-tag{position:absolute;top:.5rem;right:.5rem;display:inline-flex;align-items:center;gap:.3rem;padding:.3rem .55rem;border:1px solid var(--edge);border-radius:.5rem;background:var(--paper);font-weight:700;font-size:.82rem;line-height:1.2;box-shadow:0 .3rem .6rem -.25rem rgba(0,0,0,.35)}
@@ -182,7 +182,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .r-new{stroke:var(--lakka);stroke-width:6}.r-old{stroke:#fff;stroke-width:5;stroke-dasharray:12 9}.r-web{stroke:var(--ink);stroke-width:6;stroke-dasharray:.1 11}
 .finger{fill:#ffffff8c;stroke:var(--kuusi);stroke-width:3}
 .bench-run:not([hidden]){display:flex;align-items:center;gap:.9rem;margin-top:.8rem}
-.bench-run .button{min-width:7.5rem;justify-content:center;background:transparent;cursor:pointer}.bench-run .button:hover{background:var(--kuusi-3)}
+.bench-run .button{min-width:7.5rem;justify-content:center;background:transparent;color:var(--tuohi);cursor:pointer}.bench-run .button:hover{background:var(--kuusi-3)}
 .bench-run input{flex:1;min-height:2.75rem;accent-color:var(--lakka)}
 .legend:not([hidden]){display:grid;gap:.35rem;margin:.4rem 0 0;padding:0;list-style:none}
 .legend-h{display:flex;justify-content:space-between;gap:1rem;margin:.9rem 0 0;color:var(--on-green-2);font-size:.85rem}
