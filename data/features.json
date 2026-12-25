@@ -1950,7 +1950,7 @@
     },
     "fi": {
      "name": "Lenkki pyörätietokoneeseen",
-     "line": "Valitse Garmin, Wahoo tai Karoo, niin Polku tekee lenkistä sille sopivan tiedoston. Garminin ja Wahoon tiedostossa ovat mukana myös käännökset polkujen nimineen. Tallenna puhelimeen vielä reitin varren kartta, niin se toimii ilman kenttää."
+     "line": "Valitse Garmin, Wahoo tai Karoo, niin Polku tekee lenkistä sille sopivan tiedoston. Garminin ja Wahoon tiedostossa ovat mukana myös käännösohjeet polkujen nimineen. Tallenna puhelimeen vielä reitin varren kartta, niin se toimii ilman kenttää."
     },
     "items": []
    }

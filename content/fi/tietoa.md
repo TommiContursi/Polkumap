@@ -50,7 +50,7 @@ Melontaan olen kehittänyt oman vesireititysmoottorin, joka pyrkii huomioimaan m
 
 Halutessaan reitin voi piirtää myös vapaalla kädellä tai seurata olemassa olevia polkuja sormella kartalta. Eri reittiosuuksilla voi käyttää erilaisia reititysasetuksia, vertailla vaihtoehtoja ja muokata reittiä vetämällä sitä kartalla. Jos ei ole vielä mitään tiettyä määränpäätä mielessä, [Polkua voi pyytää etsimään vaihtoehtoisia kierrosreittejä](/fi/reititys/#routing-results) halutun pituuden, keston, maaston ja muiden mieltymysten perusteella. Itse pidän erityisesti ajatuksesta, että tällaisella työkalulla voi löytää uusia reittejä myös alueelta, jolla on liikkunut jo vuosia.
 
-Suunnitellut reitit voi tallentaa omalle laitteelle tai jakaa muille linkillä. Kelloa tai pyörätietokonetta varten Polku tekee reitistä sopivan tiedoston, ja Garminin, Suunnon ja Wahoon tiedostossa ovat mukana myös käännökset. Muista sovelluksista Polkuun voi tuoda GPX-, KML-, FIT- ja TCX-tiedostoja. Karttoja, reittejä ja reititysaineistoja voi ladata omalle laitteelle käytettäväksi alueilla, joilla ei ole verkkoyhteyttä.
+Suunnitellut reitit voi tallentaa omalle laitteelle tai jakaa muille linkillä. Kelloa tai pyörätietokonetta varten Polku tekee reitistä sopivan tiedoston, ja Garminin, Suunnon ja Wahoon tiedostossa ovat mukana myös käännösohjeet. Muista sovelluksista Polkuun voi tuoda GPX-, KML-, FIT- ja TCX-tiedostoja. Karttoja, reittejä ja reititysaineistoja voi ladata omalle laitteelle käytettäväksi alueilla, joilla ei ole verkkoyhteyttä.
 
 ## Kartta, jota on mielenkiintoista tutkia
 
