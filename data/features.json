@@ -1129,11 +1129,11 @@
     {
      "en": {
       "sell": "Shops that are open when you get there",
-      "exact": "If a shop’s opening hours are on the map, you see whether it’s open when you arrive. This works in Finland and ten other countries in Europe."
+      "exact": "If a shop’s opening hours are on the map, you see whether it’s open when you arrive, except on public holidays. This works in Finland and ten other countries in Europe."
      },
      "fi": {
       "sell": "Kauppojen aukiolo",
-      "exact": "Jos kaupan aukioloajat ovat kartalla, näet, onko se auki silloin, kun olet siellä. Tämä toimii Suomessa ja kymmenessä muussa Euroopan maassa."
+      "exact": "Jos kaupan aukioloajat ovat kartalla, näet, onko se auki silloin, kun olet siellä. Pyhäpäivien aukioloa Polku ei tiedä. Tämä toimii Suomessa ja kymmenessä muussa Euroopan maassa."
      },
      "proof": {
       "readme": "Offline and sharing",
