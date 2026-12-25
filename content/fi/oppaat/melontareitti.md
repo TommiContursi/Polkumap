@@ -1,5 +1,5 @@
 ---
-title: "Melontareitin suunnittelu – Pojun opas | Polku"
+title: "Melontareitin suunnittelu Pojun kanssa | Polku"
 description: "Näin suunnittelet melontaretken Polulla vaihe vaiheelta: reitti vesitse, laivaväylien ylitykset, paras lähtöaika ja paluumatkan tuuli. Maksutta, ilman tiliä."
 translationKey: "guide-paddle"
 layout: "guide"
@@ -28,7 +28,7 @@ steps:
     - shot: "vesi-heads-up.webp"
       card: true
       name: "Katso, mitä reitti ylittää"
-      line: "Avaa reitin kortista **huomiot**. Kun laivaväylä on pakko ylittää, Polku vie reitin suoraan yli ja kertoo, missä kohdassa. Hetken valitset itse: seuraa liikennettä ja väistä."
+      line: "Avaa reitin kortista **huomiot**. Kun laivaväylä on pakko ylittää, Polku vie reitin suoraan yli ja kertoo, missä kohdassa. Milloin ylität, sen päätät itse: seuraa liikennettä ja väistä."
       items:
         - "Jokainen huomio on merkitty myös reitille"
         - "Napauta huomiota, niin näet paikan ja ohjeen"

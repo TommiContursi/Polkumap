@@ -1,5 +1,5 @@
 ---
-title: "Planning a paddling route – Poju’s guide | Polku"
+title: "Planning a paddling route with Poju | Polku"
 description: "How to plan a paddle with Polku, step by step: a route over the water, the shipping lanes it crosses, the best time to leave and the wind on the way back."
 translationKey: "guide-paddle"
 layout: "guide"
@@ -16,7 +16,7 @@ steps:
   items:
     - shot: "vesi-kartta.webp"
       name: "Draw the route from the shore"
-      line: "Choose **Paddle** and press **Draw route**. Tap the water by the shore you leave from, then the place you’re going to. The route goes round land, reeds, rocks and shallows, and carries round dams and rapids."
+      line: "Choose **Paddle** and press **Draw route**. Tap the water by the shore you leave from, then the place you’re going to. The route goes round land, reeds, rocks and shallows, and overland past dams and rapids."
       items:
         - "If you hit a place’s icon, its card opens: press **Start a route here** or **Add to my route** on it"
         - "Your craft is in the sport’s menu: sea kayak, canoe or SUP"
@@ -85,7 +85,7 @@ device:
         - ["Time", "{paddle_min} min"]
     - step: "askel-3"
       state: "failed"
-      say: "Phew, wind {paddle_wind_ms} m/s and gusts of {paddle_gusts_ms}, and {paddle_headwind_pct}% of the way against you. Let’s find a better hour."
+      say: "Phew, wind {paddle_wind_ms} m/s and gusts of {paddle_gusts_ms}, and a headwind for {paddle_headwind_pct}% of the way. Let’s find a better hour."
       read:
         - ["Wind", "{paddle_wind_ms} m/s S"]
         - ["Gusts", "{paddle_gusts_ms} m/s"]

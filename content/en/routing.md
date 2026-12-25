@@ -1,6 +1,6 @@
 ---
 title: "Routing that keeps up with your finger | Polku"
-description: "Drag a waypoint on Polku’s map and the route follows in milliseconds: the routing engine runs on your device, on a map preprocessed around your route. Watch a measured drag replayed against BRouter and brouter.de."
+description: "Drag a waypoint on Polku’s map and the route follows in milliseconds. Your own device works it out on a map that Polku has prepared ahead of time. See how that compares with BRouter and brouter.de."
 translationKey: "routing"
 layout: "routing"
 kind: "Routing"
@@ -52,9 +52,9 @@ bench:
 what:
   heading: "Where the speed comes from"
   text:
-    - "On land, Polku works out routes with BRouter. Its profiles know what each road or trail is like and how you’re moving: a mountain biker’s dream trail is no place for a road bike."
+    - "On land, Polku works out routes with BRouter, an open-source router. Its profiles know what each road or trail is like and how you’re moving: a mountain biker’s dream trail is no place for a road bike."
     - "While you drag a waypoint, the route has to be worked out again many times a second. The speed also helps when you ask for route suggestions, because Polku goes through hundreds of round trips before it shows you three."
-    - "With routing on Automatic, Polku downloads the routing data for the area you’re planning in. WebAssembly lets BRouter run right in your browser, and Polku prepares the data around your route in the background. Once that’s ready, your routes are worked out on your own device and your waypoints needn’t go to a server. Until then, Polku’s server works out most routes, and if it’s slow, your device starts on them too, as long as it has the data."
+    - "With routing on Automatic, Polku downloads the routing data for the area you’re planning in. WebAssembly lets BRouter run right in your browser, and Polku prepares the data around your route in the background. Once that’s ready, your routes are worked out on your own device and your waypoints needn’t go to a server. Until then, Polku’s server works out most routes."
 speed:
   heading: "Routing performance in practice"
   lede: "The comparison has Polku’s own routing, plain BRouter on the same computer with the same data, and BRouter’s public server, brouter.de."
@@ -88,7 +88,7 @@ where:
     - "Automatic: your device works out the route when the prepared map gives it at once. Otherwise your waypoints go to Polku’s routing server, and if the server is slow, your device starts on the route too, as long as it has the data. The route you see while dragging, alternative routes and suggestions are worked out on your device whenever the data is there"
     - "On this device: every route on land is worked out on your device, and no waypoints are sent to a routing server. You need a connection for the data of a new area, with the browser’s data saver off. If a route is too long for the data your device can hold, add waypoints along the way or switch to Automatic"
     - "On the server: Polku’s routing server works out every route. Your device does it only if no server answers in time and it already has the data"
-    - "When a server is allowed, Polku can turn to BRouter’s public server if its own doesn’t answer and your device doesn’t have the data. If BRouter can’t find a route, Polku asks Valhalla. Alerts tells you when that has happened"
+    - "When a server is allowed, Polku can turn to BRouter’s public server if its own doesn’t answer and your device doesn’t have the data. If BRouter can’t find a route, Polku asks another open-source router, Valhalla. Alerts tells you when Valhalla has worked out part of your route"
 end: "Try route planning in Polku"
 endLede: "Polku is free and works right in your browser. There’s nothing to install, and you don’t need an account."
 ---

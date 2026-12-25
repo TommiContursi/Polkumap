@@ -12,7 +12,9 @@ lede: "Polku runs in your browser, with no account or cookies. Here is what stay
 
 Your settings, your saved routes, the route on the map, the last ten you drew and didn’t save, cached data and offline areas stay in your browser’s storage.
 
-So do the activities you add to **Where you’ve been**. Polku reads them on your device and sends them nowhere. When you first add them, the map goes to where you’ve been the most, so the services behind the map and the weather see that area as they see any other you look at. Suggestions based on your activities are worked out on your device too. The weather services get the area of the start to about {weather_area_km} km, and on the water the area of the route to about {weather_cell_km} km, but never your activities.
+If you share a route as a link, the route goes with it: its points, the places it avoids and when you leave. Anyone with the link can see them. When somebody opens the link, its address also goes to Cloudflare, which serves polkumap.com.
+
+So do the activities you add to **Where you’ve been**. Polku reads them on your device and sends them nowhere. When you first add them, the map goes to where you’ve been the most, so the services behind the map and the weather see that area as they see any other you look at. Suggestions based on your activities are worked out on your device too. The weather services get the area of the start to about {weather_area_km} km, and on the water the area of the route to about {weather_cell_km} km, but never your activities. On the water, the map’s water services are also asked for the map squares the suggestions go through. A suggestion you use is a route like any other, so its points can go to a routing server.
 
 ## Counting page loads
 
@@ -30,7 +32,7 @@ Polku asks the services listed on [Data, credits and licences]({{< relref "credi
 
 A route worked out on your device sends nothing at all. For it, your browser fetches the routing data by area, {routing_area_deg}° of latitude and longitude at a time (about {routing_area_w_km} × {routing_area_h_km} km), never with a position.
 
-Other routes are worked out on Polku’s own routing server (route.polkumap.com, through Cloudflare). It receives the route’s points and the places it avoids, as the public BRouter would. The server keeps no log of routes or addresses, and nothing is cached on the way. If it doesn’t answer, Polku asks brouter.de or Valhalla for the same route. If you choose **Settings → Data sources → Where routes are worked out → On this device**, no route on land is sent to a routing server.
+Other routes are worked out on Polku’s own routing server (route.polkumap.com, through Cloudflare). It receives the route’s points and the places it avoids, as the public BRouter would. The server keeps no log of routes or addresses, and nothing is cached on the way. If it’s slow, full or can’t take the route, Polku asks brouter.de for the same route, and Valhalla when BRouter can’t find one. If you choose **Settings → Data sources → Where routes are worked out → On this device**, no route on land is sent to a routing server.
 
 To make Polku better where and how people plan, Cloudflare counts each request to the routing server as it passes and keeps the counts for {route_count_months} months. This is what it counts:
 
@@ -55,13 +57,15 @@ Polku’s own data comes from data.polkumap.com, on Cloudflare R2, and so do its
 
 ### Search
 
-Search reads its index on your device. From the files your browser fetches for it, Cloudflare can tell the first letters of a word you typed and, for a very common word, the map’s area to about {search_area_km} km, but never the words. When the index isn’t enough, Polku asks Photon, which gets the words and the middle of the map rounded to about a kilometre.
+Search reads its index on your device. From the files your browser fetches for it, Cloudflare can tell the first letters of a word you typed and, for a very common word, the map’s area to about {search_area_km} km, but never the words. When the index isn’t enough, Polku asks Photon, which gets the words and the middle of the map rounded to about a kilometre. LIPAS, Finland’s database of sports facilities, gets the words of every search of three letters or more, and a wide area around the middle of the map.
 
 ### Trails and places from OpenStreetMap
 
-In Finland, Sweden, Norway and Estonia, the details of trails and places come from Polku’s own copy. Elsewhere Polku asks QLever and Overpass, which get the area of each map tile asked for, about {osm_tile_min_km} to {osm_tile_max_km} km across. QLever can get up to {qlever_tiles_w} × {qlever_tiles_h} of them at a time. Pistes, ski lifts, mountain huts, dams and locks are asked of them everywhere.
+In Finland, Sweden, Norway and Estonia, the details of trails and places come from Polku’s own copy. Elsewhere Polku asks QLever and Overpass, which get the area of each map tile asked for, about {osm_tile_min_km} to {osm_tile_max_km} km across. QLever can get up to {qlever_tiles_w} × {qlever_tiles_h} of them at a time. Pistes, ski lifts and mountain huts are asked of them everywhere. Overpass is run by several hosts: FOSSGIS in Germany, Private.coffee in Austria and VK Maps in Russia. Polku can ask all three at once.
 
-**Places to sleep nearby** sends the area within {sleep_radius_km} km of the night’s stop. **All OpenStreetMap details** sends the OpenStreetMap number of the way or place on the card, or the spot you tapped.
+When you tap the map and the spot’s card opens, LIPAS gets a small area around the spot, and on the water Traficom gets the spot, for its depth. Outside those four countries, a tap on a lake, a park or a nature area sends the spot to Overpass.
+
+**Places to sleep nearby** sends LIPAS the area within {sleep_radius_km} km of the night’s stop, and outside those four countries QLever or Overpass gets it too. **All OpenStreetMap details** sends the OpenStreetMap number of the way or place on the card, or the spot you tapped.
 
 Outside those four countries, Overture Maps gives fences, gates and the names of trails before the rest is there. Its hosts, Amazon and Cloudflare, see which parts of its files your browser reads. That tells them an area a few kilometres across, never your position.
 
@@ -69,21 +73,21 @@ Outside those four countries, Overture Maps gives fences, gates and the names of
 
 For the weather on your route, the weather services get points along it.
 
-The top bar shows the weather in the area on the map, and for that the weather service gets the middle of the map rounded to about {weather_area_km} km. While the map follows you, that’s the area you’re in. You can turn it off in **Settings → Map and planner → Weather in the top bar**.
+The top bar shows the weather in the area on the map, and for that the weather service gets the middle of the map rounded to about {weather_area_km} km. While the map follows you, that’s the area you’re in. Once a day Open-Meteo also gets that point for the time zone there, except in Finland and some other countries in Europe. You can turn the weather off in **Settings → Map and planner → Weather in the top bar**.
 
 When **Weather** is open and you point at a place or stop the map over it, the weather service gets the forecast cell the place is in, not the exact spot. A cell is about {weather_cell_km} km across. Polku asks in the same way whether there’s snow where you’re looking, if there’s no snow station nearby. Lightning is fetched for the area on the screen, rounded to a tenth of a degree.
 
-**Moving water** asks for the waves, currents and rivers of the area on the map once the map has rested. The Finnish Meteorological Institute gets points spread over the view, Open-Meteo gets forecast cells and a few places in it, and in the United States USGS Water Data gets the view’s area rounded out to half a degree. The hosts of Open-Meteo’s wave forecasts and of Copernicus Marine see which parts of their files your browser reads, and that tells them roughly where the map is. When you finish a route on the water, the Finnish Environment Institute gets the area of that water, rounded out to about {paddle_area_km} km. You can turn **Moving water** off in **Layers**.
+**Moving water** asks for the waves, currents and rivers of the area on the map once the map has rested. The Finnish Meteorological Institute gets points spread over the view, Open-Meteo gets forecast cells and a few places in it, and in the United States USGS Water Data gets the view’s area rounded out to half a degree. The hosts of Open-Meteo’s wave forecasts and of Copernicus Marine see which parts of their files your browser reads, and that tells them roughly where the map is. The Finnish Environment Institute and SMHI each send all of their country’s river stations at once, and then get the numbers of the stations in view, as USGS Water Data does. When you finish a route on the water, the Finnish Environment Institute gets the area of that water, rounded out to about {paddle_area_km} km, and both get the numbers of the stations along it. You can turn **Moving water** off in **Layers**.
 
 ### Warnings and closed areas
 
-The weather warnings of Finland, Sweden, Norway, Germany, Austria, France and Ireland come for the whole country at once, so those services don’t learn where you’re going. In Canada, the service gets an area around the route, rounded out to whole degrees. In the United States, NOAA gets the area of the route or the map, rounded out to quarter degrees.
+The weather warnings of Finland, Sweden, Norway, Germany, Austria, France and Ireland come for the whole country at once, so those services don’t learn where you’re going. In Canada, the service gets an area around the route, rounded out to whole degrees. In the United States, NOAA gets the area of the route or the map, rounded out to quarter degrees, and the codes of its forecast zones there.
 
 For military areas and shooting ranges, **Alerts** asks QLever or Overpass for the squares your route goes through. In Finland they’re about {military_square_km} km across. For areas closed for wildlife, the service in Switzerland gets squares of about {closed_square_w_km} × {closed_square_h_km} km and the one in Norway squares of one degree. None of them gets the route itself. The squares of the area on the map are asked for in the same way until you turn **Areas closed for wildlife** off in **Layers**.
 
 ### In the United States
 
-When **Public lands** is on, ArcGIS gets the area on the map and a spot you tap. For bike routes, **Alerts** sends an area around your route, rounded out to a tenth of a degree. When **River gauges** is on, USGS Water Data gets the area on the map with the same precision, and if you ask for the gauges along your route, the area you paddle through.
+When **Public lands** is on, ArcGIS gets the area on the map and a spot you tap. For bike routes, **Alerts** sends ArcGIS an area around your route, rounded out to a tenth of a degree, and the Forest Service gets the map squares the route goes through. When **River gauges** is on, USGS Water Data gets the area on the map with the same precision, and if you ask for the gauges along your route, the area you paddle through.
 
 ## Your position
 

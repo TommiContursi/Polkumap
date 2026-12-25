@@ -12,7 +12,9 @@ lede: "Polku toimii selaimessasi ilman tiliä ja evästeitä. Tässä kerrotaan,
 
 Asetuksesi, tallennetut reittisi, kartalla oleva reitti, viimeiset kymmenen piirtämääsi mutta tallentamatonta reittiä, välimuistiin haettu data ja offline-alueet pysyvät selaimesi tallennustilassa.
 
-Siellä pysyvät myös lenkit, jotka lisäät kohtaan **Missä olen käynyt**. Polku lukee ne laitteellasi eikä lähetä niitä minnekään. Kun lisäät ne ensimmäisen kerran, kartta siirtyy sinne, missä olet käynyt eniten, joten kartan ja sään palvelut näkevät sen alueen samoin kuin minkä tahansa muun, jota katsot. Myös lenkkeihisi perustuvat reittiehdotukset lasketaan laitteellasi. Sääpalvelut saavat lähdön alueen noin {weather_area_km} kilometrin ja vesillä reitin alueen noin {weather_cell_km} kilometrin tarkkuudella, mutta eivät koskaan lenkkejäsi.
+Jos jaat reitin linkkinä, reitti kulkee linkin mukana: sen pisteet, vältettävät paikat ja lähtöaika. Ne näkee jokainen, jolla on linkki. Kun joku avaa linkin, osoitteen näkee myös Cloudflare, jonka kautta polkumap.com tulee selaimeen.
+
+Siellä pysyvät myös aktiviteetit, jotka lisäät kohtaan **Missä olen käynyt**. Polku lukee ne laitteellasi eikä lähetä niitä minnekään. Kun lisäät ne ensimmäisen kerran, kartta siirtyy sinne, missä olet käynyt eniten, joten kartan ja sään palvelut näkevät sen alueen samoin kuin minkä tahansa muun, jota katsot. Myös aktiviteetteihisi perustuvat reittiehdotukset lasketaan laitteellasi. Sääpalvelut saavat lähdön alueen noin {weather_area_km} kilometrin ja vesillä reitin alueen noin {weather_cell_km} kilometrin tarkkuudella, mutta eivät koskaan aktiviteettejasi. Vesillä myös kartan vesipalveluilta kysytään ne karttaruudut, joiden läpi ehdotukset kulkevat. Kun otat ehdotuksen käyttöön, se on reitti siinä missä muutkin, joten sen pisteet voivat mennä reitityspalvelimelle.
 
 ## Sivulatausten laskeminen
 
@@ -30,7 +32,7 @@ Polku kysyy tietoja suoraan palveluilta, jotka on lueteltu sivulla [Aineistot, l
 
 Laitteellasi laskettu reitti ei lähetä mitään. Sitä varten selaimesi hakee reititysdataa alue kerrallaan, {routing_area_deg}° leveyttä ja pituutta (noin {routing_area_w_km} × {routing_area_h_km} km), eikä pyynnössä ole koskaan sijaintia.
 
-Muut reitit laskee Polun oma reitityspalvelin (route.polkumap.com, Cloudflaren kautta). Se saa reitin pisteet ja vältettävät paikat samalla tavalla kuin julkinen BRouter saisi. Palvelin ei pidä lokia reiteistä eikä osoitteista, eikä mitään tallennu matkalla välimuistiin. Jos se ei vastaa, Polku kysyy samaa reittiä brouter.de-palvelimelta tai Valhallalta. Jos valitset **Asetukset → Tietolähteet → Missä reitit lasketaan → Tällä laitteella**, maareittejä ei lähetetä millekään reitityspalvelimelle.
+Muut reitit laskee Polun oma reitityspalvelin (route.polkumap.com, Cloudflaren kautta). Se saa reitin pisteet ja vältettävät paikat samalla tavalla kuin julkinen BRouter saisi. Palvelin ei pidä lokia reiteistä eikä osoitteista, eikä mitään tallennu matkalla välimuistiin. Jos se on hidas, täynnä tai ei voi laskea reittiä, Polku kysyy samaa reittiä brouter.de-palvelimelta, ja jos BRouter ei löydä reittiä, Valhallalta. Jos valitset **Asetukset → Tietolähteet → Missä reitit lasketaan → Tällä laitteella**, maareittejä ei lähetetä millekään reitityspalvelimelle.
 
 Jotta Polkua voi parantaa siellä, missä ja miten reittejä suunnitellaan, Cloudflare laskee jokaisen reitityspalvelimelle menevän pyynnön ja säilyttää luvut {route_count_months} kuukautta. Se laskee nämä asiat:
 
@@ -55,13 +57,15 @@ Polun oma data tulee osoitteesta data.polkumap.com, joka on Cloudflare R2:ssa. S
 
 ### Haku
 
-Haku lukee hakemistoaan laitteellasi. Niistä tiedostoista, jotka selaimesi hakee sitä varten, Cloudflare voi päätellä kirjoittamasi sanan ensimmäiset kirjaimet ja hyvin yleisestä sanasta kartan alueen noin {search_area_km} kilometrin tarkkuudella, mutta ei koskaan sanoja. Kun hakemisto ei riitä, Polku kysyy Photonilta, joka saa hakusanat ja kartan keskipisteen noin kilometrin tarkkuudella.
+Haku lukee hakemistoaan laitteellasi. Niistä tiedostoista, jotka selaimesi hakee sitä varten, Cloudflare voi päätellä kirjoittamasi sanan ensimmäiset kirjaimet ja hyvin yleisestä sanasta kartan alueen noin {search_area_km} kilometrin tarkkuudella, mutta ei koskaan sanoja. Kun hakemisto ei riitä, Polku kysyy Photonilta, joka saa hakusanat ja kartan keskipisteen noin kilometrin tarkkuudella. LIPAS, Suomen liikuntapaikkojen tietokanta, saa jokaisen vähintään kolmikirjaimisen haun sanat ja laajan alueen kartan keskikohdan ympäriltä.
 
 ### Polut ja paikat OpenStreetMapista
 
-Suomessa, Ruotsissa, Norjassa ja Virossa tiedot poluista ja paikoista tulevat Polun omasta kopiosta. Muualla Polku kysyy niitä QLeveriltä ja Overpassilta, jotka saavat jokaisen haettavan karttaruudun alueen. Ruudut ovat noin {osm_tile_min_km}–{osm_tile_max_km} kilometriä leveitä, ja QLever voi saada niitä kerralla enintään {qlever_tiles_w} × {qlever_tiles_h}. Laskettelurinteitä, hissejä, vuoristomajoja, patoja ja sulkuja kysytään niiltä kaikkialla.
+Suomessa, Ruotsissa, Norjassa ja Virossa tiedot poluista ja paikoista tulevat Polun omasta kopiosta. Muualla Polku kysyy niitä QLeveriltä ja Overpassilta, jotka saavat jokaisen haettavan karttaruudun alueen. Ruudut ovat noin {osm_tile_min_km}–{osm_tile_max_km} kilometriä leveitä, ja QLever voi saada niitä kerralla enintään {qlever_tiles_w} × {qlever_tiles_h}. Laskettelurinteitä, hissejä ja vuoristomajoja kysytään niiltä kaikkialla. Overpassia pitää yllä moni taho: saksalainen FOSSGIS, itävaltalainen Private.coffee ja venäläinen VK Maps. Polku voi kysyä kaikilta kolmelta yhtä aikaa.
 
-**Yöpaikkoja lähellä** lähettää alueen {sleep_radius_km} kilometrin säteellä yöpymispaikasta. **Kaikki OpenStreetMapin tiedot** lähettää kortilla olevan tien tai paikan OpenStreetMap-numeron tai kohdan, jota napautit.
+Kun napautat karttaa ja paikan kortti aukeaa, LIPAS saa pienen alueen kohdan ympäriltä, ja vesillä Traficom saa kohdan syvyyttä varten. Näiden neljän maan ulkopuolella järven, puiston tai luontoalueen napautus lähettää kohdan Overpassille.
+
+**Yöpaikkoja lähellä** lähettää LIPASille alueen {sleep_radius_km} kilometrin säteellä yöpymispaikasta, ja näiden neljän maan ulkopuolella sen saa myös QLever tai Overpass. **Kaikki OpenStreetMapin tiedot** lähettää kortilla olevan tien tai paikan OpenStreetMap-numeron tai kohdan, jota napautit.
 
 Näiden neljän maan ulkopuolella Overture Maps antaa aidat, portit ja polkujen nimet jo ennen muita tietoja. Sen palvelimet, Amazon ja Cloudflare, näkevät, mitä osia sen tiedostoista selaimesi lukee. Siitä selviää muutaman kilometrin levyinen alue, ei koskaan sijaintiasi.
 
@@ -69,21 +73,21 @@ Näiden neljän maan ulkopuolella Overture Maps antaa aidat, portit ja polkujen 
 
 Reittisi säätä varten sääpalvelut saavat pisteitä reitin varrelta.
 
-Yläpalkki näyttää kartalla olevan alueen sään, ja sitä varten sääpalvelu saa kartan keskipisteen noin {weather_area_km} kilometrin tarkkuudella. Kun kartta seuraa sinua, se on alue, jossa olet. Sään saa pois kohdasta **Asetukset → Kartta ja suunnittelu → Sää yläpalkissa**.
+Yläpalkki näyttää kartalla olevan alueen sään, ja sitä varten sääpalvelu saa kartan keskipisteen noin {weather_area_km} kilometrin tarkkuudella. Kun kartta seuraa sinua, se on alue, jossa olet. Kerran päivässä Open-Meteo saa saman pisteen myös alueen aikavyöhykettä varten, paitsi Suomessa ja joissakin muissa Euroopan maissa. Sään saa pois kohdasta **Asetukset → Kartta ja suunnittelu → Sää yläpalkissa**.
 
 Kun **Sää** on auki ja osoitat jotakin paikkaa tai pysäytät kartan sen kohdalle, sääpalvelu saa ennusteruudun, johon paikka kuuluu, eikä tarkkaa kohtaa. Ruutu on noin {weather_cell_km} kilometriä leveä. Samalla tavalla Polku kysyy, onko katsomassasi paikassa lunta, jos lähellä ei ole lumiasemaa. Salamat haetaan näytöllä olevalta alueelta asteen kymmenesosan tarkkuudella.
 
-**Liikkuva vesi** hakee kartan alueen aallot, virtaukset ja joet, kun kartta on pysähtynyt. Ilmatieteen laitos saa pisteitä eri puolilta näkymää, Open-Meteo sen ennusteruutuja ja muutaman paikan siltä, ja Yhdysvalloissa USGS Water Data saa näkymän alueen puolen asteen tarkkuudella. Open-Meteon aaltoennusteiden ja Copernicus Marinen palvelimet näkevät, mitä osia niiden tiedostoista selaimesi lukee, ja siitä selviää suunnilleen, missä kohdassa kartta on. Kun saat vesireitin valmiiksi, Suomen ympäristökeskus saa sen vesialueen noin {paddle_area_km} kilometrin tarkkuudella. **Liikkuvan veden** saa pois **Karttatasoista**.
+**Liikkuva vesi** hakee kartan alueen aallot, virtaukset ja joet, kun kartta on pysähtynyt. Ilmatieteen laitos saa pisteitä eri puolilta näkymää, Open-Meteo sen ennusteruutuja ja muutaman paikan siltä, ja Yhdysvalloissa USGS Water Data saa näkymän alueen puolen asteen tarkkuudella. Open-Meteon aaltoennusteiden ja Copernicus Marinen palvelimet näkevät, mitä osia niiden tiedostoista selaimesi lukee, ja siitä selviää suunnilleen, missä kohdassa kartta on. Suomen ympäristökeskus ja SMHI lähettävät kumpikin kaikki maansa jokiasemat kerralla, ja sen jälkeen ne saavat näkymässä olevien asemien numerot, samoin kuin USGS Water Data. Kun saat vesireitin valmiiksi, Suomen ympäristökeskus saa sen vesialueen noin {paddle_area_km} kilometrin tarkkuudella, ja molemmat saavat reitin varrella olevien asemien numerot. **Liikkuvan veden** saa pois **Karttatasoista**.
 
 ### Varoitukset ja suljetut alueet
 
-Suomen, Ruotsin, Norjan, Saksan, Itävallan, Ranskan ja Irlannin säävaroitukset tulevat koko maasta kerralla, joten varoituspalvelut eivät saa tietää, minne olet menossa. Kanadassa palvelu saa reitin ympäriltä alueen, joka on pyöristetty kokonaisiin asteisiin. Yhdysvalloissa NOAA saa reitin tai kartan alueen neljännesasteen tarkkuudella.
+Suomen, Ruotsin, Norjan, Saksan, Itävallan, Ranskan ja Irlannin säävaroitukset tulevat koko maasta kerralla, joten varoituspalvelut eivät saa tietää, minne olet menossa. Kanadassa palvelu saa reitin ympäriltä alueen, joka on pyöristetty kokonaisiin asteisiin. Yhdysvalloissa NOAA saa reitin tai kartan alueen neljännesasteen tarkkuudella ja siellä olevien ennustealueidensa tunnukset.
 
 Sotilasalueita ja ampuma-alueita varten **Huomiot** kysyy QLeveriltä tai Overpassilta niitä ruutuja, joiden läpi reittisi kulkee. Suomessa ne ovat noin {military_square_km} kilometriä leveitä. Eläinten takia suljettuja alueita varten Sveitsin palvelu saa noin {closed_square_w_km} × {closed_square_h_km} kilometrin ruudut ja Norjan palvelu yhden asteen ruudut. Itse reittiä mikään niistä ei saa. Kartalla olevan alueen ruudut haetaan samalla tavalla, kunnes otat **Eläinten takia suljetut alueet** pois **Karttatasoista**.
 
 ### Yhdysvalloissa
 
-Kun **Julkiset maat** on päällä, ArcGIS saa kartan alueen ja kohdan, jota napautat. Pyöräreittejä varten **Huomiot** lähettää alueen reittisi ympäriltä asteen kymmenesosan tarkkuudella. Kun **Jokien mittausasemat** on päällä, USGS Water Data saa kartan alueen samalla tarkkuudella, ja jos pyydät asemia reitin varrelta, alueen, jonka läpi melot.
+Kun **Julkiset maat** on päällä, ArcGIS saa kartan alueen ja kohdan, jota napautat. Pyöräreittejä varten **Huomiot** lähettää ArcGISille alueen reittisi ympäriltä asteen kymmenesosan tarkkuudella, ja Yhdysvaltain metsähallinto Forest Service saa ne karttaruudut, joiden läpi reitti kulkee. Kun **Jokien mittausasemat** on päällä, USGS Water Data saa kartan alueen samalla tarkkuudella, ja jos pyydät asemia reitin varrelta, alueen, jonka läpi melot.
 
 ## Sijaintisi
 

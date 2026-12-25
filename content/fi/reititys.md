@@ -1,6 +1,6 @@
 ---
 title: "Reititys, joka pysyy sormen mukana | Polku"
-description: "Vedä reittipistettä Polun kartalla, niin reitti seuraa millisekunneissa: reititysmoottori toimii laitteellasi reittisi ympärille esikäsitellyllä kartalla. Katso mitattu veto BRouteria ja brouter.de:tä vastaan."
+description: "Vedä reittipistettä Polun kartalla, niin reitti seuraa millisekunneissa. Oma laitteesi laskee sen kartalla, jonka Polku on valmistellut etukäteen. Katso, miten nopea se on BRouteriin ja brouter.de-palvelimeen verrattuna."
 translationKey: "routing"
 layout: "routing"
 kind: "Reititys"
@@ -52,9 +52,9 @@ bench:
 what:
   heading: "Mistä nopeus syntyy?"
   text:
-    - "Maalla Polku laskee reitit BRouterilla. Sen profiilit ottavat huomioon, millainen mikäkin tie tai polku on ja millä liikut: maastopyöräilijän unelmapolulla maantiepyörä ei pärjää lainkaan."
+    - "Maareitit Polku laskee BRouterilla, joka on avoimen lähdekoodin reititin. Sen profiilit ottavat huomioon, millainen mikäkin tie tai polku on ja millä liikut: maastopyöräilijän unelmapolulla maantiepyörä ei pärjää lainkaan."
     - "Kun vedät reittipistettä, reitti pitää laskea uudelleen monta kertaa sekunnissa. Nopeudesta on hyötyä myös silloin, kun pyydät reittiehdotuksia, sillä Polku käy läpi satoja lenkkejä ennen kuin se näyttää sinulle kolme."
-    - "Kun reititys on automaattinen, Polku lataa laitteellesi sen alueen reititysaineiston, jolla suunnittelet. BRouter toimii WebAssemblyn ansiosta suoraan selaimessa, ja Polku valmistelee aineistoa taustalla reittisi ympäriltä. Kun aineisto on valmis, reitit lasketaan omalla laitteellasi eikä reittipisteitä tarvitse lähettää palvelimelle. Siihen asti reitit laskee yleensä Polun palvelin. Jos se on hidas, myös laitteesi alkaa laskea, kunhan aineisto on jo siellä."
+    - "Kun reititys on automaattinen, Polku lataa laitteellesi sen alueen reititysaineiston, jolle suunnittelet reittiä. BRouter toimii WebAssemblyn ansiosta suoraan selaimessa, ja Polku valmistelee aineistoa taustalla reittisi ympäriltä. Kun aineisto on valmis, reitit lasketaan omalla laitteellasi eikä reittipisteitä tarvitse lähettää palvelimelle. Siihen asti reitit laskee yleensä Polun palvelin."
 speed:
   heading: "Reitityksen nopeus käytännössä"
   lede: "Vertailussa ovat Polun oma reititys, tavallinen BRouter samalla tietokoneella ja samalla aineistolla sekä BRouterin julkinen palvelin brouter.de."
@@ -73,7 +73,7 @@ speed:
   foot: "Mittaukset tehtiin 2026-12-10 Polun silloisella versiolla Macin Chrome-selaimessa, jota ajettiin ilman ikkunaa. Lajina oli maastopyöräily ja aineistona Suomen reititysaineisto. Reittejä verrattiin BRouterin reitteihin Tampereen seudulla."
 how:
   heading: "Näin reititys toimii"
-  lede: "Polku lataa ja valmistelee sen alueen aineiston, jolla suunnittelet, ja sen jälkeen reitit syntyvät nopeasti omalla laitteellasi."
+  lede: "Polku lataa ja valmistelee sen alueen aineiston, jolle suunnittelet reittiä, ja sen jälkeen reitit syntyvät nopeasti omalla laitteellasi."
   cards:
     - name: "Reititysaineisto omalla laitteella"
       items: ["Mukana ovat alueen tiet ja polut ja se, millaisia ne ovat", "Aineisto ladataan yhden asteen ruutuina, ja Polku päivittää sen viikoittain", "Kun aineisto on ladattu, reitit voi laskea ilman verkkoakin"]
@@ -88,7 +88,7 @@ where:
     - "Automaattinen: Polku laskee reitin omalla laitteellasi, kun valmisteltu kartta antaa sen heti. Muuten reittipisteet lähetetään Polun reitityspalvelimelle. Jos palvelin on hidas, laskenta käynnistyy myös laitteellasi, kunhan aineisto on siellä. Vetäessäsi näkyvä reitti, vaihtoehtoiset reitit ja reittiehdotukset lasketaan laitteellasi aina, kun aineisto on ladattu"
     - "Tällä laitteella: kaikki maareitit lasketaan laitteellasi, eikä reittipisteitä lähetetä reitityspalvelimelle. Uuden alueen aineistoa varten tarvitset verkkoyhteyden, ja selaimen tiedonsäästön pitää olla pois päältä. Jos reitti on niin pitkä, ettei sen aineisto mahdu laitteelle, lisää pisteitä matkan varrelle tai valitse Automaattinen"
     - "Palvelimella: kaikki reitit lasketaan Polun reitityspalvelimella. Oma laite laskee reitin vain, jos mikään palvelin ei vastaa ajoissa ja aineisto on jo laitteella"
-    - "Kun palvelin on sallittu, Polku voi käyttää BRouterin julkista palvelinta, jos oma palvelin ei vastaa eikä aineistoa ole laitteella. Jos BRouter ei löydä reittiä, sitä kysytään vielä Valhallalta. Huomiot kertoo, milloin näin on käynyt"
+    - "Kun palvelin on sallittu, Polku voi käyttää BRouterin julkista palvelinta, jos oma palvelin ei vastaa eikä aineistoa ole laitteella. Jos BRouter ei löydä reittiä, Polku kysyy sitä vielä toiselta avoimen lähdekoodin reitittimeltä, Valhallalta. Huomioista näet, jos Valhalla on laskenut osan reitistäsi"
 end: "Kokeile reittisuunnittelua Polussa"
 endLede: "Polku on maksuton ja toimii suoraan selaimessasi. Asennusta tai käyttäjätiliä ei tarvita."
 ---
