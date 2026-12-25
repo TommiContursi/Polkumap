@@ -88,7 +88,7 @@ where:
     - "Automatic: your device works out the route when the prepared map gives it at once. Otherwise your waypoints go to Polku’s routing server, and if the server is slow, your device starts on the route too, as long as it has the data. The route you see while dragging, alternative routes and suggestions are worked out on your device whenever the data is there"
     - "On this device: every route on land is worked out on your device, and no waypoints are sent to a routing server. You need a connection for the data of a new area, with the browser’s data saver off. If a route is too long for the data your device can hold, add waypoints along the way or switch to Automatic"
     - "On the server: Polku’s routing server works out every route. Your device does it only if no server answers in time and it already has the data"
-    - "When a server is allowed, Polku can turn to BRouter’s public server if its own doesn’t answer and your device doesn’t have the data. If BRouter can’t find a route, Polku asks another open-source router, Valhalla. Alerts tells you when Valhalla has worked out part of your route"
+    - "When a server is allowed, Polku can turn to BRouter’s public server if its own doesn’t answer and your device doesn’t have the data. If BRouter doesn’t answer or can’t find a route, Polku asks another open-source router, Valhalla. Alerts tells you when Valhalla has worked out part of your route"
 end: "Try route planning in Polku"
 endLede: "Polku is free and works right in your browser. There’s nothing to install, and you don’t need an account."
 ---

@@ -12,9 +12,9 @@ lede: "Polku runs in your browser, with no account or cookies. Here is what stay
 
 Your settings, your saved routes, the route on the map, the last ten you drew and didn’t save, cached data and offline areas stay in your browser’s storage.
 
-If you share a route as a link, the route goes with it: its points, the places it avoids and when you leave. Anyone with the link can see them. When somebody opens the link, its address also goes to Cloudflare, which serves polkumap.com.
+So do the activities you add to **Where you’ve been**. Polku reads them on your device and sends them nowhere. When you first add them, the map goes to where you’ve been the most, so the services behind the map and the weather see that area as they see any other you look at. Suggestions based on your activities are worked out on your device too. Open-Meteo gets the start, so that Polku knows whether it has rained there: to about {weather_area_km} km if Polku takes it from your activities, and to about a kilometre if you choose it yourself or it’s where your route starts. On the water, the weather services get the area of the route to about {weather_cell_km} km. They never get your activities. On the water, the map’s water services are also asked for the map squares the suggestions go through. A suggestion you use is a route like any other, so its points can go to a routing server.
 
-So do the activities you add to **Where you’ve been**. Polku reads them on your device and sends them nowhere. When you first add them, the map goes to where you’ve been the most, so the services behind the map and the weather see that area as they see any other you look at. Suggestions based on your activities are worked out on your device too. The weather services get the area of the start to about {weather_area_km} km, and on the water the area of the route to about {weather_cell_km} km, but never your activities. On the water, the map’s water services are also asked for the map squares the suggestions go through. A suggestion you use is a route like any other, so its points can go to a routing server.
+If you share a route as a link, the whole route is in it: its points and lines, your breaks and nights, the places it avoids and your times. A link to a spot has the spot’s coordinates and name. Anyone with the link can see them. When somebody opens the link, its address also goes to Cloudflare, which serves polkumap.com.
 
 ## Counting page loads
 
@@ -22,7 +22,7 @@ On polkumap.com, Cloudflare Web Analytics counts page loads and how fast they ar
 
 ## Counting what doesn’t work
 
-On polkumap.com, Polku counts how often each data service answered or failed, so that its maker sees what doesn’t work. One small request takes the counts and the app’s version to Polku’s own source watch (status.polkumap.com, on Cloudflare) when you leave the page, and at most every ten minutes while it stays open. The source watch adds the country the request came from. The request carries no position and no route. Your IP address is used only to limit how many of these one address can send a minute, and isn’t kept. What is kept, for {source_watch_days} days, is each day’s sums by service, country and version.
+On polkumap.com, Polku counts how often each data service answered or failed, so that its maker sees what doesn’t work. One small request takes the counts and the app’s version to Polku’s own source watch (status.polkumap.com, on Cloudflare) when you leave the page or switch to another tab, at most every ten minutes. The source watch adds the country the request came from. The request carries no position and no route. Your IP address is used only to limit how many of these one address can send a minute, and isn’t kept. What is kept, for {source_watch_days} days, is each day’s sums by service, country and version.
 
 ## The data services
 
@@ -32,7 +32,7 @@ Polku asks the services listed on [Data, credits and licences]({{< relref "credi
 
 A route worked out on your device sends nothing at all. For it, your browser fetches the routing data by area, {routing_area_deg}° of latitude and longitude at a time (about {routing_area_w_km} × {routing_area_h_km} km), never with a position.
 
-Other routes are worked out on Polku’s own routing server (route.polkumap.com, through Cloudflare). It receives the route’s points and the places it avoids, as the public BRouter would. The server keeps no log of routes or addresses, and nothing is cached on the way. If it’s slow, full or can’t take the route, Polku asks brouter.de for the same route, and Valhalla when BRouter can’t find one. If you choose **Settings → Data sources → Where routes are worked out → On this device**, no route on land is sent to a routing server.
+Other routes are worked out on Polku’s own routing server (route.polkumap.com, through Cloudflare). It receives the route’s points and the places it avoids, as the public BRouter would. The server keeps no log of routes or addresses, and nothing is cached on the way. If it’s slow, full or can’t take the route, Polku asks brouter.de for the same route, and Valhalla when BRouter doesn’t answer or can’t find a route. If you choose **Settings → Data sources → Where routes are worked out → On this device**, no route on land is sent to a routing server.
 
 To make Polku better where and how people plan, Cloudflare counts each request to the routing server as it passes and keeps the counts for {route_count_months} months. This is what it counts:
 
@@ -45,13 +45,13 @@ To make Polku better where and how people plan, Cloudflare counts each request t
 
 No point finer than that area, no address and nothing else from your browser is counted, and nothing is read from your device for it. The counts are never used for marketing or to tell people apart.
 
-When you open the planner, or make the first route that needs the server, Polku asks it once which areas it routes in, so that your first route needn’t wait for the connection. That question carries no position.
+When you open the planner, or make the first route that needs the server, Polku asks it which areas it routes in, and asks again now and then, so that your first route needn’t wait for the connection. That question carries no position.
 
 When you put a track you’ve recorded on the paths, Polku fetches the routing data along it in squares of about {track_square_w_km} × {track_square_h_km} km. The track itself isn’t sent.
 
 ### The map
 
-The services that the map’s tiles come from see which tiles your browser asks for, and that tells them roughly which area you’re looking at.
+The services that the map’s tiles come from see which tiles your browser asks for, and that tells them roughly which area you’re looking at. When the map draws the shadows of trees, Source Cooperative’s server sees in the same way which parts of the tree-height files your browser reads.
 
 Polku’s own data comes from data.polkumap.com, on Cloudflare R2, and so do its copies of others’ data, such as the National Land Survey’s map and the terrain. Cloudflare sees which of these files your browser reads, never your position. It keeps a sample of those requests in the site’s analytics for about a month, with no full log. The sample tells roughly which area was on the map or being planned.
 

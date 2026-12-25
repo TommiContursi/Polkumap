@@ -88,7 +88,7 @@ where:
     - "Automaattinen: Polku laskee reitin omalla laitteellasi, kun valmisteltu kartta antaa sen heti. Muuten reittipisteet lähetetään Polun reitityspalvelimelle. Jos palvelin on hidas, laskenta käynnistyy myös laitteellasi, kunhan aineisto on siellä. Vetäessäsi näkyvä reitti, vaihtoehtoiset reitit ja reittiehdotukset lasketaan laitteellasi aina, kun aineisto on ladattu"
     - "Tällä laitteella: kaikki maareitit lasketaan laitteellasi, eikä reittipisteitä lähetetä reitityspalvelimelle. Uuden alueen aineistoa varten tarvitset verkkoyhteyden, ja selaimen tiedonsäästön pitää olla pois päältä. Jos reitti on niin pitkä, ettei sen aineisto mahdu laitteelle, lisää pisteitä matkan varrelle tai valitse Automaattinen"
     - "Palvelimella: kaikki reitit lasketaan Polun reitityspalvelimella. Oma laite laskee reitin vain, jos mikään palvelin ei vastaa ajoissa ja aineisto on jo laitteella"
-    - "Kun palvelin on sallittu, Polku voi käyttää BRouterin julkista palvelinta, jos oma palvelin ei vastaa eikä aineistoa ole laitteella. Jos BRouter ei löydä reittiä, Polku kysyy sitä vielä toiselta avoimen lähdekoodin reitittimeltä, Valhallalta. Huomioista näet, jos Valhalla on laskenut osan reitistäsi"
+    - "Kun palvelin on sallittu, Polku voi käyttää BRouterin julkista palvelinta, jos oma palvelin ei vastaa eikä aineistoa ole laitteella. Jos BRouter ei vastaa tai ei löydä reittiä, Polku kysyy sitä vielä toiselta avoimen lähdekoodin reitittimeltä, Valhallalta. Huomioista näet, jos Valhalla on laskenut osan reitistäsi"
 end: "Kokeile reittisuunnittelua Polussa"
 endLede: "Polku on maksuton ja toimii suoraan selaimessasi. Asennusta tai käyttäjätiliä ei tarvita."
 ---

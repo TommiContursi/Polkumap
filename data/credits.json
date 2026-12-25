@@ -42,6 +42,7 @@
     {
      "name": "Geofabrik",
      "url": "https://download.geofabrik.de/",
+     "licence": "ODbL",
      "note": {
       "en": "Polku makes its own trail map of Finland, Sweden, Norway and Estonia from Geofabrik’s OpenStreetMap files.",
       "fi": "Sen OpenStreetMap-tiedostoista Polku tekee oman polkukarttansa Suomesta, Ruotsista, Norjasta ja Virosta."
@@ -51,6 +52,7 @@
      "name": "QLever, University of Freiburg",
      "fi": "QLever, Freiburgin yliopisto",
      "url": "https://qlever.dev",
+     "licence": "ODbL",
      "note": {
       "en": "It finds OpenStreetMap’s details of trails and places elsewhere in the world, and its pistes, ski lifts and mountain huts everywhere.",
       "fi": "Se hakee OpenStreetMapista tiedot poluista ja paikoista muualla maailmassa sekä laskettelurinteet, hissit ja vuoristomajat kaikkialla."
@@ -59,6 +61,7 @@
     {
      "name": "Overpass API",
      "url": "https://overpass-api.de",
+     "licence": "ODbL",
      "note": {
       "en": "It answers the same questions when QLever doesn’t, and tells which lake, park or nature area you’ve tapped. Polku asks the servers of FOSSGIS, Private.coffee and VK Maps.",
       "fi": "Se vastaa samoihin kysymyksiin silloin, kun QLever ei vastaa, ja kertoo, mitä järveä, puistoa tai luontoaluetta napautit. Polku kysyy FOSSGISin, Private.coffeen ja VK Mapsin palvelimilta."
@@ -94,8 +97,8 @@
      "url": "https://www.maanmittauslaitos.fi/en/maps-and-spatial-data",
      "licence": "CC BY 4.0",
      "note": {
-      "en": "Much of what you see on the map in Finland is from here: the shores, bogs and rock, the buildings, the stones and rapids, and the depths of many lakes. The lakes’ depth contours are made by the Finnish Environment Institute (Syke). The credits on the map say which month the data is from.",
-      "fi": "Suuri osa siitä, mitä näet kartalla Suomessa, on täältä: rannat, suot ja kalliot, rakennukset, kivet ja kosket sekä monen järven syvyydet. Järvien syvyyskäyrät tekee Suomen ympäristökeskus (Syke). Kartan lähdetiedoissa lukee, miltä kuukaudelta aineisto on."
+      "en": "Much of what you see on the map in Finland is from here: the shores, bogs and rock, the buildings, the stones and rapids, and the depths of many lakes. The lakes’ depth contours are made by the Finnish Environment Institute (Syke). The credits on the map say which month the data is from. The map’s style is adapted from the Survey’s [own background map](https://github.com/nlsfi/avoin-karttakuva.maanmittauslaitos.fi).",
+      "fi": "Suuri osa siitä, mitä näet kartalla Suomessa, on täältä: rannat, suot ja kalliot, rakennukset, kivet ja kosket sekä monen järven syvyydet. Järvien syvyyskäyrät tekee Suomen ympäristökeskus (Syke). Kartan lähdetiedoissa lukee, miltä kuukaudelta aineisto on. Kartan tyyli on muokattu Maanmittauslaitoksen [omasta taustakartasta](https://github.com/nlsfi/avoin-karttakuva.maanmittauslaitos.fi)."
      }
     },
     {
@@ -131,6 +134,7 @@
      "name": "OpenStreetMap’s own map",
      "fi": "OpenStreetMapin oma kartta",
      "url": "https://operations.osmfoundation.org/policies/tiles/",
+     "licence": "ODbL",
      "note": {
       "en": "It comes from the OpenStreetMap Foundation’s servers.",
       "fi": "Se haetaan OpenStreetMap Foundationin palvelimilta."
@@ -576,8 +580,8 @@
      "fi": "Valhalla FOSSGISin palvelimilla",
      "url": "https://www.fossgis.de",
      "note": {
-      "en": "It works out the route when BRouter can’t find one.",
-      "fi": "Se laskee reitin silloin, kun BRouter ei löydä sellaista."
+      "en": "It works out the route when BRouter doesn’t answer or can’t find one.",
+      "fi": "Se laskee reitin silloin, kun BRouter ei vastaa tai ei löydä reittiä."
      }
     }
    ]
@@ -589,6 +593,7 @@
     {
      "name": "Photon",
      "url": "https://photon.komoot.io",
+     "licence": "ODbL",
      "note": {
       "en": "It finds places in OpenStreetMap. Polku makes its own index of Finland from Photon’s files every week, and asks Photon when that isn’t enough.",
       "fi": "Se etsii paikkoja OpenStreetMapista. Suomesta Polku tekee Photonin tiedostoista viikoittain oman hakemiston ja kysyy Photonilta silloin, kun se ei riitä."
@@ -985,8 +990,8 @@
      "url": "https://registry.opendata.aws/dataforgood-fb-forestsv2/",
      "licence": "CC BY 4.0",
      "note": {
-      "en": "The shadows of the trees are worked out from these heights. The images behind them are © 2016 Vantor.",
-      "fi": "Puiden varjot lasketaan näistä korkeuksista. Niiden pohjana olevat kuvat ovat © 2016 Vantor."
+      "en": "The shadows of the trees are worked out from these heights. The images behind them are © 2016 Vantor. Polku reads them from [Source Cooperative](https://source.coop/tge-labs/meta-chm-v2).",
+      "fi": "Puiden varjot lasketaan näistä korkeuksista. Niiden pohjana olevat kuvat ovat © 2016 Vantor. Polku lukee ne [Source Cooperativen](https://source.coop/tge-labs/meta-chm-v2) palvelimelta."
      }
     }
    ]
