@@ -61,7 +61,7 @@ Search reads its index on your device. From the files your browser fetches for i
 
 ### Trails and places from OpenStreetMap
 
-In Finland, Sweden, Norway and Estonia, the details of trails and places come from Polku’s own copy. Elsewhere Polku asks QLever and Overpass, which get the area of each map tile asked for, about {osm_tile_min_km} to {osm_tile_max_km} km across. QLever can get up to {qlever_tiles_w} × {qlever_tiles_h} of them at a time. Polku asks QLever and Overpass for pistes, ski lifts and mountain huts everywhere, in those four countries too. Overpass is run by several hosts: FOSSGIS in Germany, Private.coffee in Austria and VK Maps in Russia. Polku can ask all three at once.
+In Finland, Sweden, Norway and Estonia, the details of trails and places come from Polku’s own copy. Elsewhere Polku asks QLever and Overpass, which get the area of each map tile asked for, about {osm_tile_min_km} to {osm_tile_max_km} km across. QLever can get up to {qlever_tiles_w} × {qlever_tiles_h} of them at a time. Polku asks QLever and Overpass for pistes, ski lifts and mountain huts everywhere, in those four countries too. Overpass has several servers. Polku asks the ones run by FOSSGIS in Germany and Private.coffee in Austria, often both at once.
 
 When you tap the map and the spot’s card opens, LIPAS gets a small area around the spot, and on the water Traficom gets the spot, for its depth. Outside those four countries, a tap on a lake, a park or a nature area sends the spot to Overpass.
 

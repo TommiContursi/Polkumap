@@ -61,7 +61,7 @@ Haku lukee hakemistoaan laitteellasi. Niistä tiedostoista, jotka selaimesi hake
 
 ### Polut ja paikat OpenStreetMapista
 
-Suomessa, Ruotsissa, Norjassa ja Virossa tiedot poluista ja paikoista tulevat Polun omasta kopiosta. Muualla Polku kysyy niitä QLeveriltä ja Overpassilta, jotka saavat jokaisen haettavan karttaruudun alueen. Ruudut ovat noin {osm_tile_min_km}–{osm_tile_max_km} kilometriä leveitä, ja QLever voi saada niitä kerralla enintään {qlever_tiles_w} × {qlever_tiles_h}. Laskettelurinteitä, hissejä ja vuoristomajoja kysytään niiltä kaikkialla. Overpassia pitää yllä moni taho: saksalainen FOSSGIS, itävaltalainen Private.coffee ja venäläinen VK Maps. Polku voi kysyä kaikilta kolmelta yhtä aikaa.
+Suomessa, Ruotsissa, Norjassa ja Virossa tiedot poluista ja paikoista tulevat Polun omasta kopiosta. Muualla Polku kysyy niitä QLeveriltä ja Overpassilta, jotka saavat jokaisen haettavan karttaruudun alueen. Ruudut ovat noin {osm_tile_min_km}–{osm_tile_max_km} kilometriä leveitä, ja QLever voi saada niitä kerralla enintään {qlever_tiles_w} × {qlever_tiles_h}. Laskettelurinteitä, hissejä ja vuoristomajoja kysytään niiltä kaikkialla. Overpassilla on useita palvelimia. Polku kysyy saksalaisen FOSSGISin ja itävaltalaisen Private.coffeen palvelimilta, usein molemmilta yhtä aikaa.
 
 Kun napautat karttaa ja paikan kortti aukeaa, LIPAS saa pienen alueen kohdan ympäriltä, ja vesillä Traficom saa kohdan syvyyttä varten. Näiden neljän maan ulkopuolella järven, puiston tai luontoalueen napautus lähettää kohdan Overpassille.
 

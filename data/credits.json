@@ -63,8 +63,8 @@
      "url": "https://overpass-api.de",
      "licence": "ODbL",
      "note": {
-      "en": "It answers the same questions when QLever doesn’t, and tells Polku which lake, park or nature area you’ve tapped. Polku asks the servers of FOSSGIS, Private.coffee and VK Maps.",
-      "fi": "Se vastaa samoihin kysymyksiin silloin, kun QLever ei vastaa, ja kertoo, mitä järveä, puistoa tai luontoaluetta napautit. Polku kysyy FOSSGISin, Private.coffeen ja VK Mapsin palvelimilta."
+      "en": "It answers the same questions when QLever doesn’t, and tells Polku which lake, park or nature area you’ve tapped. Polku asks the servers of FOSSGIS and Private.coffee.",
+      "fi": "Se vastaa samoihin kysymyksiin silloin, kun QLever ei vastaa, ja kertoo, mitä järveä, puistoa tai luontoaluetta napautit. Polku kysyy FOSSGISin ja Private.coffeen palvelimilta."
      }
     },
     {
