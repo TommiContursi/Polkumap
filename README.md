@@ -27,11 +27,11 @@ Plan a route for a sea kayak, a canoe or a SUP, or for an open-water swim. Polku
 
 ### One trip, many sports
 
-Cycle to the shore, paddle to an island and continue on foot, all on one route. Each leg has its own route style and speed, and the changeovers are in the schedule as well. If your bike or boat would be left somewhere you don’t come back to, Polku warns you about it.
+Cycle to the shore, paddle to an island and continue on foot, all on one route. Each leg has its own route style and speed, and the changeovers count in the times as well. If the route would leave your bike or boat somewhere you don’t come back to, Polku warns you.
 
 ### Detailed terrain and trail maps
 
-You can see from home what kind of trail is waiting for you. The colours show how hard a trail is to ride or to climb, and the arrows point uphill. Press 3D and the hills rise, lit by the sun at the hour you choose.
+You can see what kind of trail is waiting for you before you leave home. The colours show how hard a trail is to ride or to climb, and the arrows point uphill. Press 3D and the hills rise, lit by the sun at the hour you choose.
 
 - **MTB and uphill difficulty.** S0− is the easiest trail and S6 the hardest. Climbs have a scale of their own, from ↑S0 to ↑S5, so you can guess beforehand where you’ll be pushing the bike.
 - **Trail details.** Tap a trail to see how wide and how easy to follow it is, and whether it’s wet, overgrown or blocked by a fallen tree, as long as somebody has mapped it.
@@ -45,7 +45,7 @@ You can see from home what kind of trail is waiting for you. The colours show ho
 - **Cycleways.** You can make the cycleways stand out from the other streets, and the line tells you whether they’re paved. In the cycling sports, paths where bikes aren’t allowed are marked in red.
 - **Hiking difficulty.** Tap a hiking trail to see its hiking grade, from T1 to T6, if somebody has mapped it.
 - **Forests and bogs.** In Finland, Sweden, Norway and Estonia the map can show whether a forest is coniferous, mixed or deciduous. In Finland it also tells the different kinds of bog apart.
-- **Gates, fences and fords.** Gates, barriers, fences, fords and boardwalks are on the map too, and the colour of a gate tells you who may pass.
+- **Gates, fences and fords.** Gates, barriers, fences, fords and boardwalks are on the map too, and the colour of a gate tells you who can go through.
 - **Property boundaries.** You can see where one property ends and the next begins in Finland, Norway, Austria, Czechia, Estonia, France and the Netherlands.
 - **Aerial photos.** Sometimes a photo tells you more than a map. You choose which names, roads, trails and borders are drawn on top of it, if any.
 - **Steep slopes.** You can colour slopes of 30° or more anywhere in the world, so the steepest sides of a fell are easy to see in advance.
@@ -55,9 +55,9 @@ You can see from home what kind of trail is waiting for you. The colours show ho
 
 ### Planning and changing your route
 
-Tap the map where you want to go, and the route follows the trails from point to point. You can drag the line from any spot to change it, or draw along the paths you have in mind with your finger. The distance, the time and your arrival stay in sight at the foot of the map.
+Tap the map where you want to go, and the route follows the trails from point to point. You can drag the line from any spot to change it, or draw along the paths you have in mind with your finger. The distance, the time and your arrival stay at the bottom of the map.
 
-- **Route styles.** Each sport has its own route styles, such as flowing trails, technical riding or nature paths. You can also choose for yourself what terrain and surface you’d like, and whether to go round climbs and big roads.
+- **Route styles.** Each sport has its own route styles, such as flowing trails, technical riding or nature paths. You can also choose the terrain and surface you’d like, and whether to avoid climbs and big roads.
 - **Avoid an area.** If there’s a place you’d rather stay away from, draw round it on the map and compare the new route with the old one before you take it.
 - **Elevation profile.** The profile shows where the climbs are, and you can colour it by gradient, surface, trail width or the weather.
 - **Breaks and nights.** Add a break or a night on the way. A night splits the trip into days, each with its own distance, climbing and time, and Polku finds the lean-tos, huts and campsites close to where you’ll sleep.
@@ -65,14 +65,14 @@ Tap the map where you want to go, and the route follows the trails from point to
 - **Ways to draw.** A route can go along the paths from point to point, follow the paths you trace with your finger, go straight where there’s no path, or cross the water. If you put a point far from any path, such as on a hilltop, Polku tells you how far it is and can take the route straight there.
 - **Alternative routes.** For any part of the route you can ask for up to two other ways to the same place. You see how much longer each one is and how much of it is trail, and you can always go back to the route you had.
 - **Waypoints.** Every waypoint has a card of its own. There you can name it, stop for a break or the night, or change the sport from there on.
-- **Your own speed.** You can set your own speed for each sport, and the times and the weather follow it. If you’ve added your activities and been along the route before, Polku also tells you how long it usually takes you.
+- **Your own speed.** You can set your own speed for each sport, and the times and the weather follow it. If you’ve added your activities and you’ve done the route before, Polku also tells you how long it usually takes you.
 - **Trails to avoid.** The route can keep off trails that are hard to see, overgrown or muddy, and off fallen trees. After rain it can also steer clear of mud and wet roots.
 - **Ways marked private.** Routes keep off ways marked as private. If you may use one of them, you can let the route take the short cut.
 - **Ferries.** A route usually goes round by land, but you can also let it take a ferry. The crossing gets a time of its own. Polku doesn’t know the timetables, so check those yourself.
 - **Any road or trail.** Tap a road, a trail or a cycleway, and you get the whole of it at once: its length, climbing, elevation profile and surface.
 - **What the route is made of.** The finished route’s card tells you how much of it is trail, gravel or asphalt. Pick one of them, and those stretches light up on the map.
 - **Highlights.** A finished route has up to four highlights on its profile, such as the hardest climb, a lake on the way or the place where it gets dark. Swipe through them and the map moves along.
-- **A flight over your route.** Fly takes you along the finished route in 3D in a minute and a half at most. The light is the light of your own trip, so you also see where the sun will be low.
+- **A flight over your route.** Fly takes you along the finished route in 3D in a minute and a half at most. It’s lit as it will be when you’re there, so you also see where the sun will be low.
 - **Routes on your own device.** If you choose On this device in the settings, your routes on land are worked out on your own phone or computer, and their points aren’t sent to any routing server.
 
 ### Weather on the map
@@ -107,12 +107,12 @@ If you haven’t got a particular destination in mind, Polku can suggest somethi
 
 - **Start into the wind.** On a bike ride you can start into the wind, so that it helps you on the way home.
 - **By way of a café.** You can also have the route go through a place you pick on the map, such as a café or a lookout.
-- **Trails that are new to you.** If you add your own activities to Polku, it can suggest trails and roads you haven’t been along yet.
+- **Trails that are new to you.** If you add your own activities to Polku, it can suggest trails and roads you haven’t been on yet.
 - **Round trips on the water.** Round trips work on the water too, for example along the shore or round a lake.
-- **Comparing the suggestions.** You can compare them by distance, time, climbing, how much of them is trail and how much of the way you’d cover twice. If none of them feels right, ask for more.
+- **Comparing the suggestions.** You can compare them by distance, time, climbing, how much of each one is trail and how much of it you’d do twice. If none of them feels right, ask for more.
 - **Where you’ve been.** Add your activities as GPX, FIT or TCX files, or as the whole zip you get from Strava or Garmin, and the map shows where you’ve been and which trails you haven’t tried yet. They stay on your device.
 
-### What Alerts checks
+### What Polku checks on your route
 
 - **Weather warnings.** You see the official weather warnings on your way in Finland, Sweden, Norway, Germany, Austria, France, Ireland, Canada and the United States.
 - **Roads and traffic.** Alerts warns you about busy roads, and in Finland also about road works, accidents and slippery surfaces.
@@ -142,14 +142,14 @@ If you haven’t got a particular destination in mind, Polku can suggest somethi
 
 - **Along your route.** You can save the map, the terrain and the forecast along your route, and you see the size of the download first.
 - **A whole region.** If you don’t know yet where you’ll go, you can save a whole region, or even all of Finland.
-- **New routes too.** With the routing data saved you can plan new routes offline as well, and for all of Finland it’s 127 MB.
-- **A test at home.** Before you leave, you can try at home what you’ll have when there’s no signal.
+- **New routes too.** Save the routing data and you can plan new routes offline as well. For all of Finland it’s 127 MB.
+- **A test at home.** Before you leave, you can check at home what will still work when there’s no signal.
 - **Official maps offline.** You can also keep the official maps of Norway, France, Austria, Germany, Spain, the United States, Queensland and Tasmania on your device.
 - **Pausing a download.** You can pause a big download and go on with it later, even if you’ve reloaded the page in between.
 
 ### Saving, sharing and files
 
-- **Your routes.** You see a picture of every route you’ve saved, and the last ten you drew but didn’t save are kept as well.
+- **Your routes.** You see a picture of every route you’ve saved, and the last ten you didn’t save are kept too.
 - **A link to share.** Send a friend a link, and they get your route with its departure time, or just a single spot, on their own map.
 - **To your watch or bike computer.** Pick your watch or bike computer, and Polku makes a file that suits it, whether it’s a Garmin, Wahoo, Suunto, COROS, Polar or Karoo.
 - **Files from other apps.** You can open GPX, KML, FIT and TCX files from other apps, and several GPX or KML files at once.
@@ -160,9 +160,9 @@ If you haven’t got a particular destination in mind, Polku can suggest somethi
 - **Example routes.** If you’d like to see what a finished route looks like, open one of the four examples, such as the hike in Koli or the paddle in Helsinki.
 - **Polku on your home screen.** Polku works in the browser, but you can also install it with an icon of its own. On Android you can then open a route in it straight from another app.
 
-### In bright sun and in the dark
+### Easier to see and use
 
-- **High contrast.** In bright sunlight you can have thicker trails, and buttons and texts that stand out more clearly.
+- **High contrast.** For bright sunlight there’s a view with thicker trails and clearer buttons and text.
 - **Dark colours.** In the evening you can switch to dark panels and a night map.
 - **Only the map.** One press hides the menus and buttons when you just want to look at the map.
 - **With the keyboard.** You can move the map and draw a route with the keyboard alone.
