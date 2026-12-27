@@ -26,7 +26,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Feature | `.feature` (`.feature-phone`), `.shot` (`.shot-phone`, `.shot-card`), `.ticks` | a feature with its picture and list; `.shot-card` (a guide step's `card: true`) is one card of the map, as wide as the phone, so its words stay as big as on the map |
 | Picture link | `.shot-open` with its `.open-tag` (`.open-word`) | a screenshot that opens the map in the state it shows |
 | Words | `.prose`, `.credits` | a sport page's or a plain page's Markdown: headings, paragraphs, lists as ticks, its pictures; the credits' list |
-| Dated list | `.dated` on a `.prose` | What's new: each date a small label in the words' face over a line, so the changes under it lead |
+| News | `.release-feed` with a `.release-day` a day | What's new: the date beside the day's highlights, above them on a phone. The map's build writes the days |
 | Topic | `.topics` (links to the headings), `.points` with `.lead` | the Features page: a topic's picture, what people ask for first, and then the rest |
 | Card | `.cards`, `.card`, `.step-n` | features without a picture, a guide's steps |
 | Figures | `.tally` (`partials/tally.html`), `.teaser` | what Polku has, a closing line with the action |

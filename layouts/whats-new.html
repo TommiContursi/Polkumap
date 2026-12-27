@@ -1,4 +1,4 @@
-{{- /* Editorial preview. The production integration must remove the old raw CHANGELOG injection before publication. */ -}}
+{{- /* What's new: the map's build fills the empty slot with the newest highlights, a <article class="release-day"> a day */ -}}
 {{ define "main" }}
 {{- $p := .Params }}{{ $lang := .Language.Lang }}{{ $u := hugo.Data.public_updates }}{{ $feature := (cond (eq $lang "fi") "/fi/ominaisuudet/" "/en/features/") }}
     <section class="band band-green" aria-labelledby="h1">
@@ -8,18 +8,7 @@
     </section>
     <section class="band" aria-label="{{ $p.kind }}">
       <div class="shell release-feed">
-        {{ range $u.days }}{{ $day := index . $lang }}
-        <article class="release-day">
-          <time datetime="{{ .date }}">{{ $day.date }}</time>
-          <div>
-            <h2>{{ $day.title }}</h2>
-            {{ range $day.items }}
-            <h3>{{ .title }}</h3>
-            <p>{{ .text }} <a href="{{ $feature }}#{{ .topic }}">{{ if eq $lang "fi" }}Lue lisää{{ else }}Explore features{{ end }}</a></p>
-            {{ end }}
-          </div>
-        </article>
-        {{ end }}
+        <div data-slot="whats-new"></div>
         <div class="release-archive">
           <strong>{{ $u.archive.count }}</strong>
           <p class="archive-interval">{{ if eq $lang "fi" }}muutosmerkintää 12.10.–24.12.2026{{ else }}change notes from 12 October to 24 December 2026{{ end }}</p>
@@ -32,6 +21,4 @@
         </article>
       </div>
     </section>
-    {{/* Keep the existing contract for this local preview only; coordinated app changes needed for release. */}}
-    {{ if eq $lang "en" }}<div data-slot="whats-new"></div>{{ end }}
 {{ end }}

@@ -5,5 +5,5 @@ translationKey: "changelog"
 layout: "whats-new"
 kind: "Development history"
 h1: "What's new in Polku"
-lede: "Polku is developing at a rather incredible pace. Here are some of the most interesting changes from the past few days. You can find a much more comprehensive description of everything Polku can do on the features page."
+lede: "Polku is developing at a rather incredible pace. Here are some of the most interesting recent changes. You can find a much more comprehensive description of everything Polku can do on the features page."
 ---

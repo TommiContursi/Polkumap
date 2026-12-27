@@ -27,7 +27,7 @@
 //   paths      nothing is built outside the pages' prefix, the pages' own folders or the map's reserved paths
 //   image      no picture a page loads is over 250 kB (a picture's sharpness comes first, up to there)
 //   weight     what a page loads on a phone before Poju plays stays under 110 kB, compressed as it's served (260 kB on the front page, whose film comes after)
-//   slot       What's new (/en/changelog/) is built with one empty slot for the map's build to fill, and no other page has one
+//   slot       What's new (/en/changelog/, /fi/muutosloki/) is built with one empty slot for the map's build to fill, and no other page has one
 //   claims     every claim in data/features.json (one of the firsts, a section, an item, a leg of the front page's trip, a place, a sport) has its proof: a section of Polku's README and a phrase
 //              from it, never a path or a link (Polku's tests check the phrase stands in that section); and each item a
 //              selling line and an exact line in every language
@@ -44,7 +44,7 @@ const RESERVED = ['js', 'css', 'img', 'data', 'fonts', 'profiles', 'sw.js', 'ind
 const PRIVATE = /github(?:usercontent)?\.com\/TommiContursi\/Polku(?![\w-])|(?<!\/eccc-msc)\.github\.io/i; // the private repository, and pages outside polkumap.com (Canada's weather service keeps its data licence on github.io)
 const IMAGE_MAX = 250 * 1024;
 const BUDGET = 110 * 1024, FRONT = 260 * 1024; // the front page's first picture is its film's still, as sharp as a picture may be
-const SLOT = /<div\b[^>]*\sdata-slot="whats-new"[^>]*>/g, WHATS_NEW = '/en/changelog/index.html'; // filled by the map's build
+const SLOT = /<div\b[^>]*\sdata-slot="whats-new"[^>]*>/g, WHATS_NEW = ['/en/changelog/index.html', '/fi/muutosloki/index.html']; // filled by the map's build
 const NAME = /Pol(?:ku|u)[a-zäö]*/; // Polku, and Finnish forms such as Polusta
 const linked = (s) => { const i = s.search(NAME); return i < 0 || /<a [^>]*href="https:\/\/polkumap\.com\/"[^>]*>[^<]*$/.test(s.slice(0, i)); };
 const VIEW = /^#\d+(\.\d+)?\/-?\d+(\.\d+)?\/-?\d+(\.\d+)?(\/-?\d+(\.\d+)?\/\d+(\.\d+)?)?$/; // the map's view: #zoom/lat/lon[/bearing/pitch]
@@ -186,8 +186,8 @@ export function check(site, { data = 'data', base = 'https://polkumap.com', read
     }
 
     const slots = [...html.matchAll(SLOT)];
-    if (file === WHATS_NEW ? slots.length !== 1 || !html.slice(slots[0].index + slots[0][0].length).startsWith('</div>') : slots.length)
-      fail('slot', file, file === WHATS_NEW ? `${slots.length} slots, or one that isn't empty: the map's build fills exactly one empty <div data-slot="whats-new">` : 'a What\'s new slot outside /en/changelog/');
+    if (WHATS_NEW.includes(file) ? slots.length !== 1 || !html.slice(slots[0].index + slots[0][0].length).startsWith('</div>') : slots.length)
+      fail('slot', file, WHATS_NEW.includes(file) ? `${slots.length} slots, or one that isn't empty: the map's build fills exactly one empty <div data-slot="whats-new">` : 'a What\'s new slot outside its own pages');
 
     let bytes = gzipSync(html).length;
     for (const u of eager(html)) {
@@ -204,7 +204,7 @@ export function check(site, { data = 'data', base = 'https://polkumap.com', read
     for (const u of images(html)) if (files.includes(u) && statSync(join(site, u)).size > IMAGE_MAX) fail('image', file, `${u} is ${Math.round(statSync(join(site, u)).size / 1024)} kB, over ${IMAGE_MAX / 1024} kB`);
   }
 
-  if (!files.includes(WHATS_NEW)) fail('slot', WHATS_NEW, 'not built: the map\'s build fills it with the release notes');
+  for (const page of WHATS_NEW) if (!files.includes(page)) fail('slot', page, 'not built: the map\'s build fills it with the newest highlights');
   if (credits && ![...pages.values()].some((p) => p.html.includes('data-credits'))) fail('credits', '/', 'no page lists the credits');
 
   const map = existsSync(join(site, '_p/sitemap.xml')) ? readFileSync(join(site, '_p/sitemap.xml'), 'utf8') : '';

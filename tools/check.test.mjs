@@ -30,6 +30,7 @@ const pages = {
   '/about/index.html': { lang: 'en', url: '/about/', other: '/fi/', otherLang: 'fi' },
   '/fi/index.html': { lang: 'fi', url: '/fi/', other: '/about/', otherLang: 'en' },
   '/en/changelog/index.html': { lang: 'en', url: '/en/changelog/', body: '<div class="prose" data-slot="whats-new"></div>' },
+  '/fi/muutosloki/index.html': { lang: 'fi', url: '/fi/muutosloki/', body: '<div data-slot="whats-new"></div>' },
 };
 const sitemap = (entries) => `<urlset>${entries.map(([loc, alts]) => `<url><loc>${B}${loc}</loc>${alts.map(([l, h]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${B}${h}"/>`).join('')}</url>`).join('')}</urlset>`;
 
