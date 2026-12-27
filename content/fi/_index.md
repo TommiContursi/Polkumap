@@ -1,10 +1,10 @@
 ---
 title: "Polku | Maksuton ulkoilukartta ja reittisuunnittelu"
-description: "Suunnittele lenkki, vaellus tai melontaretki maksuttomalla kartalla ja katso jo ennen lähtöä, millaisessa säässä kuljet, missä tulee pimeä ja mitä matkalla voi tulla vastaan."
+description: "Maksuton maailmanlaajuinen ulkoilukartta ja reittisuunnittelija pyöräilyyn, vaellukseen, juoksuun ja melontaan. Maastokartat, syvyyskartat, reittisää, korkeusprofiilit ja offline-kartat."
 translationKey: "front"
 layout: "front"
 h1: "Yksi kartta kaikkeen ulkoiluun"
-lede: "Polku on maksuton ulkoilukartta ja reittisuunnittelija. Kuvan reitti kulkee Bernin Alpeilla ensin meloen pitkin Brienzinjärveä, sitten pyörällä ylös laaksoa ja lopulta jalan Eigerin juurelta alas Grindelwaldiin, ja samaa retkeä voi katsoa millä tahansa Polun kartalla. Polku toimii puhelimen ja tietokoneen selaimessa, eikä käyttäjätiliä tarvita."
+lede: "Polku yhdistää tarkat polkukartat, maiden viralliset maastokartat, merikartat ja reittisuunnittelun, pyöräilitpä, vaelsitpa, juoksitpa tai meloit. Voit suunnitella vaikka usean päivän retken monella lajilla, etsiä polkuja, joilla et ole vielä käynyt, ja katsoa jo ennen lähtöä, millaisessa säässä ja maastossa kuljet. Polku on maksuton, toimii selaimessa ympäri maailmaa eikä vaadi käyttäjätiliä."
 seeFeatures: "Katso kaikki ominaisuudet"
 catalogPage: "/ominaisuudet"
 more: "Lue lisää"
@@ -34,17 +34,22 @@ trip:
   alt: "Koko retki Polun 3D-kartalla: sininen viiva kajakilla pitkin Brienzinjärveä ja siitä punainen ylös Lauterbrunnenin laaksoa, Kleine Scheideggin yli ja alas Grindelwaldiin."
 world:
   heading: "Monta karttaa yhdessä"
-  lede: "Olen käyttänyt retkien suunnitteluun vuosien varrella lukuisia erinomaisia palveluita, kuten Trailmapiä, Stravaa, Komootia, Windy.appia, Orcaa ja Maanmittauslaitoksen karttoja. Jokaisessa on omat vahvuutensa, mutta usein olen päätynyt käyttämään useampaa palvelua saman retken suunnitteluun."
-  page: "/tietoa"
-  link: "Lue, miten Polku sai alkunsa"
+  lede: "Ulkoilijalle hyödyllistä tietoa on kertynyt valtavasti, mutta se on hajallaan eri palveluissa. Polku tuo sitä samalle kartalle ja käyttää suurta osaa siitä myös silloin, kun suunnittelet reittiä."
   note: "Kaikki kuvat ovat Polusta. Mäet nousevat koholle, kun painaa kartan 3D-painiketta."
-  credit: "Kartverket · GSI · © swisstopo, Suisse Rando · © FEDRO, SwitzerlandMobility · © FOEN · USGS PAD-US · Entur · EAWS · Open-Meteo"
+  credit: "Kartverket · GSI · © swisstopo, Suisse Rando · © FEDRO, SwitzerlandMobility · © FOEN · USGS The National Map · USGS PAD-US · U.S. Geological Survey · NOAA National Weather Service · National Interagency Fire Center · Government of Ontario · Entur · EAWS · Open-Meteo"
 ways:
   heading: "Valitse lajisi"
-  lede: "Joka lajilla on omat reittityylinsä ja oma vauhtinsa, ja samaan reittiin voi yhdistää niin monta lajia kuin haluaa."
+  lede: "Joka lajilla on omat reittityylinsä ja oma vauhtinsa. Samaan reittiin voi yhdistää niin monta lajia kuin haluaa, ja pidemmälle retkelle voi lisätä tauot ja yöpymiset."
   more: "Polussa voi suunnitella myös tavalliset pyöräretket, kävelyt, juoksulenkit ja uinnit."
+why:
+  page: "/tietoa"
+  heading: "Miksi tein Polun"
+  text:
+    - "Olen käyttänyt retkien suunnitteluun vuosien varrella lukuisia erinomaisia palveluita, kuten Trailmapiä, Stravaa, Komootia, Windy.appia, Orcaa ja Maanmittauslaitoksen karttoja. Jokaisessa on omat vahvuutensa, mutta usein olen päätynyt käyttämään useampaa palvelua saman retken suunnitteluun."
+    - "Meloessa halusin nähdä reitin, syvyystiedot ja väylät samalla kartalla ja tarkastella, mistä päin tuulee siinä vaiheessa, kun olen selällä. Samalla heräsi ajatus siitä, miksei samalla kartalla voisi suunnitella vaikka useita päiviä kestävää retkeä, jonka aikana liikkuu useammalla eri tavalla."
+  link: "Lue, miten Polku sai alkunsa"
 rest:
-  heading: "Loput löytyvät aiheittain"
+  heading: "Tutustu kaikkiin Polun ominaisuuksiin"
 privacy:
   heading: "Maksuton ja ilman käyttäjätiliä"
   lede: "Tallentamasi reitit ja asetukset säilyvät omalla laitteellasi."

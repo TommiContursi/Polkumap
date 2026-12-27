@@ -33,19 +33,19 @@
     </section>
     {{- $n = add $n 1 }}{{ if eq . "loops" }}
 
-    <section class="band" aria-labelledby="trip-h">
-      <div class="shell trip">
-        {{ partial "trip.html" $ }}
-      </div>
-    </section>
-
     <section class="band band-green" aria-labelledby="world-h">
       <div class="shell">
-        <div class="head many"><h2 id="world-h">{{ $p.world.heading }}</h2><div class="story-words"><p>{{ $p.world.lede }}</p><div class="actions"><a href="{{ (site.GetPage $p.world.page).RelPermalink }}">{{ $p.world.link }}</a></div></div></div>
+        <div class="head"><h2 id="world-h">{{ $p.world.heading }}</h2><p class="lede">{{ $p.world.lede }}</p></div>
         {{ partial "map-cards.html" (dict "page" $ "items" hugo.Data.features.world) }}
         {{ partial "tally.html" (dict "page" $ "items" hugo.Data.features.worldwide.items) }}
         <p class="note">{{ $p.world.note }}</p>
         <p class="map-credit">{{ partial "map-credit.html" $ }} · {{ $p.world.credit }}</p>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="trip-h">
+      <div class="shell trip">
+        {{ partial "trip.html" $ }}
       </div>
     </section>
 
@@ -57,6 +57,13 @@
       </div>
     </section>
     {{- end }}{{ end }}{{ end }}
+
+    <section class="band" aria-labelledby="why-h">
+      <div class="shell head why">
+        <h2 id="why-h">{{ $p.why.heading }}</h2>
+        <div class="story-words">{{ range $p.why.text }}<p>{{ . }}</p>{{ end }}<div class="actions"><a href="{{ (site.GetPage $p.why.page).RelPermalink }}">{{ $p.why.link }}</a></div></div>
+      </div>
+    </section>
 
     <section class="band band-paper" aria-labelledby="rest-h">
       <div class="shell prose">

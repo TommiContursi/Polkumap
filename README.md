@@ -13,17 +13,17 @@ The code is under the [MIT licence](LICENSE), the words and pictures under
 
 <!-- features: made from data/features.json by node tools/check.mjs --readme; change that file, not this list -->
 
-### Three good loops, wherever you start
+### A route generator that finds you three good loops
 
-Pick a start and a distance. Polku goes through every road and trail around it, tries hundreds of loops on them, sometimes thousands, and suggests the best three that really are different from each other. For a mountain bike it looks for as much trail as it can find, for a gravel bike dirt roads and for a road bike tarmac. If one of the three is almost right, drag it on the map until it is, and on a bike you can also ask to start into the wind, so that it helps you home.
+Pick a start, your sport and how far or how long you want to go. Polku goes through the roads and trails around you, tries hundreds of loops on your own device, sometimes thousands, and shows you the best three that really are different from each other. You see how much climbing, trail, forest, shoreline and traffic there is on each, and you can drag a loop on the map until it’s just right. On a bike you can also ask to start into the wind, so that it helps you home.
 
-### Two hours to spare and no plan
+### How far could you go in two hours?
 
 Choose how much time you’ve got, and the map lights up the roads and trails you can reach and still get back from in time. Every hill and surface counts, and so does your own speed, so a lean-to on the far side of a bog can stay dark even if it’s very close as the crow flies. Tap a lit trail and Polku makes you a route there.
 
-### The trails I haven’t been on yet
+### Let years of rides and runs find you new trails
 
-Strava and Garmin will both send you your whole activity history as a single zip file. Add it to Polku, and every road and trail you’ve been on starts to glow on the map. Then ask for a loop from where you usually start, and Polku uses the trails that are still dark wherever it can. For each suggestion you see how much of it is new to you. Your history stays on your own device, because that’s where all of this is worked out.
+Strava and Garmin will both send you your whole activity history as a single zip file. Add it to Polku, and every road and trail you’ve been on starts to glow on the map. Then ask for a loop from where you usually start, and Polku uses the trails that are still dark wherever it can. For each suggestion you see how much of it is new to you, and on climbs you know, the elevation profile has your own times. Your history stays on your own device, because that’s where all of this is worked out.
 
 ### Fly your route before you go
 
@@ -31,40 +31,40 @@ When your route is finished, you can fly over the whole of it. The hills rise ar
 
 ### The weather where you’ll be by then
 
-An ordinary forecast tells you whether it’ll rain at Koli in the afternoon, but not which part of your route you’ll be on when it does. Polku works out when you’ll be at each part of the route and shows you the weather you’ll have there. Change when you leave, and you can see straight away whether you’d beat the rain, where you’d have a headwind and whether it’d get dark on the way.
+An ordinary forecast tells you whether it’ll rain at Koli in the afternoon, but not which part of your route you’ll be on when it does. Polku works out when you’ll be at each part of the route and shows you the weather for that place at that time. If a headwind is going to slow you down, the times and the weather are worked out again. Change when you leave, and you can see straight away whether you’d beat the rain and whether it’d get dark on the way, and Polku can suggest the best time to go too.
 
-### Where to wait for the northern lights
+### Find dark skies and clear nights
 
-Polku can also show you where it’s dark enough to see the stars. In the centre of Helsinki you’d see a couple of hundred on a clear night with no moon, and in the wilderness of eastern Lapland close to 4,000. Turn on the clouds as well, and stars stay on the map only where the sky is clear at the time you’ve chosen. Polku can’t forecast the northern lights, but at least you’ll know where to wait for them.
+Polku uses light pollution data to estimate how many stars you might see at a particular spot on a clear, moonless night. In central Helsinki it's around 200; in the wilderness of eastern Lapland it's close to 4,000. Combine this with the cloud forecast and the map shows where the sky is expected to be clear at your chosen time. Rather useful for finding somewhere to photograph the night sky or watch the northern lights.
 
-### What will the waves be like when I get there?
+### Wave forecasts for lakes and sheltered waters
 
-A wind of eight metres per second behind an island is nothing like the same wind on open water. Polku measures from the map how much open water the wind has had to work on, and estimates the waves for when you’ll be making the crossing. On the open sea, the waves come from the sea forecast.
+Polku has its own way of estimating waves on lakes and among islands. Every hundred metres along a water route, it measures the open water in different directions up to 50 kilometres away. Combining this with the wind forecast for the actual time you'll be there gives an estimate even in places without a dedicated wave forecast. Compare different departure times and see warnings tailored to your craft. On the open sea, Polku also uses marine forecasts.
 
-### Could I ride up that?
+### Climbing difficulty, calculated trail by trail
 
-OpenStreetMap often tells you how hard a trail is to ride, but much less often how hard it is to pedal up. Polku estimates that from the shape of the ground, even where nobody has graded the trails. It has no idea how slippery the roots are today. To see the colours in the picture, open Layers and choose Uphill under Trail colours.
+A technically easy trail can still be an exhausting climb. Polku samples elevation data every few metres and estimates gradients in short sections, combining that with surface and technical difficulty to estimate how hard a trail is to ride uphill, even if nobody has graded it. You can colour the map, your planned route and its elevation profile by climbing difficulty, technical difficulty and many other characteristics. To see the colours in the picture, open Layers and choose Uphill under Trail colours.
 
-### By bike to the shore, by kayak to the island
+### Plan an entire multi-day, multi-sport adventure
 
-You can plan a day like that from start to finish as one route, and still fit in a run on the island. Each leg goes at its own speed, and Polku remembers where you left the bike.
+Cycle to a lake, paddle into the islands, spend a night there and go for a run before continuing in the morning. Plan the entire trip as one route, with routing and pace specific to each sport and time set aside for breaks, overnight stays and changes of sport. Polku can suggest overnight stops for long trips on land. It even remembers where you left your bike or kayak and warns you if the route never returns to collect it.
 
-### What might I run into on the way?
+### Find out what awaits along the route
 
-When your route is finished, Polku looks along it for things worth knowing before you go. You’d probably think of thunder or a steep hill yourself, but a shooting range on your way, or a Swedish island that’s closed for nesting birds when you get there, might not occur to you. If a source doesn’t answer, Polku tells you that too.
+Polku brings together more than 60 kinds of route alerts and information about services along the way. It checks for things such as thunderstorms, steep climbs, road closures, ferry disruptions, access restrictions and islands closed during nesting season, taking your location along the route, sport and estimated arrival time into account. It also shows where you could refill your water, stop at a shop or take a break at a shelter.
 
 ### Detailed terrain and trail maps
 
 You can see what kind of trail is waiting for you before you leave home. Trails can be coloured by how hard they are to ride or to climb, and the arrows point uphill. Press 3D and the hills rise, lit by the sun at the hour you choose.
 
-- **MTB and uphill difficulty.** S0− is the easiest trail and S6 the hardest. Climbs have a scale of their own, from ↑S0 to ↑S5, so you can guess beforehand where you’ll be pushing the bike.
-- **Trail details.** Tap a trail to see how wide and how easy to follow it is, and whether it’s wet, overgrown or blocked by a fallen tree, as long as somebody has mapped it.
+- **MTB trail and climbing difficulty.** S0− is the easiest trail and S6 the hardest. Climbs have a scale of their own, from ↑S0 to ↑S5, so you can guess beforehand where you’ll be pushing the bike.
+- **Trail surface and features.** Tap a trail to see how wide and how easy to follow it is, and whether it’s wet, overgrown or blocked by a fallen tree, as long as somebody has mapped it.
 - **Where you are.** Show my location finds you on the map and follows you as you go.
-- **Official maps.** You can switch to the official topographic map of the country you’re looking at, for example in Norway, Switzerland or Japan.
-- **Finland’s own terrain.** In Finland the map also has the National Land Survey’s bogs, rock, stones and buildings.
-- **The land in Sweden, Norway and Estonia.** In Sweden, Norway and Estonia you see the names of islets, bogs, capes, hills and valleys, and also power lines, masts, dams, car parks, and the stones and rapids in the water. Tap a power line or a mast, for example, and you see what it is. These aren’t saved with an offline map yet.
-- **Trails that are missing.** In Finland the map also shows, as thin dashed lines, trails that are in the National Land Survey’s data but not in OpenStreetMap. Routes don’t follow them.
-- **The shape of the land.** Hillshade and contour lines make the shape of the land easy to read, and when you zoom in the lines are 1 m apart.
+- **Official maps.** The National map selects official topographic maps in Austria, Canada, Czechia, Estonia, Finland, France, Germany, Japan, Liechtenstein, Norway, Spain, Switzerland, Taiwan and the United States, plus Queensland and Tasmania and covered overseas territories. USGS Topo covers all 50 states. Use Polku’s own layers on top.
+- **Detailed Finnish terrain maps.** In Finland the map also has the National Land Survey’s bogs, rock, stones and buildings.
+- **Additional terrain details in Sweden, Norway and Estonia.** In Sweden, Norway and Estonia you see the names of islets, bogs, capes, hills and valleys, and also power lines, masts, dams, car parks, and the stones and rapids in the water. Tap a power line or a mast, for example, and you see what it is. These aren’t saved with an offline map yet.
+- **Trails missing from OpenStreetMap.** In Finland the map also shows, as thin dashed lines, trails that are in the National Land Survey’s data but not in OpenStreetMap. Routes don’t follow them.
+- **Elevation and terrain relief.** Hillshade and contour lines make the shape of the land easy to read, and when you zoom in the lines are 1 m apart.
 - **Sun and shadows.** The map can show where hills, trees and buildings cast their shadows at each hour, which helps if you’d like to have your coffee break in the sun.
 - **3D view.** The 3D button raises the hills, and the buildings stand up at their mapped or estimated heights. When you zoom all the way out, the map turns into a globe.
 - **Lit streets and trails.** If you’re out after dark, you can see which streets and trails have lights, which don’t, and where nobody has mapped it.
@@ -76,8 +76,10 @@ You can see what kind of trail is waiting for you before you leave home. Trails 
 - **Aerial photos.** Sometimes a photo tells you more than a map. You choose which names, roads, trails and borders are drawn on top of it, if any.
 - **Steep slopes.** You can colour slopes of 30° or more anywhere in the world, so the steepest sides of a fell are easy to see in advance.
 - **Search.** You can look up places, lean-tos and huts, and in Finland also the official routes, 11 kinds from nature trails to ski tracks. Search finds Polku’s own map layers and settings too. You can also paste in coordinates, as degrees, UTM or MGRS, or a plus code.
-- **Extra layers in the US.** In the United States the map can also show public lands by who manages them, the uses the Forest Service allows on its trails, and the wildfires mapped right now.
+- **Extra layers in the US.** Alongside USGS topo maps, the United States has detailed public lands and managing agencies, Forest Service trails with permitted activities, surface and typical grade, Forest Service trailheads and camping sites, live wildfire mapping and river gauges.
 - **Improving the map.** The trails come from OpenStreetMap, which anyone can add to. Polku can mark the paths that have no surface or MTB grade yet, and from any path or place you can go to OpenStreetMap to correct it or to see how it has changed over the years.
+- **Swiss official route networks.** Official signed hiking routes, cycling and mountain biking routes in Switzerland and Liechtenstein, with reported route closures, from swisstopo and SwitzerlandMobility.
+- **US wildfires.** US wildfire perimeters are shown on the map. Route alerts check whether you cross or pass close to a mapped fire area.
 
 ### Planning and changing your route
 
@@ -85,7 +87,7 @@ Tap the map where you want to go, and the route follows the trails from point to
 
 - **Route styles.** Each sport has its own route styles, such as flowing trails, technical riding or nature paths. You can also choose the terrain and surface you’d like, and whether to avoid climbs and big roads.
 - **Avoid an area.** If there’s a place you’d rather stay away from, draw round it on the map and compare the new route with the old one before you take it.
-- **Elevation profile.** The profile shows where the climbs are, and you can colour it by gradient, by how hard the trail is or by the wind, for example. Pull it up and you also see the surface, the rain, the daylight and the temperature in rows underneath.
+- **Elevation profile.** Colour the elevation profile and the route by gradient, uphill or technical MTB difficulty, hiking difficulty, surface, way type, width, visibility, wind, temperature, rain or sport. Highlight matching stretches on the map, compare how far each condition extends, and expand the profile for separate rows showing terrain, wind, rain, daylight and temperature. On multi-day trips, inspect each day separately.
 - **Breaks and nights.** Add a break or a night on the way. A night splits the trip into days, each with its own distance, climbing and time. If a day is getting very long, Polku can add the nights for you, by a lean-to, hut or campsite where the route passes one at the right point.
 - **Anywhere in the world.** You can plan a route anywhere in the world, next summer’s trip to the Alps as easily as tonight’s ride from home.
 - **Ways to draw.** A route can go along the paths from point to point, follow the paths you trace with your finger, go straight where there’s no path, or cross the water. If you put a point far from any path, such as on a hilltop, Polku tells you how far it is and can take the route straight there.
@@ -102,67 +104,70 @@ Tap the map where you want to go, and the route follows the trails from point to
 - **Routes on your own device.** If you choose On this device in the settings, your routes on land are worked out on your own phone or computer, and their points aren’t sent to any routing server.
 - **Your own notes.** You can write a note of your own on any waypoint. It goes along in the GPX file, but never into a link you share.
 
-### Following your route
+### Route navigation and following
 
 When it’s time to set off, press Go on your phone. You see in big figures how far there is to go, how much climbing is left and when you’ll arrive. After the first few minutes, the arrival time is worked out from the pace you’re actually going at.
 
-- **What’s next.** You see the next turn and the next place on the way, such as a ford, a shelter, drinking water or a point you’ve named. If rain, a headwind or the dark is less than an hour away, you see that too.
+- **Turn-by-turn route following.** You see the next turn and the next place on the way, such as a ford, a shelter, drinking water or a point you’ve named. If rain, a headwind or the dark is less than an hour away, you see that too.
 - **Back to the route.** If you stray off the route, an arrow points towards it and you see how far away it is. Press Route from here, and Polku draws you a way back.
-- **If you need help.** Where you are · 112 shows your place in the form the emergency services use, the nearest road a car can reach and, in Finland, the municipality you’re in. You can also call the emergency number or send your place from there. It’s always in the menu, even when you’re not following a route.
-- **Without a connection.** If you’ve saved the area on your phone, you can follow your route without a connection too.
+- **Emergency location and coordinates.** Where you are · 112 shows your place in the form the emergency services use, the nearest road a car can reach and, in Finland, the municipality you’re in. You can also call the emergency number or send your place from there. It’s always in the menu, even when you’re not following a route.
+- **Following a route offline.** If you’ve saved the area on your phone, you can follow your route without a connection too.
 - **Your trip is kept.** When you finish, the way you went is kept in Where you’ve been. It stays on your own device. The track has a gap wherever the phone was locked.
 - **Keep the screen on.** With the phone locked, a web page can’t see where you are, so Polku can’t follow you until you unlock it. It doesn’t read the turns aloud either.
 - **From your computer to your phone.** If you’ve planned the route on a computer, press Share and then To your phone. It copies a link, which you can send to yourself and open on your phone.
 
-### Weather on the map
+### Weather forecasts, wind and daylight
 
-Is that rain coming this way? Move the timeline and you see the rain, wind, clouds, thunder, temperature and snow for the next 48 hours. Once you’ve drawn a route, the same timeline also shows where you’ll be at each moment.
+Explore worldwide weather forecasts on an animated 48-hour map, with wind, rain, clouds, thunder, temperature and snow. The route forecast shows the weather at your estimated arrival times along every part of your route, up to 10 days ahead.
 
-- **Moving water.** The water moves on the map too. At sea the waves and currents follow the forecast, on lakes Polku estimates the waves from the wind, and you see which way the rivers flow.
+- **Worldwide weather forecasts.** Polku uses the Finnish Meteorological Institute’s regional forecast in Scandinavia, Finland and the Baltics, and Open-Meteo elsewhere and if the regional forecast is unavailable. The weather map covers the world. Official weather warnings are a separate service.
+- **Animated waves and river flow.** The water moves on the map too. At sea the waves and currents follow the forecast, on lakes Polku estimates the waves from the wind, and you see which way the rivers flow.
 - **Dark sky.** You can see where town lights hide the stars and where they don’t. With the clouds on too, stars stay on the map only where the sky is both dark and clear.
-- **The whole day in one picture.** The weather on your way is one picture over the hills of your own route: the sky, the light, the rain, the wind and the temperature from start to finish. Slide your finger along it, and you see what the weather’s like at that moment and where on the map you’ll be. Up to three things worth knowing, such as thunder, a headwind or the dark, are marked on the picture.
+- **Route weather and elevation profile.** The weather on your way is one picture over the hills of your own route: the sky, the light, the rain, the wind and the temperature from start to finish. Slide your finger along it, and you see what the weather’s like at that moment and where on the map you’ll be. Up to three things worth knowing, such as thunder, a headwind or the dark, are marked on the picture.
 - **Rain and lightning now.** The radar shows where it’s raining right now, and in Finland you also see the lightning of the last hour.
 - **Road weather cameras.** In Finland, the road weather cameras show what it looks like out there right now, and you can play back the last 24 hours.
 - **Hour by hour.** The weather card goes through your trip hour by hour: how warm it feels, how hard the gusts are, when it rains and how high the waves may be where you’ll be then.
 - **Best time to leave.** There’s a bar for each hour of the day, with the best time to leave marked, and one press takes you to it. You can say what matters to you, such as staying dry, daylight, a tailwind or cool air, and the best time changes with it. Polku doesn’t suggest an hour when thunder is forecast on your way or a severe official warning is in force there.
-- **Your stops and your hours.** Few trips go without a single stop. Once your earlier trips are in Polku, it also tells you when you’d be there with your usual stops, and knows the hours you tend to go. If the weather’s much better at some other time, it suggests that instead. This is worked out on your own device too.
-- **The other way round.** A headwind can turn into a tailwind if you go round the other way. Press Reverse under the day, and you see the same day with the route turned round, and whether there’s less headwind. Your own route stays as it is until you choose to use the new one.
+- **Weather at your planned stops.** Few trips go without a single stop. Once your earlier trips are in Polku, it also tells you when you’d be there with your usual stops, and knows the hours you tend to go. If the weather’s much better at some other time, it suggests that instead. This is worked out on your own device too.
+- **Compare wind in both directions.** A headwind can turn into a tailwind if you go round the other way. Press Reverse under the day, and you see the same day with the route turned round, and whether there’s less headwind. Your own route stays as it is until you choose to use the new one.
 - **Weather at places.** Towns and villages on the map can show their sky and temperature, and a tap opens the place’s own forecast.
 - **Daylight.** Sunrise, sunset and twilight are worked out for the place and the day, also in the polar night and under the midnight sun.
 
-### Lakes, rivers and the sea
+### Paddling, water routes and nautical maps
 
-Shades of blue show the depth of about 1,900 lakes in Finland, so the shallow bays stand out at once. At sea you see the depths, the fairways and the sea marks, in Finland and far beyond.
+Explore nautical charts, shorelines, depth areas, depth contours and soundings far beyond Finland. Polku combines Norwegian and Finnish nautical data, depth contours on lakes in Ontario, and international marine data from Open Waters' Seascape and EMODnet.
 
-- **Waves on a lake.** Tap a lake and you see how high the waves are there and which way it’s calmer. In the cold months it also tells you whether the lake may be frozen. Polku doesn’t know whether the ice will hold.
+- **Depth charts around the world.** Polku draws depth areas, depth contours and soundings where data is available. Sources include Finnish charted waters and lake depths, Kartverket's Norwegian marine data, Ontario's lake depth contours, and Open Waters' Seascape using EMODnet, GEBCO and national surveys. EMODnet supplies European marine depth areas when Seascape is unavailable.
+- **Lake wave forecasts.** Tap a lake and you see how high the waves are there and which way it’s calmer. In the cold months it also tells you whether the lake may be frozen. Polku doesn’t know whether the ice will hold.
 - **Route styles on water.** You can ask for a route that keeps near the shore, stays sheltered from the wind or goes straight across open water.
 - **Sea marks.** Fairways, buoys and lights are on the map, and in Finland a tap tells you more about each of them.
 - **Ships nearby.** In the northern Baltic you see the ships where they are right now, and a tap tells you a ship’s name, speed and destination.
 - **Portages and locks.** The route takes you ashore to carry your boat round dams and rapids, along paths and quiet roads and round the houses. It goes through locks by water.
-- **Waves on your route.** On Europe’s open sea the waves come from a sea forecast, swell included. On lakes and among islands Polku estimates them from the wind and the length of open water. Alerts tells you where they may be too rough for your kayak, canoe or SUP.
+- **Wave conditions along your paddling route.** On Europe’s open sea the waves come from a sea forecast, swell included. On lakes and among islands Polku estimates them from the wind and the length of open water. Alerts tells you where they may be too rough for your kayak, canoe or SUP.
 - **Shallow water.** On the lakes surveyed in Finland and in Norway’s sea, the route keeps off water less than half a metre deep when the way round is short. In Finland it goes round rocks under the surface in the same way. A swimming route doesn’t avoid shallow water or rocks under the surface.
 - **River flow.** If you’re paddling a river in Finland or Sweden and there’s a measuring station near you on it, you see how much water is flowing and whether that’s usual for the date. In the United States, a paddling leg’s card lists the river gauges near the route.
 - **Swimming across a fairway.** If you’re swimming in Finland, Alerts tells you about every boat fairway you’d cross.
+- **US river gauges.** USGS river gauges show recent flow and water level measurements and recent flow history. Paddle legs list nearby gauges in travel order.
 
-### Route suggestions
+### Round trips and personalised route suggestions
 
-If you haven’t got a particular destination in mind, Polku can suggest something. Say how far or how long you want to go, and you get up to three routes that differ from each other. They can come back to where you started or end somewhere else. Polku can’t suggest a trail that’s missing from OpenStreetMap.
+Polku evaluates hundreds or thousands of possible routes around your starting point and selects the best distinct alternatives according to your preferences: distance or duration, sport, direction, suitable trails and surfaces, and much more. You can compare the routes and their profiles, adjust them or ask for more suggestions.
 
 - **How far can I go?.** Give a time, and all the roads and trails you can reach by land light up. Tap a lit trail and you have a route there. It doesn’t count the wind, stops or ferries.
 - **Start into the wind.** On a bike ride you can start into the wind, so that it helps you on the way home. If you’re only going one way, choose With the wind.
 - **By way of a café.** You can also have the route go through a place you pick on the map, such as a café or a lookout.
-- **Where you’ve been.** Add your activities as GPX, FIT or TCX files, or as the whole zip you get from Strava or Garmin, and the map shows where you’ve been and which trails you haven’t tried yet. When you open a trip your watch or phone recorded, one press adds it too. The ways you use most glow the brightest. Your activities stay on your device.
-- **Trails that are new to you.** If you add your own activities to Polku, it can suggest trails and roads you haven’t been on yet.
-- **Your own times on climbs.** If you’ve been up a climb before in the same sport and those trips are in Polku, the profile shows your best time, even if the route itself is new. From the third time on, it also shows how long the climb usually takes you.
+- **Your activity history on the map.** Add your activities as GPX, FIT or TCX files, or as the whole zip you get from Strava or Garmin, and the map shows where you’ve been and which trails you haven’t tried yet. When you open a trip your watch or phone recorded, one press adds it too. The ways you use most glow the brightest. Your activities stay on your device.
+- **Find routes you have not travelled.** If you add your own activities to Polku, it can suggest trails and roads you haven’t been on yet.
+- **Personal climb times.** If you’ve been up a climb before in the same sport and those trips are in Polku, the profile shows your best time, even if the route itself is new. From the third time on, it also shows how long the climb usually takes you.
 - **Round trips on the water.** Round trips work on the water too, for example along the shore or round a lake. Of the ones about as long as you asked for, the first is the one that crosses the fewest shipping lanes.
 - **Comparing the suggestions.** Press Compare to see side by side how the routes differ, for example in how hard the trails are, how much forest and shore there is, street lights and traffic. The map shows where. If none of them feels right, press More routes.
 - **Changing a suggestion.** If a suggestion is almost right, pull it on the map by its letter. The route then goes through the place where you let go, and its distance, time and profile are worked out again.
-- **Trips you do often.** With your activities on the map, press a spot where you’ve been, and you see how often and when. The card that opens also shows the two trips you do most often there, and one press turns either of them into your route.
+- **Frequently visited places and routes.** With your activities on the map, press a spot where you’ve been, and you see how often and when. The card that opens also shows the two trips you do most often there, and one press turns either of them into your route.
 
 ### What Polku checks on your route
 
 - **Water and shops along the way.** On a finished route you see the drinking water, shelters, food shops and toilets near it, in the order you come to them and with the time you’ll be there. If there’s a stretch of more than five kilometres with no water or shop on the map, you see that too and know where to fill your bottles.
-- **Weather warnings.** You see the official weather warnings on your way in Finland, Sweden, Norway, Germany, Austria, France, Ireland, Canada and the United States.
+- **Official weather warnings.** In addition to worldwide weather forecasts, Polku checks official weather warnings in the US, Canada, Finland, Sweden, Norway, Germany, Austria, France and Ireland. It compares warnings with your route and estimated arrival times and tells you when official warnings cannot be checked.
 - **Roads and traffic.** Alerts tells you about the busy roads on your route, and in Finland also about road works, accidents, closed roads and slippery surfaces.
 - **Areas closed for wildlife.** In Switzerland, Norway and Sweden you see if an area is closed for nesting birds or other wildlife on the day you’re there.
 - **Dark stretches.** If part of the trip is after dark, you see how long that part is and how much of it is lit.
@@ -199,7 +204,7 @@ If you haven’t got a particular destination in mind, Polku can suggest somethi
 ### Without a connection
 
 - **Along your route.** You can save the map, the terrain and the forecast along your route, and you see the size of the download first.
-- **A whole region.** If you don’t know yet where you’ll go, you can save the area on your screen. In Finland you can also download the terrain and routing data of the whole country or a part of it, such as Southern Finland.
+- **A whole region.** Download an area directly from the map, including selected official maps: Finland’s terrain map, Norway’s Norgeskart and Sjøkart, USGS Topo, France’s Plan IGN, Austria’s basemap.at, the official maps of Germany and Spain, and maps of Queensland and Tasmania. In Finland you can also download the terrain and routing data of the whole country.
 - **New routes too.** Save the routing data and you can plan new routes offline as well. For all of Finland it’s 127 MB.
 - **A test at home.** Before you leave, you can check at home what will still work when there’s no signal.
 - **Official maps offline.** You can also keep the official maps of Norway, France, Austria, Germany, Spain, the United States, Queensland and Tasmania on your device.

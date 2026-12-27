@@ -45,10 +45,10 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 
 - **The front page** opens with Polku's map, moving: a film of one trip flown over in 3D while the map under it changes, every
   map in sight at once at its start and end. On a phone the film comes first and the words after it. A map's name takes the film to
-  that map. The first story is the route generator. After it the page shows how much there is: one whole trip and what Polku
-  knows about it (`partials/trip.html`); the kinds of map Polku has in one, each named by what it shows, with a place only as its
-  example, under the reason Polku was made; and an entrance for each sport (both `partials/map-cards.html`). Then the other
-  stories, the topics and the last action. The stories are the
+  that map. The first story is the route generator. After it the page shows how much there is: fifteen kinds of map in one, each
+  named by what it shows, with a place only as its example; the trip from the film and what Polku knows about it
+  (`partials/trip.html`); and an entrance for each sport (it and the maps are `partials/map-cards.html`). Then the other stories, why
+  Polku was made, the topics and the last action. Nothing is folded away behind a button. The stories are the
   `firsts` with `pull` in `data/features.json`; their words stand beside the moving picture on a desktop, side by side in turns, so
   that a story never fills the screen alone. The trip, the maps and the sports have their words there too, each with its proof.
   A count belongs here when it tells people what they get, not how the work was done. The whole list of features is on Features alone.

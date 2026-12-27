@@ -1,10 +1,10 @@
 ---
 title: "Polku | Free outdoor maps and route planning"
-description: "Plan a ride, a hike, a run or a paddle on a free map, and see before you leave what weather you’ll have, where it’ll get dark and what you might run into on the way."
+description: "Free worldwide outdoor maps, national topographic maps, cycling, hiking and paddling route planning, route weather, elevation profiles, nautical charts and offline maps."
 translationKey: "front"
 layout: "front"
 h1: "One map for everything outdoors"
-lede: "Polku is a free outdoor map and route planner. The route here goes through the Bernese Alps, first along Lake Brienz by kayak, then up the valley on a bike and in the end down to Grindelwald on foot below the Eiger, and you can look at the same trip on any of Polku’s maps. It runs in the browser on your phone and computer, and you don’t need an account."
+lede: "Polku brings together detailed trail maps, countries’ official topographic maps, nautical charts and a route planner for cycling, hiking, running and paddling. You can plan a trip of several days and several sports, look for trails you’ve never been on, and see before you leave what weather and terrain you’ll have. It’s free, it runs in your browser anywhere in the world, and you don’t need an account."
 seeFeatures: "See all features"
 catalogPage: "/features"
 more: "Read more"
@@ -34,17 +34,22 @@ trip:
   alt: "The whole trip on Polku’s 3D map: a blue line by kayak along Lake Brienz, and from there a red one up the Lauterbrunnen valley, over Kleine Scheidegg and down to Grindelwald."
 world:
   heading: "Many maps in one"
-  lede: "Over the years I’ve used a number of excellent services to plan my trips, including Trailmap, Strava, Komoot, Windy.app, Orca and the maps of the National Land Survey of Finland. Each has its strengths, but I often ended up using several of them to plan a single trip."
-  page: "/about"
-  link: "Read how Polku came about"
+  lede: "There’s a huge amount of useful information for people who spend time outdoors, but it’s scattered across different services. Polku brings it onto the same map and uses much of it when you plan a route too."
   note: "The pictures are all from Polku. Press 3D on the map, and the hills rise like this."
-  credit: "Kartverket · GSI · © swisstopo, Suisse Rando · © FEDRO, SwitzerlandMobility · © FOEN · USGS PAD-US · Entur · EAWS · Open-Meteo"
+  credit: "Kartverket · GSI · © swisstopo, Suisse Rando · © FEDRO, SwitzerlandMobility · © FOEN · USGS The National Map · USGS PAD-US · U.S. Geological Survey · NOAA National Weather Service · National Interagency Fire Center · Government of Ontario · Entur · EAWS · Open-Meteo"
 ways:
   heading: "Pick your sport"
-  lede: "Every sport has its own route styles and its own speed, and you can combine as many sports as you like in one route."
+  lede: "Every sport has its own route styles and its own speed. You can combine as many sports as you like in one route, and on a longer trip you can add breaks and nights."
   more: "You can plan ordinary bike rides, walks, runs and swims in Polku too."
+why:
+  page: "/about"
+  heading: "Why I made Polku"
+  text:
+    - "Over the years I’ve used a number of excellent services to plan my trips, including Trailmap, Strava, Komoot, Windy.app, Orca and the maps of the National Land Survey of Finland. Each has its strengths, but I often ended up using several of them to plan a single trip."
+    - "When paddling, I wanted to see the route, the depths and the fairways on the same map, and find out which way the wind would be blowing by the time I reached open water. I also began wondering why I couldn’t plan a trip lasting several days, involving several different sports, on the very same map."
+  link: "Read how Polku came about"
 rest:
-  heading: "The rest, by topic"
+  heading: "Explore all of Polku’s features"
 privacy:
   heading: "Free, and no account needed"
   lede: "The routes and settings you save stay on your own device."

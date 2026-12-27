@@ -8,7 +8,7 @@
 //   sitemap    /_p/sitemap.xml lists every page with the same pairs as the page
 //   private    no link to the private repository or github.io, and every file a page loads comes from the pages' prefix
 //   inline     no inline script or event handler, no javascript: link (a JSON or JSON-LD data block is fine): the map's CSP allows none
-//   numbers    every number in a section marked data-figures is in data/facts.json, the same in every language
+//   numbers    every number in a section marked data-figures is in data/facts.json, the same in every language, and no page shows a {key} instead of its number
 //   credits    a page marked data-credits names every source in data/credits.json, in its language, with its link and licence, and so
 //              does each of its translations; some page is one
 //   json-ld    every JSON or JSON-LD block parses, Poju's device has its steps, and the front page (its tally) has a featureList
@@ -91,6 +91,7 @@ export function check(site, { data = 'data', base = 'https://polkumap.com', read
     const { file, html } = p;
     const h1 = (html.match(/<h1[\s>]/g) || []).length;
     if (h1 !== 1) fail('one-h1', file, `${h1} <h1> elements`);
+    for (const [key] of html.replace(/<(script|style)\b[\s\S]*?<\/\1>|\sdata-[\w-]+=("[^"]*"|'[^']*')/gi, '').matchAll(/\{[a-z]\w*\}/g)) fail('numbers', file, `${key} is on the page instead of its number`);
     const part = (re) => (html.match(re) || [])[1];
     const foot = part(/<footer[^>]*>([\s\S]*?)<\/footer>/);
     if (foot && !linked(foot)) fail('name', file, "the footer's Polku isn't a link to https://polkumap.com/");

@@ -6,16 +6,16 @@
    "pull": "loops",
    "open": "/?sport=mtb#12.4/44.193/8.345",
    "en": {
-    "sell": "Three good loops, wherever you start",
-    "exact": "Pick a start and a distance. Polku goes through every road and trail around it, tries hundreds of loops on them, sometimes thousands, and suggests the best three that really are different from each other. For a mountain bike it looks for as much trail as it can find, for a gravel bike dirt roads and for a road bike tarmac. If one of the three is almost right, drag it on the map until it is, and on a bike you can also ask to start into the wind, so that it helps you home.",
+    "sell": "A route generator that finds you three good loops",
+    "exact": "Pick a start, your sport and how far or how long you want to go. Polku goes through the roads and trails around you, tries hundreds of loops on your own device, sometimes thousands, and shows you the best three that really are different from each other. You see how much climbing, trail, forest, shoreline and traffic there is on each, and you can drag a loop on the map until it’s just right. On a bike you can also ask to start into the wind, so that it helps you home.",
     "button": "Open the map at Finale Ligure",
     "alt": "Three suggested mountain bike loops from Finale Ligure on Polku’s map in 3D, each in a colour of its own.",
     "anchor": "three-good-loops-wherever-you-start",
     "label": "Length of the loop"
    },
    "fi": {
-    "sell": "Kolme hyvää lenkkiä mistä tahansa",
-    "exact": "Valitse lähtöpaikka ja matka. Polku käy läpi kaikki tiet ja polut lähtöpaikan ympärillä, kokeilee niillä satoja, joskus tuhansia lenkkejä ja ehdottaa kolmea parasta, jotka myös oikeasti eroavat toisistaan. Maastopyörälle se etsii mahdollisimman paljon polkua, gravelille hiekkatietä ja maantiepyörälle asfalttia. Jos jokin niistä on melkein hyvä, voit vetää sen kartalla mieleiseksesi, ja pyörällä voit pyytää lenkin, joka alkaa vastatuuleen, niin tuuli auttaa kotimatkalla.",
+    "sell": "Reittigeneraattori etsii kolme parasta lenkkiä",
+    "exact": "Valitse lähtöpaikka, laji ja lenkin pituus tai kesto. Polku käy läpi lähtöpaikan ympärillä olevat tiet ja polut, kokeilee omalla laitteellasi satoja, joskus tuhansia lenkkejä ja näyttää niistä kolme parasta, jotka myös oikeasti eroavat toisistaan. Näet, paljonko kussakin on nousua, polkua, metsää, rantaa ja liikennettä, ja voit vetää lenkin kartalla mieleiseksesi. Pyörällä voit pyytää lenkin, joka alkaa vastatuuleen, niin tuuli auttaa kotimatkalla.",
     "button": "Avaa kartta Finale Liguresta",
     "alt": "Kolme ehdotettua maastopyörälenkkiä Finale Liguresta Polun 3D-kartalla, jokainen omalla värillään.",
     "anchor": "kolme-hyvää-lenkkiä-mistä-tahansa",
@@ -31,7 +31,7 @@
    "pull": "reach",
    "open": "/?sport=trailrun#11.7/62.2585/25.69",
    "en": {
-    "sell": "Two hours to spare and no plan",
+    "sell": "How far could you go in two hours?",
     "exact": "Choose how much time you’ve got, and the map lights up the roads and trails you can reach and still get back from in time. Every hill and surface counts, and so does your own speed, so a lean-to on the far side of a bog can stay dark even if it’s very close as the crow flies. Tap a lit trail and Polku makes you a route there.",
     "button": "Open the map at Laajavuori",
     "alt": "Polku’s night map of Jyväskylä. The trails within reach of Laajavuori on a trail run are lit.",
@@ -39,7 +39,7 @@
     "label": "Time for a trail run"
    },
    "fi": {
-    "sell": "Kaksi tuntia aikaa eikä mitään suunnitelmaa",
+    "sell": "Mihin kaikkeen ehtii kahdessa tunnissa?",
     "exact": "Valitse, paljonko sinulla on aikaa, niin kartalla syttyvät ne tiet ja polut, joilla ehdit käydä ja palata vielä takaisin. Jokainen mäki ja pinta lasketaan mukaan, samoin oma vauhtisi, joten suon toisella puolella oleva laavu voi jäädä pimeään, vaikka se olisi linnuntietä aivan lähellä. Kun napautat valaistua polkua, Polku tekee sinne reitin.",
     "button": "Avaa kartta Laajavuoresta",
     "alt": "Jyväskylä Polun yökartalla. Valaistuina ovat polut, joilla ehtii käydä polkujuosten Laajavuoresta.",
@@ -56,8 +56,8 @@
    "pull": "been",
    "open": "/?sport=hike#12.4/63.1/29.815",
    "en": {
-    "sell": "The trails I haven’t been on yet",
-    "exact": "Strava and Garmin will both send you your whole activity history as a single zip file. Add it to Polku, and every road and trail you’ve been on starts to glow on the map. Then ask for a loop from where you usually start, and Polku uses the trails that are still dark wherever it can. For each suggestion you see how much of it is new to you. Your history stays on your own device, because that’s where all of this is worked out.",
+    "sell": "Let years of rides and runs find you new trails",
+    "exact": "Strava and Garmin will both send you your whole activity history as a single zip file. Add it to Polku, and every road and trail you’ve been on starts to glow on the map. Then ask for a loop from where you usually start, and Polku uses the trails that are still dark wherever it can. For each suggestion you see how much of it is new to you, and on climbs you know, the elevation profile has your own times. Your history stays on your own device, because that’s where all of this is worked out.",
     "button": "Open the map at Koli",
     "alt": "Polku’s night map of the Koli hills. The trails somebody has been on glow, and a suggested loop runs along ones that are new.",
     "anchor": "the-trails-i-havent-been-on-yet",
@@ -65,8 +65,8 @@
     "note": "The outings are made up for the example. On the suggested loop, orange is new and blue is familiar."
    },
    "fi": {
-    "sell": "Polut, joilla en ole vielä käynyt",
-    "exact": "Stravasta ja Garminilta saa pyydettyä koko liikuntahistoriansa yhtenä zip-tiedostona, ja kun lisäät sen Polkuun, kaikki tiet ja polut, joilla olet käynyt, alkavat hehkua kartalla. Sen jälkeen voit pyytää lenkkiä sieltä, mistä yleensä lähdet, ja Polku etsii sen mieluummin niiltä poluilta, jotka ovat vielä pimeinä. Jokaisesta ehdotuksesta näet, kuinka suuri osa siitä on sinulle uutta. Liikuntahistoriasi pysyy omalla laitteellasi, koska kaikki tämä lasketaan siellä.",
+    "sell": "Vuosien lenkit auttavat löytämään uusia polkuja",
+    "exact": "Stravasta ja Garminilta saa pyydettyä koko liikuntahistoriansa yhtenä zip-tiedostona, ja kun lisäät sen Polkuun, kaikki tiet ja polut, joilla olet käynyt, alkavat hehkua kartalla. Sen jälkeen voit pyytää lenkkiä sieltä, mistä yleensä lähdet, ja Polku etsii sen mieluummin niiltä poluilta, jotka ovat vielä pimeinä. Jokaisesta ehdotuksesta näet, kuinka suuri osa siitä on sinulle uutta, ja tutuissa nousuissa näet korkeusprofiilista omat aikasi. Liikuntahistoriasi pysyy omalla laitteellasi, koska kaikki tämä lasketaan siellä.",
     "button": "Avaa kartta Kolilta",
     "alt": "Kolin vaarat Polun yökartalla. Kuljetut polut hehkuvat, ja ehdotettu lenkki kulkee uusia polkuja pitkin.",
     "anchor": "polut-joilla-en-ole-vielä-käynyt",
@@ -109,7 +109,7 @@
    "open": "/?sport=mtb#12.4/63.1/29.815",
    "en": {
     "sell": "The weather where you’ll be by then",
-    "exact": "An ordinary forecast tells you whether it’ll rain at Koli in the afternoon, but not which part of your route you’ll be on when it does. Polku works out when you’ll be at each part of the route and shows you the weather you’ll have there. Change when you leave, and you can see straight away whether you’d beat the rain, where you’d have a headwind and whether it’d get dark on the way.",
+    "exact": "An ordinary forecast tells you whether it’ll rain at Koli in the afternoon, but not which part of your route you’ll be on when it does. Polku works out when you’ll be at each part of the route and shows you the weather for that place at that time. If a headwind is going to slow you down, the times and the weather are worked out again. Change when you leave, and you can see straight away whether you’d beat the rain and whether it’d get dark on the way, and Polku can suggest the best time to go too.",
     "button": "Open the map at Koli",
     "alt": "The profile of a mountain bike ride at Koli with the day’s weather over it: clouds, rain, wind and finally the evening sun as the departure time moves.",
     "anchor": "the-weather-where-youll-be-by-then",
@@ -118,7 +118,7 @@
    },
    "fi": {
     "sell": "Sää siellä, missä silloin olet",
-    "exact": "Tavallinen sääennuste kertoo, sataako Kolilla iltapäivällä, mutta ei sitä, missä kohdassa reittiä silloin olet. Polku laskee, milloin olet missäkin, ja näyttää, millaisessa säässä siellä kuljet. Kun siirrät lähtöaikaa, näet heti, ehtisitkö ennen sadetta, missä olisi vastatuulta ja tulisiko matkalla pimeä.",
+    "exact": "Tavallinen sääennuste kertoo, sataako Kolilla iltapäivällä, mutta ei sitä, missä kohdassa reittiä silloin olet. Polku laskee, milloin olet missäkin, ja näyttää juuri sen paikan ja hetken sään. Jos vastatuuli hidastaa sinua, ajat ja sää lasketaan uudestaan. Kun siirrät lähtöaikaa, näet heti, ehtisitkö ennen sadetta ja tulisiko matkalla pimeä, ja Polku osaa myös ehdottaa parasta aikaa lähteä.",
     "button": "Avaa kartta Kolilta",
     "alt": "Maastopyörälenkin korkeusprofiili Kolilla ja sen yllä päivän sää: pilvet, sade, tuuli ja lopulta ilta-aurinko, kun lähtöaika siirtyy.",
     "anchor": "sää-siellä-missä-silloin-olet",
@@ -135,16 +135,16 @@
    "pull": "stars",
    "open": "/?layers=darkSky#6.7/67.5/28.5",
    "en": {
-    "sell": "Where to wait for the northern lights",
-    "exact": "Polku can also show you where it’s dark enough to see the stars. In the centre of Helsinki you’d see a couple of hundred on a clear night with no moon, and in the wilderness of eastern Lapland close to {stars_lapland}. Turn on the clouds as well, and stars stay on the map only where the sky is clear at the time you’ve chosen. Polku can’t forecast the northern lights, but at least you’ll know where to wait for them.",
+    "sell": "Find dark skies and clear nights",
+    "exact": "Polku uses light pollution data to estimate how many stars you might see at a particular spot on a clear, moonless night. In central Helsinki it's around {stars_helsinki}; in the wilderness of eastern Lapland it's close to {stars_lapland}. Combine this with the cloud forecast and the map shows where the sky is expected to be clear at your chosen time. Rather useful for finding somewhere to photograph the night sky or watch the northern lights.",
     "button": "Open the night sky map",
     "alt": "Finland on Polku’s map at night. The towns glow yellow, and stars show where it’s dark.",
     "anchor": "a-map-you-can-just-look-at",
     "label": "From Helsinki to eastern Lapland"
    },
    "fi": {
-    "sell": "Missä revontulia kannattaisi odottaa",
-    "exact": "Polun kartalta voi katsoa, missä on niin pimeää, etteivät kaupunkien valot peitä tähtiä näkyvistä. Helsingin keskustassa niitä näkyy kirkkaana ja kuuttomana yönä parisataa, Itä-Lapin erämaassa lähes {stars_lapland}. Kun laitat päälle myös pilvet, tähdet jäävät kartalle vain sinne, missä on valitsemallasi hetkellä selkeää. Revontulia Polku ei osaa ennustaa, mutta ainakin tiedät, missä niitä kannattaisi odottaa.",
+    "sell": "Löydä pimeän taivaan parhaat paikat",
+    "exact": "Polku arvioi valosaasteen perusteella, montako tähteä kirkkaana ja kuuttomana yönä voi nähdä missäkin. Helsingin keskustassa arvio on noin {stars_helsinki}, Itä-Lapin erämaassa lähes {stars_lapland}. Kun tähän yhdistetään pilviennuste, kartalle jäävät näkyviin ne paikat, joissa taivas on ennusteen mukaan selkeä valitsemaasi aikaan. Aika mielenkiintoinen tapa etsiä vaikkapa paikkaa tähtikuvaamiseen tai revontulien katseluun.",
     "button": "Avaa pimeän taivaan kartta",
     "alt": "Suomi Polun kartalla yöllä. Kaupungit hehkuvat keltaisina, ja pimeillä alueilla näkyy tähtiä.",
     "anchor": "kartta-jota-voi-jäädä-katselemaan",
@@ -160,15 +160,15 @@
    "shot": "water.webp",
    "kind": "plain",
    "en": {
-    "sell": "What will the waves be like when I get there?",
-    "exact": "A wind of eight metres per second behind an island is nothing like the same wind on open water. Polku measures from the map how much open water the wind has had to work on, and estimates the waves for when you’ll be making the crossing. On the open sea, the waves come from the sea forecast.",
+    "sell": "Wave forecasts for lakes and sheltered waters",
+    "exact": "Polku has its own way of estimating waves on lakes and among islands. Every hundred metres along a water route, it measures the open water in different directions up to {waves_open_water_km} kilometres away. Combining this with the wind forecast for the actual time you'll be there gives an estimate even in places without a dedicated wave forecast. Compare different departure times and see warnings tailored to your craft. On the open sea, Polku also uses marine forecasts.",
     "button": "Open a paddling route",
     "alt": "A paddling route on Polku’s map from Kaivopuisto to Suomenlinna, straight across the fairway between the islands.",
     "anchor": "what-will-the-waves-be-like-when-i-get-there"
    },
    "fi": {
-    "sell": "Millaiset aallot selällä on, kun olen siellä?",
-    "exact": "Kahdeksan metrin tuuli on saaren suojassa aivan eri asia kuin selällä. Polku mittaa kartalta, kuinka pitkän matkan tuuli pääsee puhaltamaan avovettä pitkin, ja arvioi aallot sille hetkelle, jolloin olet ylittämässä selkää. Avomerellä aallot tulevat meriennusteesta.",
+    "sell": "Aallokkoennusteet myös järville ja saaristoon",
+    "exact": "Polkuun on rakennettu oma tapa arvioida aallokkoa järvillä ja saaristossa. Sadan metrin välein vesireittiä pitkin Polku mittaa, kuinka pitkälle tuuli pääsee puhaltamaan avovettä pitkin eri suunnista, jopa {waves_open_water_km} kilometrin etäisyydelle. Kun tähän yhdistetään tuuliennuste juuri sille hetkelle, jolloin olet kyseisessä kohdassa reittiä, saadaan arvio aallokosta myös paikoissa, joihin ei ole olemassa valmista aallokkoennustetta. Voit vertailla lähtöaikoja ja saat kulkuvälineellesi sovitettuja varoituksia. Merellä hyödynnetään myös varsinaisia meriennusteita.",
     "button": "Avaa melontareitti",
     "alt": "Melontareitti Polun kartalla Kaivopuistosta Suomenlinnaan, suoraan saarten välisen väylän yli.",
     "anchor": "millaiset-aallot-selällä-on-kun-olen-siellä"
@@ -183,15 +183,15 @@
    "shot": "uphill.webp",
    "kind": "plain",
    "en": {
-    "sell": "Could I ride up that?",
-    "exact": "OpenStreetMap often tells you how hard a trail is to ride, but much less often how hard it is to pedal up. Polku estimates that from the shape of the ground, even where nobody has graded the trails. It has no idea how slippery the roots are today. To see the colours in the picture, open Layers and choose Uphill under Trail colours.",
+    "sell": "Climbing difficulty, calculated trail by trail",
+    "exact": "A technically easy trail can still be an exhausting climb. Polku samples elevation data every few metres and estimates gradients in short sections, combining that with surface and technical difficulty to estimate how hard a trail is to ride uphill, even if nobody has graded it. You can colour the map, your planned route and its elevation profile by climbing difficulty, technical difficulty and many other characteristics. To see the colours in the picture, open Layers and choose Uphill under Trail colours.",
     "button": "Open the MTB map",
     "alt": "Trails on a forest hill in 3D on Polku’s map, coloured by how hard they are to climb on a bike.",
     "anchor": "could-i-ride-up-that"
    },
    "fi": {
-    "sell": "Pääseekö tuon mäen ylös polkemalla?",
-    "exact": "OpenStreetMapiin on monesti merkitty, miten vaikea polku on ajaa, mutta paljon harvemmin se, miten raskasta sitä on polkea ylös. Polku arvioi nousun raskauden maaston korkeuksista sielläkin, missä kukaan ei ole polkuja luokitellut, mutta sitä, kuinka liukkaita juuret tänään ovat, se ei tiedä. Kuvan värit saa näkyviin tasoista, kun polkujen väreistä valitsee Nousun.",
+    "sell": "Polku laskee myös polkujen nousujen vaikeuden",
+    "exact": "Teknisesti helppo maastopyöräpolku voi ylämäkeen olla varsin raskas. Polku lukee korkeusaineistoa muutaman metrin välein ja arvioi polun jyrkkyyden lyhyissä osuuksissa. Yhdistämällä siihen polun pinnan ja teknisen vaativuuden voidaan arvioida nousun vaikeutta myös sellaisilta poluilta, joita kukaan ei ole valmiiksi luokitellut. Kartan lisäksi voit värittää suunnitellun reitin ja korkeusprofiilin nousujen vaikeuden, teknisen vaativuuden tai monen muun ominaisuuden mukaan. Kuvan värit saa näkyviin tasoista, kun polkujen väreistä valitsee Nousun.",
     "button": "Avaa maastopyöräkartta",
     "alt": "Metsäisen mäen polut 3D:nä Polun kartalla, värit kertovat ylämäen vaikeuden pyörällä.",
     "anchor": "pääseekö-tuon-mäen-ylös-polkemalla"
@@ -206,15 +206,15 @@
    "shot": "multisport.webp",
    "kind": "phone",
    "en": {
-    "sell": "By bike to the shore, by kayak to the island",
-    "exact": "You can plan a day like that from start to finish as one route, and still fit in a run on the island. Each leg goes at its own speed, and Polku remembers where you left the bike.",
+    "sell": "Plan an entire multi-day, multi-sport adventure",
+    "exact": "Cycle to a lake, paddle into the islands, spend a night there and go for a run before continuing in the morning. Plan the entire trip as one route, with routing and pace specific to each sport and time set aside for breaks, overnight stays and changes of sport. Polku can suggest overnight stops for long trips on land. It even remembers where you left your bike or kayak and warns you if the route never returns to collect it.",
     "button": "Open a ride, a paddle and a run",
     "alt": "A ride, a paddle and a run as one route on a phone, with the change from the bike to the kayak in the list.",
     "anchor": "by-bike-to-the-shore-by-kayak-to-the-island"
    },
    "fi": {
-    "sell": "Pyörällä rantaan ja meloen saareen",
-    "exact": "Tällaisen päivän voi suunnitella alusta loppuun yhtenä reittinä, ja mukaan mahtuu vielä juoksulenkki saaressa. Joka osuudella on oma vauhtinsa, ja Polku pitää mielessä senkin, mihin pyörä jäi.",
+    "sell": "Vaikka koko viikon retki yhtenä reittinä",
+    "exact": "Pyöräile järven rantaan, melo saaristoon, yövy saaressa ja käy aamulla juoksemassa ennen matkan jatkamista. Polussa voit suunnitella tämän kaiken samana reittinä. Jokaisella osuudella on oma reititysprofiilinsa ja etenemisvauhtinsa, ja aikataulussa huomioidaan tauot, yöpymiset ja lajinvaihdot. Polku voi ehdottaa yöpymispaikkoja pitkille maareiteille, ja se muistaa jopa, mihin jätit pyöräsi tai kajakkisi, jotta et suunnittelisi retkeä, jolla se jää väärään paikkaan.",
     "button": "Avaa monen lajin reitti",
     "alt": "Pyöräily, melonta ja juoksu yhtenä reittinä puhelimessa. Listassa näkyy vaihto pyörästä kajakkiin.",
     "anchor": "pyörällä-rantaan-ja-meloen-saareen"
@@ -229,15 +229,15 @@
    "shot": "alerts.webp",
    "kind": "plain",
    "en": {
-    "sell": "What might I run into on the way?",
-    "exact": "When your route is finished, Polku looks along it for things worth knowing before you go. You’d probably think of thunder or a steep hill yourself, but a shooting range on your way, or a Swedish island that’s closed for nesting birds when you get there, might not occur to you. If a source doesn’t answer, Polku tells you that too.",
+    "sell": "Find out what awaits along the route",
+    "exact": "Polku brings together more than {alert_kinds} kinds of route alerts and information about services along the way. It checks for things such as thunderstorms, steep climbs, road closures, ferry disruptions, access restrictions and islands closed during nesting season, taking your location along the route, sport and estimated arrival time into account. It also shows where you could refill your water, stop at a shop or take a break at a shelter.",
     "button": "Open a route with alerts",
     "alt": "A mountain bike route on Polku’s map with its alerts listed beside it, each of them marked on the route.",
     "anchor": "what-might-i-run-into-on-the-way"
    },
    "fi": {
-    "sell": "Mitä matkalla voi tulla vastaan?",
-    "exact": "Kun reitti on valmis, Polku etsii sen varrelta asioita, joista on hyvä tietää jo ennen lähtöä. Ukkonen ja jyrkkä mäki tulisivat varmaan mieleen itsellekin, mutta ampumarataa reitin varrella tai ruotsalaista saarta, joka on juuri silloin suljettu lintujen pesinnän takia, ei välttämättä tulisi ajatelleeksi. Jos jokin tietolähde ei vastaa, Polku kertoo senkin.",
+    "sell": "Polku selvittää jo etukäteen, mitä reitillä voi tulla vastaan",
+    "exact": "Polku yhdistää reittiin yli {alert_kinds} erilaista varoitusta ja huomautusta sekä tietoja matkan varrelta löytyvistä palveluista. Suunnitellulle reitille tarkistetaan esimerkiksi ukkonen, jyrkät nousut, suljetut tiet, perutut lauttayhteydet, kulkurajoitukset ja pesimäaikaan suljetut saaret. Huomioon otetaan paikka, laji ja ajankohta, jolloin olet reitin eri kohdissa. Voit myös selvittää, missä pääset täydentämään vesivarastoja, poikkeamaan kaupassa tai pysähtymään laavulle.",
     "button": "Avaa reitti, jolla on huomioita",
     "alt": "Maastopyöräreitti Polun kartalla. Vieressä on lista reitin huomioista, jotka on merkitty myös reitille.",
     "anchor": "mitä-matkalla-voi-tulla-vastaan"
@@ -268,11 +268,11 @@
    "items": [
     {
      "en": {
-      "sell": "MTB and uphill difficulty",
+      "sell": "MTB trail and climbing difficulty",
       "exact": "S0− is the easiest trail and S6 the hardest. Climbs have a scale of their own, from ↑S0 to ↑S5, so you can guess beforehand where you’ll be pushing the bike."
      },
      "fi": {
-      "sell": "MTB- ja nousuvaikeus",
+      "sell": "Polkujen maastoajo- ja nousuvaikeus",
       "exact": "Helpoin polku on S0− ja vaikein S6. Nousuille on oma asteikkonsa ↑S0:sta ↑S5:een, joten näet etukäteen, missä joudut ehkä taluttamaan."
      },
      "proof": {
@@ -282,11 +282,11 @@
     },
     {
      "en": {
-      "sell": "Trail details",
+      "sell": "Trail surface and features",
       "exact": "Tap a trail to see how wide and how easy to follow it is, and whether it’s wet, overgrown or blocked by a fallen tree, as long as somebody has mapped it."
      },
      "fi": {
-      "sell": "Millainen polku on",
+      "sell": "Polkujen pinta ja ominaisuudet",
       "exact": "Napauta polkua, niin näet, miten leveä ja selvä se on ja onko se märkä, umpeenkasvanut tai kaatuneen puun tukkima, kunhan joku on merkinnyt sen karttaan."
      },
      "proof": {
@@ -312,11 +312,11 @@
     {
      "en": {
       "sell": "Official maps",
-      "exact": "You can switch to the official topographic map of the country you’re looking at, for example in Norway, Switzerland or Japan."
+      "exact": "The National map selects official topographic maps in Austria, Canada, Czechia, Estonia, Finland, France, Germany, Japan, Liechtenstein, Norway, Spain, Switzerland, Taiwan and the United States, plus Queensland and Tasmania and covered overseas territories. USGS Topo covers all {us_states} states. Use Polku’s own layers on top."
      },
      "fi": {
       "sell": "Viralliset kartat",
-      "exact": "Voit vaihtaa kartaksi katsomasi maan oman virallisen maastokartan, esimerkiksi Norjassa, Sveitsissä tai Japanissa."
+      "exact": "Maan oma kartta valitsee automaattisesti virallisen maastokartan Itävallassa, Kanadassa, Tšekissä, Virossa, Suomessa, Ranskassa, Saksassa, Japanissa, Liechtensteinissa, Norjassa, Espanjassa, Sveitsissä, Taiwanissa ja Yhdysvalloissa sekä Australian Queenslandissa ja Tasmaniassa ja mukana olevilla merentakaisilla alueilla. USGS Topo kattaa kaikki {us_states} osavaltiota. Polun omat karttatasot toimivat näiden päällä."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -325,11 +325,11 @@
     },
     {
      "en": {
-      "sell": "Finland’s own terrain",
+      "sell": "Detailed Finnish terrain maps",
       "exact": "In Finland the map also has the National Land Survey’s bogs, rock, stones and buildings."
      },
      "fi": {
-      "sell": "Suomen maasto",
+      "sell": "Suomen tarkat maastokartat",
       "exact": "Suomessa kartalla näkyvät myös Maanmittauslaitoksen aineiston suot, kalliot, kivet ja rakennukset."
      },
      "proof": {
@@ -340,11 +340,11 @@
     },
     {
      "en": {
-      "sell": "The land in Sweden, Norway and Estonia",
+      "sell": "Additional terrain details in Sweden, Norway and Estonia",
       "exact": "In Sweden, Norway and Estonia you see the names of islets, bogs, capes, hills and valleys, and also power lines, masts, dams, car parks, and the stones and rapids in the water. Tap a power line or a mast, for example, and you see what it is. These aren’t saved with an offline map yet."
      },
      "fi": {
-      "sell": "Ruotsin, Norjan ja Viron maasto",
+      "sell": "Maaston lisätiedot Ruotsissa, Norjassa ja Virossa",
       "exact": "Ruotsissa, Norjassa ja Virossa kartalla näkyvät luotojen, soiden, niemien, mäkien ja laaksojen nimet sekä sähkölinjat, mastot, padot, parkkipaikat ja vesien kivet ja kosket. Kun napautat vaikka sähkölinjaa tai mastoa, näet, mikä se on. Nämä eivät vielä tallennu offline-kartan mukana."
      },
      "proof": {
@@ -354,11 +354,11 @@
     },
     {
      "en": {
-      "sell": "Trails that are missing",
+      "sell": "Trails missing from OpenStreetMap",
       "exact": "In Finland the map also shows, as thin dashed lines, trails that are in the National Land Survey’s data but not in OpenStreetMap. Routes don’t follow them."
      },
      "fi": {
-      "sell": "Polut, jotka puuttuvat",
+      "sell": "OpenStreetMapista puuttuvat polut",
       "exact": "Suomessa kartalla näkyvät ohuella katkoviivalla myös polut, jotka ovat Maanmittauslaitoksen aineistossa mutta eivät OpenStreetMapissa. Reitti ei kulje niitä pitkin."
      },
      "proof": {
@@ -368,11 +368,11 @@
     },
     {
      "en": {
-      "sell": "The shape of the land",
+      "sell": "Elevation and terrain relief",
       "exact": "Hillshade and contour lines make the shape of the land easy to read, and when you zoom in the lines are {contours_m} m apart."
      },
      "fi": {
-      "sell": "Maaston muodot",
+      "sell": "Korkeustiedot ja maastonmuodot",
       "exact": "Rinnevarjostus ja korkeuskäyrät tuovat maaston muodot hyvin esiin, ja läheltä katsottuna käyriä on {contours_m} metrin välein."
      },
      "proof": {
@@ -547,11 +547,11 @@
     {
      "en": {
       "sell": "Extra layers in the US",
-      "exact": "In the United States the map can also show public lands by who manages them, the uses the Forest Service allows on its trails, and the wildfires mapped right now."
+      "exact": "Alongside USGS topo maps, the United States has detailed public lands and managing agencies, Forest Service trails with permitted activities, surface and typical grade, Forest Service trailheads and camping sites, live wildfire mapping and river gauges."
      },
      "fi": {
       "sell": "Yhdysvaltojen lisätasot",
-      "exact": "Yhdysvalloissa kartalle saa myös julkiset maat ja niiden hoitajat, Forest Servicen polut ja niillä sallitut kulkutavat sekä tämänhetkiset maastopalot."
+      "exact": "Yhdysvalloissa USGS-maastokarttoja täydentävät julkiset maa-alueet ja niiden hallinnoijat, Forest Servicen reitit sallittuine kulkutapoineen, pintoineen ja tyypillisine jyrkkyyksineen, lähtöpaikat ja leirintäalueet, ajankohtaiset maastopalot sekä vesistöjen mittausasemat."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -573,6 +573,34 @@
       "anchor": "a link to help correct the map"
      },
      "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "Swiss official route networks",
+      "exact": "Official signed hiking routes, cycling and mountain biking routes in Switzerland and Liechtenstein, with reported route closures, from swisstopo and SwitzerlandMobility."
+     },
+     "fi": {
+      "sell": "Sveitsin viralliset reittiverkostot",
+      "exact": "Sveitsin ja Liechtensteinin viralliset merkityt vaellus-, pyöräily- ja maastopyöräreitit sekä ilmoitetut reittisulut swisstopon ja SwitzerlandMobilityn aineistoista."
+     },
+     "proof": {
+      "readme": "Data & credits",
+      "anchor": "the signed hiking trails"
+     }
+    },
+    {
+     "en": {
+      "sell": "US wildfires",
+      "exact": "US wildfire perimeters are shown on the map. Route alerts check whether you cross or pass close to a mapped fire area."
+     },
+     "fi": {
+      "sell": "Yhdysvaltain maastopalot",
+      "exact": "Kartta näyttää Yhdysvaltain maastopaloalueet. Reitin huomiot kertovat, jos reitti kulkee kartoitetun paloalueen läpi tai sen läheltä."
+     },
+     "proof": {
+      "readme": "Weather and conditions",
+      "anchor": "Wildfires (US)"
+     }
     }
    ]
   },
@@ -633,11 +661,11 @@
     {
      "en": {
       "sell": "Elevation profile",
-      "exact": "The profile shows where the climbs are, and you can colour it by gradient, by how hard the trail is or by the wind, for example. Pull it up and you also see the surface, the rain, the daylight and the temperature in rows underneath."
+      "exact": "Colour the elevation profile and the route by gradient, uphill or technical MTB difficulty, hiking difficulty, surface, way type, width, visibility, wind, temperature, rain or sport. Highlight matching stretches on the map, compare how far each condition extends, and expand the profile for separate rows showing terrain, wind, rain, daylight and temperature. On multi-day trips, inspect each day separately."
      },
      "fi": {
       "sell": "Korkeusprofiili",
-      "exact": "Profiilista näkee, missä nousut ovat, ja sen voi värittää esimerkiksi jyrkkyyden, polun vaikeuden tai tuulen mukaan. Kun vedät profiilin ylös, sen alla näkyvät allekkain myös reitin pinta, sade, päivänvalo ja lämpötila."
+      "exact": "Väritä korkeusprofiili ja reitti jyrkkyyden, nousujen tai maastopyöräilyn teknisen vaikeuden, vaelluspolkujen vaikeuden, pinnan, väylätyypin, leveyden, näkyvyyden, tuulen, lämpötilan, sateen tai lajin mukaan. Näet kunkin ominaisuuden osuuden reitistä ja sitä vastaavat kohdat kartalla. Laajenna profiilia tarkastellaksesi maastoa, tuulta, sadetta, päivänvaloa ja lämpötilaa erillisillä riveillä. Usean päivän retkellä voit tarkastella jokaista päivää erikseen."
      },
      "proof": {
       "readme": "Route planning",
@@ -874,11 +902,11 @@
    "shot": "phone-follow.webp",
    "kind": "phone",
    "en": {
-    "name": "Following your route",
+    "name": "Route navigation and following",
     "line": "When it’s time to set off, press Go on your phone. You see in big figures how far there is to go, how much climbing is left and when you’ll arrive. After the first few minutes, the arrival time is worked out from the pace you’re actually going at."
    },
    "fi": {
-    "name": "Reitin seuraaminen",
+    "name": "Reitin seuraaminen ja navigointi",
     "line": "Kun on aika lähteä, paina puhelimessa Matkaan. Näet isoin numeroin, paljonko matkaa ja nousua on jäljellä ja milloin olet perillä. Ensimmäisten minuuttien jälkeen saapumisaika lasketaan siitä vauhdista, jota oikeasti kuljet."
    },
    "proof": {
@@ -888,11 +916,11 @@
    "items": [
     {
      "en": {
-      "sell": "What’s next",
+      "sell": "Turn-by-turn route following",
       "exact": "You see the next turn and the next place on the way, such as a ford, a shelter, drinking water or a point you’ve named. If rain, a headwind or the dark is less than an hour away, you see that too."
      },
      "fi": {
-      "sell": "Mitä seuraavaksi",
+      "sell": "Käännösohjeet reitillä",
       "exact": "Näet seuraavan käännöksen ja seuraavan paikan matkan varrella, esimerkiksi kahlaamon, vesipisteen, laavun tai itse nimeämäsi pisteen. Jos sade, vastatuuli tai pimeä on alle tunnin päässä, näet senkin."
      },
      "proof": {
@@ -916,11 +944,11 @@
     },
     {
      "en": {
-      "sell": "If you need help",
+      "sell": "Emergency location and coordinates",
       "exact": "Where you are · 112 shows your place in the form the emergency services use, the nearest road a car can reach and, in Finland, the municipality you’re in. You can also call the emergency number or send your place from there. It’s always in the menu, even when you’re not following a route."
      },
      "fi": {
-      "sell": "Jos tarvitset apua",
+      "sell": "Sijainti ja koordinaatit hätätilanteessa",
       "exact": "Missä olet · 112 näyttää koordinaattisi hätäkeskuksen käyttämässä muodossa, lähimmän tien, jolle pääsee autolla, ja Suomessa myös kunnan, jossa olet. Siitä voi myös soittaa hätänumeroon tai lähettää sijaintinsa. Se löytyy aina valikosta, myös silloin kun et seuraa mitään reittiä."
      },
      "proof": {
@@ -930,11 +958,11 @@
     },
     {
      "en": {
-      "sell": "Without a connection",
+      "sell": "Following a route offline",
       "exact": "If you’ve saved the area on your phone, you can follow your route without a connection too."
      },
      "fi": {
-      "sell": "Ilman verkkoa",
+      "sell": "Reitin seuraaminen ilman nettiä",
       "exact": "Jos olet tallentanut alueen puhelimeen, seuraaminen toimii ilman verkkoakin."
      },
      "proof": {
@@ -996,21 +1024,35 @@
     "anchor": "A 48-hour map timeline"
    },
    "en": {
-    "name": "Weather on the map",
-    "line": "Is that rain coming this way? Move the timeline and you see the rain, wind, clouds, thunder, temperature and snow for the next {timeline_h} hours. Once you’ve drawn a route, the same timeline also shows where you’ll be at each moment."
+    "name": "Weather forecasts, wind and daylight",
+    "line": "Explore worldwide weather forecasts on an animated {timeline_h}-hour map, with wind, rain, clouds, thunder, temperature and snow. The route forecast shows the weather at your estimated arrival times along every part of your route, up to {forecast_days} days ahead."
    },
    "fi": {
-    "name": "Sää kartalla",
-    "line": "Onko tuo sade tulossa tännepäin? Aikajanaa siirtämällä näet sateen, tuulen, pilvet, ukkosen, lämpötilan ja lumen seuraavien {timeline_h} tunnin ajalta. Kun olet piirtänyt reitin, samalta aikajanalta näkee myös, missä olet milläkin hetkellä."
+    "name": "Sääennusteet, tuuli ja valoisa aika",
+    "line": "Maailmanlaajuisella sääkartalla näet tuulen, sateen, pilvet, ukkosen, lämpötilan ja lumen seuraavien {timeline_h} tunnin ajalta. Reittisää näyttää sääennusteen reitin eri kohdissa arvioidun saapumisajan perusteella jopa {forecast_days} päivää eteenpäin."
    },
    "items": [
     {
      "en": {
-      "sell": "Moving water",
+      "sell": "Worldwide weather forecasts",
+      "exact": "Polku uses the Finnish Meteorological Institute’s regional forecast in Scandinavia, Finland and the Baltics, and Open-Meteo elsewhere and if the regional forecast is unavailable. The weather map covers the world. Official weather warnings are a separate service."
+     },
+     "fi": {
+      "sell": "Maailmanlaajuiset sääennusteet",
+      "exact": "Polku hyödyntää Ilmatieteen laitoksen alueellista ennustetta Suomessa, Ruotsissa, Norjassa, Tanskassa ja Baltiassa ja Open-Meteon aineistoja muualla sekä silloin, kun alueellinen ennuste ei ole saatavilla. Sääkartta kattaa koko maailman. Viralliset säävaroitukset ovat erillinen palvelu."
+     },
+     "proof": {
+      "readme": "Weather and conditions",
+      "anchor": "The map forecast draws at every zoom, out to the whole world"
+     }
+    },
+    {
+     "en": {
+      "sell": "Animated waves and river flow",
       "exact": "The water moves on the map too. At sea the waves and currents follow the forecast, on lakes Polku estimates the waves from the wind, and you see which way the rivers flow."
      },
      "fi": {
-      "sell": "Liikkuva vesi",
+      "sell": "Animoitu aallokko ja jokien virtaus",
       "exact": "Vesikin liikkuu kartalla. Merellä aallot ja virtaukset tulevat ennusteesta, järvillä Polku arvioi aallot tuulesta, ja jokien virtaussuunnankin näkee kartalta."
      },
      "proof": {
@@ -1034,11 +1076,11 @@
     },
     {
      "en": {
-      "sell": "The whole day in one picture",
+      "sell": "Route weather and elevation profile",
       "exact": "The weather on your way is one picture over the hills of your own route: the sky, the light, the rain, the wind and the temperature from start to finish. Slide your finger along it, and you see what the weather’s like at that moment and where on the map you’ll be. Up to three things worth knowing, such as thunder, a headwind or the dark, are marked on the picture."
      },
      "fi": {
-      "sell": "Koko päivä yhtenä kuvana",
+      "sell": "Reitin sää ja korkeusprofiili",
       "exact": "Matkan sää näkyy yhtenä kuvana oman reittisi mäkien päällä: taivas, valo, sade, tuuli ja lämpötila lähdöstä perille. Kun vedät sormea kuvaa pitkin, näet, millainen sää sillä hetkellä on ja missä kohdassa karttaa olet. Enintään kolme tärkeintä asiaa, esimerkiksi ukkonen, vastatuuli tai pimeä, on merkitty kuvaan."
      },
      "proof": {
@@ -1107,11 +1149,11 @@
     },
     {
      "en": {
-      "sell": "Your stops and your hours",
+      "sell": "Weather at your planned stops",
       "exact": "Few trips go without a single stop. Once your earlier trips are in Polku, it also tells you when you’d be there with your usual stops, and knows the hours you tend to go. If the weather’s much better at some other time, it suggests that instead. This is worked out on your own device too."
      },
      "fi": {
-      "sell": "Sinun taukosi ja kellonaikasi",
+      "sell": "Sää reitin taukopaikoilla",
       "exact": "Harva retki sujuu ilman yhtään taukoa. Kun aiemmat retkesi ovat Polussa, se kertoo senkin, milloin olet perillä tavallisten taukojesi kanssa, ja tietää, mihin aikaan yleensä lähdet. Jos sää on selvästi parempi johonkin muuhun aikaan, se ehdottaa sitä. Tämäkin lasketaan omalla laitteellasi."
      },
      "proof": {
@@ -1122,11 +1164,11 @@
     },
     {
      "en": {
-      "sell": "The other way round",
+      "sell": "Compare wind in both directions",
       "exact": "A headwind can turn into a tailwind if you go round the other way. Press Reverse under the day, and you see the same day with the route turned round, and whether there’s less headwind. Your own route stays as it is until you choose to use the new one."
      },
      "fi": {
-      "sell": "Reitti toisin päin",
+      "sell": "Tuuli reitin eri kulkusuunnissa",
       "exact": "Vastatuuli voi muuttua myötätuuleksi, jos kierrät lenkin toisin päin. Paina päivän alta Käännä reitti, niin näet saman päivän sään toiseen suuntaan kuljettuna ja sen, onko vastatuulta vähemmän. Reittisi muuttuu vasta, kun otat uuden suunnan käyttöön."
      },
      "proof": {
@@ -1174,19 +1216,19 @@
    "scene": "paddle",
    "proof": {
     "readme": "Water routes",
-    "anchor": "Syke's depth areas on about 1,900 lakes in four shades"
+    "anchor": "Nautical layers show buoys, lights, sectors, fairways, speed limits and depths"
    },
    "en": {
-    "name": "Lakes, rivers and the sea",
-    "line": "Shades of blue show the depth of about {lakes} lakes in Finland, so the shallow bays stand out at once. At sea you see the depths, the fairways and the sea marks, in Finland and far beyond.",
+    "name": "Paddling, water routes and nautical maps",
+    "line": "Explore nautical charts, shorelines, depth areas, depth contours and soundings far beyond Finland. Polku combines Norwegian and Finnish nautical data, depth contours on lakes in Ontario, and international marine data from Open Waters' Seascape and EMODnet.",
     "link": {
      "page": "/guides/paddling-route",
      "text": "Guide: plan a paddling route"
     }
    },
    "fi": {
-    "name": "Järvet, joet ja meri",
-    "line": "Noin {lakes} suomalaisen järven syvyys näkyy kartalla sinisen sävyinä, joten matalat lahdet erottaa heti. Merellä näkyvät syvyydet, väylät ja merimerkit, myös kaukana Suomen ulkopuolella.",
+    "name": "Melonta, vesireitit ja merikartat",
+    "line": "Tutki merikarttoja, rantoja, syvyysalueita, syvyyskäyriä ja luotauspisteitä eri puolilla maailmaa. Polku hyödyntää Suomen ja Norjan meriaineistoja, Ontarion järvien syvyyskäyriä sekä kansainvälisiä Open Watersin Seascape- ja EMODnet-aineistoja.",
     "link": {
      "page": "/oppaat/melontareitti",
      "text": "Opas: suunnittele melontareitti"
@@ -1195,11 +1237,25 @@
    "items": [
     {
      "en": {
-      "sell": "Waves on a lake",
+      "sell": "Depth charts around the world",
+      "exact": "Polku draws depth areas, depth contours and soundings where data is available. Sources include Finnish charted waters and lake depths, Kartverket's Norwegian marine data, Ontario's lake depth contours, and Open Waters' Seascape using EMODnet, GEBCO and national surveys. EMODnet supplies European marine depth areas when Seascape is unavailable."
+     },
+     "fi": {
+      "sell": "Syvyyskartat eri puolilla maailmaa",
+      "exact": "Polku näyttää syvyysalueet, syvyyskäyrät ja luotauspisteet saatavilla olevista aineistoista. Lähteitä ovat Suomen järvien ja merialueiden syvyystiedot, Norjan Kartverketin meriaineistot, Ontarion järvien syvyyskäyrät sekä Open Watersin Seascape, joka hyödyntää EMODnetin, GEBCOn ja kansallisten toimijoiden aineistoja. Euroopan merialueiden syvyystietoja täydentää tarvittaessa EMODnet."
+     },
+     "proof": {
+      "readme": "Water routes",
+      "anchor": "Open Waters' Seascape's depth areas, contours and soundings"
+     }
+    },
+    {
+     "en": {
+      "sell": "Lake wave forecasts",
       "exact": "Tap a lake and you see how high the waves are there and which way it’s calmer. In the cold months it also tells you whether the lake may be frozen. Polku doesn’t know whether the ice will hold."
      },
      "fi": {
-      "sell": "Aallot järvellä",
+      "sell": "Järvien aallokkoennusteet",
       "exact": "Napauta järveä, niin näet, millaiset aallot siellä on ja missä päin on tyynempää. Kylminä kuukausina näet myös, voiko järvi olla jäässä. Sitä, kestääkö jää, Polku ei tiedä."
      },
      "proof": {
@@ -1266,11 +1322,11 @@
     },
     {
      "en": {
-      "sell": "Waves on your route",
+      "sell": "Wave conditions along your paddling route",
       "exact": "On Europe’s open sea the waves come from a sea forecast, swell included. On lakes and among islands Polku estimates them from the wind and the length of open water. Alerts tells you where they may be too rough for your kayak, canoe or SUP."
      },
      "fi": {
-      "sell": "Aallokko reitillä",
+      "sell": "Aallokko melontareitillä",
       "exact": "Euroopan avomerellä aallot tulevat meriennusteesta, jossa on mukana myös maininki. Järvillä ja saaristossa Polku arvioi ne tuulesta ja avoveden pituudesta. Huomioista näet, missä ne voivat olla kajakille, kanootille tai SUP-laudalle liikaa."
      },
      "proof": {
@@ -1323,6 +1379,20 @@
       "anchor": "warns a swimmer at every boat fairway crossing"
      },
      "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "US river gauges",
+      "exact": "USGS river gauges show recent flow and water level measurements and recent flow history. Paddle legs list nearby gauges in travel order."
+     },
+     "fi": {
+      "sell": "Yhdysvaltain jokien mittausasemat",
+      "exact": "USGS:n mittausasemilta näet viimeisimmät virtaama- ja vedenkorkeustiedot sekä virtaamahistorian. Melontaosuuden kortti näyttää reitin lähellä sijaitsevat asemat kulkujärjestyksessä."
+     },
+     "proof": {
+      "readme": "Water routes",
+      "anchor": "River gauges (US)"
+     }
     }
    ]
   },
@@ -1335,12 +1405,12 @@
     "anchor": "Polku generates three loops to compare"
    },
    "en": {
-    "name": "Route suggestions",
-    "line": "If you haven’t got a particular destination in mind, Polku can suggest something. Say how far or how long you want to go, and you get up to three routes that differ from each other. They can come back to where you started or end somewhere else. Polku can’t suggest a trail that’s missing from OpenStreetMap."
+    "name": "Round trips and personalised route suggestions",
+    "line": "Polku evaluates hundreds or thousands of possible routes around your starting point and selects the best distinct alternatives according to your preferences: distance or duration, sport, direction, suitable trails and surfaces, and much more. You can compare the routes and their profiles, adjust them or ask for more suggestions."
    },
    "fi": {
-    "name": "Reittiehdotukset",
-    "line": "Jos mielessä ei ole vielä mitään tiettyä määränpäätä, Polku voi ehdottaa jotakin. Kerro, miten pitkälle tai kauanko haluat kulkea, niin saat enintään kolme toisistaan eroavaa reittiä vertailtavaksi. Ne voivat palata lähtöpaikkaan tai päättyä jonnekin muualle. Polku ei osaa ehdottaa polkua, joka puuttuu OpenStreetMapista."
+    "name": "Lenkkigeneraattori ja henkilökohtaiset reittiehdotukset",
+    "line": "Polku käy läpi satoja tai tuhansia mahdollisia reittejä lähtöpaikkasi ympärillä ja valitsee toiveisiisi parhaiten sopivat, keskenään erilaiset vaihtoehdot. Voit määritellä matkan tai keston, lajin, suunnan sekä sen, millaisia polkuja ja pintoja haluat suosia. Ehdotuksia voi vertailla yksityiskohtaisesti, muokata tai pyytää lisää."
    },
    "items": [
     {
@@ -1388,11 +1458,11 @@
     },
     {
      "en": {
-      "sell": "Where you’ve been",
+      "sell": "Your activity history on the map",
       "exact": "Add your activities as GPX, FIT or TCX files, or as the whole zip you get from Strava or Garmin, and the map shows where you’ve been and which trails you haven’t tried yet. When you open a trip your watch or phone recorded, one press adds it too. The ways you use most glow the brightest. Your activities stay on your device."
      },
      "fi": {
-      "sell": "Missä olen käynyt",
+      "sell": "Oma liikuntahistoria kartalla",
       "exact": "Lisää lenkkisi GPX-, FIT- tai TCX-tiedostoina tai koko zip-paketti, jonka saat Stravasta tai Garminilta. Sen jälkeen näet kartalta, missä olet käynyt ja mitkä polut ovat vielä kokeilematta. Kun avaat Polussa kellon tai puhelimen tallentaman retken, saat senkin mukaan yhdellä painalluksella. Reitit, joilla kuljet useimmin, hehkuvat kirkkaimmin. Lenkkisi pysyvät laitteellasi."
      },
      "proof": {
@@ -1402,11 +1472,11 @@
     },
     {
      "en": {
-      "sell": "Trails that are new to you",
+      "sell": "Find routes you have not travelled",
       "exact": "If you add your own activities to Polku, it can suggest trails and roads you haven’t been on yet."
      },
      "fi": {
-      "sell": "Sinulle uudet polut",
+      "sell": "Reittiehdotukset uusille poluille",
       "exact": "Jos lisäät Polkuun omat lenkkisi, se voi ehdottaa polkuja ja teitä, joilla et ole vielä käynyt."
      },
      "proof": {
@@ -1416,11 +1486,11 @@
     },
     {
      "en": {
-      "sell": "Your own times on climbs",
+      "sell": "Personal climb times",
       "exact": "If you’ve been up a climb before in the same sport and those trips are in Polku, the profile shows your best time, even if the route itself is new. From the third time on, it also shows how long the climb usually takes you."
      },
      "fi": {
-      "sell": "Omat aikasi nousuissa",
+      "sell": "Omat ajat tutuissa nousuissa",
       "exact": "Jos olet noussut mäen aiemminkin samalla lajilla ja lenkit ovat Polussa, profiilista näet parhaan aikasi, vaikka itse reitti olisi uusi. Kolmannesta kerrasta alkaen näet myös, kauanko nousuun yleensä menee."
      },
      "proof": {
@@ -1475,11 +1545,11 @@
     },
     {
      "en": {
-      "sell": "Trips you do often",
+      "sell": "Frequently visited places and routes",
       "exact": "With your activities on the map, press a spot where you’ve been, and you see how often and when. The card that opens also shows the two trips you do most often there, and one press turns either of them into your route."
      },
      "fi": {
-      "sell": "Tutut lenkit",
+      "sell": "Usein kuljetut reitit ja paikat",
       "exact": "Kun lenkkisi ovat kartalla, paina kohtaa, jossa olet käynyt, niin näet kortista, montako kertaa olet ollut siellä ja milloin. Kortissa ovat myös ne kaksi lenkkiä, jotka kuljet siellä useimmin, ja kummasta tahansa saa taas reitin yhdellä painalluksella."
      },
      "proof": {
@@ -1517,12 +1587,12 @@
     },
     {
      "en": {
-      "sell": "Weather warnings",
-      "exact": "You see the official weather warnings on your way in Finland, Sweden, Norway, Germany, Austria, France, Ireland, Canada and the United States."
+      "sell": "Official weather warnings",
+      "exact": "In addition to worldwide weather forecasts, Polku checks official weather warnings in the US, Canada, Finland, Sweden, Norway, Germany, Austria, France and Ireland. It compares warnings with your route and estimated arrival times and tells you when official warnings cannot be checked."
      },
      "fi": {
-      "sell": "Säävaroitukset",
-      "exact": "Näet reittisi viralliset säävaroitukset Suomessa, Ruotsissa, Norjassa, Saksassa, Itävallassa, Ranskassa, Irlannissa, Kanadassa ja Yhdysvalloissa."
+      "sell": "Viralliset säävaroitukset",
+      "exact": "Maailmanlaajuisen sääennusteen lisäksi Polku tarkistaa viralliset säävaroitukset Yhdysvalloissa, Kanadassa, Suomessa, Ruotsissa, Norjassa, Saksassa, Itävallassa, Ranskassa ja Irlannissa. Varoitusalueita ja voimassaoloaikoja verrataan reittiin ja arvioituihin saapumisaikoihin. Polku kertoo myös, jos virallisia varoituksia ei pystytä tarkistamaan."
      },
      "proof": {
       "readme": "Weather and conditions",
@@ -1920,11 +1990,11 @@
     {
      "en": {
       "sell": "A whole region",
-      "exact": "If you don’t know yet where you’ll go, you can save the area on your screen. In Finland you can also download the terrain and routing data of the whole country or a part of it, such as Southern Finland."
+      "exact": "Download an area directly from the map, including selected official maps: Finland’s terrain map, Norway’s Norgeskart and Sjøkart, USGS Topo, France’s Plan IGN, Austria’s basemap.at, the official maps of Germany and Spain, and maps of Queensland and Tasmania. In Finland you can also download the terrain and routing data of the whole country."
      },
      "fi": {
       "sell": "Kokonaiset alueet",
-      "exact": "Jos reitti ei ole vielä selvillä, voit tallentaa kartalla näkyvän alueen. Suomesta voit ladata myös koko maan tai sen osan, esimerkiksi Etelä-Suomen, maaston muodot ja reititysaineiston."
+      "exact": "Tallenna kartalta kokonainen alue myös ilman reittiä. Voit valita Suomen maastokartan, Norjan Norgeskartin ja Sjøkartin, USGS Topon, Ranskan Plan IGN:n, Itävallan basemap.atin, Saksan ja Espanjan viralliset kartat sekä Queenslandin ja Tasmanian kartat. Suomessa voit tallentaa myös koko maan maasto- ja reititysaineiston."
      },
      "proof": {
       "readme": "Offline and sharing",
@@ -2661,13 +2731,13 @@
    "en": {
     "place": "Mount Fuji, Japan",
     "name": "The official maps of {national_maps} countries",
-    "line": "Choose National map in Layers and you see the official topographic map of the country you’re looking at, such as Japan, Norway, Switzerland or Canada. The one for the United States covers all {us_states} states.",
+    "line": "Choose the country’s own map in Layers, and you get the official topographic map of the country you’re looking at, such as Japan, Norway, Switzerland, France or Canada. At a border they carry on side by side. In Australia, Queensland and Tasmania are there too.",
     "alt": "Mount Fuji raised in 3D on Japan’s official topographic map in Polku, with the zigzags of the trails up its side."
    },
    "fi": {
     "place": "Fuji, Japani",
     "name": "{national_maps} maan viralliset maastokartat",
-    "line": "Kun valitset Tasoista Maan oman kartan, näet katsomasi maan virallisen maastokartan, vaikkapa Japanin, Norjan, Sveitsin tai Kanadan. Yhdysvaltain kartta kattaa kaikki {us_states} osavaltiota.",
+    "line": "Kun valitset Tasoista Maan oman kartan, näet katsomasi maan virallisen maastokartan, vaikkapa Japanin, Norjan, Sveitsin, Ranskan tai Kanadan. Rajalla maiden kartat jatkuvat vierekkäin. Mukana ovat myös Australiasta Queensland ja Tasmania.",
     "alt": "Fuji kohollaan Japanin virallisella maastokartalla Polussa, ja sen rinteellä mutkittelevat polut huipulle."
    }
   },
@@ -2680,71 +2750,52 @@
    "en": {
     "place": "The British Isles",
     "name": "Wind, rain and temperature on the map",
-    "line": "Press Weather, and the map shows how the wind, rain and temperature change over the next two days. Polku also checks the official weather warnings of {warning_countries} countries against your route and the hours you’re out.",
+    "line": "Press Weather, and the map shows the wind, rain, clouds, temperature and snow for the next two days, anywhere in the world. Once you’ve drawn a route, you can see up to {forecast_days} days ahead what the weather will be like at each part of it when you’re there.",
     "alt": "The wind over the North Atlantic, the British Isles and the North Sea on Polku’s map, in colours by its speed and with streaks that show its direction."
    },
    "fi": {
     "place": "Brittein saaret",
     "name": "Tuuli, sade ja lämpötila kartalla",
-    "line": "Sää-painikkeella kartalle saa tuulen, sateen ja lämpötilan kahdeksi vuorokaudeksi eteenpäin. Lisäksi Polku vertaa {warning_countries} maan virallisia säävaroituksia reittiin ja niihin tunteihin, joina olet liikkeellä.",
+    "line": "Sää-painikkeella kartalle saa tuulen, sateen, pilvet, lämpötilan ja lumen kahdeksi vuorokaudeksi eteenpäin, missä päin maailmaa tahansa. Kun piirrät reitin, näet jopa {forecast_days} päivää etukäteen, millainen sää missäkin kohdassa on silloin, kun olet siellä.",
     "alt": "Pohjois-Atlantin, Brittein saarten ja Pohjanmeren tuuli Polun kartalla, väreinä nopeuden mukaan ja viivoina, jotka näyttävät tuulen suunnan."
+   }
+  },
+  {
+   "shot": "world-ontario.webp",
+   "proof": {
+    "readme": "Water routes",
+    "anchor": "Ontario's depth contours on about 3,500 of its lakes"
+   },
+   "en": {
+    "place": "Canoe Lake, Ontario",
+    "name": "How deep the lakes and seas are",
+    "line": "The map has the depths of about {lakes} lakes in Finland and about {ontario_lakes} in Ontario. At sea the depths come from the countries’ own data in Finland and Norway, and from international data in the rest of the world.",
+    "alt": "Canoe Lake in Algonquin Park on Polku’s 3D map, with the depth contours of the lake and its neighbours."
+   },
+   "fi": {
+    "place": "Canoe Lake, Ontario",
+    "name": "Järvien ja merien syvyydet",
+    "line": "Kartalla näkyvät noin {lakes} järven syvyydet Suomessa ja noin {ontario_lakes} järven Ontariossa. Suomen ja Norjan merialueilla syvyydet tulevat maiden omista aineistoista, ja muualla maailmassa Polku käyttää kansainvälisiä.",
+    "alt": "Algonquinin puiston Canoe Lake Polun 3D-kartalla, ja siinä järven ja sen naapurien syvyyskäyrät."
    }
   },
   {
    "shot": "world-lofoten.webp",
    "proof": {
     "readme": "Water routes",
-    "anchor": "Kartverket's depth areas, contours and soundings in Norway's sea"
+    "anchor": "Live ship positions come from Fintraffic's AIS feed, which covers the northern Baltic Sea"
    },
    "en": {
     "place": "Svolvær, Lofoten",
-    "name": "The depths of seas and lakes",
-    "line": "The map shows the depths of the seas around the world. There’s more detail off the coast of Norway, for example, and in about {ontario_lakes} lakes in Ontario and {lakes} in Finland. The buoys and lights are on the same map, and so is your paddling route.",
+    "name": "Fairways, buoys and ships",
+    "line": "The nautical chart shows the fairways, the buoys and the sectors of the lights. In the northern Baltic Sea the ships are on the map too, and when you tap one, you see what it is, where it’s going and how fast.",
     "alt": "The islets and mountains of Svolvær in Lofoten on Polku’s 3D map, with the depth contours, the buoys and the sectors of the lights."
    },
    "fi": {
     "place": "Svolvær, Lofootit",
-    "name": "Merten ja järvien syvyydet",
-    "line": "Kartalla näkyvät merten syvyydet eri puolilla maailmaa. Tarkempia tietoja on esimerkiksi Norjan rannikolta, noin {ontario_lakes} järvestä Ontariossa ja noin {lakes} järvestä Suomessa. Poijut, loistot ja oma melontareitti ovat samalla kartalla.",
+    "name": "Väylät, poijut ja laivat",
+    "line": "Merikartalla näkyvät väylät, poijut ja loistojen sektorit. Pohjoisella Itämerellä kartalla ovat myös laivat, ja kun napautat laivaa, näet, mikä se on, mihin se on matkalla ja kuinka kovaa se kulkee.",
     "alt": "Svolværin luodot ja vuoret Lofooteilla Polun 3D-kartalla, ja vedessä syvyyskäyrät, poijut ja loistojen sektorit."
-   }
-  },
-  {
-   "shot": "world-trails.webp",
-   "proof": {
-    "readme": "Maps and trails",
-    "anchor": "closed sections crossed out in red and the ways round them in orange"
-   },
-   "en": {
-    "place": "Grindelwald, Switzerland",
-    "name": "Official trails and their closures",
-    "line": "In Switzerland you see the official hiking, cycling and mountain bike routes, along with the closed sections and the ways round them. In Finland the official trails come from the LIPAS register, and in the United States the map has the Forest Service’s trails.",
-    "alt": "The official hiking trails round Grindelwald on Polku’s 3D map, in yellow, red and blue by how demanding they are."
-   },
-   "fi": {
-    "place": "Grindelwald, Sveitsi",
-    "name": "Viralliset reitit ja niiden sulkemiset",
-    "line": "Sveitsissä näet viralliset vaellus-, pyöräily- ja maastopyöräreitit sekä suljetut osuudet ja niiden kiertotiet. Suomessa viralliset reitit tulevat LIPAS-rekisteristä, ja Yhdysvalloissa kartalla ovat Forest Servicen polut.",
-    "alt": "Grindelwaldin viralliset vaellusreitit Polun 3D-kartalla, keltaisina, punaisina ja sinisinä vaativuuden mukaan."
-   }
-  },
-  {
-   "shot": "world-tetons.webp",
-   "proof": {
-    "readme": "Maps and trails",
-    "anchor": "areas in Switzerland, Norway and Sweden that are closed to people"
-   },
-   "en": {
-    "place": "Grand Teton, Wyoming",
-    "name": "Public land and closed areas",
-    "line": "In the United States you see who manages the public land, and the mapped edges of current wildfires. In Switzerland, Norway and Sweden the map shows the areas closed to protect wildlife, and Polku tells you if your route crosses one while it’s closed.",
-    "alt": "The Teton Range in Wyoming on Polku’s 3D map, with the national park in purple, the national forests in green and other public land in colours of its own."
-   },
-   "fi": {
-    "place": "Grand Teton, Wyoming",
-    "name": "Julkiset maat ja suljetut alueet",
-    "line": "Yhdysvalloissa näet, kuka julkista maata hoitaa ja missä kulkevat maastopalojen kartoitetut rajat. Sveitsissä, Norjassa ja Ruotsissa kartalla ovat alueet, jotka on suljettu eläinten rauhoittamiseksi, ja Polku kertoo, jos reittisi osuu sellaiseen sulkuaikana.",
-    "alt": "Wyomingin Teton-vuoret Polun 3D-kartalla: kansallispuisto violettina, kansallismetsät vihreinä ja muut julkiset maat omilla väreillään."
    }
   },
   {
@@ -2756,14 +2807,90 @@
    "en": {
     "place": "The Bergen Line, Norway",
     "name": "A train back to the start",
-    "line": "In Finland and Norway you can see the trains moving on the map, and a station’s card has the timetable and any delays. If your route passes a station, Polku looks for the next direct train back to a station near where you started, from the time you’d be there.",
+    "line": "In Finland and Norway you can see the trains moving on the map, and a station’s card has the timetable and any delays. If your route passes a station, Polku looks for the next direct train back to a station near where you started. In Finland you also get the bus and tram timetables.",
     "alt": "A train to Bergen by the fjord on Polku’s 3D map, with a label saying it’s eleven minutes late."
    },
    "fi": {
     "place": "Bergenin rata, Norja",
     "name": "Junalla takaisin lähtöpaikkaan",
-    "line": "Suomessa ja Norjassa junat liikkuvat kartalla, ja aseman kortista näkee aikataulun ja myöhästymiset. Jos reitti kulkee aseman läheltä, Polku etsii sieltä seuraavan suoran junan takaisin lähtöpaikan lähelle sen mukaan, mihin aikaan olet asemalla.",
+    "line": "Suomessa ja Norjassa junat liikkuvat kartalla, ja aseman kortista näkee aikataulun ja myöhästymiset. Jos reitti kulkee aseman läheltä, Polku etsii sieltä seuraavan suoran junan takaisin lähtöpaikan lähelle. Suomessa mukana ovat myös bussien ja raitiovaunujen aikataulut.",
     "alt": "Bergeniin matkalla oleva juna vuonon rannalla Polun 3D-kartalla. Junan lapussa lukee, että se on yksitoista minuuttia myöhässä."
+   }
+  },
+  {
+   "shot": "world-trails.webp",
+   "proof": {
+    "readme": "Maps and trails",
+    "anchor": "closed sections crossed out in red and the ways round them in orange"
+   },
+   "en": {
+    "place": "Grindelwald, Switzerland",
+    "name": "Official trails and their closures",
+    "line": "In Switzerland and Liechtenstein you see the official hiking, cycling and mountain bike routes, with the closed sections and the ways round them. In Finland the official routes come from the LIPAS register, and you can put marked routes on the map in the rest of the world too.",
+    "alt": "The official hiking trails round Grindelwald on Polku’s 3D map, in yellow, red and blue by how demanding they are."
+   },
+   "fi": {
+    "place": "Grindelwald, Sveitsi",
+    "name": "Viralliset reitit ja niiden sulkemiset",
+    "line": "Sveitsissä ja Liechtensteinissa näet viralliset vaellus-, pyöräily- ja maastopyöräreitit sekä suljetut osuudet ja niiden kiertotiet. Suomessa viralliset reitit tulevat LIPAS-rekisteristä, ja merkittyjä reittejä saa kartalle muualtakin maailmasta.",
+    "alt": "Grindelwaldin viralliset vaellusreitit Polun 3D-kartalla, keltaisina, punaisina ja sinisinä vaativuuden mukaan."
+   }
+  },
+  {
+   "shot": "world-canyon.webp",
+   "proof": {
+    "readme": "Maps and trails",
+    "anchor": "shows which uses the USDA Forest Service publishes for each section"
+   },
+   "en": {
+    "place": "The Grand Canyon, Arizona",
+    "name": "US topographic maps and forest trails",
+    "line": "The official USGS map covers all {us_states} states. For Forest Service trails you can see whether you’re allowed to walk or ride there and at what time of year, and you can add the campgrounds and trailheads to the same map.",
+    "alt": "The Grand Canyon on the official US topographic map in Polku’s 3D view, with the trails in red and the Colorado River at the bottom."
+   },
+   "fi": {
+    "place": "Grand Canyon, Arizona",
+    "name": "Yhdysvaltain maastokartta ja metsäpolut",
+    "line": "USGS:n virallinen maastokartta kattaa kaikki {us_states} osavaltiota. Forest Servicen poluista näet, saako niillä kävellä tai pyöräillä ja mihin aikaan vuodesta, ja samalle kartalle saa leirintäalueet ja polkujen lähtöpaikat.",
+    "alt": "Grand Canyon Yhdysvaltain virallisella maastokartalla Polun 3D-näkymässä, polut punaisina ja Colorado-joki pohjalla."
+   }
+  },
+  {
+   "shot": "world-tetons.webp",
+   "proof": {
+    "readme": "Maps and trails",
+    "anchor": "areas in Switzerland, Norway and Sweden that are closed to people"
+   },
+   "en": {
+    "place": "Grand Teton, Wyoming",
+    "name": "Public lands and wilderness areas",
+    "line": "National parks, national forests and other public lands in the United States are coloured by who looks after them. On a bike route, Polku tells you if part of it goes through a designated wilderness area.",
+    "alt": "The Teton Range in Wyoming on Polku’s 3D map, with the national park in purple, the national forests in green and other public land in colours of its own."
+   },
+   "fi": {
+    "place": "Grand Teton, Wyoming",
+    "name": "Julkiset maat ja erämaat",
+    "line": "Yhdysvaltain kansallispuistot, kansallismetsät ja muut julkiset maat näkyvät kartalla eri väreissä sen mukaan, kuka niitä hoitaa. Pyöräreitistä Polku kertoo, jos osa siitä kulkee suojellulla erämaa-alueella.",
+    "alt": "Wyomingin Teton-vuoret Polun 3D-kartalla: kansallispuisto violettina, kansallismetsät vihreinä ja muut julkiset maat omilla väreillään."
+   }
+  },
+  {
+   "shot": "world-closed.webp",
+   "proof": {
+    "readme": "Maps and trails",
+    "anchor": "the areas in Switzerland, Norway and Sweden that are closed to people for nesting birds, seals and other wildlife"
+   },
+   "en": {
+    "place": "St. Moritz, Switzerland",
+    "name": "Areas closed for wildlife",
+    "line": "In Switzerland, Norway and Sweden the map shows the areas you have to keep out of because of nesting birds, seals or other wildlife. Polku checks whether an area is closed at the very time you’d be there.",
+    "alt": "The surroundings of St. Moritz and Pontresina on Polku’s 3D winter map. The areas closed for wildlife in winter have a dashed purple border."
+   },
+   "fi": {
+    "place": "St. Moritz, Sveitsi",
+    "name": "Eläinten takia suljetut alueet",
+    "line": "Sveitsissä, Norjassa ja Ruotsissa kartalla näkyvät alueet, joilla ei saa liikkua pesivien lintujen, hylkeiden tai muiden eläinten takia. Polku katsoo, onko alue suljettu juuri silloin, kun olisit siellä.",
+    "alt": "St. Moritzin ja Pontresinan ympäristö Polun 3D-talvikartalla. Talveksi eläinten takia suljetut alueet on rajattu violetilla katkoviivalla."
    }
   },
   {
@@ -2805,6 +2932,63 @@
    }
   },
   {
+   "shot": "world-alerts.webp",
+   "proof": {
+    "readme": "Weather and conditions",
+    "anchor": "National Weather Service alerts that cover your route when you expect to be there"
+   },
+   "en": {
+    "place": "Mono Lake, California",
+    "name": "Official weather warnings from {warning_countries} countries",
+    "line": "The warnings come from the weather services of Finland, Sweden, Norway, Germany, Austria, France, Ireland, the United States and Canada. Polku compares them with your route and the hours you’ll be out, and it also tells you if the warnings couldn’t be checked.",
+    "alt": "A winter storm watch from the US National Weather Service round Mono Lake and Yosemite on Polku’s 3D map, with the area in orange."
+   },
+   "fi": {
+    "place": "Mono Lake, Kalifornia",
+    "name": "{warning_countries} maan viralliset säävaroitukset",
+    "line": "Varoitukset tulevat Suomen, Ruotsin, Norjan, Saksan, Itävallan, Ranskan, Irlannin, Yhdysvaltain ja Kanadan omilta sääpalveluilta. Polku vertaa niitä reittiisi ja niihin tunteihin, joina olet liikkeellä, ja kertoo senkin, jos varoituksia ei saada tarkistettua.",
+    "alt": "Yhdysvaltain sääpalvelun lumimyrskyvaroitus Mono Laken ja Yosemiten ympärillä Polun 3D-kartalla, varoitusalue oranssina."
+   }
+  },
+  {
+   "shot": "world-live.webp",
+   "proof": {
+    "readme": "Weather and conditions",
+    "anchor": "shows current mapped wildfire perimeters"
+   },
+   "en": {
+    "place": "The White Mountains, New Hampshire",
+    "name": "Wildfires and river flow",
+    "line": "In the United States you see the latest mapped edges of wildfires, and river gauges with the flow now and over the past week. If your route goes through a fire or close to one, Polku warns you about it.",
+    "alt": "The mapped edge of a wildfire in red in the White Mountains on Polku’s 3D map. The river gauge at Gilead shows 10.6 cubic metres per second, measured 15 minutes earlier."
+   },
+   "fi": {
+    "place": "White Mountains, New Hampshire",
+    "name": "Maastopalot ja jokien virtaamat",
+    "line": "Yhdysvalloissa näet maastopalojen viimeksi kartoitetut rajat ja jokien mittausasemat, joista selviää virtaama nyt ja viikon ajalta. Jos reittisi kulkee palon läpi tai läheltä, Polku varoittaa siitä.",
+    "alt": "Maastopalon kartoitettu raja punaisena White Mountainsissa Polun 3D-kartalla. Gileadin mittausaseman virtaama on 10,6 kuutiometriä sekunnissa, mitattu 15 minuuttia aikaisemmin."
+   }
+  },
+  {
+   "shot": "world-repovesi.webp",
+   "proof": {
+    "readme": "Maps and trails",
+    "anchor": "lean-tos, huts, campfire sites and landing places"
+   },
+   "en": {
+    "place": "Repovesi, Finland",
+    "name": "Shelters, huts and drinking water",
+    "line": "The map has lean-tos, wilderness huts, mountain huts, campsites, campfire sites and drinking water. When your route’s ready, Polku lists them in the order you’ll come to them and tells you what time you’ll be there.",
+    "alt": "Repovesi National Park on Polku’s 3D map, with its lean-tos, its marked trails and the depths of its lakes."
+   },
+   "fi": {
+    "place": "Repovesi, Suomi",
+    "name": "Laavut, tuvat ja vesipaikat",
+    "line": "Kartalta löytyvät laavut, autiotuvat, vuoristomajat, leirintäalueet, tulipaikat ja juomavesi. Kun reitti on valmis, Polku luettelee ne siinä järjestyksessä, jossa ne tulevat vastaan, ja kertoo, mihin aikaan olet niiden kohdalla.",
+    "alt": "Repoveden kansallispuisto Polun 3D-kartalla, jossa näkyvät laavut, merkityt reitit ja järvien syvyydet."
+   }
+  },
+  {
    "shot": "world-offline.webp",
    "proof": {
     "readme": "Offline and sharing",
@@ -2812,12 +2996,12 @@
    },
    "en": {
     "name": "Maps that work without a signal",
-    "line": "The map and terrain for the trip above take about {trip_offline_mb} megabytes on your phone. You can also take along the official map of France, Spain, Norway or the United States, for example. Once a whole area’s map and routing data are on your phone, you can plan new routes there without a signal too.",
+    "line": "The map and terrain for a {trip_km}-kilometre trip take about {trip_offline_mb} megabytes on your phone. You can also take along the official map of France, Spain, Norway or the United States, for example. Once a whole area’s map and routing data are on your phone, you can plan new routes there without a signal too.",
     "alt": "Save offline in Polku for the trip from Iseltwald to Grindelwald: a kilometre on either side of the route with its terrain, about 22 megabytes."
    },
    "fi": {
     "name": "Kartat, jotka toimivat ilman verkkoa",
-    "line": "Edellä olevan retken kartta ja maasto vievät puhelimesta noin {trip_offline_mb} megatavua. Mukaan voi ottaa myös esimerkiksi Ranskan, Espanjan, Norjan tai Yhdysvaltain virallisen kartan. Kun koko alueen kartta ja reititysaineisto ovat puhelimessa, siellä voi suunnitella uusiakin reittejä ilman verkkoa.",
+    "line": "{trip_km} kilometrin retken kartta ja maasto vievät puhelimesta noin {trip_offline_mb} megatavua. Mukaan voi ottaa myös esimerkiksi Ranskan, Espanjan, Norjan tai Yhdysvaltain virallisen kartan. Kun koko alueen kartta ja reititysaineisto ovat puhelimessa, siellä voi suunnitella uusiakin reittejä ilman verkkoa.",
     "alt": "Polun Tallenna offlineen ‑näkymä Iseltwaldin ja Grindelwaldin väliselle retkelle: kilometri reitin kummallekin puolelle ja maasto mukaan, noin 22 megatavua."
    }
   }

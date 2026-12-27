@@ -216,7 +216,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .trip-day .open-tag{position:static;display:flex;width:fit-content;margin:.7rem 0 0 auto} /* under the picture, whose corners all say something */
 .trip-words{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:.8rem 2.5rem;margin-top:1.4rem}.trip-words p{margin:0;color:var(--muted);font-size:1.06rem}
 /* Polku's map in places and for sports: a picture that opens it, its name and its words */
-.head.many{align-items:start}.many .story-words{margin:0}
+.head.why{margin-bottom:0;align-items:start}.why .story-words{margin:0}.why p+p{margin-top:.9rem}
 .map-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.8rem,3.2vw,2.8rem) clamp(1.2rem,2.4vw,2rem);margin:0;padding:0;list-style:none}
 .map-cards .shot{margin-bottom:1rem}.map-cards p{margin:.5rem 0 0;color:var(--muted)}.band-green .map-cards h3{color:var(--lakka)}.band-green .map-cards p{color:var(--on-green)}.band-green .shot{border-color:var(--green-edge)}
 .place{position:absolute;left:.5rem;bottom:.5rem;padding:.25rem .6rem;border-radius:.5rem;background:#01322ae6;color:var(--tuohi);font-weight:700;font-size:.85rem;pointer-events:none}

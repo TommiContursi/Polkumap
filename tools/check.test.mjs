@@ -184,3 +184,8 @@ test('a screenshot (in a .screen or .shot) that isn\'t a link into the map fails
 test('a phone’s name isn’t a figure, a number beside it is', () => {
   assert.deepEqual(figures('<section data-figures><p>9–17 ms, Galaxy S26, 2026-12-09, 1,1 Mt</p></section>', 'fi'), [1.1, 9, 17]);
 });
+
+test('a number\'s key left on the page instead of its number fails numbers', () => {
+  assert.deepEqual(rules(site({ '/about/index.html': { body: '<h3>Warnings from {warning_countries} countries</h3>' } })), ['numbers']);
+  assert.deepEqual(rules(site({ '/about/index.html': { body: '<h3>Warnings from 9 countries</h3>' } })), []);
+});
