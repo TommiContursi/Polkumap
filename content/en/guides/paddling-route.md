@@ -54,7 +54,7 @@ steps:
       pins:
 before:
   heading: "And the way back?"
-  lede: "A tailwind on the way out is often a headwind home. Press **Back to start** on the route’s card to see the wind for the whole trip. On a phone, press **More** first. Before you go, check **Alerts**, which also has the Finnish Meteorological Institute’s wind warnings, and tell someone your route and when you’ll be back."
+  lede: "A tailwind on the way out is often a headwind home. Press **Back to start** on the route’s card to see the wind for the whole trip. On a phone, it’s under **More**. Before you go, check **Alerts**, which also has the Finnish Meteorological Institute’s wind warnings, and tell someone your route and when you’ll be back."
 device:
   label: "Poju, your guide"
   name: "POJU · FIELD GUIDE"

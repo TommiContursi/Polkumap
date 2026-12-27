@@ -145,7 +145,7 @@ If you haven’t got a particular destination in mind, Polku can suggest somethi
 - **Trails that are new to you.** If you add your own activities to Polku, it can suggest trails and roads you haven’t been on yet.
 - **Your own times on climbs.** If you’ve been up a climb before in the same sport and those trips are in Polku, the profile shows your best time, even if the route itself is new. From the third time on, it also shows how long the climb usually takes you.
 - **Round trips on the water.** Round trips work on the water too, for example along the shore or round a lake. Of the ones about as long as you asked for, the first is the one that crosses the fewest shipping lanes.
-- **Comparing the suggestions.** Press Compare and you have the routes side by side, with the places where they differ shown on the map: how hard the trails are, how much forest and shore there is, street lights and traffic, for example. If none of them feels right, press More routes.
+- **Comparing the suggestions.** Press Compare to see side by side how the routes differ, for example in how hard the trails are, how much forest and shore there is, street lights and traffic. The map shows where. If none of them feels right, press More routes.
 - **Changing a suggestion.** If a suggestion is almost right, pull it on the map by its letter. The route then goes through the place where you let go, and its distance, time and profile are worked out again.
 - **Trips you do often.** With your activities on the map, press a spot where you’ve been, and you see how often and when. The card that opens also shows the two trips you do most often there, and one press turns either of them into your route.
 
@@ -166,7 +166,7 @@ If you haven’t got a particular destination in mind, Polku can suggest somethi
 - **Marked routes near you.** In Finland, Marked routes lists the official routes near you for your sport, such as nature trails, mountain bike routes or paddling routes.
 - **A marked route as your own.** You can take an official route just as it is, or make it part of your own.
 - **Lean-tos and huts.** The map also shows good places to stop, such as lean-tos, huts and campfire sites.
-- **The nearest water or shelter.** Open Search, and the nearest drinking water, shelter, food or toilet is one press away, with nothing to type. While you’re adding the next place to your route, you get the ones nearest to the end of the route.
+- **The nearest water or shelter.** Open Search, and the nearest drinking water, shelter, food or toilet is one press away, with nothing to type. While you’re adding the next place to your route, Polku looks near the end of the route.
 - **Other places on the map.** You can also find campsites, drinking water, swimming spots, toilets and bike parking. When you zoom in, shops, cafés, restaurants and pharmacies show up as well.
 
 ### Trains and buses

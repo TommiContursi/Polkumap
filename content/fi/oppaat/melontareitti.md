@@ -54,7 +54,7 @@ steps:
       pins:
 before:
   heading: "Entä paluumatka?"
-  lede: "Menomatkan myötätuuli on usein paluulla vastassa. Paina reitin kortista **Palaa lähtöön**, niin näet koko retken tuulen. Puhelimessa paina ensin **Lisää**. Katso ennen lähtöä vielä **Huomiot**, joissa näkyvät myös Ilmatieteen laitoksen tuulivaroitukset, ja kerro jollekulle reittisi ja paluuaikasi."
+  lede: "Menomatkan myötätuuli on usein paluulla vastassa. Paina reitin kortista **Palaa lähtöön**, niin näet koko retken tuulen. Puhelimessa se on kohdassa **Lisää**. Katso ennen lähtöä vielä **Huomiot**, joissa näkyvät myös Ilmatieteen laitoksen tuulivaroitukset, ja kerro jollekulle reittisi ja paluuaikasi."
 device:
   label: "Poju, oppaasi"
   name: "POJU · KENTTÄOPAS"

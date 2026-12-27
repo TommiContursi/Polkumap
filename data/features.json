@@ -1365,11 +1365,11 @@
     {
      "en": {
       "sell": "Comparing the suggestions",
-      "exact": "Press Compare and you have the routes side by side, with the places where they differ shown on the map: how hard the trails are, how much forest and shore there is, street lights and traffic, for example. If none of them feels right, press More routes."
+      "exact": "Press Compare to see side by side how the routes differ, for example in how hard the trails are, how much forest and shore there is, street lights and traffic. The map shows where. If none of them feels right, press More routes."
      },
      "fi": {
       "sell": "Ehdotusten vertailu",
-      "exact": "Kun painat Vertaa, reitit ovat rinnakkain ja kartalta näkee, missä kohdissa ne eroavat toisistaan: esimerkiksi polkujen vaikeudessa, metsän ja rannan määrässä, katuvaloissa ja liikenteessä. Jos mikään ei tunnu sopivalta, paina Lisää reittejä."
+      "exact": "Kun painat Vertaa, näet rinnakkain, miten reitit eroavat toisistaan esimerkiksi polkujen vaikeudessa, metsän ja rannan määrässä, katuvaloissa ja liikenteessä. Kartalta näet, missä kohdissa erot ovat. Jos mikään ei tunnu sopivalta, paina Lisää reittejä."
      },
      "proof": {
       "readme": "Route planning",
@@ -1384,7 +1384,7 @@
      },
      "fi": {
       "sell": "Ehdotuksen muuttaminen",
-      "exact": "Jos ehdotus on melkein hyvä, vedä sitä kartalla sen kirjaimesta. Reitti kulkee sen jälkeen siitä kohdasta, johon päästit irti, ja sen matka, aika ja profiili lasketaan uudestaan."
+      "exact": "Jos ehdotus on melkein hyvä, tartu kartalla sen kirjaimeen ja vedä. Reitti kulkee sitten sen kohdan kautta, jossa päästät irti, ja matka, aika ja profiili lasketaan uudestaan."
      },
      "proof": {
       "readme": "Route planning",
@@ -1606,11 +1606,11 @@
     {
      "en": {
       "sell": "The nearest water or shelter",
-      "exact": "Open Search, and the nearest drinking water, shelter, food or toilet is one press away, with nothing to type. While you’re adding the next place to your route, you get the ones nearest to the end of the route."
+      "exact": "Open Search, and the nearest drinking water, shelter, food or toilet is one press away, with nothing to type. While you’re adding the next place to your route, Polku looks near the end of the route."
      },
      "fi": {
       "sell": "Lähin vesi tai suoja",
-      "exact": "Kun avaat haun, lähin vesi, suoja, ruoka tai vessa löytyy yhdellä painalluksella, eikä mitään tarvitse kirjoittaa. Kun lisäät reitille seuraavaa paikkaa, saat ne, jotka ovat lähimpänä reitin loppua."
+      "exact": "Kun avaat haun, lähin vesi, suoja, ruoka tai vessa löytyy yhdellä painalluksella, eikä mitään tarvitse kirjoittaa. Kun lisäät reittiin seuraavaa paikkaa, Polku etsii reitin lopun läheltä."
      },
      "proof": {
       "readme": "Maps and trails",
