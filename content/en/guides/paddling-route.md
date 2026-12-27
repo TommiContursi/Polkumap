@@ -33,7 +33,7 @@ steps:
         - "Tap one to see where it is and what to do about it"
         - "**What Polku looked at** lists everything that was checked"
       pins:
-        - [79.5, 73.9, "The route crosses the Särkkä fairway at {paddle_fairway_km} km. Cross quickly and straight."]
+        - [79.5, 88, "The route crosses the Särkkä fairway at {paddle_fairway_km} km. Cross quickly and straight."]
     - shot: "vesi-saa.webp"
       card: true
       name: "Choose when to leave"

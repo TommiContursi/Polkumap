@@ -33,7 +33,7 @@ steps:
         - "Napauta huomiota, niin näet paikan ja ohjeen"
         - "**Mitä Polku tarkisti** luettelee kaiken, mitä on katsottu"
       pins:
-        - [79.5, 73.9, "Reitti ylittää Särkän väylän {paddle_fairway_km} km:n kohdalla. Ylitä nopeasti ja suoraan."]
+        - [79.5, 90, "Reitti ylittää Särkän väylän {paddle_fairway_km} km:n kohdalla. Ylitä nopeasti ja suoraan."]
     - shot: "vesi-saa.webp"
       card: true
       name: "Valitse lähtöaika"
