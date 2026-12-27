@@ -109,14 +109,14 @@
    "kind": "plain",
    "en": {
     "sell": "What will the waves be like when I get there?",
-    "exact": "A wind of eight metres per second behind an island is nothing like the same wind on open water. Polku measures from the map how much open water the wind has had to work on, and estimates the waves for when you’ll be making the crossing.",
+    "exact": "A wind of eight metres per second behind an island is nothing like the same wind on open water. Polku measures from the map how much open water the wind has had to work on, and estimates the waves for when you’ll be making the crossing. On the open sea, the waves come from the sea forecast.",
     "button": "Open a paddling route",
     "alt": "A paddling route on Polku’s map from Kaivopuisto to Suomenlinna, straight across the fairway between the islands.",
     "anchor": "what-will-the-waves-be-like-when-i-get-there"
    },
    "fi": {
     "sell": "Millaiset aallot selällä on, kun olen siellä?",
-    "exact": "Kahdeksan metrin tuuli on saaren suojassa aivan eri asia kuin selällä. Polku mittaa kartalta, kuinka pitkän matkan tuuli pääsee puhaltamaan avovettä pitkin, ja arvioi aallot sille hetkelle, jolloin olet ylittämässä selkää.",
+    "exact": "Kahdeksan metrin tuuli on saaren suojassa aivan eri asia kuin selällä. Polku mittaa kartalta, kuinka pitkän matkan tuuli pääsee puhaltamaan avovettä pitkin, ja arvioi aallot sille hetkelle, jolloin olet ylittämässä selkää. Avomerellä aallot tulevat meriennusteesta.",
     "button": "Avaa melontareitti",
     "alt": "Melontareitti Polun kartalla Kaivopuistosta Suomenlinnaan, suoraan saarten välisen väylän yli.",
     "anchor": "millaiset-aallot-selällä-on-kun-olen-siellä"
@@ -132,15 +132,15 @@
    "kind": "plain",
    "en": {
     "sell": "Could I ride up that?",
-    "exact": "OpenStreetMap often tells you how hard a trail is to ride, but much less often how hard it is to pedal up. Polku estimates that from the shape of the ground, even where nobody has graded the trails. It has no idea how slippery the roots are today.",
-    "button": "Open the map at Laajavuori",
+    "exact": "OpenStreetMap often tells you how hard a trail is to ride, but much less often how hard it is to pedal up. Polku estimates that from the shape of the ground, even where nobody has graded the trails. It has no idea how slippery the roots are today. To see the colours in the picture, open Layers and choose Uphill under Trail colours.",
+    "button": "Open the MTB map",
     "alt": "Trails on a forest hill in 3D on Polku’s map, coloured by how hard they are to climb on a bike.",
     "anchor": "could-i-ride-up-that"
    },
    "fi": {
     "sell": "Pääseekö tuon mäen ylös polkemalla?",
-    "exact": "OpenStreetMapiin on monesti merkitty, miten vaikea polku on ajaa, mutta paljon harvemmin se, miten raskasta sitä on polkea ylös. Polku arvioi nousun raskauden maaston korkeuksista sielläkin, missä kukaan ei ole polkuja luokitellut, mutta sitä, kuinka liukkaita juuret tänään ovat, se ei tiedä.",
-    "button": "Avaa kartta Laajavuoresta",
+    "exact": "OpenStreetMapiin on monesti merkitty, miten vaikea polku on ajaa, mutta paljon harvemmin se, miten raskasta sitä on polkea ylös. Polku arvioi nousun raskauden maaston korkeuksista sielläkin, missä kukaan ei ole polkuja luokitellut, mutta sitä, kuinka liukkaita juuret tänään ovat, se ei tiedä. Kuvan värit saa näkyviin tasoista, kun polkujen väreistä valitsee Nousun.",
+    "button": "Avaa maastopyöräkartta",
     "alt": "Metsäisen mäen polut 3D:nä Polun kartalla, värit kertovat ylämäen vaikeuden pyörällä.",
     "anchor": "pääseekö-tuon-mäen-ylös-polkemalla"
    },
@@ -178,14 +178,14 @@
    "kind": "plain",
    "en": {
     "sell": "What might I run into on the way?",
-    "exact": "When your route is finished, Polku looks along it for things worth knowing before you go. You’d probably think of thunder or a steep hill yourself, but a shooting range beside the trail, or a Swedish island that’s closed for nesting birds when you get there, might not occur to you. If a source doesn’t answer, Polku tells you that too.",
+    "exact": "When your route is finished, Polku looks along it for things worth knowing before you go. You’d probably think of thunder or a steep hill yourself, but a shooting range on your way, or a Swedish island that’s closed for nesting birds when you get there, might not occur to you. If a source doesn’t answer, Polku tells you that too.",
     "button": "Open a route with alerts",
     "alt": "A mountain bike route on Polku’s map with its alerts listed beside it, each of them marked on the route.",
     "anchor": "what-might-i-run-into-on-the-way"
    },
    "fi": {
     "sell": "Mitä matkalla voi tulla vastaan?",
-    "exact": "Kun reitti on valmis, Polku etsii sen varrelta asioita, joista on hyvä tietää jo ennen lähtöä. Ukkonen ja jyrkkä mäki tulisivat varmaan mieleen itsellekin, mutta ampumarataa polun vieressä tai ruotsalaista saarta, joka on juuri silloin suljettu lintujen pesinnän takia, ei välttämättä tulisi ajatelleeksi. Jos jokin tietolähde ei vastaa, Polku kertoo senkin.",
+    "exact": "Kun reitti on valmis, Polku etsii sen varrelta asioita, joista on hyvä tietää jo ennen lähtöä. Ukkonen ja jyrkkä mäki tulisivat varmaan mieleen itsellekin, mutta ampumarataa reitin varrella tai ruotsalaista saarta, joka on juuri silloin suljettu lintujen pesinnän takia, ei välttämättä tulisi ajatelleeksi. Jos jokin tietolähde ei vastaa, Polku kertoo senkin.",
     "button": "Avaa reitti, jolla on huomioita",
     "alt": "Maastopyöräreitti Polun kartalla. Vieressä on lista reitin huomioista, jotka on merkitty myös reitille.",
     "anchor": "mitä-matkalla-voi-tulla-vastaan"

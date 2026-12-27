@@ -31,11 +31,11 @@ Polku can also show you where it’s dark enough to see the stars. In the centre
 
 ### What will the waves be like when I get there?
 
-A wind of eight metres per second behind an island is nothing like the same wind on open water. Polku measures from the map how much open water the wind has had to work on, and estimates the waves for when you’ll be making the crossing.
+A wind of eight metres per second behind an island is nothing like the same wind on open water. Polku measures from the map how much open water the wind has had to work on, and estimates the waves for when you’ll be making the crossing. On the open sea, the waves come from the sea forecast.
 
 ### Could I ride up that?
 
-OpenStreetMap often tells you how hard a trail is to ride, but much less often how hard it is to pedal up. Polku estimates that from the shape of the ground, even where nobody has graded the trails. It has no idea how slippery the roots are today.
+OpenStreetMap often tells you how hard a trail is to ride, but much less often how hard it is to pedal up. Polku estimates that from the shape of the ground, even where nobody has graded the trails. It has no idea how slippery the roots are today. To see the colours in the picture, open Layers and choose Uphill under Trail colours.
 
 ### By bike to the shore, by kayak to the island
 
@@ -43,7 +43,7 @@ You can plan a day like that from start to finish as one route, and still fit in
 
 ### What might I run into on the way?
 
-When your route is finished, Polku looks along it for things worth knowing before you go. You’d probably think of thunder or a steep hill yourself, but a shooting range beside the trail, or a Swedish island that’s closed for nesting birds when you get there, might not occur to you. If a source doesn’t answer, Polku tells you that too.
+When your route is finished, Polku looks along it for things worth knowing before you go. You’d probably think of thunder or a steep hill yourself, but a shooting range on your way, or a Swedish island that’s closed for nesting birds when you get there, might not occur to you. If a source doesn’t answer, Polku tells you that too.
 
 ### Detailed terrain and trail maps
 
