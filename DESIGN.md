@@ -88,7 +88,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
   JavaScript. The frames load when it comes near, and with data saving on only when someone takes hold of it. It moves once by
   itself when it's in view, for under five seconds, and not at all with reduced motion.
 - **The film shows Polku itself too.** It's captured from the app a frame at a time, the same camera path on each map, and joined in
-  bands (`assets/_p/film/`). Its still is there at once; the film is fetched when the page is up, plays without sound and has a
+  bands (`assets/_p/film/`). Its still is there at once; the film is fetched when the page is up, a smaller one on a phone, plays without sound and has a
   Pause. With reduced motion or data saving on it's fetched only when someone asks for it. The words, names and credits are HTML.
 - **A bench replays what was measured and says so.** Its data loads when someone reaches for it; Play and a time slider
   drive it by touch, mouse and keyboard; with reduced motion it shows the end, still; the result is said once, at the end.

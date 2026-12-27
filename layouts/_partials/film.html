@@ -2,7 +2,8 @@
   is all that comes with reduced motion or a saved connection until Play is pressed; pages.js fetches the film once the page is up.
   Takes page, film (alt, play, pause, maps: name and the second it has the picture to itself, open: the trip on the map). */ -}}
 {{- $f := .film }}{{ $still := resources.Get "_p/film/alps.webp" | fingerprint }}
-<figure class="film" data-film="{{ jsonify (dict "av1" ((resources.Get "_p/film/alps-av1.mp4" | fingerprint).RelPermalink) "h264" ((resources.Get "_p/film/alps.mp4" | fingerprint).RelPermalink)) }}">
+{{- $files := dict }}{{ range slice "alps" "alps-small" }}{{ $files = merge $files (dict . (slice ((resources.Get (printf "_p/film/%s-av1.mp4" .) | fingerprint).RelPermalink) ((resources.Get (printf "_p/film/%s.mp4" .) | fingerprint).RelPermalink))) }}{{ end }}
+<figure class="film" data-film="{{ jsonify (dict "big" (index $files "alps") "small" (index $files "alps-small")) }}">
   <img src="{{ $still.RelPermalink }}" width="{{ $still.Width }}" height="{{ $still.Height }}" alt="{{ $f.alt }}" fetchpriority="high">
   <figcaption class="film-bar">
     <div class="film-maps" hidden>

@@ -262,7 +262,7 @@
     const quiet = win.matchMedia('(prefers-reduced-motion: reduce)').matches || win.navigator.connection?.saveData;
     let mine = false;
     v.muted = v.loop = v.playsInline = true; v.tabIndex = -1; v.setAttribute('aria-hidden', 'true');
-    const load = () => { if (!v.src) { v.src = v.canPlayType('video/mp4; codecs="av01.0.08M.08"') === 'probably' ? src.av1 : src.h264; box.querySelector('img').after(v); } };
+    const load = () => { if (!v.src) { const [av1, h264] = win.matchMedia('(max-width: 900px)').matches ? src.small : src.big; v.src = v.canPlayType('video/mp4; codecs="av01.0.08M.10"') === 'probably' ? av1 : h264; box.querySelector('img').after(v); } };
     const go = () => { load(); v.play().catch(() => {}); };
     const says = () => { // the map that has the picture to itself, or none while the bands are all in sight
       const now = maps.findLast((b) => v.currentTime > b.dataset.at - 1), last = maps.at(-1), of = v.currentTime > +last.dataset.at + 2 ? null : now;
@@ -271,7 +271,7 @@
     v.addEventListener('playing', () => v.classList.add('is-on')); v.addEventListener('seeked', () => { v.classList.add('is-on'); says(); }); v.addEventListener('timeupdate', says);
     for (const type of ['play', 'pause']) v.addEventListener(type, () => { box.classList.toggle('is-playing', !v.paused); play.ariaLabel = v.paused ? play.dataset.play : play.dataset.pause; });
     play.addEventListener('click', () => { mine = true; if (v.paused) go(); else v.pause(); });
-    for (const b of maps) b.addEventListener('click', () => { mine = true; load(); v.pause(); const to = () => { v.currentTime = +b.dataset.at; }; if (v.readyState) to(); else v.addEventListener('loadedmetadata', to, { once: true }); });
+    for (const b of maps) b.addEventListener('click', () => { mine = true; load(); v.pause(); const to = () => { v.currentTime = +b.dataset.at; says(); }; if (v.readyState) to(); else v.addEventListener('loadedmetadata', to, { once: true }); });
     bar.hidden = false; says();
     if (quiet) return;
     const start = () => new win.IntersectionObserver(([e]) => { if (mine) return; if (e.isIntersecting) go(); else v.pause(); }).observe(box);
