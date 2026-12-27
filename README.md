@@ -153,7 +153,7 @@ Explore nautical charts, shorelines, depth areas, depth contours and soundings f
 
 Polku evaluates hundreds or thousands of possible routes around your starting point and selects the best distinct alternatives according to your preferences: distance or duration, sport, direction, suitable trails and surfaces, and much more. You can compare the routes and their profiles, adjust them or ask for more suggestions.
 
-- **How far can I go?.** Give a time, and all the roads and trails you can reach by land light up. Give a time, and all the roads and trails you can reach by land light up. The wind, stops and ferries aren’t counted in that. Tap a lit trail and you have a route there.
+- **How far can I go?.** Give a time, and all the roads and trails you can reach by land light up. The wind, stops and ferries aren’t counted in that. Tap a lit trail and you have a route there.
 - **Start into the wind.** On a bike ride you can start into the wind, so that it helps you on the way home. If you’re only going one way, choose With the wind.
 - **By way of a café.** You can also have the route go through a place you pick on the map, such as a café or a lookout.
 - **Your activity history on the map.** Add your activities as GPX, FIT or TCX files, or as the whole zip you get from Strava or Garmin, and the map shows where you’ve been and which trails you haven’t tried yet. When you open a trip your watch or phone recorded, one press adds it too. The roads and trails you use most glow the brightest. Your activities stay on your device.
