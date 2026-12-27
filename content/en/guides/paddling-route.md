@@ -37,7 +37,7 @@ steps:
     - shot: "vesi-saa.webp"
       card: true
       name: "Choose when to leave"
-      line: "Press **Leave now** on the route’s card, and the day opens under your route. Drag it sideways, and the rain and the wind move along the way. Each bar below is an hour, and the taller it is, the better the time to leave."
+      line: "Press **Leave now** on the route’s card, and the day opens under your route. Drag the day sideways, and the rain and the wind move along your route. Each bar below is an hour, and the taller it is, the better the time to leave."
       items:
         - "Press a day to go to its best time to leave"
         - "You can also set when you want to be there, and Polku works out when to leave"
@@ -84,7 +84,7 @@ device:
         - ["Time", "{paddle_min} min"]
     - step: "askel-3"
       state: "failed"
-      say: "Phew, wind {paddle_wind_ms} m/s and gusts of {paddle_gusts_ms}, and a headwind for {paddle_headwind_pct}% of the way. Let’s find a better hour."
+      say: "Oof, the wind’s {paddle_wind_ms} m/s with gusts of {paddle_gusts_ms}, and it’s a headwind for {paddle_headwind_pct}% of the way. Let’s find a better hour."
       read:
         - ["Wind", "{paddle_wind_ms} m/s S"]
         - ["Gusts", "{paddle_gusts_ms} m/s"]

@@ -34,7 +34,7 @@ trip:
   alt: "The whole trip on Polku’s 3D map: a blue line by kayak along Lake Brienz, and from there a red one up the Lauterbrunnen valley, over Kleine Scheidegg and down to Grindelwald."
 world:
   heading: "Many maps in one"
-  lede: "There’s a huge amount of useful information for people who spend time outdoors, but it’s scattered across different services. Polku brings it onto the same map and uses much of it when you plan a route too."
+  lede: "There’s a huge amount of useful information for people who spend time outdoors, but it’s scattered across different services. Polku brings a lot of it together on one map, and uses much of that when you plan a route too."
   note: "The pictures are all from Polku. Press 3D on the map, and the hills rise like this."
   credit: "Kartverket · GSI · © swisstopo, Suisse Rando · © FEDRO, SwitzerlandMobility · © FOEN · USGS The National Map · USGS PAD-US · U.S. Geological Survey · NOAA National Weather Service · National Interagency Fire Center · Government of Ontario · Entur · EAWS · Open-Meteo"
 ways:

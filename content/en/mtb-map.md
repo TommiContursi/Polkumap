@@ -1,6 +1,6 @@
 ---
 title: "Mountain bike trail map and MTB route planning | Polku"
-description: "A free mountain bike map: trails coloured by S grade and uphill grade, trail width and fallen trees, routes that follow the trails, and the weather on the way. No account."
+description: "A free mountain bike map: trails coloured by S grade and climbing difficulty, trail width and fallen trees, routes that follow the trails, and the weather on the way. No account."
 translationKey: "sport-mtb"
 layout: "sport"
 open: "/?sport=mtb"
