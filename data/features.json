@@ -316,7 +316,7 @@
      },
      "fi": {
       "sell": "Viralliset kartat",
-      "exact": "Maan oma kartta valitsee automaattisesti virallisen maastokartan Itävallassa, Kanadassa, Tšekissä, Virossa, Suomessa, Ranskassa, Saksassa, Japanissa, Liechtensteinissa, Norjassa, Espanjassa, Sveitsissä, Taiwanissa ja Yhdysvalloissa sekä Australian Queenslandissa ja Tasmaniassa ja mukana olevilla merentakaisilla alueilla. USGS Topo kattaa kaikki {us_states} osavaltiota. Polun omat karttatasot toimivat näiden päällä."
+      "exact": "Maan oma kartta valitsee automaattisesti virallisen maastokartan Itävallassa, Kanadassa, Tšekissä, Virossa, Suomessa, Ranskassa, Saksassa, Japanissa, Liechtensteinissa, Norjassa, Espanjassa, Sveitsissä, Taiwanissa ja Yhdysvalloissa sekä Australian Queenslandissa ja Tasmaniassa, Ranskan Guayanassa ja Ranskan ja Yhdysvaltain merentakaisilla saarilla. USGS Topo kattaa kaikki {us_states} osavaltiota. Polun omat karttatasot toimivat näiden päällä."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -551,7 +551,7 @@
      },
      "fi": {
       "sell": "Yhdysvaltojen lisätasot",
-      "exact": "Yhdysvalloissa USGS-maastokarttoja täydentävät julkiset maa-alueet ja niiden hallinnoijat, Forest Servicen reitit sallittuine kulkutapoineen, pintoineen ja tyypillisine jyrkkyyksineen, lähtöpaikat ja leirintäalueet, ajankohtaiset maastopalot sekä vesistöjen mittausasemat."
+      "exact": "Yhdysvalloissa USGS-maastokarttoja täydentävät julkiset maa-alueet ja niiden hallinnoijat, Forest Servicen reitit sallittuine kulkutapoineen, pintoineen ja tyypillisine jyrkkyyksineen, lähtöpaikat ja leirintäalueet, maastopalojen viimeksi kartoitetut rajat sekä vesistöjen mittausasemat."
      },
      "proof": {
       "readme": "Maps and trails",

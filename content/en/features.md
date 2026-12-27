@@ -8,7 +8,7 @@ h1: "What you can do with Polku"
 lede: "What could you do if detailed map data, fast route planning, weather forecasts, waterways and your own activity history were all part of the same app? Polku is a free worldwide outdoor map and route planner built around those combinations."
 hero:
   shot: "weather.webp"
-  alt: "A gravel ride from Savonlinna to Punkaharju on Polku’s map. The weather card shows the temperature and the rain hour by hour for where you’ll be."
+  alt: "A gravel ride from Savonlinna to Punkaharju on Polku’s map. The weather card has the day as one picture over the route’s hills, with the clouds, the wind and a shower at the times you’d be there."
 topicsLabel: "Topics"
 topics: [weather, planning, following, maps, alerts, water, suggestions, transport, offline, places, winter, files, light]
 end: "Plan your first route"
