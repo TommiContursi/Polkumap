@@ -54,6 +54,7 @@ You can see what kind of trail is waiting for you before you leave home. Trails 
 - **Where you are.** Show my location finds you on the map and follows you as you go.
 - **Official maps.** You can switch to the official topographic map of the country you’re looking at, for example in Norway, Switzerland or Japan.
 - **Finland’s own terrain.** In Finland the map also has the National Land Survey’s bogs, rock, stones and buildings.
+- **The land in Sweden, Norway and Estonia.** In Sweden, Norway and Estonia you see the names of islets, bogs, capes, hills and valleys, and also power lines, masts, dams, car parks, and the stones and rapids in the water. Tap a power line or a mast, for example, and you see what it is. These aren’t saved with an offline map yet.
 - **Trails that are missing.** In Finland the map also shows, as thin dashed lines, trails that are in the National Land Survey’s data but not in OpenStreetMap. Routes don’t follow them.
 - **The shape of the land.** Hillshade and contour lines make the shape of the land easy to read, and when you zoom in the lines are 1 m apart.
 - **Sun and shadows.** The map can show where hills, trees and buildings cast their shadows at each hour, which helps if you’d like to have your coffee break in the sun.
@@ -111,11 +112,12 @@ Is that rain coming this way? Move the timeline and you see the rain, wind, clou
 
 - **Moving water.** The water moves on the map too. At sea the waves and currents follow the forecast, on lakes Polku estimates the waves from the wind, and you see which way the rivers flow.
 - **Dark sky.** You can see where town lights hide the stars and where they don’t. With the clouds on too, stars stay on the map only where the sky is both dark and clear.
-- **Wind on the route.** Along your route you see where you’ll have a headwind, a crosswind or a tailwind.
+- **The whole day in one picture.** The weather on your way is one picture over the hills of your own route: the sky, the light, the rain, the wind and the temperature from start to finish. Slide your finger along it, and you see what the weather’s like at that moment and where on the map you’ll be. Up to three things worth knowing, such as thunder, a headwind or the dark, are marked on the picture.
 - **Rain and lightning now.** The radar shows where it’s raining right now, and in Finland you also see the lightning of the last hour.
 - **Road weather cameras.** In Finland, the road weather cameras show what it looks like out there right now, and you can play back the last 24 hours.
 - **Hour by hour.** The weather card goes through your trip hour by hour: how warm it feels, how hard the gusts are, when it rains and how high the waves may be where you’ll be then.
 - **Best time to leave.** There’s a bar for each hour of the day, with the best time to leave marked, and one press takes you to it. You can say what matters to you, such as staying dry, daylight, a tailwind or cool air, and the best time changes with it. Polku doesn’t suggest an hour when thunder is forecast on your way or a severe official warning is in force there.
+- **Your stops and your hours.** Few trips go without a single stop. Once your earlier trips are in Polku, it also tells you when you’d be there with your usual stops, and knows the hours you tend to go. If the weather’s much better at some other time, it suggests that instead. This is worked out on your own device too.
 - **The other way round.** A headwind can turn into a tailwind if you go round the other way. Press Reverse under the day, and you see the same day with the route turned round, and whether there’s less headwind. Your own route stays as it is until you choose to use the new one.
 - **Weather at places.** Towns and villages on the map can show their sky and temperature, and a tap opens the place’s own forecast.
 - **Daylight.** Sunrise, sunset and twilight are worked out for the place and the day, also in the polar night and under the midnight sun.
@@ -141,7 +143,7 @@ If you haven’t got a particular destination in mind, Polku can suggest somethi
 - **How far can I go?.** Give a time, and all the roads and trails you can reach by land light up. Tap a lit trail and you have a route there. It doesn’t count the wind, stops or ferries.
 - **Start into the wind.** On a bike ride you can start into the wind, so that it helps you on the way home. If you’re only going one way, choose With the wind.
 - **By way of a café.** You can also have the route go through a place you pick on the map, such as a café or a lookout.
-- **Where you’ve been.** Add your activities as GPX, FIT or TCX files, or as the whole zip you get from Strava or Garmin, and the map shows where you’ve been and which trails you haven’t tried yet. The ways you use most glow the brightest. Your activities stay on your device.
+- **Where you’ve been.** Add your activities as GPX, FIT or TCX files, or as the whole zip you get from Strava or Garmin, and the map shows where you’ve been and which trails you haven’t tried yet. When you open a trip your watch or phone recorded, one press adds it too. The ways you use most glow the brightest. Your activities stay on your device.
 - **Trails that are new to you.** If you add your own activities to Polku, it can suggest trails and roads you haven’t been on yet.
 - **Your own times on climbs.** If you’ve been up a climb before in the same sport and those trips are in Polku, the profile shows your best time, even if the route itself is new. From the third time on, it also shows how long the climb usually takes you.
 - **Round trips on the water.** Round trips work on the water too, for example along the shore or round a lake. Of the ones about as long as you asked for, the first is the one that crosses the fewest shipping lanes.
@@ -163,7 +165,7 @@ If you haven’t got a particular destination in mind, Polku can suggest somethi
 
 ### Marked routes and places to stop
 
-- **Marked routes near you.** In Finland, Marked routes lists the official routes near you for your sport, such as nature trails, mountain bike routes or paddling routes.
+- **Marked routes near you.** In Finland, Sweden, Norway and Estonia, Marked routes lists the marked routes near you for your sport, such as hiking or mountain bike routes. In Finland it also has the official routes from LIPAS, the national register of sports places.
 - **A marked route as your own.** You can take an official route just as it is, or make it part of your own.
 - **Lean-tos and huts.** The map also shows good places to stop, such as lean-tos, huts and campfire sites.
 - **The nearest water or shelter.** Open Search, and the nearest drinking water, shelter, food or toilet is one press away, with nothing to type. While you’re adding the next place to your route, Polku looks near the end of the route.

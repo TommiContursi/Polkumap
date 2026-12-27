@@ -44,8 +44,8 @@
      "url": "https://download.geofabrik.de/",
      "licence": "ODbL",
      "note": {
-      "en": "Polku makes its own trail map of Finland, Sweden, Norway and Estonia from Geofabrik’s OpenStreetMap files.",
-      "fi": "Sen OpenStreetMap-tiedostoista Polku tekee oman polkukarttansa Suomesta, Ruotsista, Norjasta ja Virosta."
+      "en": "From Geofabrik’s OpenStreetMap files, Polku makes its own trail map of Finland, Sweden, Norway and Estonia. The names in the terrain, the power lines and other details of the land in Sweden, Norway and Estonia come from the same files.",
+      "fi": "Sen OpenStreetMap-tiedostoista Polku tekee oman polkukarttansa Suomesta, Ruotsista, Norjasta ja Virosta. Samoista tiedostoista tulevat Ruotsin, Norjan ja Viron maaston nimet, sähkölinjat ja muut maaston yksityiskohdat."
      }
     },
     {

@@ -288,6 +288,20 @@
     },
     {
      "en": {
+      "sell": "The land in Sweden, Norway and Estonia",
+      "exact": "In Sweden, Norway and Estonia you see the names of islets, bogs, capes, hills and valleys, and also power lines, masts, dams, car parks, and the stones and rapids in the water. Tap a power line or a mast, for example, and you see what it is. These aren’t saved with an offline map yet."
+     },
+     "fi": {
+      "sell": "Ruotsin, Norjan ja Viron maasto",
+      "exact": "Ruotsissa, Norjassa ja Virossa kartalla näkyvät luotojen, soiden, niemien, mäkien ja laaksojen nimet sekä sähkölinjat, mastot, padot, parkkipaikat ja vesien kivet ja kosket. Kun napautat vaikka sähkölinjaa tai mastoa, näet, mikä se on. Nämä eivät vielä tallennu offline-kartan mukana."
+     },
+     "proof": {
+      "readme": "Maps and trails",
+      "anchor": "In Sweden, Norway and Estonia the map draws OpenStreetMap's power lines and pylons"
+     }
+    },
+    {
+     "en": {
       "sell": "Trails that are missing",
       "exact": "In Finland the map also shows, as thin dashed lines, trails that are in the National Land Survey’s data but not in OpenStreetMap. Routes don’t follow them."
      },
@@ -968,16 +982,16 @@
     },
     {
      "en": {
-      "sell": "Wind on the route",
-      "exact": "Along your route you see where you’ll have a headwind, a crosswind or a tailwind."
+      "sell": "The whole day in one picture",
+      "exact": "The weather on your way is one picture over the hills of your own route: the sky, the light, the rain, the wind and the temperature from start to finish. Slide your finger along it, and you see what the weather’s like at that moment and where on the map you’ll be. Up to three things worth knowing, such as thunder, a headwind or the dark, are marked on the picture."
      },
      "fi": {
-      "sell": "Tuuli reitillä",
-      "exact": "Näet, missä kohdissa reittiä on vastatuulta, sivutuulta tai myötätuulta."
+      "sell": "Koko päivä yhtenä kuvana",
+      "exact": "Matkan sää näkyy yhtenä kuvana oman reittisi mäkien päällä: taivas, valo, sade, tuuli ja lämpötila lähdöstä perille. Kun vedät sormea kuvaa pitkin, näet, millainen sää sillä hetkellä on ja missä kohdassa karttaa olet. Enintään kolme tärkeintä asiaa, esimerkiksi ukkonen, vastatuuli tai pimeä, on merkitty kuvaan."
      },
      "proof": {
       "readme": "Weather and conditions",
-      "anchor": "Route weather shows headwind, crosswind, tailwind, temperature and rain"
+      "anchor": "The weather on your way is one picture over the route's own hills"
      }
     },
     {
@@ -1036,6 +1050,21 @@
      "proof": {
       "readme": "Weather and conditions",
       "anchor": "The day's hours stand under it by how good a start they are, the best one marked"
+     },
+     "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "Your stops and your hours",
+      "exact": "Few trips go without a single stop. Once your earlier trips are in Polku, it also tells you when you’d be there with your usual stops, and knows the hours you tend to go. If the weather’s much better at some other time, it suggests that instead. This is worked out on your own device too."
+     },
+     "fi": {
+      "sell": "Sinun taukosi ja kellonaikasi",
+      "exact": "Harva retki sujuu ilman yhtään taukoa. Kun aiemmat retkesi ovat Polussa, se kertoo senkin, milloin olet perillä tavallisten taukojesi kanssa, ja tietää, mihin aikaan yleensä lähdet. Jos sää on selvästi parempi johonkin muuhun aikaan, se ehdottaa sitä. Tämäkin lasketaan omalla laitteellasi."
+     },
+     "proof": {
+      "readme": "Weather and conditions",
+      "anchor": "says when you'd be there with your usual stops"
      },
      "detailOnly": true
     },
@@ -1308,11 +1337,11 @@
     {
      "en": {
       "sell": "Where you’ve been",
-      "exact": "Add your activities as GPX, FIT or TCX files, or as the whole zip you get from Strava or Garmin, and the map shows where you’ve been and which trails you haven’t tried yet. The ways you use most glow the brightest. Your activities stay on your device."
+      "exact": "Add your activities as GPX, FIT or TCX files, or as the whole zip you get from Strava or Garmin, and the map shows where you’ve been and which trails you haven’t tried yet. When you open a trip your watch or phone recorded, one press adds it too. The ways you use most glow the brightest. Your activities stay on your device."
      },
      "fi": {
       "sell": "Missä olen käynyt",
-      "exact": "Lisää lenkkisi GPX-, FIT- tai TCX-tiedostoina tai koko zip-paketti, jonka saat Stravasta tai Garminilta. Sen jälkeen näet kartalta, missä olet käynyt ja mitkä polut ovat vielä kokeilematta. Reitit, joilla kuljet useimmin, hehkuvat kirkkaimmin. Lenkkisi pysyvät laitteellasi."
+      "exact": "Lisää lenkkisi GPX-, FIT- tai TCX-tiedostoina tai koko zip-paketti, jonka saat Stravasta tai Garminilta. Sen jälkeen näet kartalta, missä olet käynyt ja mitkä polut ovat vielä kokeilematta. Kun avaat Polussa kellon tai puhelimen tallentaman retken, saat senkin mukaan yhdellä painalluksella. Reitit, joilla kuljet useimmin, hehkuvat kirkkaimmin. Lenkkisi pysyvät laitteellasi."
      },
      "proof": {
       "readme": "Route planning",
@@ -1564,11 +1593,11 @@
     {
      "en": {
       "sell": "Marked routes near you",
-      "exact": "In Finland, Marked routes lists the official routes near you for your sport, such as nature trails, mountain bike routes or paddling routes."
+      "exact": "In Finland, Sweden, Norway and Estonia, Marked routes lists the marked routes near you for your sport, such as hiking or mountain bike routes. In Finland it also has the official routes from LIPAS, the national register of sports places."
      },
      "fi": {
       "sell": "Merkityt reitit lähellä",
-      "exact": "Suomessa löydät Merkityistä reiteistä lähistön viralliset reitit lajisi mukaan, esimerkiksi luontopolut, maastopyöräreitit tai melontareitit."
+      "exact": "Suomessa, Ruotsissa, Norjassa ja Virossa löydät Merkityistä reiteistä lähistön merkityt reitit lajisi mukaan, esimerkiksi vaellusreitit tai maastopyöräreitit. Suomessa mukana ovat myös viralliset reitit LIPASista, joka on Suomen liikuntapaikkojen tietokanta."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -1944,7 +1973,7 @@
      },
      "proof": {
       "readme": "Offline and sharing",
-      "anchor": "A share link carries when you leave, once it's set"
+      "anchor": "It carries when you leave, once it's set"
      }
     },
     {
@@ -2380,11 +2409,11 @@
      {
       "en": {
        "sell": "Official MTB routes",
-       "exact": "In Finland, Marked routes lists the official mountain bike routes near you."
+       "exact": "In Finland, Sweden, Norway and Estonia, Marked routes lists the marked mountain bike routes near you."
       },
       "fi": {
        "sell": "Viralliset reitit",
-       "exact": "Suomessa löydät Merkityistä reiteistä lähistön viralliset maastopyöräreitit."
+       "exact": "Suomessa, Ruotsissa, Norjassa ja Virossa löydät Merkityistä reiteistä lähistön merkityt maastopyöräreitit."
       },
       "proof": {
        "readme": "Maps and trails",
