@@ -16,6 +16,8 @@ Siellä pysyvät myös aktiviteetit, jotka lisäät kohtaan **Missä olen käyny
 
 Jos jaat reitin linkkinä, linkissä on koko reitti: sen pisteet ja viivat, tauot ja yöpymiset, vältettävät paikat ja aikasi. Paikan linkissä on paikan koordinaatit ja nimi. Ne näkee jokainen, jolla on linkki. Kun joku avaa linkin, osoitteen näkee myös Cloudflare, jonka kautta polkumap.com tulee selaimeen.
 
+Kun kuljet reitin **Matkaan**-toiminnolla, retkesi tallentuu laitteellesi kohtaan **Missä olen käynyt**: missä ja milloin kuljit, reitille tulosta sen loppuun asti. Se pysyy siellä, kunnes poistat sen, eikä Polku lähetä sitä minnekään.
+
 ## Sivulatausten laskeminen
 
 Cloudflare Web Analytics laskee polkumap.comissa sivujen lataukset ja niiden nopeuden. Se saa sivun osoitteen ilman reittiä ja kartan sijaintia, latausajat ja selaimen version, eikä se tallenna laitteellesi mitään.

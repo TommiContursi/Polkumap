@@ -16,6 +16,8 @@ So do the activities you add to **Where you’ve been**. Polku reads them on you
 
 If you share a route as a link, the whole route is in it: its points and lines, your breaks and nights, the places it avoids and your times. A link to a spot has the spot’s coordinates and name. Anyone with the link can see them. When somebody opens the link, its address also goes to Cloudflare, which serves polkumap.com.
 
+When you follow a route with **Go**, your trip is kept on your device in **Where you’ve been**: where you went and when, from when you come to the route until you’re at its end. It stays there until you delete it, and Polku sends it nowhere.
+
 ## Counting page loads
 
 On polkumap.com, Cloudflare Web Analytics counts page loads and how fast they are. It receives the page’s address without the route or the map’s position, the load timings and the browser’s version, and keeps nothing on your device.
