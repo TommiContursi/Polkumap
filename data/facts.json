@@ -96,5 +96,6 @@
  "phone_brouter_jkl_lo": {"value": 72, "counted": "2026-12-09", "source": "The same phone in Jyväskylä with BRouter alone, lowest"},
  "phone_brouter_jkl_hi": {"value": 73, "counted": "2026-12-09", "source": "The same, highest"},
  "phone_brouter_hki_lo": {"value": 350, "counted": "2026-12-09", "source": "The same phone in Helsinki with BRouter alone, lowest"},
- "phone_brouter_hki_hi": {"value": 385, "counted": "2026-12-09", "source": "The same, highest"}
+ "phone_brouter_hki_hi": {"value": 385, "counted": "2026-12-09", "source": "The same, highest"},
+ "sea_square_km": {"value": 30, "counted": "2026-12-27", "source": "Polku’s README, Offline and sharing: the squares FMI gets for a route’s waves on the open sea"}
 }

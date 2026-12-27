@@ -16,12 +16,11 @@ steps:
   items:
     - shot: "vesi-kartta.webp"
       name: "Draw the route from the shore"
-      line: "Choose **Paddle** and press **Draw route**. Tap the water by the shore you leave from, then the place you’re going to. The route goes round land, reeds, rocks and shallows, and overland past dams and rapids."
+      line: "Choose your craft in the sport’s menu, **Sea kayak**, **Canoe** or **SUP**, and press **Draw route**. Tap the water by the shore you leave from, then the place you’re going to. The route goes round land, reeds, rocks and shallows, and overland past dams and rapids."
       items:
         - "If you hit a place’s icon, its card opens: press **Start a route here** or **Add to my route** on it"
-        - "Your craft is in the sport’s menu: sea kayak, canoe or SUP"
         - "Drag the line anywhere, and it finds a new way"
-        - "When the route is the way you want it, press **Done** (the yellow ✓ on a phone)"
+        - "When the route is the way you want it, press the yellow **Done** button"
       pins:
         - [6.9, 16.7, "The route starts here. Before you go, make sure you can get on the water from the shore."]
         - [66.7, 37.8, "The sea marks are from the Finnish Transport Infrastructure Agency. Tap one on the map to see what it is."]
@@ -40,7 +39,7 @@ steps:
       name: "Choose when to leave"
       line: "Press **Departure** on the route’s card, and the day opens under your route. Drag it sideways, and the rain and the wind move along the way. Each bar below is an hour, and the taller it is, the better the time to leave."
       items:
-        - "**Best** takes you to the best time to leave that day"
+        - "Press a day to go to its best time to leave"
         - "You can also set when you want to be there, and Polku works out when to leave"
         - "A red bar is an hour Polku advises against, for example because of thunder or waves that are too high"
       pins:
@@ -55,7 +54,7 @@ steps:
       pins:
 before:
   heading: "And the way back?"
-  lede: "A tailwind on the way out is often a headwind home. Press **More** on the route’s card and then **Back to start** to see the wind for the whole trip. Before you go, check the Finnish Meteorological Institute’s wind warnings, and tell someone your route and when you’ll be back."
+  lede: "A tailwind on the way out is often a headwind home. Press **More** on the route’s card and then **Back to start** to see the wind for the whole trip. Before you go, check **Alerts**, which also has the Finnish Meteorological Institute’s wind warnings, and tell someone your route and when you’ll be back."
 device:
   label: "Poju, your guide"
   name: "POJU · FIELD GUIDE"
@@ -92,7 +91,7 @@ device:
         - ["Headwind", "{paddle_headwind_pct}%"]
     - step: "askel-4"
       state: "review"
-      say: "The rain and the wind move on the map hour by hour. Go when they’re on your side."
+      say: "The rain and the wind move on the map as you drag the timeline. Go when they’re on your side."
       read:
         - ["Timeline", "{timeline_h} h"]
         - ["Radar", "FMI"]

@@ -14,7 +14,7 @@ Your settings, your saved routes, the route on the map, the last ten routes you 
 
 So do the activities you add to **Where you’ve been**. Polku reads them on your device and sends them nowhere. When you first add them, the map goes to where you’ve been the most, so the services behind the map and the weather see that area as they see any other you look at. Suggestions based on your activities are worked out on your device too. Open-Meteo gets the start, so that Polku knows whether it has rained there. The start is rounded to about {weather_area_km} km if Polku takes it from your activities, and to about a kilometre if you choose it yourself or it’s where your route starts. On the water, the weather services get the area of the route to about {weather_cell_km} km, and the map’s water services are asked for the map squares the suggestions go through. The weather services never get your activities. A suggestion you use is a route like any other, so its points can go to a routing server.
 
-If you share a route as a link, the whole route is in it: its points and lines, your breaks and nights, the places it avoids and your times. A link to a spot has the spot’s coordinates and name. Anyone with the link can see them. When somebody opens the link, its address also goes to Cloudflare, which serves polkumap.com.
+If you share a route as a link, the whole route is in it: its points and lines, your breaks and nights, the places it avoids, your times and the route’s name if you typed it yourself. Your own notes are never in it. A link to a spot has the spot’s coordinates and name. Anyone with the link can see them. When somebody opens the link, its address also goes to Cloudflare, which serves polkumap.com.
 
 When you follow a route with **Go**, your trip is kept on your device in **Where you’ve been**: where you went and when, from when you come to the route until you’re at its end. It stays there until you delete it, and Polku sends it nowhere.
 
@@ -73,13 +73,23 @@ Outside those four countries, both **Along the way** and following your route wi
 
 Outside those four countries, Overture Maps gives fences, gates and the names of trails before the rest is there. Its hosts, Amazon and Cloudflare, see which parts of its files your browser reads. That tells them an area a few kilometres across, never your position.
 
+### Trains, buses and Street View
+
+When **Trains** is on, or a station’s card is open, Fintraffic is asked for every passenger train in Finland at once if the map shows a part of Finland, and Entur for every one in Norway if it shows a part of Norway. A station or a train is asked for when you open its card. If the station is by your route, Polku also asks for the trains to a station near where the route starts. When a finished route ends near a station and **Trains** is on, Polku asks for the trains from there, from the time you’re planned to be there. The services see which stations and trains are asked for and for what time, but never your position or your route.
+
+The timetable of a bus or tram stop comes from Polku’s own copy when you open the stop’s card. Cloudflare sees which area’s timetables are read, but not which stop you’re looking at.
+
+**Look around here** on a road’s card opens Google Street View in a new tab. Google gets the spot’s coordinates only when you press it.
+
 ### Weather and moving water
 
 For the weather on your route, and on the routes Polku suggests to you, the weather services get points along them.
 
 The top bar shows the weather in the area on the map, and for that the weather service gets the middle of the map rounded to about {weather_area_km} km. While the map follows you, that’s the area you’re in. Once a day Open-Meteo also gets that point for the time zone there, except in Finland and some other countries in Europe. You can turn the weather off in **Settings → Map and planner → Weather in the top bar**.
 
-When **Weather** is open and you point at a place or stop the map over it, the weather service gets the forecast cell the place is in, not the exact spot. A cell is about {weather_cell_km} km across. Polku asks in the same way whether there’s snow where you’re looking, if there’s no snow station nearby. Lightning is fetched for the area on the screen, rounded to a tenth of a degree.
+When **Weather** is open and you point at a place or stop the map over it, the weather service gets the forecast cell the place is in, not the exact spot. A cell is about {weather_cell_km} km across. Polku asks in the same way whether there’s snow where you’re looking, if there’s no snow station nearby. Lightning is fetched for the area on the screen, rounded to a tenth of a degree. When **Rain** or **Clouds** is on, the Finnish Meteorological Institute also gets evenly spaced points over the map’s area, for its finer forecast.
+
+If your route goes over open sea, the Finnish Meteorological Institute is asked for the waves there in squares about {sea_square_km} km across, and Amazon’s server sees which parts of the German weather service’s wave forecast your browser reads. When you tap a lake or a river, except in summer, Open-Meteo gets the spot to about {weather_area_km} km and its height, so that Polku can estimate whether the water is frozen.
 
 **Moving water** asks for the waves, currents and rivers of the area on the map once the map has rested. The Finnish Meteorological Institute gets points spread over the view, Open-Meteo gets forecast cells and a few places in it, and in the United States USGS Water Data gets the view’s area rounded out to half a degree. The hosts of Open-Meteo’s wave forecasts and of Copernicus Marine see which parts of their files your browser reads, and that tells them roughly where the map is. The Finnish Environment Institute and SMHI each send all of their country’s river stations at once, and then get the numbers of the stations in view, as USGS Water Data does. When you finish a route on the water, the Finnish Environment Institute gets the area of that water, rounded out to about {paddle_area_km} km, and the institute and SMHI both get the numbers of the stations along the route. You can turn **Moving water** off in **Layers**.
 
@@ -91,14 +101,16 @@ For military areas and shooting ranges, **Alerts** asks QLever or Overpass for t
 
 ### In the United States
 
-When **Public lands** is on, ArcGIS gets the area on the map and a spot you tap. For bike routes, **Alerts** sends ArcGIS an area around your route, rounded out to a tenth of a degree, and the Forest Service gets the map squares the route goes through. When **River gauges** is on, USGS Water Data gets the area on the map with the same precision, and if you ask for the gauges along your route, the area you paddle through.
+When **Public lands (US)** is on, ArcGIS gets the area on the map and a spot you tap. For bike routes, **Alerts** sends ArcGIS an area around your route, rounded out to a tenth of a degree, and the Forest Service gets the map squares the route goes through. When **River gauges (US)** is on, USGS Water Data gets the area on the map with the same precision, and if you ask for the gauges along your route, the area you paddle through.
 
 ## Your position
 
-Your exact position is used on your device and sent only when you ask for something from where you are. A round trip from **Where I am** starts from your position to about a metre, so that the start can be routed like any other waypoint. If you’ve put your route away and you’re in the area on the map, **Suggest routes** starts there too, unless you pick another place. It stays with the route if you take one of the round trips. Open-Meteo gets the same start to about a kilometre, to tell whether it has rained there.
+Your exact position is used on your device and sent only when you ask for something from where you are. A round trip from **Where I am** starts from your position to about a metre, so that the start can be routed like any other waypoint. **Suggest routes** starts from your position too if no route is open, you’re in the area on the map and your browser already lets Polku see where you are, or if you press **Show my location** while the suggestions are open. The start stays with the route if you take one of the round trips. Your position is used in the same way when you press **Route here** on a place’s card, or add **Where I am** to your route from the search. Open-Meteo gets the same start to about a kilometre, to tell whether it has rained there.
 
-When you follow a route with **Go**, your position is compared with the route on your device. Your browser keeps how far along the route you are and when you were there, so that Polku can carry on if you reload the page. Your coordinates aren’t saved. If you leave the route and press **Route from here**, a routing server gets your exact position and the spot where you come back to the route. Neither is sent if you’ve chosen in Settings to have your routes worked out **On this device**. **Share where you are** puts your coordinates in a message, and you choose who gets it.
+When you follow a route with **Go**, your position is compared with the route on your device. Your browser keeps where you’ve been and when, so that Polku can carry on if you reload the page. All of that stays on your device. If you leave the route and press **Route from here**, a routing server gets your exact position and the spot where you come back to the route. Neither is sent if you’ve chosen in Settings to have your routes worked out **On this device**.
 
-While the map follows you, the services behind the map and the weather see the area you’re in, never the exact spot. Nearby search and ship information use an approximate map centre.
+**Where you are · 112** keeps your last position on your device and shows it for up to an hour. It also remembers the last road and place name it read. **Share my place** puts your coordinates in a message, and you choose who gets it. If you press the nearest road and the area’s routing data isn’t on your device, a routing server gets your exact position, for the way there on foot.
+
+While the map follows you, the services behind the map and the weather see the area you’re in, never the exact spot. As long as your location is on, Polku fetches the map and the routing data around you again after each kilometre. A nearby search sends your position rounded to about a kilometre if it’s on and in view, and otherwise the middle of the map to the same precision. Ship information always uses an approximate map centre.
 
 When you open Polku for the first time, it guesses where to open the map from your device’s time zone or language. Nothing is sent for that.

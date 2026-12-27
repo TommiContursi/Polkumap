@@ -53,7 +53,7 @@ what:
   heading: "Mistä nopeus syntyy?"
   text:
     - "Maareitit Polku laskee BRouterilla, joka on avoimen lähdekoodin reititin. Sen profiilit ottavat huomioon, millainen mikäkin tie tai polku on ja millä liikut: maastopyöräilijän unelmapolulla maantiepyörä ei pärjää lainkaan."
-    - "Kun vedät reittipistettä, reitti pitää laskea uudelleen monta kertaa sekunnissa. Nopeudesta on hyötyä myös silloin, kun pyydät reittiehdotuksia, sillä Polku käy läpi satoja lenkkejä ennen kuin se näyttää sinulle kolme."
+    - "Kun vedät reittipistettä, reitti pitää laskea uudelleen monta kertaa sekunnissa. Nopeudesta on hyötyä myös silloin, kun pyydät reittiehdotuksia, sillä Polku käy läpi satoja, joskus tuhansiakin lenkkejä ennen kuin se näyttää sinulle kolme."
     - "Kun reititys on automaattinen, Polku lataa laitteellesi sen alueen reititysaineiston, jolle suunnittelet reittiä. BRouter toimii WebAssemblyn ansiosta suoraan selaimessa, ja Polku valmistelee aineistoa taustalla reittisi ympäriltä. Kun aineisto on valmis, reitit lasketaan omalla laitteellasi eikä reittipisteitä tarvitse lähettää palvelimelle. Siihen asti reitit laskee yleensä Polun palvelin."
 speed:
   heading: "Reitityksen nopeus käytännössä"

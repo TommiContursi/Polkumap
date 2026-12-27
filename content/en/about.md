@@ -110,7 +110,7 @@ You'll find the details of the datasets, technologies and their licences on the 
 
 In the long run I'd like to build one service you can use at every stage of spending time outdoors. From the moment you start wondering where you might go next, through discovering places, planning a route, checking the conditions, navigating and recording your activity, to exploring your own trips and experiences afterwards.
 
-I'm interested in things like using your past trips to discover areas you haven't explored yet, or using your actual speeds in different terrain and conditions to plan future routes. It would be great if the service could gradually learn the sorts of routes you like and what a realistic pace for you is in different terrain. You can already add your own activities to Polku, see on the map where you've been, and ask for routes on trails you haven't tried yet.
+I'm interested in things like using your past trips to discover areas you haven't explored yet, or using your actual speeds in different terrain and conditions to plan future routes. It would be great if the service could gradually learn the sorts of routes you like and what a realistic pace for you is in different terrain. Some of this already works. You can add your own activities to Polku, see on the map where you've been, ask for routes on trails you haven't tried yet, and have your routes timed at the pace of your own trips.
 
 I want to develop offline use, navigation, three-dimensional maps, water sports, winter sports, mobile apps and integrations with Garmin, Strava and other outdoor services further. There's still a lot of interesting potential in water sports in particular, such as tides, currents, worldwide bathymetry and different weather models.
 

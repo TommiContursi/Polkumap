@@ -16,12 +16,11 @@ steps:
   items:
     - shot: "vesi-kartta.webp"
       name: "Piirrä reitti rannasta alkaen"
-      line: "Valitse **Melonta** ja paina **Piirrä reitti**. Napauta vettä lähtörannan edustalla ja sitten paikkaa, johon olet menossa. Reitti kiertää saaret, niemet, kaislikot, kivet ja matalikot ja vie patojen ja koskien ohi maitse."
+      line: "Valitse lajin valikosta aluksesi, **Merikajakki**, **Kanootti** tai **SUP**, ja paina **Piirrä reitti**. Napauta vettä lähtörannan edustalla ja sitten paikkaa, johon olet menossa. Reitti kiertää saaret, niemet, kaislikot, kivet ja matalikot ja vie patojen ja koskien ohi maitse."
       items:
         - "Jos osut paikan kuvakkeeseen, sen kortti aukeaa: paina siitä **Aloita reitti tästä** tai **Lisää reittiin**"
-        - "Aluksesi valitset lajin valikosta: merikajakki, kanootti tai SUP"
         - "Vedä viivaa mistä tahansa, niin reitti etsii uuden tien"
-        - "Kun reitti on mieleisesi, paina **Valmis** (puhelimessa keltainen ✓)"
+        - "Kun reitti on mieleisesi, paina keltaista **Valmis**-painiketta"
       pins:
         - [6.9, 16.7, "Reitti alkaa tästä. Varmista ennen lähtöä, että rannasta pääsee vesille."]
         - [66.7, 37.8, "Merimerkit ovat Väylävirastolta. Napauta merkkiä kartalla, niin näet, mikä se on."]
@@ -40,7 +39,7 @@ steps:
       name: "Valitse lähtöaika"
       line: "Paina reitin kortista **Lähtö**, niin päivä aukeaa reittisi alle. Kun vedät sitä sivusuunnassa, sade ja tuuli siirtyvät matkan varrella. Alla jokainen palkki on yksi tunti, ja mitä korkeampi palkki, sitä parempi hetki lähteä."
       items:
-        - "**Paras** vie päivän parhaaseen lähtöaikaan"
+        - "Paina päivää, niin pääset sen parhaaseen lähtöaikaan"
         - "Voit asettaa myös ajan, jolloin haluat olla perillä, ja Polku laskee siitä lähtöajan"
         - "Punainen palkki on tunti, jota Polku ei suosittele, esimerkiksi ukkosen tai liian kovan aallokon takia"
       pins:
@@ -55,7 +54,7 @@ steps:
       pins:
 before:
   heading: "Entä paluumatka?"
-  lede: "Menomatkan myötätuuli on usein paluulla vastassa. Paina reitin kortista **Lisää** ja sitten **Palaa lähtöön**, niin näet koko retken tuulen. Katso ennen lähtöä vielä Ilmatieteen laitoksen tuulivaroitukset ja kerro jollekulle reittisi ja paluuaikasi."
+  lede: "Menomatkan myötätuuli on usein paluulla vastassa. Paina reitin kortista **Lisää** ja sitten **Palaa lähtöön**, niin näet koko retken tuulen. Katso ennen lähtöä vielä **Huomiot**, joissa näkyvät myös Ilmatieteen laitoksen tuulivaroitukset, ja kerro jollekulle reittisi ja paluuaikasi."
 device:
   label: "Poju, oppaasi"
   name: "POJU · KENTTÄOPAS"
@@ -92,7 +91,7 @@ device:
         - ["Vastatuuli", "{paddle_headwind_pct} %"]
     - step: "askel-4"
       state: "review"
-      say: "Sade ja tuuli liikkuvat kartalla tunti kerrallaan. Lähde, kun ne ovat puolellasi."
+      say: "Sade ja tuuli liikkuvat kartalla, kun vedät aikajanaa. Lähde, kun ne ovat puolellasi."
       read:
         - ["Aikajana", "{timeline_h} h"]
         - ["Tutka", "Ilmatieteen laitos"]

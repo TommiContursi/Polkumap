@@ -14,7 +14,7 @@ Asetuksesi, tallennetut reittisi, kartalla oleva reitti, kymmenen viimeisintä t
 
 Siellä pysyvät myös aktiviteetit, jotka lisäät kohtaan **Missä olen käynyt**. Polku lukee ne laitteellasi eikä lähetä niitä minnekään. Kun lisäät ne ensimmäisen kerran, kartta siirtyy sinne, missä olet käynyt eniten, joten kartta- ja sääpalvelut näkevät sen alueen samoin kuin minkä tahansa muun, jota katsot. Myös aktiviteetteihisi perustuvat reittiehdotukset lasketaan laitteellasi. Open-Meteo saa lähtöpaikan, jotta Polku tietää, onko siellä satanut: noin {weather_area_km} kilometrin tarkkuudella, jos Polku ottaa sen aktiviteeteistasi, ja noin kilometrin tarkkuudella, jos valitset sen itse tai se on reittisi lähtö. Vesillä sääpalvelut saavat reitin alueen noin {weather_cell_km} kilometrin tarkkuudella. Aktiviteettejasi ne eivät saa koskaan. Kun Polku ehdottaa vesireittejä, se hakee kartan vesipalveluista myös ne karttaruudut, joiden läpi ehdotukset kulkevat. Kun otat ehdotuksen käyttöön, se on reitti siinä missä muutkin, joten sen pisteet voivat mennä reitityspalvelimelle.
 
-Jos jaat reitin linkkinä, linkissä on koko reitti: sen pisteet ja viivat, tauot ja yöpymiset, vältettävät paikat ja aikasi. Paikan linkissä on paikan koordinaatit ja nimi. Ne näkee jokainen, jolla on linkki. Kun joku avaa linkin, osoitteen näkee myös Cloudflare, jonka kautta polkumap.com tulee selaimeen.
+Jos jaat reitin linkkinä, linkissä on koko reitti: sen pisteet ja viivat, tauot ja yöpymiset, vältettävät paikat, aikasi ja reitin nimi, jos olet itse kirjoittanut sen. Omia muistiinpanojasi linkissä ei ole. Paikan linkissä on paikan koordinaatit ja nimi. Ne näkee jokainen, jolla on linkki. Kun joku avaa linkin, osoitteen näkee myös Cloudflare, jonka kautta polkumap.com tulee selaimeen.
 
 Kun kuljet reitin **Matkaan**-toiminnolla, retkesi tallentuu laitteellesi kohtaan **Missä olen käynyt**: missä ja milloin kuljit, reitille tulosta sen loppuun asti. Se pysyy siellä, kunnes poistat sen, eikä Polku lähetä sitä minnekään.
 
@@ -73,13 +73,23 @@ Kun napautat karttaa ja paikan kortti aukeaa, LIPAS saa pienen alueen kohdan ymp
 
 Näiden neljän maan ulkopuolella Overture Maps antaa aidat, portit ja polkujen nimet jo ennen muita tietoja. Sen palvelimet, Amazon ja Cloudflare, näkevät, mitä osia sen tiedostoista selaimesi lukee. Siitä selviää muutaman kilometrin levyinen alue, ei koskaan sijaintiasi.
 
+### Junat, bussit ja katunäkymä
+
+Kun **Junat** on päällä tai aseman kortti on auki, Fintraffic saa pyynnön kaikista Suomen matkustajajunista kerralla, jos kartalla näkyy Suomea, ja Entur kaikista Norjan junista, jos kartalla näkyy Norjaa. Aseman tai junan tiedot haetaan, kun avaat sen kortin. Jos asema on reittisi varrella, samalla kysytään junia reitin lähtöpaikan lähellä olevalle asemalle. Kun valmis reitti päättyy aseman lähelle ja **Junat** on päällä, Polku hakee sieltä lähtevät junat siitä kellonajasta, jolloin sinun on määrä olla siellä. Palvelut näkevät, mitä asemia ja junia haetaan ja mihin aikaan, mutta eivät sijaintiasi eivätkä reittiäsi.
+
+Bussi- ja raitiovaunupysäkin aikataulu tulee Polun omasta kopiosta, kun avaat pysäkin kortin. Cloudflare näkee, minkä alueen aikatauluja luetaan, mutta ei, mitä pysäkkiä katsot.
+
+Tien kortin **Katso ympärille** avaa Googlen Street View'n uuteen välilehteen. Google saa kohdan koordinaatit vasta, kun painat sitä.
+
 ### Sää ja liikkuva vesi
 
 Reittisi ja Polun ehdottamien reittien säätä varten sääpalvelut saavat pisteitä niiden varrelta.
 
 Yläpalkki näyttää kartalla olevan alueen sään, ja sitä varten sääpalvelu saa kartan keskipisteen noin {weather_area_km} kilometrin tarkkuudella. Kun kartta seuraa sinua, se on alue, jossa olet. Kerran päivässä Open-Meteo saa saman pisteen myös alueen aikavyöhykettä varten, paitsi Suomessa ja joissakin muissa Euroopan maissa. Sään saa pois kohdasta **Asetukset → Kartta ja suunnittelu → Sää yläpalkissa**.
 
-Kun **Sää** on auki ja osoitat jotakin paikkaa tai pysäytät kartan sen kohdalle, sääpalvelu saa ennusteruudun, johon paikka kuuluu, eikä tarkkaa kohtaa. Ruutu on noin {weather_cell_km} kilometriä leveä. Samalla tavalla Polku kysyy, onko katsomassasi paikassa lunta, jos lähellä ei ole lumiasemaa. Salamat haetaan näytöllä olevalta alueelta asteen kymmenesosan tarkkuudella.
+Kun **Sää** on auki ja osoitat jotakin paikkaa tai pysäytät kartan sen kohdalle, sääpalvelu saa ennusteruudun, johon paikka kuuluu, eikä tarkkaa kohtaa. Ruutu on noin {weather_cell_km} kilometriä leveä. Samalla tavalla Polku kysyy, onko katsomassasi paikassa lunta, jos lähellä ei ole lumiasemaa. Salamat haetaan näytöllä olevalta alueelta asteen kymmenesosan tarkkuudella. Kun **Sade** tai **Pilvet** on päällä, Ilmatieteen laitos saa myös kartan alueelta tasavälisiä pisteitä tarkempaa ennustetta varten.
+
+Jos reittisi kulkee avomerellä, sen aallokkoa kysytään Ilmatieteen laitokselta noin {sea_square_km} kilometrin levyisinä ruutuina, ja Amazonin palvelin näkee, mitä osia Saksan sääpalvelun aaltoennusteesta selaimesi lukee. Kun napautat järveä tai jokea muulloin kuin kesällä, Open-Meteo saa kohdan noin {weather_area_km} kilometrin tarkkuudella ja sen korkeuden, jotta Polku voi arvioida, onko vesi jäässä.
 
 **Liikkuva vesi** hakee kartan alueen aallot, virtaukset ja joet, kun kartta on pysähtynyt. Ilmatieteen laitos saa pisteitä eri puolilta näkymää, Open-Meteo näkymän ennusteruutuja ja muutaman yksittäisen paikan, ja Yhdysvalloissa USGS Water Data saa näkymän alueen puolen asteen tarkkuudella. Open-Meteon aaltoennusteiden ja Copernicus Marinen palvelimet näkevät, mitä osia niiden tiedostoista selaimesi lukee, ja siitä selviää suunnilleen, missä kohdassa kartta on. Suomen ympäristökeskus ja SMHI lähettävät kumpikin kaikki maansa jokiasemat kerralla, ja sen jälkeen ne saavat näkymässä olevien asemien numerot, samoin kuin USGS Water Data. Kun saat vesireitin valmiiksi, Suomen ympäristökeskus saa sen vesialueen noin {paddle_area_km} kilometrin tarkkuudella, ja molemmat saavat reitin varrella olevien asemien numerot. **Liikkuvan veden** saa pois **Karttatasoista**.
 
@@ -91,14 +101,16 @@ Sotilasalueita ja ampuma-alueita varten **Huomiot** kysyy QLeveriltä tai Overpa
 
 ### Yhdysvalloissa
 
-Kun **Julkiset maat** on päällä, ArcGIS saa kartan alueen ja kohdan, jota napautat. Pyöräreittejä varten **Huomiot** lähettää ArcGISille alueen reittisi ympäriltä asteen kymmenesosan tarkkuudella, ja Yhdysvaltain metsähallinto Forest Service saa ne karttaruudut, joiden läpi reitti kulkee. Kun **Jokien mittausasemat** on päällä, USGS Water Data saa kartan alueen samalla tarkkuudella, ja jos pyydät asemia reitin varrelta, alueen, jonka läpi melot.
+Kun **Yleiset maat (USA)** on päällä, ArcGIS saa kartan alueen ja kohdan, jota napautat. Pyöräreittejä varten **Huomiot** lähettää ArcGISille alueen reittisi ympäriltä asteen kymmenesosan tarkkuudella, ja Yhdysvaltain metsähallinto Forest Service saa ne karttaruudut, joiden läpi reitti kulkee. Kun **Jokien virtaama (USA)** on päällä, USGS Water Data saa kartan alueen samalla tarkkuudella, ja jos pyydät asemia reitin varrelta, alueen, jonka läpi melot.
 
 ## Sijaintisi
 
-Tarkkaa sijaintiasi käytetään laitteellasi, ja se lähetetään vain, kun pyydät jotakin sieltä, missä olet. Lenkki kohdasta **Oma sijainti** alkaa sijainnistasi noin metrin tarkkuudella, jotta lähtö voidaan reitittää kuten mikä tahansa reittipiste. Jos olet laittanut reittisi syrjään ja olet itse kartalla näkyvällä alueella, myös **Ehdota reittejä** aloittaa sijainnistasi, ellet valitse muuta paikkaa. Se jää reittiin, jos valitset jonkin lenkeistä. Open-Meteo saa saman lähdön noin kilometrin tarkkuudella, jotta Polku tietää, onko siellä satanut.
+Tarkkaa sijaintiasi käytetään laitteellasi, ja se lähetetään vain, kun pyydät jotakin sieltä, missä olet. Lenkki kohdasta **Oma sijainti** alkaa sijainnistasi noin metrin tarkkuudella, jotta lähtö voidaan reitittää kuten mikä tahansa reittipiste. Myös **Ehdota reittejä** aloittaa sijainnistasi, jos mikään reitti ei ole auki, olet itse kartalla näkyvällä alueella ja selain on jo antanut Polun nähdä sijaintisi, tai jos painat **Näytä sijaintini**, kun ehdotukset ovat auki. Lähtöpaikka jää reittiin, jos valitset jonkin lenkeistä. Samalla tavalla sijaintisi lähtee mukaan, kun painat paikan kortista **Reitti tänne** tai lisäät reittiin haun kohdan **Oma sijainti**. Open-Meteo saa saman lähdön noin kilometrin tarkkuudella, jotta Polku tietää, onko siellä satanut.
 
-Kun seuraat reittiä **Matkaan**-painikkeella, sijaintiasi verrataan reittiin omalla laitteellasi. Selaimesi muistaa, miten pitkälle olet päässyt reitillä ja milloin, jotta Polku voi jatkaa siitä, jos lataat sivun uudelleen. Koordinaattejasi ei tallenneta. Jos poikkeat reitiltä ja painat **Reitti tästä**, reitityspalvelin saa tarkan sijaintisi ja kohdan, jossa palaat reitille. Kumpaakaan ei lähetetä, jos olet valinnut asetuksista, että reitit lasketaan **Tällä laitteella**. **Jaa sijaintisi** laittaa koordinaattisi viestiin, ja valitset itse, kenelle sen lähetät.
+Kun seuraat reittiä **Matkaan**-painikkeella, sijaintiasi verrataan reittiin omalla laitteellasi. Selaimesi muistaa, missä olet kulkenut ja milloin, jotta Polku voi jatkaa siitä, jos lataat sivun uudelleen. Nämä tiedot pysyvät laitteellasi. Jos poikkeat reitiltä ja painat **Reitti tästä**, reitityspalvelin saa tarkan sijaintisi ja kohdan, jossa palaat reitille. Kumpaakaan ei lähetetä, jos olet valinnut asetuksista, että reitit lasketaan **Tällä laitteella**.
 
-Kun kartta seuraa sinua, kartta- ja sääpalvelut näkevät alueen, jolla olet, mutta eivät koskaan tarkkaa kohtaa. Lähihaku ja laivojen tiedot käyttävät kartan likimääräistä keskipistettä.
+**Missä olet · 112** säilyttää viimeisimmän sijaintisi laitteellasi ja näyttää sitä enintään tunnin. Se muistaa myös viimeksi lukemansa tien ja paikan nimen. **Jaa sijainti** laittaa koordinaattisi viestiin, ja valitset itse, kenelle sen lähetät. Jos painat lähintä tietä eikä alueen reititysaineisto ole laitteellasi, reitityspalvelin saa tarkan sijaintisi kävelyreittiä varten.
+
+Kun kartta seuraa sinua, kartta- ja sääpalvelut näkevät alueen, jolla olet, mutta eivät koskaan tarkkaa kohtaa. Niin kauan kuin sijaintisi on päällä, Polku hakee kartan ja reititysaineiston ympäriltäsi aina kilometrin välein. Lähihaku lähettää sijaintisi noin kilometrin tarkkuudella, jos se on päällä ja näkyy kartalla, ja muuten kartan keskipisteen samalla tarkkuudella. Laivojen tiedot käyttävät aina kartan likimääräistä keskipistettä.
 
 Kun avaat Polun ensimmäisen kerran, se arvaa laitteesi aikavyöhykkeestä tai kielestä, mistä kohdasta kartta avataan. Sitä varten ei lähetetä mitään.

@@ -53,7 +53,7 @@ what:
   heading: "Where the speed comes from"
   text:
     - "On land, Polku works out routes with BRouter, an open-source router. Its profiles know what each road or trail is like and how you’re moving: a mountain biker’s dream trail is no place for a road bike."
-    - "While you drag a waypoint, the route has to be worked out again many times a second. The speed also helps when you ask for route suggestions, because Polku goes through hundreds of round trips before it shows you three."
+    - "While you drag a waypoint, the route has to be worked out again many times a second. The speed also helps when you ask for route suggestions, because Polku goes through hundreds of round trips, sometimes thousands, before it shows you three."
     - "With routing on Automatic, Polku downloads the routing data for the area you’re planning in. WebAssembly lets BRouter run right in your browser, and Polku prepares the data around your route in the background. Once that’s ready, your routes are worked out on your own device and your waypoints needn’t go to a server. Until then, Polku’s server works out most routes."
 speed:
   heading: "Routing performance in practice"
