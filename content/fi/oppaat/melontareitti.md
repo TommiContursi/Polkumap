@@ -37,7 +37,7 @@ steps:
     - shot: "vesi-saa.webp"
       card: true
       name: "Valitse lähtöaika"
-      line: "Paina reitin kortista **Lähtö**, niin päivä aukeaa reittisi alle. Kun vedät sitä sivusuunnassa, sade ja tuuli siirtyvät matkan varrella. Alla jokainen palkki on yksi tunti, ja mitä korkeampi palkki, sitä parempi hetki lähteä."
+      line: "Paina reitin kortista **Lähtö nyt**, niin päivä aukeaa reittisi alle. Kun vedät sitä sivusuunnassa, sade ja tuuli siirtyvät matkan varrella. Alla jokainen palkki on yksi tunti, ja mitä korkeampi palkki, sitä parempi hetki lähteä."
       items:
         - "Paina päivää, niin pääset sen parhaaseen lähtöaikaan"
         - "Voit asettaa myös ajan, jolloin haluat olla perillä, ja Polku laskee siitä lähtöajan"
@@ -54,7 +54,7 @@ steps:
       pins:
 before:
   heading: "Entä paluumatka?"
-  lede: "Menomatkan myötätuuli on usein paluulla vastassa. Paina reitin kortista **Lisää** ja sitten **Palaa lähtöön**, niin näet koko retken tuulen. Katso ennen lähtöä vielä **Huomiot**, joissa näkyvät myös Ilmatieteen laitoksen tuulivaroitukset, ja kerro jollekulle reittisi ja paluuaikasi."
+  lede: "Menomatkan myötätuuli on usein paluulla vastassa. Paina reitin kortista **Palaa lähtöön**, niin näet koko retken tuulen. Puhelimessa paina ensin **Lisää**. Katso ennen lähtöä vielä **Huomiot**, joissa näkyvät myös Ilmatieteen laitoksen tuulivaroitukset, ja kerro jollekulle reittisi ja paluuaikasi."
 device:
   label: "Poju, oppaasi"
   name: "POJU · KENTTÄOPAS"

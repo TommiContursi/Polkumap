@@ -32,12 +32,6 @@
   "frame": "phone",
   "at": "2026-07-10T13:00+03:00"
  },
- "phone-roundtrip.webp": {
-  "open": "/?sport=trailrun#12/60.307/24.523",
-  "step": "loops",
-  "frame": "phone",
-  "at": "2026-07-10T13:00+03:00"
- },
  "roundtrip.webp": {
   "open": "/?sport=mtb#12.2/68.425/27.43",
   "at": "2026-07-10T18:30+03:00",

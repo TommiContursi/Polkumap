@@ -1279,11 +1279,11 @@
     {
      "en": {
       "sell": "Start into the wind",
-      "exact": "On a bike ride you can start into the wind, so that it helps you on the way home."
+      "exact": "On a bike ride you can start into the wind, so that it helps you on the way home. If you’re only going one way, choose With the wind."
      },
      "fi": {
       "sell": "Alkuun vastatuuleen",
-      "exact": "Pyörälenkillä voi lähteä ensin vastatuuleen, jolloin myötätuuli auttaa kotimatkalla."
+      "exact": "Pyörälenkillä voi lähteä ensin vastatuuleen, jolloin myötätuuli auttaa kotimatkalla. Jos kuljet vain yhteen suuntaan, valitse Myötätuuleen."
      },
      "proof": {
       "readme": "Route planning",
@@ -1365,15 +1365,30 @@
     {
      "en": {
       "sell": "Comparing the suggestions",
-      "exact": "The comparison has the routes side by side and shows where they differ, such as how hard the trails are, how much forest and shore there is, street lights and traffic. On a phone, press Compare to open it. If none of them feels right, press More routes."
+      "exact": "Press Compare and you have the routes side by side, with the places where they differ shown on the map: how hard the trails are, how much forest and shore there is, street lights and traffic, for example. If none of them feels right, press More routes."
      },
      "fi": {
       "sell": "Ehdotusten vertailu",
-      "exact": "Vertailussa reitit ovat rinnakkain, ja siitä näkee, missä ne eroavat toisistaan: esimerkiksi polkujen vaikeudessa, metsän ja rannan määrässä, katuvaloissa ja liikenteessä. Puhelimessa se avautuu painamalla Vertaa. Jos mikään ei tunnu sopivalta, paina Lisää reittejä."
+      "exact": "Kun painat Vertaa, reitit ovat rinnakkain ja kartalta näkee, missä kohdissa ne eroavat toisistaan: esimerkiksi polkujen vaikeudessa, metsän ja rannan määrässä, katuvaloissa ja liikenteessä. Jos mikään ei tunnu sopivalta, paina Lisää reittejä."
      },
      "proof": {
       "readme": "Route planning",
-      "anchor": "sets them side by side by what differs between them"
+      "anchor": "holds those on the map against each other by what differs between them"
+     },
+     "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "Changing a suggestion",
+      "exact": "If a suggestion is almost right, pull it on the map by its letter. The route then goes through the place where you let go, and its distance, time and profile are worked out again."
+     },
+     "fi": {
+      "sell": "Ehdotuksen muuttaminen",
+      "exact": "Jos ehdotus on melkein hyvä, vedä sitä kartalla sen kirjaimesta. Reitti kulkee sen jälkeen siitä kohdasta, johon päästit irti, ja sen matka, aika ja profiili lasketaan uudestaan."
+     },
+     "proof": {
+      "readme": "Route planning",
+      "anchor": "You can pull a loop on the map by its letter to change it"
      },
      "detailOnly": true
     },
@@ -1591,11 +1606,11 @@
     {
      "en": {
       "sell": "The nearest water or shelter",
-      "exact": "Open Search, and the nearest drinking water, shelter, food or toilet is one press away, with nothing to type."
+      "exact": "Open Search, and the nearest drinking water, shelter, food or toilet is one press away, with nothing to type. While you’re adding the next place to your route, you get the ones nearest to the end of the route."
      },
      "fi": {
       "sell": "Lähin vesi tai suoja",
-      "exact": "Kun avaat haun, lähin vesi, suoja, ruoka tai vessa löytyy yhdellä painalluksella, eikä mitään tarvitse kirjoittaa."
+      "exact": "Kun avaat haun, lähin vesi, suoja, ruoka tai vessa löytyy yhdellä painalluksella, eikä mitään tarvitse kirjoittaa. Kun lisäät reitille seuraavaa paikkaa, saat ne, jotka ovat lähimpänä reitin loppua."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -2157,11 +2172,11 @@
      {
       "en": {
        "sell": "Best time to leave",
-       "exact": "Drag the hours of the day back and forth under your route, and you see which parts of the ride would be in the rain, a headwind or the dark. The best time to leave is marked."
+       "exact": "Press Leave now and drag the day sideways under your route, and you see which parts of the ride would be in the rain, a headwind or the dark. The best time to leave is marked."
       },
       "fi": {
        "sell": "Paras lähtöaika",
-       "exact": "Paina Lähtö ja vedä päivää sivusuunnassa reittisi alla, niin näet, mitkä osat lenkistä osuisivat sateeseen, vastatuuleen tai pimeään. Paras lähtöaika on merkitty valmiiksi."
+       "exact": "Paina Lähtö nyt ja vedä päivää sivusuunnassa reittisi alla, niin näet, mitkä osat lenkistä osuisivat sateeseen, vastatuuleen tai pimeään. Paras lähtöaika on merkitty valmiiksi."
       },
       "proof": {
        "readme": "Weather and conditions",
@@ -2386,12 +2401,12 @@
     },
     "en": {
      "name": "Three rides to compare",
-     "line": "Press Suggest routes and you get up to three rides to compare. You can choose the distance or the time and the direction, into the wind first if you like. The comparison shows which has the hardest trails, the most forest or the least asphalt. A ride can also go through a place you pick on the map, or end somewhere else.",
+     "line": "Open Suggest routes, choose the distance or the time and the direction, into the wind first if you like, and press Suggest 3 routes. You get up to three rides to compare. The comparison shows which has the hardest trails, the most forest or the least asphalt. A ride can also go through a place you pick on the map, or end somewhere else.",
      "alt": "Three suggested rides on Polku’s map, to compare."
     },
     "fi": {
      "name": "Kolme lenkkiehdotusta",
-     "line": "Paina Ehdota reittejä, niin saat enintään kolme lenkkiä vertailtavaksi. Voit valita matkan tai ajan ja suunnan, ja halutessasi lenkki lähtee ensin vastatuuleen. Vertailusta näet, missä niistä on vaikeimmat polut, eniten metsää tai vähiten asfalttia. Lenkki voi myös kulkea kartalta valitsemasi paikan kautta tai päättyä muualle.",
+     "line": "Avaa Ehdota reittejä, valitse matka tai aika ja suunta, vaikka ensin vastatuuleen, ja paina Ehdota 3 reittiä. Saat enintään kolme lenkkiä vertailtavaksi. Vertailusta näet, missä niistä on vaikeimmat polut, eniten metsää tai vähiten asfalttia. Lenkki voi myös kulkea kartalta valitsemasi paikan kautta tai päättyä muualle.",
      "alt": "Kolme ehdotettua lenkkiä Polun kartalla vertailtavaksi."
     },
     "items": [

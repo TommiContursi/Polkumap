@@ -37,7 +37,7 @@ steps:
     - shot: "vesi-saa.webp"
       card: true
       name: "Choose when to leave"
-      line: "Press **Departure** on the route’s card, and the day opens under your route. Drag it sideways, and the rain and the wind move along the way. Each bar below is an hour, and the taller it is, the better the time to leave."
+      line: "Press **Leave now** on the route’s card, and the day opens under your route. Drag it sideways, and the rain and the wind move along the way. Each bar below is an hour, and the taller it is, the better the time to leave."
       items:
         - "Press a day to go to its best time to leave"
         - "You can also set when you want to be there, and Polku works out when to leave"
@@ -54,7 +54,7 @@ steps:
       pins:
 before:
   heading: "And the way back?"
-  lede: "A tailwind on the way out is often a headwind home. Press **More** on the route’s card and then **Back to start** to see the wind for the whole trip. Before you go, check **Alerts**, which also has the Finnish Meteorological Institute’s wind warnings, and tell someone your route and when you’ll be back."
+  lede: "A tailwind on the way out is often a headwind home. Press **Back to start** on the route’s card to see the wind for the whole trip. On a phone, press **More** first. Before you go, check **Alerts**, which also has the Finnish Meteorological Institute’s wind warnings, and tell someone your route and when you’ll be back."
 device:
   label: "Poju, your guide"
   name: "POJU · FIELD GUIDE"
