@@ -38,7 +38,7 @@ world:
   page: "/about"
   link: "Read how Polku came about"
   note: "The pictures are all from Polku. Press 3D on the map, and the hills rise like this."
-  credit: "Kartverket · GSI · swisstopo · SwitzerlandMobility · USGS PAD-US · Entur · EAWS · Finnish Environment Institute"
+  credit: "Kartverket · GSI · © swisstopo, Suisse Rando · © FEDRO, SwitzerlandMobility · © FOEN · USGS PAD-US · Entur · EAWS · Open-Meteo"
 ways:
   heading: "Pick your sport"
   lede: "Every sport has its own route styles and its own speed, and you can combine as many sports as you like in one route."

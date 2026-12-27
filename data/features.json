@@ -2678,13 +2678,13 @@
     "anchor": "A 48-hour map timeline shows animated wind"
    },
    "en": {
-    "place": "The North Atlantic",
+    "place": "The British Isles",
     "name": "Wind, rain and temperature on the map",
     "line": "Press Weather, and the map shows how the wind, rain and temperature change over the next two days. Polku also checks the official weather warnings of {warning_countries} countries against your route and the hours you’re out.",
     "alt": "The wind over the North Atlantic, the British Isles and the North Sea on Polku’s map, in colours by its speed and with streaks that show its direction."
    },
    "fi": {
-    "place": "Pohjois-Atlantti",
+    "place": "Brittein saaret",
     "name": "Tuuli, sade ja lämpötila kartalla",
     "line": "Sää-painikkeella kartalle saa tuulen, sateen ja lämpötilan kahdeksi vuorokaudeksi eteenpäin. Lisäksi Polku vertaa {warning_countries} maan virallisia säävaroituksia reittiin ja niihin tunteihin, joina olet liikkeellä.",
     "alt": "Pohjois-Atlantin, Brittein saarten ja Pohjanmeren tuuli Polun kartalla, väreinä nopeuden mukaan ja viivoina, jotka näyttävät tuulen suunnan."
@@ -2712,20 +2712,20 @@
   {
    "shot": "world-trails.webp",
    "proof": {
-    "readme": "Data & credits",
-    "anchor": "every route's closures"
+    "readme": "Maps and trails",
+    "anchor": "closed sections crossed out in red and the ways round them in orange"
    },
    "en": {
     "place": "Grindelwald, Switzerland",
     "name": "Official trails and their closures",
     "line": "In Switzerland you see the official hiking, cycling and mountain bike routes, along with the closed sections and the ways round them. In Finland the official trails come from the LIPAS register, and in the United States the map has the Forest Service’s trails.",
-    "alt": "The official hiking trails round Grindelwald on Polku’s 3D map, in yellow and red by how demanding they are, with a closed section marked at the edge."
+    "alt": "The official hiking trails round Grindelwald on Polku’s 3D map, in yellow, red and blue by how demanding they are."
    },
    "fi": {
     "place": "Grindelwald, Sveitsi",
     "name": "Viralliset reitit ja niiden sulkemiset",
     "line": "Sveitsissä näet viralliset vaellus-, pyöräily- ja maastopyöräreitit sekä suljetut osuudet ja niiden kiertotiet. Suomessa viralliset reitit tulevat LIPAS-rekisteristä, ja Yhdysvalloissa kartalla ovat Forest Servicen polut.",
-    "alt": "Grindelwaldin viralliset vaellusreitit Polun 3D-kartalla, keltaisina ja punaisina vaativuuden mukaan, ja reunassa suljettu osuus."
+    "alt": "Grindelwaldin viralliset vaellusreitit Polun 3D-kartalla, keltaisina, punaisina ja sinisinä vaativuuden mukaan."
    }
   },
   {
@@ -2756,7 +2756,7 @@
    "en": {
     "place": "The Bergen Line, Norway",
     "name": "A train back to the start",
-    "line": "In Finland and Norway you can see the trains moving on the map, and a station’s card has the timetable and any delays. If your route passes a station, Polku looks for the next direct train back to where you started, from the time you’d be there.",
+    "line": "In Finland and Norway you can see the trains moving on the map, and a station’s card has the timetable and any delays. If your route passes a station, Polku looks for the next direct train back to a station near where you started, from the time you’d be there.",
     "alt": "A train to Bergen by the fjord on Polku’s 3D map, with a label saying it’s eleven minutes late."
    },
    "fi": {
@@ -2773,16 +2773,16 @@
     "anchor": "stripes mark slopes of at least 30° that match"
    },
    "en": {
-    "place": "The Engadine, Switzerland",
+    "place": "Tyrol, Austria",
     "name": "Avalanche danger and steep slopes",
     "line": "In winter you see the day’s avalanche danger in Europe’s forecast regions and, closer in, the slopes the forecast is about. The Slope layer colours ground estimated at {slope_deg} degrees or steeper anywhere in the world.",
-    "alt": "The avalanche danger round Davos, St. Moritz and Livigno on Polku’s 3D winter map, with each region’s level in its colour and as a number."
+    "alt": "The avalanche danger round Innsbruck, Sölden and Sterzing on Polku’s 3D winter map, with each region’s level in its colour and as a number."
    },
    "fi": {
-    "place": "Engadin, Sveitsi",
+    "place": "Tiroli, Itävalta",
     "name": "Lumivyöryvaara ja jyrkät rinteet",
     "line": "Talvella kartalla on päivän lumivyöryvaara Euroopan ennustealueilla, ja lähempää näet, mitä rinteitä ennuste koskee. Rinteen jyrkkyys ‑taso värittää arviolta vähintään {slope_deg} asteen rinteet missä päin maailmaa tahansa.",
-    "alt": "Davosin, St. Moritzin ja Livignon seudun lumivyöryvaara Polun 3D-talvikartalla, kunkin alueen vaaraluokka värinä ja numerona."
+    "alt": "Innsbruckin, Söldenin ja Sterzingin seudun lumivyöryvaara Polun 3D-talvikartalla, kunkin alueen vaaraluokka värinä ja numerona."
    }
   },
   {
@@ -2792,35 +2792,33 @@
     "anchor": "downhill pistes by difficulty, lifts, Nordic tracks and ski touring routes"
    },
    "en": {
-    "place": "Zermatt, Switzerland",
+    "place": "Whistler, Canada",
     "name": "Ski runs, lifts and cross-country tracks",
     "line": "Downhill runs are coloured by difficulty, and the lifts, cross-country tracks, ski touring routes and mountain huts are on the same map. When there’s snow on the ground, Polku allows for it in how long your route takes.",
-    "alt": "The ski runs and lifts above Zermatt on Polku’s 3D winter map, in blue, red and black by difficulty, with the mountain huts."
+    "alt": "The ski runs and lifts of Whistler Blackcomb on Polku’s 3D winter map, in green, blue, red and black by difficulty."
    },
    "fi": {
-    "place": "Zermatt, Sveitsi",
+    "place": "Whistler, Kanada",
     "name": "Laskettelurinteet, hissit ja ladut",
     "line": "Laskettelurinteet on väritetty vaikeuden mukaan, ja samalla kartalla ovat hissit, ladut, hiihtovaellusreitit ja vuoristomajat. Kun maassa on lunta, Polku ottaa sen huomioon myös reitin ajassa.",
-    "alt": "Zermattin yläpuolen laskettelurinteet ja hissit Polun 3D-talvikartalla, sinisinä, punaisina ja mustina vaikeuden mukaan, sekä vuoristomajat."
+    "alt": "Whistler Blackcombin laskettelurinteet ja hissit Polun 3D-talvikartalla, vihreinä, sinisinä, punaisina ja mustina vaikeuden mukaan."
    }
   },
   {
-   "shot": "world-repovesi.webp",
+   "shot": "world-offline.webp",
    "proof": {
     "readme": "Offline and sharing",
-    "anchor": "all of Finland's terrain about 2.6 GB, its routing data about 127 MB"
+    "anchor": "It can include Plan IGN in mainland France and Corsica"
    },
    "en": {
-    "place": "Repovesi, Finland",
     "name": "Maps that work without a signal",
-    "line": "You can save the map, terrain and forecast along your route on your phone, or download a whole area. Finland’s routing data takes {fi_routing_mb} megabytes, and with that and the map of your area you can plan new routes in the middle of the forest.",
-    "alt": "Repovesi National Park on Polku’s 3D map, with its lean-tos, its marked trails and the depths of its lakes."
+    "line": "The map and terrain for the trip above take about {trip_offline_mb} megabytes on your phone. You can also take along the official map of France, Spain, Norway or the United States, for example. Once a whole area’s map and routing data are on your phone, you can plan new routes there without a signal too.",
+    "alt": "Save offline in Polku for the trip from Iseltwald to Grindelwald: a kilometre on either side of the route with its terrain, about 22 megabytes."
    },
    "fi": {
-    "place": "Repovesi, Suomi",
     "name": "Kartat, jotka toimivat ilman verkkoa",
-    "line": "Reitin kartan, maaston ja sääennusteen voi tallentaa puhelimeen, tai voit ladata kerralla koko alueen. Suomen reititysaineisto vie {fi_routing_mb} megatavua, ja kun sen ja oman alueen kartan on ladannut, uusiakin reittejä voi suunnitella keskellä metsää.",
-    "alt": "Repoveden kansallispuisto Polun 3D-kartalla, jossa näkyvät laavut, merkityt reitit ja järvien syvyydet."
+    "line": "Edellä olevan retken kartta ja maasto vievät puhelimesta noin {trip_offline_mb} megatavua. Mukaan voi ottaa myös esimerkiksi Ranskan, Espanjan, Norjan tai Yhdysvaltain virallisen kartan. Kun koko alueen kartta ja reititysaineisto ovat puhelimessa, siellä voi suunnitella uusiakin reittejä ilman verkkoa.",
+    "alt": "Polun Tallenna offlineen ‑näkymä Iseltwaldin ja Grindelwaldin väliselle retkelle: kilometri reitin kummallekin puolelle ja maasto mukaan, noin 22 megatavua."
    }
   }
  ],

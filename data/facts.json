@@ -119,6 +119,7 @@
  "trip_water": {"value": 30, "counted": "2026-12-27", "source": "Polku on 2026-12-27: the front page's trip from Iseltwald to Grindelwald, leaving 2026-07-11 at 08:00 in Swiss time, with an example forecast, Along the way: Water"},
  "trip_shelter": {"value": 13, "counted": "2026-12-27", "source": "Polku on 2026-12-27: the front page's trip from Iseltwald to Grindelwald, leaving 2026-07-11 at 08:00 in Swiss time, with an example forecast, Along the way: Shelter"},
  "trip_food": {"value": 19, "counted": "2026-12-27", "source": "Polku on 2026-12-27: the front page's trip from Iseltwald to Grindelwald, leaving 2026-07-11 at 08:00 in Swiss time, with an example forecast, Along the way: Food"},
+ "trip_offline_mb": {"value": 22, "counted": "2026-12-27", "source": "Save offline in Polku for the trip, 1 km on either side, with terrain: 324 tiles, about 22 MB"},
  "trip_toilets": {"value": 21, "counted": "2026-12-27", "source": "Polku on 2026-12-27: the front page's trip from Iseltwald to Grindelwald, leaving 2026-07-11 at 08:00 in Swiss time, with an example forecast, Along the way: Toilets"},
  "us_states": {"value": 50, "counted": "2026-12-27", "source": "Polku's README, Maps and trails: USGS Topo in all 50 US states"},
  "ontario_lakes": {"value": 3500, "counted": "2026-12-27", "source": "Polku's README, Water routes: Ontario's depth contours on about 3,500 of its lakes"},

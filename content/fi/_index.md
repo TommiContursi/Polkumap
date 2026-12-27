@@ -38,7 +38,7 @@ world:
   page: "/tietoa"
   link: "Lue, miten Polku sai alkunsa"
   note: "Kaikki kuvat ovat Polusta. Mäet nousevat koholle, kun painaa kartan 3D-painiketta."
-  credit: "Kartverket · GSI · swisstopo · SwitzerlandMobility · USGS PAD-US · Entur · EAWS · Suomen ympäristökeskus"
+  credit: "Kartverket · GSI · © swisstopo, Suisse Rando · © FEDRO, SwitzerlandMobility · © FOEN · USGS PAD-US · Entur · EAWS · Open-Meteo"
 ways:
   heading: "Valitse lajisi"
   lede: "Joka lajilla on omat reittityylinsä ja oma vauhtinsa, ja samaan reittiin voi yhdistää niin monta lajia kuin haluaa."
