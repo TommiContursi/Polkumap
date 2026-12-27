@@ -30,24 +30,19 @@ trip:
   heading: "Yksi retki ja mitä Polku siitä tietää"
   lede: "Tämä on sama reitti kuin sivun alun lennossa. Matkaa Iseltwaldista Grindelwaldiin on {trip_km} kilometriä ja nousua {trip_up} metriä. Jos lähtee aamulla kahdeksalta, päivä menee näin."
   up: "nousua"
-  note: "Reitti, nousut ja paikat ovat oikeita, mutta sää on keksitty esimerkkiä varten. Sveitsin virallisia säävaroituksia Polku ei saa, ja sen se myös kertoo reitistä."
+  note: "Reitti, nousut ja paikat ovat oikeita, mutta sää on keksitty esimerkkiä varten. Sveitsin virallisia säävaroituksia Polulla ei ole, ja se lukee myös reitin tiedoissa."
   alt: "Koko retki Polun 3D-kartalla: sininen viiva kajakilla pitkin Brienzinjärveä ja siitä punainen ylös Lauterbrunnenin laaksoa, Kleine Scheideggin yli ja alas Grindelwaldiin."
 world:
-  heading: "Sama kartta Coloradosta Fujille"
-  lede: "Reitin voi suunnitella missä päin maailmaa tahansa, sekä maalla että vesillä. Monessa maassa käytössä ovat lisäksi maan omat kartat ja aineistot."
-  note: "Kaikki kuvat ovat Polun omasta kartasta. Mäet saa samalla tavalla koholle kartan kolmiulotteisesta näkymästä."
-  credit: "Geospatial Information Authority of Japan · Kartverket · Government of Ontario · Suomen ympäristökeskus"
+  heading: "Monta karttaa yhdessä"
+  lede: "Olen käyttänyt retkien suunnitteluun vuosien varrella lukuisia erinomaisia palveluita, kuten Trailmapiä, Stravaa, Komootia, Windy.appia, Orcaa ja Maanmittauslaitoksen karttoja. Jokaisessa on omat vahvuutensa, mutta usein olen päätynyt käyttämään useampaa palvelua saman retken suunnitteluun."
+  page: "/tietoa"
+  link: "Lue, miten Polku sai alkunsa"
+  note: "Kaikki kuvat ovat Polusta. Mäet nousevat koholle, kun painaa kartan 3D-painiketta."
+  credit: "Kartverket · GSI · swisstopo · SwitzerlandMobility · USGS PAD-US · Entur · EAWS · Suomen ympäristökeskus"
 ways:
   heading: "Valitse lajisi"
   lede: "Joka lajilla on omat reittityylinsä ja oma vauhtinsa, ja samaan reittiin voi yhdistää niin monta lajia kuin haluaa."
   more: "Polussa voi suunnitella myös tavalliset pyöräretket, kävelyt, juoksulenkit ja uinnit."
-why:
-  page: "/tietoa"
-  heading: "Miksi tein Polun"
-  text:
-    - "Olen käyttänyt retkien suunnitteluun vuosien varrella lukuisia erinomaisia palveluita, kuten Trailmapiä, Stravaa, Komootia, Windy.appia, Orcaa ja Maanmittauslaitoksen karttoja. Jokaisessa on omat vahvuutensa, mutta usein olen päätynyt käyttämään useampaa palvelua saman retken suunnitteluun."
-    - "Meloessa halusin nähdä reitin, syvyystiedot ja väylät samalla kartalla ja tarkastella, mistä päin tuulee siinä vaiheessa, kun olen selällä. Samalla heräsi ajatus siitä, miksei samalla kartalla voisi suunnitella vaikka useita päiviä kestävää retkeä, jonka aikana liikkuu useammalla eri tavalla."
-  link: "Lue, miten Polku sai alkunsa"
 rest:
   heading: "Loput löytyvät aiheittain"
 privacy:

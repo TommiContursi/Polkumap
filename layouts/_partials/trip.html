@@ -11,7 +11,7 @@
 </ol>
 {{ partial "tally.html" (dict "page" . "items" $t.along.items) }}
 <div class="trip-day">
-  <div class="shot only-wide">{{ partial "shot.html" (dict "page" . "src" "trip-day.webp" "alt" $leave.alt "widths" (slice 1200 1800 2400) "sizes" "min(74rem, 92vw)") }}</div>
+  <div class="shot only-wide">{{ partial "shot.html" (dict "page" . "src" "trip-day.webp" "alt" $leave.alt "widths" (slice 1200 1800 2376) "sizes" "min(74rem, 92vw)") }}</div>
   <div class="shot only-phone">{{ partial "shot.html" (dict "page" . "src" "trip-day-phone.webp" "alt" $leave.alt "widths" (slice 480 676) "sizes" "calc(100vw - 2.5rem)") }}</div>
   <div class="trip-words"><h3>{{ $leave.name }}</h3><p>{{ partial "facts.html" (dict "s" $leave.line) }}</p><p>{{ index $t.take $lang }}</p></div>
 </div>

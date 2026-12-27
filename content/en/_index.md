@@ -33,21 +33,16 @@ trip:
   note: "The route, the climbs and the places are real, but the weather was made up for the example. Polku doesn’t have Switzerland’s official weather warnings, and it says so on the route."
   alt: "The whole trip on Polku’s 3D map: a blue line by kayak along Lake Brienz, and from there a red one up the Lauterbrunnen valley, over Kleine Scheidegg and down to Grindelwald."
 world:
-  heading: "One map, from Colorado to Mount Fuji"
-  lede: "You can plan a route anywhere in the world, on land and on water. In many countries you also get that country’s own maps and data."
-  note: "The pictures are all Polku’s own map. To see the hills raised like this, turn on the map’s three-dimensional view."
-  credit: "Geospatial Information Authority of Japan · Kartverket · Government of Ontario · Finnish Environment Institute"
+  heading: "Many maps in one"
+  lede: "Over the years I’ve used a number of excellent services to plan my trips, including Trailmap, Strava, Komoot, Windy.app, Orca and the maps of the National Land Survey of Finland. Each has its strengths, but I often ended up using several of them to plan a single trip."
+  page: "/about"
+  link: "Read how Polku came about"
+  note: "The pictures are all from Polku. Press 3D on the map, and the hills rise like this."
+  credit: "Kartverket · GSI · swisstopo · SwitzerlandMobility · USGS PAD-US · Entur · EAWS · Finnish Environment Institute"
 ways:
   heading: "Pick your sport"
-  lede: "Every sport has its own route styles and its own speed, and you can put as many of them as you like in the same route."
+  lede: "Every sport has its own route styles and its own speed, and you can combine as many sports as you like in one route."
   more: "You can plan ordinary bike rides, walks, runs and swims in Polku too."
-why:
-  page: "/about"
-  heading: "Why I made Polku"
-  text:
-    - "Over the years I’ve used a number of excellent services to plan my trips, including Trailmap, Strava, Komoot, Windy.app, Orca and the maps of the National Land Survey of Finland. Each has its strengths, but I often ended up using several of them to plan a single trip."
-    - "When paddling, I wanted to see the route, the depths and the fairways on the same map, and find out which way the wind would be blowing by the time I reached open water. I also began wondering why I couldn’t plan a trip lasting several days, involving several different sports, on the very same map."
-  link: "Read how Polku came about"
 rest:
   heading: "The rest, by topic"
 privacy:

@@ -122,6 +122,7 @@
  "trip_toilets": {"value": 21, "counted": "2026-12-27", "source": "Polku on 2026-12-27: the front page's trip from Iseltwald to Grindelwald, leaving 2026-07-11 at 08:00 in Swiss time, with an example forecast, Along the way: Toilets"},
  "us_states": {"value": 50, "counted": "2026-12-27", "source": "Polku's README, Maps and trails: USGS Topo in all 50 US states"},
  "ontario_lakes": {"value": 3500, "counted": "2026-12-27", "source": "Polku's README, Water routes: Ontario's depth contours on about 3,500 of its lakes"},
+ "warning_countries": {"value": 9, "counted": "2026-12-27", "source": "Polku's README, Weather and conditions, the warnings: the United States, Finland, Sweden, Norway, Germany, Austria, France, Ireland and Canada"},
  "national_maps": {"value": 14, "counted": "2026-12-27", "source": "Polku's README, Maps and trails, the National map: Austria, Canada, Czechia, Estonia, Finland, France, Germany, Japan, Liechtenstein, Norway, Spain, Switzerland, Taiwan and the United States"},
  "slope_deg": {"value": 30, "counted": "2026-12-27", "source": "Polku's README, Maps and trails: Slope shows estimated ground angles from 30°"}
 }
