@@ -1,0 +1,3 @@
+{{- /* A picture of the map in a page's text, a link into the map as it shows it: src, alt, and phone=true for a phone's screen. */ -}}
+{{- $phone := .Get "phone" -}}
+<figure class="shot{{ if $phone }} shot-phone{{ end }}">{{ partial "shot.html" (dict "page" .Page "src" (.Get "src") "alt" (.Get "alt") "widths" (cond (eq $phone true) (slice 300 480 600) (slice 480 640 960 1440)) "sizes" (cond (eq $phone true) "17rem" "(max-width: 48rem) calc(100vw - 3rem), 46rem")) }}</figure>

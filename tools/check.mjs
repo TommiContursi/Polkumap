@@ -31,7 +31,7 @@
 //   claims     every claim in data/features.json (one of the firsts, a section, an item) has its proof: a section of Polku's README and a phrase
 //              from it, never a path or a link (Polku's tests check the phrase stands in that section); and each item a
 //              selling line and an exact line in every language
-//   catalog    both feature reference pages render every homepage and detail-only item as HTML
+//   catalog    both feature reference pages render every item, the detail-only ones too, as HTML (the firsts are the front page's)
 //   readme     README.md's feature section is data/features.json's, as `node tools/check.mjs --readme` writes it
 import { readFileSync, readdirSync, statSync, existsSync, realpathSync, writeFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
@@ -167,7 +167,7 @@ export function check(site, { data = 'data', base = 'https://polkumap.com', read
     }
     if (html.includes('data-device') && !/<script type="application\/json" id="opas">/.test(html)) fail('json-ld', file, 'Poju\'s device has no steps (#opas)');
     if (['/en/features/index.html', '/fi/ominaisuudet/index.html'].includes(file)) {
-      const expected = features.firsts.length + [...features.sections, ...features.cards].reduce((n, group) => n + group.items.length, 0);
+      const expected = [...features.sections, ...features.cards].reduce((n, group) => n + group.items.length, 0);
       const rendered = (html.match(/<li\b[^>]*\sdata-feature-item(?:\s|=|>)/g) || []).length;
       if (!html.includes('data-feature-reference') || rendered !== expected) fail('catalog', file, `${rendered} features rendered, expected ${expected}`);
     }
