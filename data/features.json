@@ -2921,13 +2921,13 @@
    "en": {
     "place": "Whistler, Canada",
     "name": "Ski runs, lifts and cross-country tracks",
-    "line": "Downhill runs are coloured by difficulty, and the lifts, cross-country tracks, ski touring routes and mountain huts are on the same map. When there’s snow on the ground, Polku allows for it in how long your route takes.",
+    "line": "Choose the Winter map in Layers, and you see the downhill runs coloured by difficulty, with the lifts, cross-country tracks, ski touring routes and mountain huts on the same map. When there’s snow on the ground, Polku allows for it in how long your route takes.",
     "alt": "The ski runs and lifts of Whistler Blackcomb on Polku’s 3D winter map, in green, blue, red and black by difficulty."
    },
    "fi": {
     "place": "Whistler, Kanada",
     "name": "Laskettelurinteet, hissit ja ladut",
-    "line": "Laskettelurinteet on väritetty vaikeuden mukaan, ja samalla kartalla ovat hissit, ladut, hiihtovaellusreitit ja vuoristomajat. Kun maassa on lunta, Polku ottaa sen huomioon myös reitin ajassa.",
+    "line": "Kun valitset Tasoista Talvikartan, näet laskettelurinteet vaikeuden mukaan väritettyinä, ja samalla kartalla ovat hissit, ladut, hiihtovaellusreitit ja vuoristomajat. Kun maassa on lunta, Polku ottaa sen huomioon myös reitin ajassa.",
     "alt": "Whistler Blackcombin laskettelurinteet ja hissit Polun 3D-talvikartalla, vihreinä, sinisinä, punaisina ja mustina vaikeuden mukaan."
    }
   },
