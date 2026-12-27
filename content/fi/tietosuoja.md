@@ -12,6 +12,8 @@ lede: "Polku toimii selaimessasi ilman tiliä ja evästeitä. Tässä kerrotaan,
 
 Asetuksesi, tallennetut reittisi, suunnittelijassa oleva reitti, välimuistiin haettu data ja offline-alueet pysyvät selaimesi tallennustilassa.
 
+Kun kuljet reitin **Matkaan**-toiminnolla, retkesi tallentuu laitteellesi kohtaan **Missä olen käynyt**: missä ja milloin kuljit, reitille tulosta sen loppuun asti. Se pysyy siellä, kunnes poistat sen, eikä Polku lähetä sitä minnekään.
+
 ## Sivulatausten laskeminen
 
 Cloudflare Web Analytics laskee polkumap.comissa sivujen lataukset ja niiden nopeuden. Se saa sivun osoitteen ilman reittiä ja kartan sijaintia, latausajat ja selaimen version, eikä tallenna laitteellesi mitään.

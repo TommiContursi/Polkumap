@@ -12,6 +12,8 @@ lede: "Polku runs in your browser, with no account or cookies. Here is what stay
 
 Your settings, your saved routes, the route on the planner, cached data and offline areas stay in your browser’s storage.
 
+When you follow a route with **Go**, your trip is kept on your device in **Where you’ve been**: where you went and when, from when you come to the route until you’re at its end. It stays there until you delete it, and Polku sends it nowhere.
+
 ## Counting page loads
 
 On polkumap.com, Cloudflare Web Analytics counts page loads and how fast they are. It receives the page’s address without the route or the map’s position, the load timings and the browser’s version, and keeps nothing on your device.
