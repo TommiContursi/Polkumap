@@ -62,7 +62,7 @@ You can see what kind of trail is waiting for you before you leave home. Trails 
 - **Cycleways.** You can make the cycleways stand out from the other streets, and the line tells you whether they’re paved. In the cycling sports, paths where bikes aren’t allowed are marked in red.
 - **Hiking difficulty.** Tap a hiking trail to see its hiking grade, from T1 to T6, if somebody has mapped it.
 - **Forests and bogs.** In Finland, Sweden, Norway and Estonia the map can show whether a forest is coniferous, mixed or deciduous. In Finland it also tells the different kinds of bog apart.
-- **Gates, fences and fords.** Gates, barriers, fences, fords and boardwalks are on the map too, and the colour of a gate tells you who can go through.
+- **Gates, fences and fords.** Gates, barriers, fences, fords and boardwalks are on the map too, and the colour of a gate tells you who can go through. A gate that’s locked for cars looks closed even if you can get through on foot or by bike, so tap it to see.
 - **Property boundaries.** You can see where one property ends and the next begins in Finland, Norway, Austria, Czechia, Estonia, France and the Netherlands.
 - **Aerial photos.** Sometimes a photo tells you more than a map. You choose which names, roads, trails and borders are drawn on top of it, if any.
 - **Steep slopes.** You can colour slopes of 30° or more anywhere in the world, so the steepest sides of a fell are easy to see in advance.

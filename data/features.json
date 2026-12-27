@@ -406,11 +406,11 @@
     {
      "en": {
       "sell": "Gates, fences and fords",
-      "exact": "Gates, barriers, fences, fords and boardwalks are on the map too, and the colour of a gate tells you who can go through."
+      "exact": "Gates, barriers, fences, fords and boardwalks are on the map too, and the colour of a gate tells you who can go through. A gate that’s locked for cars looks closed even if you can get through on foot or by bike, so tap it to see."
      },
      "fi": {
       "sell": "Portit, aidat ja kahlaamot",
-      "exact": "Kartalla näkyvät myös portit, puomit, aidat, kahlaamot ja pitkospuut, ja portin väri kertoo, kuka siitä saa kulkea."
+      "exact": "Kartalla näkyvät myös portit, puomit, aidat, kahlaamot ja pitkospuut, ja portin väri kertoo, kuka siitä saa kulkea. Autoilta lukittu portti näyttää suljetulta, vaikka siitä pääsisi jalan tai pyörällä, joten katso asia napauttamalla sitä."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -632,7 +632,7 @@
      },
      "proof": {
       "readme": "Route planning",
-      "anchor": "Any part of the route offers Alternative routes"
+      "anchor": "Any part of the route offers Alternative"
      },
      "detailOnly": true
     },
@@ -1572,7 +1572,7 @@
      },
      "proof": {
       "readme": "Maps and trails",
-      "anchor": "Marked routes lists the official routes in the map's view for your sport"
+      "anchor": "Marked routes lists the marked routes for your sport in the map's view"
      }
     },
     {
@@ -2352,11 +2352,11 @@
      {
       "en": {
        "sell": "Gates and barriers",
-       "exact": "Each kind of gate and barrier has its own mark, and its colour tells you who may pass."
+       "exact": "Each kind of gate and barrier has its own mark, and its colour tells you who may pass. Tap a closed one, because it may be locked only for cars."
       },
       "fi": {
        "sell": "Portit ja puomit",
-       "exact": "Porteilla ja puomeilla on omat merkkinsä, ja väri kertoo, kuka niistä pääsee."
+       "exact": "Porteilla ja puomeilla on omat merkkinsä, ja väri kertoo, kuka niistä pääsee. Napauta suljettua porttia, koska se voi olla lukossa vain autoilta."
       },
       "proof": {
        "readme": "Maps and trails",
@@ -2388,7 +2388,7 @@
       },
       "proof": {
        "readme": "Maps and trails",
-       "anchor": "Marked routes lists the official routes in the map's view for your sport"
+       "anchor": "Marked routes lists the marked routes for your sport in the map's view"
       }
      }
     ]
