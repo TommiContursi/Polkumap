@@ -1,4 +1,5 @@
-{{- /* What's new: the map's build fills the empty slot with the newest highlights, a <article class="release-day"> a day */ -}}
+{{- /* What's new: the map's build fills the empty slot with the newest highlights, a <article class="release-day"> a day,
+  and writes the number of changes to date over the one here */ -}}
 {{ define "main" }}
 {{- $p := .Params }}{{ $lang := .Language.Lang }}{{ $u := hugo.Data.public_updates }}{{ $feature := (cond (eq $lang "fi") "/fi/ominaisuudet/" "/en/features/") }}
     <section class="band band-green" aria-labelledby="h1">
@@ -10,8 +11,8 @@
       <div class="shell release-feed">
         <div data-slot="whats-new"></div>
         <div class="release-archive">
-          <strong>{{ $u.archive.count }}</strong>
-          <p class="archive-interval">{{ if eq $lang "fi" }}muutosmerkintää 12.10.–24.12.2026{{ else }}change notes from 12 October to 24 December 2026{{ end }}</p>
+          <div data-slot="changes"><strong>{{ $u.archive.count }}</strong>
+          <p class="archive-interval">{{ if eq $lang "fi" }}muutosmerkintää 12.10.–24.12.2026{{ else }}change notes, 12 October – 24 December 2026{{ end }}</p></div>
           <p>{{ if eq $lang "fi" }}Polun ensimmäisten kuukausien aikana kartat, reititys, sää ja offline-käyttö kehittyivät valtavasti. Aiemman kehityksen tulokset löydät nykyisestä <a href="{{ $feature }}">ominaisuusluettelosta</a>.{{ else }}During Polku's first months, its maps, routing, weather and offline support grew substantially. Explore the results of that work in the <a href="{{ $feature }}">current feature list</a>.{{ end }}</p>
         </div>
         {{ $first := index $u.first $lang }}
