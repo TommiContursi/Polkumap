@@ -2845,13 +2845,13 @@
    "en": {
     "place": "The Grand Canyon, Arizona",
     "name": "US topographic maps and forest trails",
-    "line": "The official USGS map covers all {us_states} states. For Forest Service trails you can see whether you’re allowed to walk or ride there and at what time of year, and you can add the campgrounds and trailheads to the same map.",
+    "line": "Choose the country’s own map in Layers, and in the United States you get the official USGS map, which covers all {us_states} states. For Forest Service trails you can see whether you’re allowed to walk or ride there and at what time of year, and you can add the campgrounds and trailheads to the same map.",
     "alt": "The Grand Canyon on the official US topographic map in Polku’s 3D view, with the trails in red and the Colorado River at the bottom."
    },
    "fi": {
     "place": "Grand Canyon, Arizona",
     "name": "Yhdysvaltain maastokartta ja metsäpolut",
-    "line": "USGS:n virallinen maastokartta kattaa kaikki {us_states} osavaltiota. Forest Servicen poluista näet, saako niillä kävellä tai pyöräillä ja mihin aikaan vuodesta, ja samalle kartalle saa leirintäalueet ja polkujen lähtöpaikat.",
+    "line": "Kun valitset Tasoista Maan oman kartan, näet Yhdysvalloissa USGS:n virallisen maastokartan, joka kattaa kaikki {us_states} osavaltiota. Forest Servicen poluista näet, saako niillä kävellä tai pyöräillä ja mihin aikaan vuodesta, ja samalle kartalle saa leirintäalueet ja polkujen lähtöpaikat.",
     "alt": "Grand Canyon Yhdysvaltain virallisella maastokartalla Polun 3D-näkymässä, polut punaisina ja Colorado-joki pohjalla."
    }
   },
@@ -2883,13 +2883,13 @@
    "en": {
     "place": "St. Moritz, Switzerland",
     "name": "Areas closed for wildlife",
-    "line": "In Switzerland, Norway and Sweden the map shows the areas you have to keep out of because of nesting birds, seals or other wildlife. Polku checks whether an area is closed at the very time you’d be there.",
+    "line": "In Switzerland, Norway and Sweden the map shows the areas you have to keep out of because of nesting birds, seals or other wildlife. Polku checks whether an area is closed on the day you’d be there.",
     "alt": "The surroundings of St. Moritz and Pontresina on Polku’s 3D winter map. The areas closed for wildlife in winter have a dashed purple border."
    },
    "fi": {
     "place": "St. Moritz, Sveitsi",
     "name": "Eläinten takia suljetut alueet",
-    "line": "Sveitsissä, Norjassa ja Ruotsissa kartalla näkyvät alueet, joilla ei saa liikkua pesivien lintujen, hylkeiden tai muiden eläinten takia. Polku katsoo, onko alue suljettu juuri silloin, kun olisit siellä.",
+    "line": "Sveitsissä, Norjassa ja Ruotsissa kartalla näkyvät alueet, joilla ei saa liikkua pesivien lintujen, hylkeiden tai muiden eläinten takia. Polku katsoo, onko alue suljettu sinä päivänä, jona olisit siellä.",
     "alt": "St. Moritzin ja Pontresinan ympäristö Polun 3D-talvikartalla. Talveksi eläinten takia suljetut alueet on rajattu violetilla katkoviivalla."
    }
   },
