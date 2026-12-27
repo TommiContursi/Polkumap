@@ -1,5 +1,5 @@
-{{- /* The features page: what Polku is with a picture, the page's own text, then each topic with data/features.json's items, the
-  finer ones folded under it. The front matter's topics give the order. */ -}}
+{{- /* The features page: what Polku is with a picture, the page's own text, then each topic with data/features.json's items: the
+  ones people ask for first, then the finer ones, all in sight. The front matter's topics give the order. */ -}}
 {{ define "main" }}
 {{- $p := .Params }}{{ $lang := .Language.Lang }}{{ $f := hugo.Data.features }}{{ $groups := $f.sections | append $f.cards }}
     <section class="band band-green" aria-labelledby="h1">
@@ -26,21 +26,12 @@
         <p>{{ partial "facts.html" (dict "s" .) }}</p>
         {{- end }}
         <ul class="points">
-        {{- range where .items "detailOnly" "ne" true }}{{ $i := index . $lang }}
+        {{- range where .items "detailOnly" "ne" true | append (where .items "detailOnly" true) }}{{ $i := index . $lang }}
           <li data-feature-item><h4>{{ $i.sell }}</h4>{{ partial "facts.html" (dict "s" $i.exact) }}</li>
           {{- end }}
         </ul>
         {{- with $w.link }}
         <p><a href="{{ (site.GetPage .page).RelPermalink }}">{{ .text }}</a></p>
-        {{- end }}
-        {{- with where .items "detailOnly" true }}
-        <details class="more"><summary class="button button-line button-small">{{ T "moreFeatures" (dict "n" (len .)) }}</summary>
-          <ul class="points">
-            {{- range . }}{{ $i := index . $lang }}
-            <li data-feature-item><h4>{{ $i.sell }}</h4>{{ partial "facts.html" (dict "s" $i.exact) }}</li>
-            {{- end }}
-          </ul>
-        </details>
         {{- end }}
         {{- end }}{{ end }}
       </div>
