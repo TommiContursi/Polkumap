@@ -55,7 +55,7 @@
    },
    "fi": {
     "sell": "Reitti vesillä ja aallokko sen varrella",
-    "exact": "Suunnittele reitti merikajakilla, kanootilla, SUP-laudalla tai uiden. Polku mittaa kartalta, kuinka pitkältä matkalta tuuli pääsee puhaltamaan avovettä pitkin, ja kertoo, millaisia aaltoja on odotettavissa silloin, kun olet ylittämässä selkää. Reitti kiertää kartoitettuja kiviä ja matalikoita ja ohittaa padot ja kosket maitse. Vesireitit toimivat kaikkialla maailmassa, mutta virtauksia ja vuorovettä ne eivät ota huomioon.",
+    "exact": "Suunnittele reitti merikajakille, kanootille tai SUP-laudalle tai avovesiuintia varten. Polku mittaa kartalta, kuinka pitkältä matkalta tuuli pääsee puhaltamaan avovettä pitkin, ja kertoo, millaisia aaltoja on odotettavissa silloin, kun olet ylittämässä selkää. Reitti kiertää kartoitettuja kiviä ja matalikoita ja ohittaa padot ja kosket maitse. Vesireitit toimivat kaikkialla maailmassa, mutta virtauksia ja vuorovettä ne eivät ota huomioon.",
     "button": "Avaa melontareitti",
     "alt": "Melontareitti Polun kartalla Kaivopuistosta Suomenlinnaan, suoraan saarten välisen väylän yli."
    },
@@ -471,11 +471,11 @@
     {
      "en": {
       "sell": "Breaks and nights",
-      "exact": "Add a break or a night on the way. A night splits the trip into days, each with its own distance, climbing and time. If a day is getting very long, Polku can add the nights for you, at lean-tos, huts and campsites."
+      "exact": "Add a break or a night on the way. A night splits the trip into days, each with its own distance, climbing and time. If a day is getting very long, Polku can add the nights for you, by a lean-to, hut or campsite where the route passes one at the right point."
      },
      "fi": {
       "sell": "Tauot ja yöpymiset",
-      "exact": "Lisää matkan varrelle tauko tai yöpyminen. Yöpyminen jakaa retken päiviin, ja joka päivälle lasketaan oma matkansa, nousunsa ja aikansa. Jos päivästä on tulossa kovin pitkä, Polku voi lisätä yöt puolestasi laavujen, tupien ja leirintäalueiden kohdalle."
+      "exact": "Lisää matkan varrelle tauko tai yöpyminen. Yöpyminen jakaa retken päiviin, ja joka päivälle lasketaan oma matkansa, nousunsa ja aikansa. Jos päivästä on tulossa kovin pitkä, Polku voi lisätä yöt puolestasi, laavun, tuvan tai leirintäalueen kohdalle silloin, kun sellainen on reitillä sopivassa kohdassa."
      },
      "proof": {
       "readme": "Route planning",
@@ -544,11 +544,11 @@
     {
      "en": {
       "sell": "Your own speed",
-      "exact": "You can set your own speed for each sport, and the times and the weather follow it. If you’ve added your activities, one press also times your routes by the speeds they show."
+      "exact": "You can set your own speed for each sport, and the times and the weather follow it. If you’ve added your activities, you can open a route you’ve done before and use the speeds of your own trips for every route in that sport."
      },
      "fi": {
       "sell": "Oma vauhti",
-      "exact": "Voit asettaa joka lajille oman nopeutesi, ja ajat ja sää lasketaan sen mukaan. Jos olet lisännyt lenkkisi Polkuun, ajat voi laskea yhdellä painalluksella myös niiden vauhdista."
+      "exact": "Voit asettaa joka lajille oman nopeutesi, ja ajat ja sää lasketaan sen mukaan. Jos olet lisännyt lenkkisi Polkuun, voit avata reitin, jonka olet jo kulkenut, ja ottaa omien lenkkiesi vauhdin käyttöön kaikilla saman lajin reiteillä."
      },
      "proof": {
       "readme": "Route planning",
@@ -634,11 +634,11 @@
     {
      "en": {
       "sell": "Highlights",
-      "exact": "A finished route’s card has a picture of the whole day, with up to four highlights such as the biggest climb, a lake on the way or the place where you’ll sleep. Press one and the map goes there."
+      "exact": "A finished route’s card has a picture of the whole trip, with up to four highlights such as the biggest climb, a lake on the way or the place where you’ll sleep. Press one and the map goes there."
      },
      "fi": {
       "sell": "Kohokohdat",
-      "exact": "Valmiin reitin kortissa on kuva koko päivästä ja siinä enintään neljä kohokohtaa, esimerkiksi suurin nousu, järvi matkan varrella tai yöpaikka. Kun painat jotakin niistä, kartta siirtyy sinne."
+      "exact": "Valmiin reitin kortissa on kuva koko matkasta ja siinä enintään neljä kohokohtaa, esimerkiksi suurin nousu, järvi matkan varrella tai yöpaikka. Kun painat jotakin niistä, kartta siirtyy sinne."
      },
      "proof": {
       "readme": "Route planning",
@@ -745,7 +745,7 @@
      },
      "fi": {
       "sell": "Jos tarvitset apua",
-      "exact": "Missä olet · 112 näyttää, missä kunnassa olet, koordinaattisi hätäkeskuksen käyttämässä muodossa ja lähimmän tien, jolle pääsee autolla. Siitä voi myös soittaa hätänumeroon tai lähettää sijaintinsa. Se löytyy aina valikosta, myös silloin kun et seuraa mitään reittiä."
+      "exact": "Missä olet · 112 näyttää koordinaattisi hätäkeskuksen käyttämässä muodossa, lähimmän tien, jolle pääsee autolla, ja Suomessa myös kunnan, jossa olet. Siitä voi myös soittaa hätänumeroon tai lähettää sijaintinsa. Se löytyy aina valikosta, myös silloin kun et seuraa mitään reittiä."
      },
      "proof": {
       "readme": "Weather and conditions",
@@ -1091,11 +1091,11 @@
     {
      "en": {
       "sell": "Shallow water",
-      "exact": "On the lakes surveyed in Finland and in Norway’s sea, the route keeps off water less than half a metre deep when the way round is short. In Finland it goes round rocks under the surface in the same way, except when you’re swimming."
+      "exact": "On the lakes surveyed in Finland and in Norway’s sea, the route keeps off water less than half a metre deep when the way round is short. In Finland it goes round rocks under the surface in the same way. A swimming route doesn’t avoid shallow water or rocks under the surface."
      },
      "fi": {
       "sell": "Matalikot",
-      "exact": "Suomen luodatuilla järvillä ja Norjan merialueilla reitti välttää alle puolen metrin vettä, kun kiertotie on lyhyt. Suomessa se kiertää samalla tavalla myös pinnan alle jääviä kiviä. Uintireiteillä kiviä ei kierretä."
+      "exact": "Suomen luodatuilla järvillä ja Norjan merialueilla reitti välttää alle puolen metrin vettä, kun kiertotie on lyhyt. Suomessa se kiertää samalla tavalla myös pinnan alle jääviä kiviä. Uintireitti ei väistä matalaa vettä eikä pinnan alaisia kiviä."
      },
      "proof": {
       "readme": "Water routes",
@@ -1226,11 +1226,11 @@
     {
      "en": {
       "sell": "Your own times on climbs",
-      "exact": "If you’ve been up a climb before in the same sport, the profile shows your best time and how long it usually takes you, even if the route itself is new."
+      "exact": "If you’ve been up a climb before in the same sport and those trips are in Polku, the profile shows your best time, even if the route itself is new. From the third time on, it also shows how long the climb usually takes you."
      },
      "fi": {
       "sell": "Omat aikasi nousuissa",
-      "exact": "Jos olet noussut mäen aiemminkin samalla lajilla, profiilista näet parhaan aikasi ja sen, kauanko siihen yleensä menee, vaikka itse reitti olisi uusi."
+      "exact": "Jos olet noussut mäen aiemminkin samalla lajilla ja lenkit ovat Polussa, profiilista näet parhaan aikasi, vaikka itse reitti olisi uusi. Kolmannesta kerrasta alkaen näet myös, kauanko nousuun yleensä menee."
      },
      "proof": {
       "readme": "Route planning",
@@ -1255,11 +1255,11 @@
     {
      "en": {
       "sell": "Comparing the suggestions",
-      "exact": "Compare sets the routes side by side and shows where they differ, such as how hard the trails are, how much forest and shore there is, street lights and traffic. If none of them feels right, press More routes."
+      "exact": "The comparison has the routes side by side and shows where they differ, such as how hard the trails are, how much forest and shore there is, street lights and traffic. On a phone, press Compare to open it. If none of them feels right, press More routes."
      },
      "fi": {
       "sell": "Ehdotusten vertailu",
-      "exact": "Vertaa asettaa reitit rinnakkain ja näyttää, missä ne eroavat toisistaan: esimerkiksi polkujen vaikeudessa, metsän ja rannan määrässä, katuvaloissa ja liikenteessä. Jos mikään ei tunnu sopivalta, paina Lisää reittejä."
+      "exact": "Vertailussa reitit ovat rinnakkain, ja siitä näkee, missä ne eroavat toisistaan: esimerkiksi polkujen vaikeudessa, metsän ja rannan määrässä, katuvaloissa ja liikenteessä. Puhelimessa se avautuu painamalla Vertaa. Jos mikään ei tunnu sopivalta, paina Lisää reittejä."
      },
      "proof": {
       "readme": "Route planning",
@@ -1481,11 +1481,11 @@
     {
      "en": {
       "sell": "The nearest water or shelter",
-      "exact": "Search starts with the nearest drinking water, shelter, food and toilets, before you type anything."
+      "exact": "Open Search, and the nearest drinking water, shelter, food or toilet is one press away, with nothing to type."
      },
      "fi": {
       "sell": "Lähin vesi tai suoja",
-      "exact": "Haku tarjoaa heti ensimmäisenä lähimmät vesipisteet, suojat, ruokapaikat ja vessat, eikä mitään tarvitse kirjoittaa."
+      "exact": "Kun avaat haun, lähin vesi, suoja, ruoka tai vessa löytyy yhdellä painalluksella, eikä mitään tarvitse kirjoittaa."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -1520,11 +1520,11 @@
     {
      "en": {
       "sell": "Trains on the map",
-      "exact": "In Finland and Norway you see where the trains are going. Tap one for its route, its stops and whether it’s late. In Norway about one train in four doesn’t send its position, so it isn’t on the map."
+      "exact": "Turn on Trains in Layers and you see the trains moving on the map in Finland and Norway. Tap one for its route, its stops and whether it’s late. In Norway about one train in four doesn’t send its position, so it isn’t on the map."
      },
      "fi": {
       "sell": "Junat kartalla",
-      "exact": "Suomessa ja Norjassa näet, missä junat kulkevat. Napauta junaa, niin näet sen reitin, pysähdykset ja sen, onko se myöhässä. Norjassa noin joka neljäs juna ei lähetä sijaintiaan, joten sitä ei näy kartalla."
+      "exact": "Kun laitat karttatasoista Junat päälle, näet, missä junat ovat menossa Suomessa ja Norjassa. Napauta junaa, niin näet sen reitin, pysähdykset ja sen, onko se myöhässä. Norjassa noin joka neljäs juna ei lähetä sijaintiaan, joten sitä ei näy kartalla."
      },
      "proof": {
       "readme": "Trains",
@@ -1534,11 +1534,11 @@
     {
      "en": {
       "sell": "Station timetables",
-      "exact": "Tap a railway station and you see its departures and arrivals, their tracks and any delays."
+      "exact": "Tap a railway station in Finland or Norway and you see its departures and arrivals, their tracks and any delays."
      },
      "fi": {
       "sell": "Asemien aikataulut",
-      "exact": "Napauta rautatieasemaa, niin näet lähtevät ja saapuvat junat, niiden raiteet ja myöhästymiset."
+      "exact": "Napauta rautatieasemaa Suomessa tai Norjassa, niin näet lähtevät ja saapuvat junat, niiden raiteet ja myöhästymiset."
      },
      "proof": {
       "readme": "Trains",
@@ -1548,11 +1548,11 @@
     {
      "en": {
       "sell": "Buses and trams",
-      "exact": "At any bus or tram stop in Finland you see the next departures, for other days too. The times are the timetable’s, so Polku doesn’t know about delays. FlixBus isn’t included."
+      "exact": "Tap a bus or tram stop in Finland and you see the next departures, for other days too. A few stops have no timetable. The times are the timetable’s, so Polku doesn’t know about delays. FlixBus isn’t included."
      },
      "fi": {
       "sell": "Bussit ja raitiovaunut",
-      "exact": "Jokaiselta Suomen bussi- ja raitiovaunupysäkiltä näet seuraavat lähdöt, myös muille päiville. Ajat ovat aikataulun mukaisia, eikä Polku tiedä myöhästymisistä. FlixBusin vuorot puuttuvat."
+      "exact": "Napauta Suomessa bussi- tai raitiovaunupysäkkiä, niin näet seuraavat lähdöt, myös muille päiville. Muutamalta pysäkiltä aikataulu puuttuu. Ajat ovat aikataulun mukaisia, eikä Polku tiedä myöhästymisistä. FlixBusin vuorot puuttuvat."
      },
      "proof": {
       "readme": "Trains",
@@ -1562,11 +1562,11 @@
     {
      "en": {
       "sell": "Back by train",
-      "exact": "Tap a station near your route, and you see the next direct train back to near where you started, from the time you’ll be there. Polku doesn’t look for journeys with a change."
+      "exact": "In Finland and Norway, tap a station near your route, and you see the next direct train back to near where you started, from the time you’ll be there. Polku doesn’t look for journeys with a change."
      },
      "fi": {
       "sell": "Junalla takaisin",
-      "exact": "Kun napautat reittisi lähellä olevaa asemaa, näet seuraavan suoran junan takaisin lähtöpaikan lähelle siitä hetkestä, jolloin olet asemalla. Vaihdollisia yhteyksiä Polku ei etsi."
+      "exact": "Kun napautat Suomessa tai Norjassa asemaa, joka on reittisi lähellä, näet seuraavan suoran junan takaisin lähtöpaikan lähelle siitä hetkestä, jolloin olet asemalla. Vaihdollisia yhteyksiä Polku ei etsi."
      },
      "proof": {
       "readme": "Trains",
@@ -1576,11 +1576,11 @@
     {
      "en": {
       "sell": "Timetables offline",
-      "exact": "Stops you’ve opened work without a connection too. If you’ve saved an offline map in Finland, all the others do as well."
+      "exact": "Bus and tram stops you’ve opened work without a connection too. If you’ve saved an offline map in Finland, all the others do as well. Train timetables need a connection."
      },
      "fi": {
       "sell": "Aikataulut ilman verkkoa",
-      "exact": "Pysäkit, jotka olet avannut, toimivat myös ilman verkkoa. Jos olet tallentanut Suomesta offline-kartan, kaikki muutkin pysäkit toimivat."
+      "exact": "Bussi- ja raitiovaunupysäkit, jotka olet avannut, toimivat myös ilman verkkoa. Jos olet tallentanut Suomesta offline-kartan, kaikki muutkin pysäkit toimivat. Junien aikatauluihin tarvitaan verkkoyhteys."
      },
      "proof": {
       "readme": "Trains",
@@ -1714,11 +1714,11 @@
     {
      "en": {
       "sell": "A whole region",
-      "exact": "If you don’t know yet where you’ll go, you can save the area on your screen. In Finland you can also download the terrain and routing data of a region or of the whole country."
+      "exact": "If you don’t know yet where you’ll go, you can save the area on your screen. In Finland you can also download the terrain and routing data of the whole country or a part of it, such as Southern Finland."
      },
      "fi": {
       "sell": "Kokonaiset alueet",
-      "exact": "Jos reitti ei ole vielä selvillä, voit tallentaa kartalla näkyvän alueen. Suomesta voit ladata myös maakunnan tai koko maan maaston muodot ja reititysaineiston."
+      "exact": "Jos reitti ei ole vielä selvillä, voit tallentaa kartalla näkyvän alueen. Suomesta voit ladata myös koko maan tai sen osan, esimerkiksi Etelä-Suomen, maaston muodot ja reititysaineiston."
      },
      "proof": {
       "readme": "Offline and sharing",
@@ -2276,12 +2276,12 @@
     },
     "en": {
      "name": "Three rides to compare",
-     "line": "Press Suggest routes and you get up to three rides to compare. You can choose the distance or the time and the direction, into the wind first if you like. Compare shows which has the hardest trails, the most forest or the least asphalt. A ride can also go through a place you pick on the map, or end somewhere else.",
+     "line": "Press Suggest routes and you get up to three rides to compare. You can choose the distance or the time and the direction, into the wind first if you like. The comparison shows which has the hardest trails, the most forest or the least asphalt. A ride can also go through a place you pick on the map, or end somewhere else.",
      "alt": "Three suggested rides on Polku’s map, to compare."
     },
     "fi": {
      "name": "Kolme lenkkiehdotusta",
-     "line": "Paina Ehdota reittejä, niin saat enintään kolme lenkkiä vertailtavaksi. Voit valita matkan tai ajan ja suunnan, ja halutessasi lenkki lähtee ensin vastatuuleen. Vertaa näyttää, missä niistä on vaikeimmat polut, eniten metsää tai vähiten asfalttia. Lenkki voi myös kulkea kartalta valitsemasi paikan kautta tai päättyä muualle.",
+     "line": "Paina Ehdota reittejä, niin saat enintään kolme lenkkiä vertailtavaksi. Voit valita matkan tai ajan ja suunnan, ja halutessasi lenkki lähtee ensin vastatuuleen. Vertailusta näet, missä niistä on vaikeimmat polut, eniten metsää tai vähiten asfalttia. Lenkki voi myös kulkea kartalta valitsemasi paikan kautta tai päättyä muualle.",
      "alt": "Kolme ehdotettua lenkkiä Polun kartalla vertailtavaksi."
     },
     "items": [
