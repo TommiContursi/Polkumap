@@ -13,6 +13,10 @@ The code is under the [MIT licence](LICENSE), the words and pictures under
 
 <!-- features: made from data/features.json by node tools/check.mjs --readme; change that file, not this list -->
 
+### Three good loops, wherever you start
+
+Pick a start and a distance. Polku goes through every road and trail around it, tries hundreds of loops on them, sometimes thousands, and suggests the best three that really are different from each other. For a mountain bike it looks for as much trail as it can find, for a gravel bike dirt roads and for a road bike tarmac. If one of the three is almost right, drag it on the map until it is, and on a bike you can also ask to start into the wind, so that it helps you home.
+
 ### Two hours to spare and no plan
 
 Choose how much time you’ve got, and the map lights up the roads and trails you can reach and still get back from in time. Every hill and surface counts, and so does your own speed, so a lean-to on the far side of a bog can stay dark even if it’s very close as the crow flies. Tap a lit trail and Polku makes you a route there.
@@ -24,6 +28,10 @@ Strava and Garmin will both send you your whole activity history as a single zip
 ### Fly your route before you go
 
 When your route is finished, you can fly over the whole of it. The hills rise around you, the route stands up from the ground as a see-through wall, and the nearest peaks and lakes are labelled. You can stop anywhere to see what time you’d be there and whether it’d be sunny or raining. It’s fun just to watch, but it also gives you a pretty good idea of the day ahead.
+
+### The weather where you’ll be by then
+
+An ordinary forecast tells you whether it’ll rain at Koli in the afternoon, but not which part of your route you’ll be on when it does. Polku works out when you’ll be at each part of the route and shows you the weather you’ll have there. Change when you leave, and you can see straight away whether you’d beat the rain, where you’d have a headwind and whether it’d get dark on the way.
 
 ### Where to wait for the northern lights
 

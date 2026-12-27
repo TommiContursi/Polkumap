@@ -1,0 +1,14 @@
+{{- /* The front page's film: one trip flown over in Polku's own map, one map after another (DESIGN.md, Film). The still is there at once and
+  is all that comes with reduced motion or a saved connection until Play is pressed; pages.js fetches the film once the page is up.
+  Takes page, film (alt, play, pause, maps: name and the second it has the picture to itself, open: the trip on the map). */ -}}
+{{- $f := .film }}{{ $still := resources.Get "_p/film/alps.webp" | fingerprint }}
+<figure class="film" data-film="{{ jsonify (dict "av1" ((resources.Get "_p/film/alps-av1.mp4" | fingerprint).RelPermalink) "h264" ((resources.Get "_p/film/alps.mp4" | fingerprint).RelPermalink)) }}">
+  <img src="{{ $still.RelPermalink }}" width="{{ $still.Width }}" height="{{ $still.Height }}" alt="{{ $f.alt }}" fetchpriority="high">
+  <figcaption class="film-bar">
+    <div class="film-maps" hidden>
+      <button class="film-play" type="button" aria-label="{{ $f.play }}" data-pause="{{ $f.pause }}" data-play="{{ $f.play }}"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-play" d="M4.5 2.5v11l9-5.5z"/><path class="i-pause" d="M3.5 2.5h3v11h-3zm6 0h3v11h-3z"/></svg></button>
+      {{- range $f.maps }}<button type="button" data-at="{{ .at }}">{{ .name }}</button>{{ end }}
+    </div>
+    <p class="film-note"><a href="{{ partial "map-link.html" (dict "page" .page "open" $f.open) }}">{{ $f.openWords }}</a><span>{{ T "mapCredit" }} <a href="https://www.openstreetmap.org/copyright">{{ T "osmCredit" }}</a> · <a href="{{ partial "credits-link.html" .page }}">{{ $f.credit }}</a></span></p>
+  </figcaption>
+</figure>

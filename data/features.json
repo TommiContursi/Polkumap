@@ -3,6 +3,31 @@
  "firsts": [
   {
    "topic": "suggestions",
+   "pull": "loops",
+   "open": "/?sport=mtb#12.4/44.193/8.345",
+   "en": {
+    "sell": "Three good loops, wherever you start",
+    "exact": "Pick a start and a distance. Polku goes through every road and trail around it, tries hundreds of loops on them, sometimes thousands, and suggests the best three that really are different from each other. For a mountain bike it looks for as much trail as it can find, for a gravel bike dirt roads and for a road bike tarmac. If one of the three is almost right, drag it on the map until it is, and on a bike you can also ask to start into the wind, so that it helps you home.",
+    "button": "Open the map at Finale Ligure",
+    "alt": "Three suggested mountain bike loops from Finale Ligure on Polku’s map in 3D, each in a colour of its own.",
+    "anchor": "three-good-loops-wherever-you-start",
+    "label": "Length of the loop"
+   },
+   "fi": {
+    "sell": "Kolme hyvää lenkkiä mistä tahansa",
+    "exact": "Valitse lähtöpaikka ja matka. Polku käy läpi kaikki tiet ja polut lähtöpaikan ympärillä, kokeilee niillä satoja, joskus tuhansia lenkkejä ja ehdottaa kolmea parasta, jotka myös oikeasti eroavat toisistaan. Maastopyörälle se etsii mahdollisimman paljon polkua, gravelille hiekkatietä ja maantiepyörälle asfalttia. Jos jokin niistä on melkein hyvä, voit vetää sen kartalla mieleiseksesi, ja pyörällä voit pyytää lenkin, joka alkaa vastatuuleen, niin tuuli auttaa kotimatkalla.",
+    "button": "Avaa kartta Finale Liguresta",
+    "alt": "Kolme ehdotettua maastopyörälenkkiä Finale Liguresta Polun 3D-kartalla, jokainen omalla värillään.",
+    "anchor": "kolme-hyvää-lenkkiä-mistä-tahansa",
+    "label": "Lenkin pituus"
+   },
+   "proof": {
+    "readme": "Route planning",
+    "anchor": "tries thousands of loops on them and shows the best three that differ"
+   }
+  },
+  {
+   "topic": "suggestions",
    "pull": "reach",
    "open": "/?sport=trailrun#11.7/62.2585/25.69",
    "en": {
@@ -76,6 +101,33 @@
    "proof": {
     "readme": "Maps and trails",
     "anchor": "flies the camera along the route in 3D"
+   }
+  },
+  {
+   "topic": "weather",
+   "pull": "leave",
+   "open": "/?sport=mtb#12.4/63.1/29.815",
+   "en": {
+    "sell": "The weather where you’ll be by then",
+    "exact": "An ordinary forecast tells you whether it’ll rain at Koli in the afternoon, but not which part of your route you’ll be on when it does. Polku works out when you’ll be at each part of the route and shows you the weather you’ll have there. Change when you leave, and you can see straight away whether you’d beat the rain, where you’d have a headwind and whether it’d get dark on the way.",
+    "button": "Open the map at Koli",
+    "alt": "The profile of a mountain bike ride at Koli with the day’s weather over it: clouds, rain, wind and finally the evening sun as the departure time moves.",
+    "anchor": "the-weather-where-youll-be-by-then",
+    "label": "Change when you leave",
+    "note": "The route is at Koli in Finland, and the weather is a made-up example."
+   },
+   "fi": {
+    "sell": "Sää siellä, missä silloin olet",
+    "exact": "Tavallinen sääennuste kertoo, sataako Kolilla iltapäivällä, mutta ei sitä, missä kohdassa reittiä silloin olet. Polku laskee, milloin olet missäkin, ja näyttää, millaisessa säässä siellä kuljet. Kun siirrät lähtöaikaa, näet heti, ehtisitkö ennen sadetta, missä olisi vastatuulta ja tulisiko matkalla pimeä.",
+    "button": "Avaa kartta Kolilta",
+    "alt": "Maastopyörälenkin korkeusprofiili Kolilla ja sen yllä päivän sää: pilvet, sade, tuuli ja lopulta ilta-aurinko, kun lähtöaika siirtyy.",
+    "anchor": "sää-siellä-missä-silloin-olet",
+    "label": "Siirrä lähtöaikaa",
+    "note": "Reitti kulkee Kolilla, ja sää on keksitty esimerkki."
+   },
+   "proof": {
+    "readme": "Weather and conditions",
+    "anchor": "The day's hours stand under it by how good a start they are, the best one marked"
    }
   },
   {

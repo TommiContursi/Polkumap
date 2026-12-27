@@ -8,27 +8,22 @@
 
 {{ define "main" }}
 {{- $p := .Params }}{{ $lang := .Language.Lang }}{{ $catalog := site.GetPage $p.catalogPage }}
-    <section class="band band-green" aria-labelledby="h1">
-      <div class="shell hero hero-pull">
-        <div>
-          {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
-          <div class="actions">
-            {{ partial "open-map.html" . }}
-            <a class="button button-line" href="{{ $catalog.RelPermalink }}">{{ $p.seeFeatures }}</a>
-          </div>
+    <section class="band-green film-hero" aria-labelledby="h1">
+      <div class="film-words">
+        {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
+        <div class="actions">
+          {{ partial "open-map.html" . }}
+          <a class="button button-line" href="{{ $catalog.RelPermalink }}">{{ $p.seeFeatures }}</a>
         </div>
-        <figure class="hero-shot">
-          {{ partial "pull.html" (dict "name" $p.hero.pull "label" $p.hero.label "alt" $p.hero.alt "first" true) }}
-          <figcaption class="note">{{ $p.hero.note }}</figcaption>
-        </figure>
       </div>
+      {{ partial "film.html" (dict "page" . "film" $p.film) }}
     </section>
     {{- $green := slice "stars" }}{{ $n := 0 }}
     {{- range $i, $f := hugo.Data.features.firsts }}{{ with .pull }}
     {{- $w := index $f $lang }}
 
     <section class="band {{ if in $green . }}band-green{{ else if modBool $n 2 }}band-paper{{ end }}" aria-labelledby="{{ . }}-h">
-      <div class="shell story">
+      <div class="shell story{{ if modBool $n 2 }} story-left{{ end }}">
         <div class="head"><h2 id="{{ . }}-h">{{ $w.sell }}</h2><div class="story-words"><p>{{ partial "facts.html" (dict "s" $w.exact) }}</p>{{ partial "story-links.html" (dict "page" $ "open" $f.open "w" $w "catalog" $catalog) }}</div></div>
         {{ partial "pull.html" (dict "name" . "label" $w.label "alt" $w.alt) }}
         {{- with $w.note }}
@@ -39,7 +34,7 @@
     {{- $n = add $n 1 }}{{ end }}{{ end }}
 
     <section class="band band-paper" aria-label="{{ $p.seeFeatures }}">
-      <div class="shell">
+      <div class="shell features-two">
         {{- range hugo.Data.features.firsts }}{{ if .shot }}
         {{- $w := index . $lang }}{{ $phone := eq .kind "phone" }}
         <div class="feature{{ if $phone }} feature-phone{{ end }}">

@@ -254,6 +254,30 @@
 
   /* A pull: frames of Polku's own map, moved by a slider or by a finger on the picture. The frames load as it comes near, or with
      data saving on when you take hold of it; it runs once by itself in view, but not with reduced motion. */
+  // The front page's film: fetched once the page is up, never by itself with reduced motion or a saved connection. A map's name goes to its place in the film and stays there.
+  function film(doc, win) {
+    const box = doc.querySelector('[data-film]');
+    if (!box) return;
+    const src = JSON.parse(box.dataset.film), v = doc.createElement('video'), bar = box.querySelector('.film-maps'), play = bar.querySelector('.film-play'), maps = [...bar.querySelectorAll('[data-at]')];
+    const quiet = win.matchMedia('(prefers-reduced-motion: reduce)').matches || win.navigator.connection?.saveData;
+    let mine = false;
+    v.muted = v.loop = v.playsInline = true; v.tabIndex = -1; v.setAttribute('aria-hidden', 'true');
+    const load = () => { if (!v.src) { v.src = v.canPlayType('video/mp4; codecs="av01.0.08M.08"') === 'probably' ? src.av1 : src.h264; box.querySelector('img').after(v); } };
+    const go = () => { load(); v.play().catch(() => {}); };
+    const says = () => { // the map that has the picture to itself, or none while the bands are all in sight
+      const now = maps.findLast((b) => v.currentTime > b.dataset.at - 1), last = maps.at(-1), of = v.currentTime > +last.dataset.at + 2 ? null : now;
+      for (const b of maps) b.setAttribute('aria-pressed', b === of);
+    };
+    v.addEventListener('playing', () => v.classList.add('is-on')); v.addEventListener('seeked', () => { v.classList.add('is-on'); says(); }); v.addEventListener('timeupdate', says);
+    for (const type of ['play', 'pause']) v.addEventListener(type, () => { box.classList.toggle('is-playing', !v.paused); play.ariaLabel = v.paused ? play.dataset.play : play.dataset.pause; });
+    play.addEventListener('click', () => { mine = true; if (v.paused) go(); else v.pause(); });
+    for (const b of maps) b.addEventListener('click', () => { mine = true; load(); v.pause(); const to = () => { v.currentTime = +b.dataset.at; }; if (v.readyState) to(); else v.addEventListener('loadedmetadata', to, { once: true }); });
+    bar.hidden = false; says();
+    if (quiet) return;
+    const start = () => new win.IntersectionObserver(([e]) => { if (mine) return; if (e.isIntersecting) go(); else v.pause(); }).observe(box);
+    if (doc.readyState === 'complete') start(); else win.addEventListener('load', start, { once: true });
+  }
+
   function pulls(doc, win) {
     const still = win.matchMedia('(prefers-reduced-motion: reduce)'), small = win.matchMedia('(max-width: 640px)');
     for (const box of doc.querySelectorAll('[data-pull]')) {
@@ -402,6 +426,7 @@
     scenes(doc, root); // first, so a guide's device can't keep the scenes from playing
     device(doc, root, poju(doc, root));
     bench(doc, root);
+    film(doc, root);
     pulls(doc, root);
     menus(doc);
   }

@@ -26,7 +26,7 @@
 //              built page nor a path the map uses
 //   paths      nothing is built outside the pages' prefix, the pages' own folders or the map's reserved paths
 //   image      no picture a page loads is over 250 kB (a picture's sharpness comes first, up to there)
-//   weight     what a page loads on a phone before Poju plays stays under 110 kB, compressed as it's served
+//   weight     what a page loads on a phone before Poju plays stays under 110 kB, compressed as it's served (260 kB on the front page, whose film comes after)
 //   slot       What's new (/en/changelog/) is built with one empty slot for the map's build to fill, and no other page has one
 //   claims     every claim in data/features.json (one of the firsts, a section, an item) has its proof: a section of Polku's README and a phrase
 //              from it, never a path or a link (Polku's tests check the phrase stands in that section); and each item a
@@ -43,7 +43,7 @@ const RESERVED = ['js', 'css', 'img', 'data', 'fonts', 'profiles', 'sw.js', 'ind
   'llms.txt', 'tdmrep.json', 'manifest.webmanifest', 'LICENSE', '_headers', '_redirects'];
 const PRIVATE = /github(?:usercontent)?\.com\/TommiContursi\/Polku(?![\w-])|(?<!\/eccc-msc)\.github\.io/i; // the private repository, and pages outside polkumap.com (Canada's weather service keeps its data licence on github.io)
 const IMAGE_MAX = 250 * 1024;
-const BUDGET = 110 * 1024;
+const BUDGET = 110 * 1024, FRONT = 260 * 1024; // the front page's first picture is its film's still, as sharp as a picture may be
 const SLOT = /<div\b[^>]*\sdata-slot="whats-new"[^>]*>/g, WHATS_NEW = '/en/changelog/index.html'; // filled by the map's build
 const NAME = /Pol(?:ku|u)[a-zäö]*/; // Polku, and Finnish forms such as Polusta
 const linked = (s) => { const i = s.search(NAME); return i < 0 || /<a [^>]*href="https:\/\/polkumap\.com\/"[^>]*>[^<]*$/.test(s.slice(0, i)); };
@@ -196,7 +196,8 @@ export function check(site, { data = 'data', base = 'https://polkumap.com', read
     }
     for (const font of html.matchAll(/url\(["']?([^"')]+\.woff2)/g)) if (files.includes(font[1]) && !html.includes(`href="${font[1]}"`)) bytes += statSync(join(site, font[1])).size;
     found.weights.set(file, bytes);
-    if (bytes > BUDGET) fail('weight', file, `${Math.round(bytes / 1024)} kB before Poju plays, over ${BUDGET / 1024} kB`);
+    const most = html.includes('data-film=') ? FRONT : BUDGET;
+    if (bytes > most) fail('weight', file, `${Math.round(bytes / 1024)} kB before Poju plays, over ${most / 1024} kB`);
     for (const u of images(html)) if (files.includes(u) && statSync(join(site, u)).size > IMAGE_MAX) fail('image', file, `${u} is ${Math.round(statSync(join(site, u)).size / 1024)} kB, over ${IMAGE_MAX / 1024} kB`);
   }
 

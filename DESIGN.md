@@ -20,7 +20,8 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Masthead | `.masthead`, `.wordmark`, `.nav` (`.nav-drop` with `.nav-pop`, `.nav-top`), `.menu` (`.menu-button`, `.sheet`, `.sheet-tiles`), `.lang` with `.flag` | the bar at the top of every page |
 | Band | `.band`, `.band-green` (Kuusi with contour lines), `.band-paper` | every section |
 | Section head | `.head` (h2 beside its `.lede`) | a section's opening |
-| Hero | `.hero`, `.hero-shot`, `.screen`, `.phone`, `.crumbs` (the page's kind); on the front page `.ticks` under the lede | a page's first band; the front page's list is the four firsts, each a link into the map |
+| Hero | `.hero`, `.hero-shot`, `.screen`, `.phone`, `.crumbs` (the page's kind) | a page's first band |
+| Film | `.film-hero` (`.film-words`, `.film` with `.film-bar`), `partials/film.html` | the front page's first view: a flight over Polku's own map that fills the screen, with the words on a band that leans as the film's bands do |
 | Buttons | `.button-lakka` (the one action), `.button-line` (secondary action, light fill on green, dark outline on paper), `.button-small` | actions |
 | Feature | `.feature` (`.feature-phone`), `.shot` (`.shot-phone`, `.shot-card`), `.ticks` | a feature with its picture and list; `.shot-card` (a guide step's `card: true`) is one card of the map, as wide as the phone, so its words stay as big as on the map |
 | Picture link | `.shot-open` with its `.open-tag` (`.open-word`) | a screenshot that opens the map in the state it shows |
@@ -40,9 +41,11 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 
 ## Structure
 
-- **The front page** lets a visitor move Polku's own map before reading about it. The hero is a pull: the day under a route, with the
-  departure time in your hand. Then come the stories, `firsts` in `data/features.json`: those with `pull` fill the page's width, those
-  with `shot` stand beside a picture, and each links to its story on Features. The counts, the topics and the last action follow. The
+- **The front page** opens with Polku's map, moving: a film of one trip flown over in 3D while the map under it changes, every
+  map in sight at once at its start and end. On a phone the film comes first and the words after it. A map's name takes the film to
+  that map. Then come the stories, `firsts` in `data/features.json`: those with `pull` have their words beside the
+  moving picture on a desktop, side by side in turns, so that a story never fills the screen alone; those with `shot` come after them,
+  two beside each other (`.features-two`), and each links to its story on Features. The counts, the topics and the last action follow. The
   whole list of features is on Features alone.
 - **Features** (`layouts/features.html`) opens with what Polku is, a picture and one trip as an example. Then each topic in the
   front matter's `topics` has its picture, its first of the four firsts, and its items. An item with `detailOnly` is folded under
@@ -84,6 +87,9 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
   values in `data/pulls.json`, and a note says when the weather or the history in it is made up. The first picture is there without
   JavaScript. The frames load when it comes near, and with data saving on only when someone takes hold of it. It moves once by
   itself when it's in view, for under five seconds, and not at all with reduced motion.
+- **The film shows Polku itself too.** It's captured from the app a frame at a time, the same camera path on each map, and joined in
+  bands (`assets/_p/film/`). Its still is there at once; the film is fetched when the page is up, plays without sound and has a
+  Pause. With reduced motion or data saving on it's fetched only when someone asks for it. The words, names and credits are HTML.
 - **A bench replays what was measured and says so.** Its data loads when someone reaches for it; Play and a time slider
   drive it by touch, mouse and keyboard; with reduced motion it shows the end, still; the result is said once, at the end.
   Its lines differ by pattern and width, never by colour alone, and each has a halo so it reads over the map.

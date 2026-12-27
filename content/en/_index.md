@@ -4,15 +4,28 @@ description: "Plan a ride, a hike, a run or a paddle on a free map, and see befo
 translationKey: "front"
 layout: "front"
 h1: "One map for everything outdoors"
-lede: "Polku is a free outdoor map and route planner that works out when you’ll be at each part of your route and shows you what the weather will be like by then. Change when you leave, and you can see straight away whether you’d beat the rain and whether it’d get dark on the way. It runs in the browser on your phone and computer, and you don’t need an account."
+lede: "Polku is a free outdoor map and route planner. The route here goes through the Bernese Alps, first along Lake Brienz by kayak, then up the valley on a bike and in the end down to Grindelwald on foot below the Eiger, and you can look at the same trip on any of Polku’s maps. It runs in the browser on your phone and computer, and you don’t need an account."
 seeFeatures: "See all features"
 catalogPage: "/features"
 more: "Read more"
-hero:
-  pull: "leave"
-  label: "Change when you leave"
-  alt: "The profile of a mountain bike ride at Koli with the day’s weather over it: clouds, rain, wind and finally the evening sun as the departure time moves."
-  note: "The route is at Koli in Finland, and the weather is a made-up example."
+film:
+  alt: "The Bernese Alps in Polku’s 3D view, with one route by kayak, bike and foot. Slanted bands show the same mountains on five maps: the trail map, the night map, an aerial photo, the winter map and slope angles."
+  play: "Play the flight"
+  pause: "Pause the flight"
+  open: "/?v=1&r=scb%7CGgjro%40fgCbkLnoQsoAju%40kmIksFgvM&m=waaa&a=hike&s=pgmh"
+  openWords: "Open this route on the map"
+  credit: "Esri, Vantor, Earthstar Geographics · Mapterhorn"
+  maps:
+    - name: "Aerial photo"
+      at: 3.9
+    - name: "Winter map"
+      at: 7.3
+    - name: "Slope angle"
+      at: 10.7
+    - name: "Trail map"
+      at: 14.1
+    - name: "Night map"
+      at: 17.5
 counts:
   heading: "Polku in numbers"
   lede: "Polku works all over the world, and its trail map is at its most detailed in Finland, Sweden, Norway and Estonia, the countries whose map data comes from Polku itself."

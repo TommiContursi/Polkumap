@@ -4,15 +4,28 @@ description: "Suunnittele lenkki, vaellus tai melontaretki maksuttomalla kartall
 translationKey: "front"
 layout: "front"
 h1: "Yksi kartta kaikkeen ulkoiluun"
-lede: "Polku on maksuton ulkoilukartta ja reittisuunnittelija, joka laskee, milloin olet missäkin kohdassa reittiä, ja näyttää, millaisessa säässä silloin kuljet. Kun siirrät lähtöaikaa, näet heti, ehtisitkö ennen sadetta ja tuleeko matkalla pimeä. Se toimii puhelimen ja tietokoneen selaimessa, eikä käyttäjätiliä tarvita."
+lede: "Polku on maksuton ulkoilukartta ja reittisuunnittelija. Kuvan reitti kulkee Bernin Alpeilla ensin meloen pitkin Brienzinjärveä, sitten pyörällä ylös laaksoa ja lopulta jalan Eigerin juurelta alas Grindelwaldiin, ja samaa retkeä voi katsoa millä tahansa Polun kartalla. Polku toimii puhelimen ja tietokoneen selaimessa, eikä käyttäjätiliä tarvita."
 seeFeatures: "Katso kaikki ominaisuudet"
 catalogPage: "/ominaisuudet"
 more: "Lue lisää"
-hero:
-  pull: "leave"
-  label: "Siirrä lähtöaikaa"
-  alt: "Maastopyörälenkin korkeusprofiili Kolilla ja sen yllä päivän sää: pilvet, sade, tuuli ja lopulta ilta-aurinko, kun lähtöaika siirtyy."
-  note: "Reitti kulkee Kolilla, ja sää on keksitty esimerkki."
+film:
+  alt: "Bernin Alpit Polun 3D-näkymässä ja yksi reitti, joka kuljetaan meloen, pyörällä ja jalan. Vinot kaistat näyttävät samat vuoret viidellä kartalla: polkukartalla, yökartalla, ilmakuvassa, talvikartalla ja rinteiden jyrkkyyskartalla."
+  play: "Käynnistä lento"
+  pause: "Pysäytä lento"
+  open: "/?v=1&r=scb%7CGgjro%40fgCbkLnoQsoAju%40kmIksFgvM&m=waaa&a=hike&s=pgmh"
+  openWords: "Avaa tämä reitti kartalla"
+  credit: "Esri, Vantor, Earthstar Geographics · Mapterhorn"
+  maps:
+    - name: "Ilmakuva"
+      at: 3.9
+    - name: "Talvikartta"
+      at: 7.3
+    - name: "Rinteiden jyrkkyys"
+      at: 10.7
+    - name: "Polkukartta"
+      at: 14.1
+    - name: "Yökartta"
+      at: 17.5
 counts:
   heading: "Polku numeroina"
   lede: "Polku toimii kaikkialla maailmassa. Tarkimmin polut näkyvät Suomessa, Ruotsissa, Norjassa ja Virossa, joiden kartta-aineiston Polku jakaa itse."

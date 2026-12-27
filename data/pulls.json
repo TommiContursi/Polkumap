@@ -1,4 +1,30 @@
 {
+ "loops": {
+  "views": [
+   "wide",
+   "tall"
+  ],
+  "says": [
+   "10 km",
+   "12 km",
+   "14 km",
+   "16 km",
+   "18 km",
+   "20 km",
+   "22 km",
+   "24 km",
+   "26 km",
+   "28 km",
+   "30 km",
+   "32 km",
+   "34 km",
+   "36 km"
+  ],
+  "still": 7,
+  "from": 0,
+  "to": 13,
+  "blend": true
+ },
  "leave": {
   "fi": [
    "06:30",

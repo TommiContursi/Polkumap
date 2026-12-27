@@ -18,6 +18,14 @@ These days quite a few services let you draw a route on a map, and many of them 
 
 I'll start with the things that I think make Polku worth trying. The rest is further down, in [all features by topic](#all-features-by-topic). I've written about where Polku came from and why it's free on [the About page](/en/about/). This page was updated on 2026-12-27, and anything newer is in [What's new](/en/changelog/).
 
+## Three good loops, wherever you start
+
+Drawing a good loop somewhere you don't know is tricky, because a map doesn't really tell you which trails are worth joining up. All Polku needs is a start and how far or how long you want to go. It reads every road and trail around the start, tries hundreds of loops on your device, sometimes thousands, and shows you three good ones that aren't just versions of each other. For mountain biking and trail running it looks for as much trail as it can find, for a gravel bike dirt roads and for a road bike tarmac. The loops don't normally go down dead ends, and at most a quarter of the way is on ground you've already covered. On a bike you can also ask for a loop that starts into the wind, so that it helps you home. They're put together from the roads and trails in OpenStreetMap, so a trail that's missing from there can't turn up in them.
+
+You can see which one has the most forest, which is the flattest and which spends the most time by the water. Press **Compare**, and you have their profiles side by side on the same scale. If one of them is almost right, take hold of its letter on the map and pull the route to where you'd rather go. The distance, time and climbing are worked out again straight away, and if the change wasn't such a good idea, you can undo it.
+
+{{< shot src="roundtrip.webp" alt="Three suggested mountain bike loops on Polku's map. The list beside them has the length, time, climbing and a small profile of each." >}}
+
 ## What if I didn't leave until two?
 
 A weather forecast usually tells you about one place. That isn't quite enough on a bike, because in three hours I could be fifty kilometres away and heading in a completely different direction. So Polku first works out when you'll be at each part of the route, and then looks up the forecast for that place at that time. It also calculates how much the wind slows you down or helps you along. With a headwind you'll get there later, and by then the weather has moved on too, so Polku checks the forecast once more with the new times.
@@ -45,10 +53,6 @@ The route goes round mapped rocks and shoals, and in Finland, if the way round i
 ## Two hours to spare and no plan
 
 Sometimes you just feel like going out but don't have anywhere in particular in mind. **How far can I go?** lights up all the roads and trails you can get to and back from in the time you've got. Give yourself longer and the light spreads further along the trails. Polku takes every hill and surface into account, and your own speed, so a lean-to on the far side of a bog can stay dark even if it's very close as the crow flies. Tap a lit trail and Polku makes you a route there.
-
-You can also ask Polku for ready-made suggestions. Say how far or how long you want to go, and it tries hundreds of loops on your device, sometimes thousands, and shows you three good ones that aren't just versions of each other. They're put together from the roads and trails in OpenStreetMap, so a trail that's missing from there can't turn up in them. You can see which one has the most forest, which is the flattest and which spends the most time by the water. Press **Compare**, and you have their profiles side by side on the same scale. If one of them is almost right, take hold of its letter on the map and pull the route to where you'd rather go. The distance, time and climbing are worked out again straight away, and if the change wasn't such a good idea, you can undo it.
-
-{{< shot src="roundtrip.webp" alt="Three suggested mountain bike loops on Polku's map. The list beside them has the length, time, climbing and a small profile of each." >}}
 
 ## Could I ride up that?
 

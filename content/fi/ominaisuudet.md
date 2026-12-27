@@ -18,6 +18,14 @@ Reitin saa nykyään piirrettyä kartalle aika monessa palvelussa, ja OpenStreet
 
 Kerron ensin niistä asioista, joiden takia Polkua kannattaa mielestäni kokeilla. Niiden jälkeen tulevat [kaikki ominaisuudet aiheittain](#kaikki-ominaisuudet-aiheittain). Polun taustasta ja siitä, miksi se on maksuton, olen kirjoittanut sivulla [Tietoa Polusta](/fi/tietoa/). Tämä sivu on päivitetty 2026-12-27, ja uudemmat muutokset ovat [muutoslokissa (englanniksi)](/en/changelog/).
 
+## Kolme hyvää lenkkiä mistä tahansa
+
+Hyvän lenkin piirtäminen vieraassa paikassa on hankalaa, koska kartasta ei oikein näe, mitkä polut kannattaisi yhdistää toisiinsa. Polulle riittää lähtöpaikka ja tieto siitä, kuinka pitkälle tai kauanko haluat kulkea. Se lukee kaikki tiet ja polut lähtöpaikan ympäriltä, kokeilee laitteellasi satoja, joskus tuhansia lenkkejä ja näyttää niistä kolme, jotka ovat hyviä ja oikeasti erilaisia keskenään. Maastopyörälle ja polkujuoksuun se etsii mahdollisimman paljon polkua, gravelille hiekkatietä ja maantiepyörälle asfalttia. Lenkki ei yleensä käy umpikujissa, ja samaa tietä tullaan takaisin enintään neljännes matkasta. Pyörällä voit myös pyytää lenkin, joka alkaa vastatuuleen, niin tuuli auttaa kotimatkalla. Lenkit kootaan OpenStreetMapin teistä ja poluista, joten sieltä puuttuva polku ei voi päätyä ehdotuksiin.
+
+Ehdotuksista näet, missä on eniten metsää, mikä on tasaisin ja missä kuljetaan eniten rantaa pitkin. Kun painat **Vertaa**, niiden profiilit ovat rinnakkain samassa mittakaavassa. Jos jokin niistä on melkein hyvä, tartu kartalla sen kirjaimeen ja vedä reitti kulkemaan sieltä, mistä haluat. Matka, aika ja nousumetrit lasketaan saman tien uudestaan, ja jos muutos ei ollutkaan hyvä, sen voi perua.
+
+{{< shot src="roundtrip.webp" alt="Kolme ehdotettua maastopyörälenkkiä Polun kartalla. Vieressä olevassa listassa on jokaisen pituus, aika, nousumetrit ja pieni profiili." >}}
+
 ## Entä jos lähtisinkin vasta kahdelta?
 
 Sääennuste kertoo yleensä yhden paikan sään. Pyöräillessä se ei oikein riitä, koska kolmen tunnin päästä voin olla jo viidenkymmenen kilometrin päässä ja matkalla aivan toiseen suuntaan. Siksi Polku laskee ensin, milloin olet missäkin kohdassa reittiä, ja katsoo sitten sen paikan ja kellonajan ennusteen. Samalla se laskee, paljonko tuuli hidastaa tai auttaa. Vastatuulessa olet perillä myöhemmin, ja silloin sääkin on ehtinyt muuttua, joten Polku katsoo ennusteen vielä uudestaan uusilla ajoilla.
@@ -45,10 +53,6 @@ Reitti kiertää kartoitettuja kiviä ja matalikoita, ja Suomessa se väistää 
 ## Kaksi tuntia aikaa eikä mitään suunnitelmaa
 
 Joskus tekee mieli lähteä ulos, mutta mitään tiettyä paikkaa ei ole mielessä. **Kuinka pitkälle pääsen?** näyttää kartalla valaistuina kaikki ne tiet ja polut, joilla ehdit käydä valitsemassasi ajassa ja palata vielä takaisin. Kun annat itsellesi enemmän aikaa, valo leviää polkuja pitkin kauemmas. Polku laskee mukaan jokaisen mäen ja pinnan sekä oman vauhtisi, joten suon toisella puolella oleva laavu voi jäädä pimeään, vaikka se olisi linnuntietä aivan lähellä. Kun napautat valaistua polkua, Polku tekee sinne reitin.
-
-Voit myös pyytää Polulta valmiita ehdotuksia. Kerro ensin, kuinka pitkälle tai kauanko haluat kulkea. Polku kokeilee laitteellasi satoja, joskus tuhansia lenkkejä ja näyttää niistä kolme, jotka ovat hyviä ja oikeasti erilaisia keskenään. Lenkit kootaan OpenStreetMapin teistä ja poluista, joten sieltä puuttuva polku ei voi päätyä ehdotuksiin. Näet, missä niistä on eniten metsää, mikä on tasaisin ja missä kuljetaan eniten rantaa pitkin. Kun painat **Vertaa**, niiden profiilit ovat rinnakkain samassa mittakaavassa. Jos jokin niistä on melkein hyvä, tartu kartalla sen kirjaimeen ja vedä reitti kulkemaan sieltä, mistä haluat. Matka, aika ja nousumetrit lasketaan saman tien uudestaan, ja jos muutos ei ollutkaan hyvä, sen voi perua.
-
-{{< shot src="roundtrip.webp" alt="Kolme ehdotettua maastopyörälenkkiä Polun kartalla. Vieressä olevassa listassa on jokaisen pituus, aika, nousumetrit ja pieni profiili." >}}
 
 ## Pääseekö tuon mäen ylös polkemalla?
 
