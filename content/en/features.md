@@ -4,19 +4,15 @@ description: "Explore all Polku features: terrain and nautical maps, multisport 
 translationKey: "features"
 layout: "features"
 kind: "Features"
-h1: "What you can do with Polku"
-lede: "What could you do if detailed map data, fast route planning, weather forecasts, waterways and your own activity history were all part of the same app? Polku is a free worldwide outdoor map and route planner built around those combinations."
+h1: "Polku features"
+lede: "A free worldwide outdoor map and route planner. Official topographic maps, sport-specific routing, a round-trip generator, detailed elevation profiles, route weather, depth charts, warnings, activity history and offline maps all work together."
 hero:
   shot: "weather.webp"
   alt: "A gravel ride from Savonlinna to Punkaharju on Polku’s map. The weather card has the day as one picture over the route’s hills, with the clouds, the wind and a shower at the times you’d be there."
 topicsLabel: "Topics"
-topics: [weather, planning, following, maps, alerts, water, suggestions, transport, offline, places, winter, files, light]
+topics: [maps, planning, suggestions, weather, water, alerts, offline, transport, following, places, winter, files, light]
 end: "Plan your first route"
 ---
-
-Some of the most interesting things you can do with Polku come from combining rather different kinds of data. Your activity history can help work out which trails to try next. A headwind changes your pace, which changes when you arrive and therefore which part of the forecast applies. An island changes the waves you'll encounter on a lake. These are the kinds of details that become particularly interesting once you can actually play with them on a map.
-
-Here are some examples of how Polku's features work together, followed by [all features by topic](#all-features-by-topic) if you're looking for something specific. Polku is evolving quite quickly, so this page, updated on 2026-12-27, may not cover the very latest additions. You'll find those in [What's new](/en/changelog/). There's more about how Polku started and why it's free on [the About page](/en/about/).
 
 ## Three of the best routes, wherever you start {#three-good-loops-wherever-you-start}
 
@@ -62,7 +58,7 @@ In Finland the map also has trails that are in the National Land Survey's data b
 
 {{< shot src="uphill.webp" alt="Trails on a forest hill in 3D on Polku's map, coloured by how hard they are to climb on a bike." >}}
 
-## A map you can just look at
+## Worldwide weather, terrain shadows and light pollution {#a-map-you-can-just-look-at}
 
 You could quite happily spend some time exploring Polku's map even if you aren't planning to go anywhere. Turn on the rain in **Weather**, drag the time forward and showers cross the map. Turn on the clouds instead and you can see roughly where the sun will be out, and when. You can look {timeline_h} hours ahead, and the forecast is at its most detailed in Finland, Scandinavia and the Baltic countries. The sea and the lakes have waves that follow the forecast, the water is calmer in the lee of the islands, and the rivers flow in the same direction as the real ones. The map can also show the shadows of hills, trees and buildings. They move as you drag the time too, so you'll know before you leave home whether the lean-to gets any sun tomorrow evening.
 
@@ -100,4 +96,3 @@ When you drag a route on the map, it's redrawn as your finger moves. This was me
 
 The speed is useful for more than dragging. When one route takes only a moment, you can calculate hundreds or thousands of them, and that's what many of the things on this page rely on. And since the calculating can be done on your own device, you can get a new route even in a forest with no signal, as long as you've saved the area beforehand. On [the routing page](/en/routing/) you can watch a recorded measurement of how Polku's routing and BRouter keep up with the same drag, and then open that route in Polku and drag it yourself.
 
-## All features by topic

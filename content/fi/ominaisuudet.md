@@ -4,21 +4,17 @@ description: "Tutustu Polun kaikkiin ominaisuuksiin: maasto- ja merikartat, moni
 translationKey: "features"
 layout: "features"
 kind: "Ominaisuudet"
-h1: "Mitä Polku osaa"
-lede: "Mitä kaikkea voisi tehdä, kun yhdistää samassa palvelussa kartta-aineistot, erittäin nopean reitityksen, sääennusteet, vesistöt ja oman liikuntahistorian? Polku on maksuton maailmanlaajuinen ulkoilukartta ja reittisuunnittelija, jossa näitä asioita käytetään yhdessä."
+h1: "Polun ominaisuudet"
+lede: "Maksuton maailmanlaajuinen ulkoilukartta ja reittisuunnittelija. Viralliset maastokartat, lajikohtainen reititys, lenkkigeneraattori, tarkat korkeusprofiilit, reittikohtainen sää, syvyyskartat, varoitukset, oma liikuntahistoria ja offline-käyttö toimivat yhdessä samassa palvelussa."
 hero:
   shot: "weather.webp"
   alt: "Gravel-reitti Savonlinnasta Punkaharjulle Polun kartalla. Sääkortissa päivän sää näkyy yhtenä kuvana reitin mäkien päällä: pilvet, tuuli ja sadekuuro silloin, kun olet niiden kohdalla."
 topicsLabel: "Aiheet"
-topics: [weather, planning, following, maps, alerts, water, suggestions, transport, offline, places, winter, files, light]
+topics: [maps, planning, suggestions, weather, water, alerts, offline, transport, following, places, winter, files, light]
 end: "Suunnittele ensimmäinen reittisi"
 ---
 
-Polun mielenkiintoisimmat ominaisuudet syntyvät usein siitä, että aivan erilaista tietoa käytetään yhdessä. Liikuntahistoriastasi voi tehdä uusia reittiehdotuksia. Ennustetun tuulen vaikutus vauhtiisi muuttaa saapumisaikaa ja sitä kautta myös loppumatkan sääennustetta. Vesireitillä aallokkoa laskettaessa huomioidaan saarten suoja. Moni ominaisuus tulee aika eri tavalla ymmärrettäväksi, kun sitä pääsee kokeilemaan itse.
-
-Alla on ensin esimerkkejä siitä, miten Polun ominaisuudet toimivat yhdessä. Jos etsit jotakin tiettyä, voit siirtyä suoraan kohtaan [kaikki ominaisuudet aiheittain](#kaikki-ominaisuudet-aiheittain). Polku kehittyy vauhdilla, joten tämä 2026-12-27 päivitetty sivu ei välttämättä sisällä aivan uusimpia ominaisuuksia. Ne löytyvät [muutoslokista (englanniksi)](/en/changelog/). Polun taustasta ja siitä, miksi se on maksuton, voit lukea [Tietoa Polusta](/fi/tietoa/) -sivulta.
-
-## Kolme hyvää lenkkiä mistä tahansa
+## Polku etsii kolme parasta lenkkiä {#kolme-hyvää-lenkkiä-mistä-tahansa}
 
 Polun lenkkigeneraattorissa on aika paljon muutakin kuin reitin etsiminen takaisin lähtöpaikkaan. Maalla Polku laskee omalla laitteellasi satoja tai tuhansia eri reittivaihtoehtoja, pisteyttää ne toiveidesi perusteella ja valitsee kolme parasta, keskenään riittävän erilaista reittiä. Pisteytyksessä huomioidaan esimerkiksi haluttu pituus tai kesto, suunta, toistuvat reittiosuudet, varoitukset, kantotaipaleet sekä kullekin lajille sopiva maasto. Maastopyöräilyssä ja polkujuoksussa suositaan polkuja, vaelluksessa myös metsäautoteitä ja gravelilla päällystämättömiä teitä. Maantiepyörällä taas suositaan päällystettyä tietä. Pyörällä voit pyytää lenkin, joka alkaa vastatuuleen, ja lenkin voi myös ohjata jonkin kiinnostavan paikan kautta. Jos sopivia vaihtoehtoja löytyy, Polku välttää umpikujia, pyrkii pysymään tavoitepituudessa ja rajoittaa saman reittiosuuden kulkemisen enintään neljännekseen reitistä. Reitit perustuvat OpenStreetMapin tie- ja polkuverkostoon.
 
@@ -62,7 +58,7 @@ Suomessa kartalla on lisäksi polkuja, jotka löytyvät Maanmittauslaitoksen ain
 
 {{< shot src="uphill.webp" alt="Metsäisen mäen polut 3D:nä Polun kartalla, värit kertovat ylämäen vaikeuden pyörällä." >}}
 
-## Kartta, jota voi jäädä katselemaan
+## Maailmanlaajuinen sääkartta, auringon sijainti ja valosaaste {#kartta-jota-voi-jäädä-katselemaan}
 
 Polun karttaa saattaa hyvinkin jäädä tutkimaan, vaikkei olisi suunnittelemassa mitään retkeä. Kun avaat **Sään**, valitset sateen ja siirrät aikaa eteenpäin, sadekuurot kulkevat kartan yli. Jos valitset sateen sijaan pilvet, näet suunnilleen, missä päin aurinko paistaa ja milloin. Kartalla ennustetta voi katsoa {timeline_h} tuntia eteenpäin, ja tarkin se on Suomessa, Skandinaviassa ja Baltiassa. Meri ja järvet aaltoilevat ennusteen mukaan, saarten suojassa vesi on tyynempää, ja joet virtaavat samaan suuntaan kuin oikeastikin. Kartalle saa myös mäkien, puiden ja talojen varjot, jotka liikkuvat saman ajan mukana, joten jo kotona näkee, osuuko huomisen ilta-aurinko laavulle.
 
@@ -100,4 +96,3 @@ Kun vedät reittiä kartalla, se piirtyy uudestaan sitä mukaa kuin sormesi liik
 
 Nopeudesta on hyötyä muuhunkin kuin reitin vetämiseen. Kun yhden reitin laskeminen vie vain hetken, niitä voi laskea satoja tai tuhansia, ja siihen moni tämän sivun asioista perustuu. Koska laskenta onnistuu myös omalla laitteella, uuden reitin saa metsässäkin, jossa ei ole kenttää, kunhan alue on tallennettu etukäteen. [Reitityksestä kertovalla sivulla](/fi/reititys/) voit katsoa tallennetusta mittauksesta, miten Polun reititys ja BRouter pysyvät mukana, kun samaa reittiä vedetään, ja avata sitten reitin Polkuun ja vetää sitä itse.
 
-## Kaikki ominaisuudet aiheittain

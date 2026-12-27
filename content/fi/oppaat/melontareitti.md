@@ -6,7 +6,7 @@ layout: "guide"
 open: "/?sport=paddle#13/60.155/24.97"
 kind: "Melonta"
 h1: "Suunnittele melontareitti"
-lede: "Polku vetää reitin vesitse, vie sinut laivaväylien yli suoraan ja etsii tunnit, jolloin tuuli on suopein."
+lede: "Suunnittele kajakki-, kanootti- tai SUP-retki kartalla. Tutki väylien ylityksiä, tuulta, aallokkoa ja sitä, miten lähtöajan muuttaminen vaikuttaa koko retken olosuhteisiin."
 hero:
   shot: "water.webp"
   alt: "Melontareitti Polun kartalla Kaivopuistosta Suomenlinnaan, suoraan saarten välisen väylän yli."
@@ -16,7 +16,7 @@ steps:
   items:
     - shot: "vesi-kartta.webp"
       name: "Piirrä reitti rannasta alkaen"
-      line: "Valitse lajin valikosta aluksesi, **Merikajakki**, **Kanootti** tai **SUP**, ja paina **Piirrä reitti**. Napauta vettä lähtörannan edustalla ja sitten paikkaa, johon olet menossa. Reitti kiertää saaret, niemet, kaislikot, kivet ja matalikot ja vie patojen ja koskien ohi maitse."
+      line: "Valitse lajin valikosta aluksesi, **Merikajakki**, **Kanootti** tai **SUP**, ja paina **Piirrä reitti**. Napauta vettä lähtörannan edustalla ja sitten paikkaa, johon olet menossa. Reitti kulkee vesitse ja etsii kantotaipaleet patojen ja koskien ohi. Polku huomioi kartoitettuja kiviä ja matalikoita alueilla, joilla aineistoa on saatavilla."
       items:
         - "Jos osut paikan kuvakkeeseen, sen kortti aukeaa: paina siitä **Aloita reitti tästä** tai **Lisää reittiin**"
         - "Vedä viivaa mistä tahansa, niin reitti etsii uuden tien"

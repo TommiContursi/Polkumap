@@ -4,7 +4,9 @@ description: "Free worldwide outdoor maps, national topographic maps, cycling, h
 translationKey: "front"
 layout: "front"
 h1: "One map for everything outdoors"
-lede: "Polku brings together detailed trail maps, countries’ official topographic maps, nautical charts and a route planner for cycling, hiking, running and paddling. You can plan a trip of several days and several sports, look for trails you’ve never been on, and see before you leave what weather and terrain you’ll have. It’s free, it runs in your browser anywhere in the world, and you don’t need an account."
+lede: "Polku is a free outdoor map and route planner for walking, cycling, hiking, running and paddling. Explore trail maps, official topographic maps, nautical charts and depth contours. Check the weather along your route and save maps offline. It works worldwide in your browser, with no account required."
+whyLink: "Why is Polku free?"
+questions: "Questions about route planning"
 seeFeatures: "See all features"
 catalogPage: "/features"
 more: "Read more"
@@ -13,7 +15,7 @@ film:
   play: "Play the flight"
   pause: "Pause the flight"
   open: "/?v=1&r=scb%7CGgjro%40fgCbkLnoQsoAju%40kmIksFgvM&m=waaa&a=hike&s=pgmh"
-  openWords: "Open this route on the map"
+  openWords: "Open the example route in Polku"
   credit: "Esri, Vantor, Earthstar Geographics · Mapterhorn"
   maps:
     - name: "Aerial photo"
@@ -27,14 +29,15 @@ film:
     - name: "Night map"
       at: 17.5
 trip:
-  heading: "One trip, and what Polku knows about it"
-  lede: "This is the route in the film at the top of the page, {trip_km} kilometres and {trip_up} metres of climbing from Iseltwald to Grindelwald. If you leave at eight in the morning, this is how the day goes."
+  heading: "A sample route through the Swiss Alps"
+  lede: "This example was planned in Polku from Iseltwald to Grindelwald. Imagine organising a relay with friends. One person paddles across the lake, two others ride the gravel and mountain bike legs, and the last person hikes to the finish. The route covers {trip_km} km with {trip_up} metres of ascent. Here’s how Polku works out the timings for an eight o’clock start."
+  openWords: "Try the route in Polku"
   up: "up"
-  note: "The route, the climbs and the places are real, but the weather was made up for the example. Polku doesn’t have Switzerland’s official weather warnings, and it says so on the route."
+  note: "This example uses simulated weather. Polku calculated the distances, climbing, travel times and the effect of the weather. Official Swiss weather warnings are unavailable."
   alt: "The whole trip on Polku’s 3D map: a blue line by kayak along Lake Brienz, and from there a red one up the Lauterbrunnen valley, over Kleine Scheidegg and down to Grindelwald."
 world:
-  heading: "Many maps in one"
-  lede: "There’s a huge amount of useful information for people who spend time outdoors, but it’s scattered across different services. Polku brings a lot of it together on one map, and uses much of that when you plan a route too."
+  heading: "Topographic maps, nautical charts and more"
+  lede: "Planning a hike in Switzerland? See the official topographic map, marked trails and reported closures together. In Norway, you can even check which train could take you back to your starting area after the hike."
   note: "The pictures are all from Polku. Press 3D on the map, and the hills rise like this."
   credit: "Kartverket · GSI · © swisstopo, Suisse Rando · © FEDRO, SwitzerlandMobility · © FOEN · USGS The National Map · USGS PAD-US · U.S. Geological Survey · NOAA National Weather Service · National Interagency Fire Center · Government of Ontario · Entur · EAWS · Open-Meteo"
 ways:
@@ -43,14 +46,16 @@ ways:
   more: "You can plan ordinary bike rides, walks, runs and swims in Polku too."
 why:
   page: "/about"
-  heading: "Why I made Polku"
+  heading: "Why I built Polku and made it free"
   text:
-    - "Over the years I’ve used a number of excellent services to plan my trips, including Trailmap, Strava, Komoot, Windy.app, Orca and the maps of the National Land Survey of Finland. Each has its strengths, but I often ended up using several of them to plan a single trip."
-    - "When paddling, I wanted to see the route, the depths and the fairways on the same map, and find out which way the wind would be blowing by the time I reached open water. I also began wondering why I couldn’t plan a trip lasting several days, involving several different sports, on the very same map."
-  link: "Read how Polku came about"
+    - "I originally set out to make myself a slightly better trail map for mountain biking. As you may have gathered from the length of this page, things got a little out of hand."
+    - "Over the years I've used Trailmap, Strava, Komoot, Windy.app and Orca, among others. I often ended up using several of them to plan a single trip. When paddling, for instance, I wanted to see the depths and fairways on the same map as the wind forecast for the time I'd be crossing open water. What would change if I went round the other side of the island or set off a couple of hours later?"
+    - "When I started contributing to OpenStreetMap, entire neighbourhoods were still missing from the map of Espoo, Finland. I'd go out on my mountain bike and draw in the trails afterwards using my GPS recordings. What I particularly liked was that once I'd done the work, anyone could benefit from it."
+    - "I think of Polku in much the same way. I develop it in my spare time and pay for the servers, domain names and other costs myself. I've happily paid for quite a few mapping services over the years, but I'd hate for someone's ability to take a map into the backcountry without a signal to depend on whether they could afford a subscription. That's one of the reasons offline maps and route planning are free in Polku."
+  link: "More about me and the story behind Polku"
 rest:
   heading: "Explore all of Polku’s features"
 privacy:
-  heading: "Free, and no account needed"
-  lede: "The routes and settings you save stay on your own device."
+  heading: "Plan your own route"
+  lede: "Pick a starting point and tell Polku how much time you have. See where you could go from your own front door. It’s free, and you don’t need an account."
 ---

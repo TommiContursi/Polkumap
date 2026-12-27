@@ -306,7 +306,7 @@
       }
       const take = () => { mine = true; win.cancelAnimationFrame(run); load(); };
       function play() {
-        if (mine || !seen || still.matches || !frames?.every((im) => im.is)) return;
+        if (box.classList.contains("pull-leave") || mine || !seen || still.matches || !frames?.every((im) => im.is)) return;
         mine = true;
         const t0 = win.performance.now(), ms = 4500;
         const step = (now) => { const q = Math.min(1, (now - t0) / ms); show(o.from + (o.to - o.from) * (0.5 - Math.cos(Math.PI * q) / 2)); if (q < 1) run = win.requestAnimationFrame(step); };

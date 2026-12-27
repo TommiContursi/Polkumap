@@ -8,7 +8,9 @@ h1: "About Polku"
 lede: "Polku is a free outdoor map and multi-sport route planner that brings detailed maps, weather forecasts and trip planning together. It works worldwide in your browser, with nothing to install and no account."
 ---
 
-I'm [Tommi Contursi](https://github.com/TommiContursi), and [Polku](/) is my independent project, bringing together quite a few of my interests: the outdoors, maps, technology, graphic design and building new things. The original idea was to make a better trail map for myself, but it grew into something considerably more ambitious rather quickly.
+I'm [Tommi Contursi](https://github.com/TommiContursi), and [Polku](https://polkumap.com/) is my independent project, bringing together quite a few of my interests: the outdoors, maps, technology, graphic design and building new things. The original idea was to make a better trail map for myself, but it grew into something considerably more ambitious rather quickly.
+
+Although Polku started in Finland, I wanted to build a map that I could use anywhere. Today it includes official topographic maps for countries such as Switzerland, France and the United States, international depth data, and worldwide routing and weather forecasts. The [features page](/en/features/) gives a much more detailed overview of what Polku can do.
 
 ## How it all started
 
@@ -40,9 +42,9 @@ Polku currently takes up practically all my spare time. Fortunately, it's a proj
 
 ## What can you do with one map?
 
-Imagine cycling to the shore of a lake, paddling around the islands, spending the night on one of them and going for a run the following morning before continuing your trip. [In Polku you can plan the entire trip together](/?v=1&r=wxdnJwdzvCvhAf%40~f%40onE~H%7BfA&m=awa&s=mpu&a=mtb). Each leg can have its own sport, route style and speed, and you can include stops, changeovers and overnight stays. Polku works out when you're likely to reach each place, helps you find somewhere to spend the night and shows the weather forecast along the way.
+Imagine cycling to the shore of a lake, paddling around the islands, spending the night on one of them and going for a run the following morning before continuing your trip. [In Polku you can plan the entire trip together](https://polkumap.com/?v=1&r=wxdnJwdzvCvhAf%40~f%40onE~H%7BfA&m=awa&s=mpu&a=mtb). Each leg can have its own sport, route style and speed, and you can include stops, changeovers and overnight stays. Polku works out when you're likely to reach each place, helps you find somewhere to spend the night and shows the weather forecast along the way.
 
-One of the things I'm particularly excited about is combining route planning with the weather. [Polku](/?v=1&r=kfjvJkgbpCb%60%40juEfaAfcEzJfh%40&m=awa&a=gravel&s=gpu) looks at the forecast for when you're actually expected to reach each point along your route, and the wind can in turn affect your estimated speed. You can compare departure times to see when you'd encounter the least rain, headwind, waves or other unfavourable conditions for your particular sport. You can also plan around when you'd like to arrive, or find out how much of your trip would take place after dark.
+One of the things I'm particularly excited about is combining route planning with the weather. [Polku](https://polkumap.com/?v=1&r=kfjvJkgbpCb%60%40juEfaAfcEzJfh%40&m=awa&a=gravel&s=gpu) looks at the forecast for when you're actually expected to reach each point along your route, and the wind can in turn affect your estimated speed. You can compare departure times to see when you'd encounter the least rain, headwind, waves or other unfavourable conditions for your particular sport. You can also plan around when you'd like to arrive, or find out how much of your trip would take place after dark.
 
 I've developed a separate routing engine for travelling on water, which takes into account exposure to wind, estimated waves, depths, obstacles, fairways, reeds and rapids where the relevant data is available. [You can adjust the routing to your craft and preferences](/en/guides/paddling-route/), and the route can also include carries over land. When paddling it often makes sense to stay close to the shore or take advantage of the shelter provided by islands, so water routing presents quite a few interesting problems to solve. Use official nautical charts and assess the actual conditions on the water before setting out.
 
@@ -54,7 +56,7 @@ You can save planned routes on your device or share them with a link. For a watc
 
 ## A map that's interesting to explore
 
-I want Polku's map to be interesting to use even when you're not planning a particular trip. You can explore detailed topographic maps, aerial imagery, contours at metre intervals, terrain gradients, different forest types, waterways, buildings and natural features. You can switch to a three-dimensional view and explore the Norwegian mountains, the fells around Kilpisjärvi or [the landscapes of Koli](/?sport=mtb#12.3/63.08/29.80/0/45) in a very different way from a traditional flat map.
+I want Polku's map to be interesting to use even when you're not planning a particular trip. You can explore detailed topographic maps, aerial imagery, contours at metre intervals, terrain gradients, different forest types, waterways, buildings and natural features. You can switch to a three-dimensional view and explore the Norwegian mountains, the fells around Kilpisjärvi or [the landscapes of Koli](https://polkumap.com/?sport=mtb#12.3/63.08/29.80/0/45) in a very different way from a traditional flat map.
 
 One particularly fun feature is calculating the position of the sun and the shadows it casts. You can see how the landscape is illuminated at different times of day and how hills, trees and buildings affect where the sunlight falls. It's useful for choosing a place to stop, planning photography or just exploring the map. After dark you can see which streets and trails are lit, and check sunrise and sunset times.
 
@@ -114,7 +116,7 @@ I'm interested in things like using your past trips to discover areas you haven'
 
 I want to develop offline use, navigation, three-dimensional maps, water sports, winter sports, mobile apps and integrations with Garmin, Strava and other outdoor services further. There's still a lot of interesting potential in water sports in particular, such as tides, currents, worldwide bathymetry and different weather models.
 
-[Polku already works worldwide](/). I've put particular effort into the availability, detail and performance of map data in Finland, Sweden, Norway and Estonia. Polku distributes geospatial datasets for those countries from its own servers, making the map faster and less dependent on outside services. Alongside worldwide datasets, Polku also draws on national and local sources, such as the National Land Survey's topographic map in Finland, [Kartverket's maps](https://www.kartverket.no/) in Norway and the official maps of many other countries.
+[Polku already works worldwide](https://polkumap.com/). I've put particular effort into the availability, detail and performance of map data in Finland, Sweden, Norway and Estonia. Polku distributes geospatial datasets for those countries from its own servers, making the map faster and less dependent on outside services. Alongside worldwide datasets, Polku also draws on national and local sources, such as the National Land Survey's topographic map in Finland, [Kartverket's maps](https://www.kartverket.no/) in Norway and the official maps of many other countries.
 
 One of the most interesting aspects of developing a worldwide mapping service is exploring what open datasets are available in different countries. I don't want to simply display the same global map everywhere if local sources can provide much more detailed and useful information. Terrain, conditions and ways of spending time outdoors vary enormously around the world. It's precisely these differences that make the development interesting.
 
@@ -134,6 +136,6 @@ I hope you enjoy using Polku outdoors as much as I enjoy building it.
 
 [GitHub](https://github.com/TommiContursi) · [LinkedIn](https://fi.linkedin.com/in/tommicontursi/) · [feedback@polkumap.com](mailto:feedback@polkumap.com)
 
-**[Explore Polku](/)**
+**[Explore Polku](https://polkumap.com/)**
 
 Found a problem or have an idea? [Send feedback]({{< relref "feedback" >}}).

@@ -168,6 +168,10 @@ test('an unknown sport or layer, a key twice or a view that isn\'t #zoom/lat/lon
   assert.deepEqual(rules(site({ '/about/index.html': { body: '<a href="/?sport=mtb#15/62.258/25.69/-30/60">x</a>' } })), []);
 });
 
+test('a link meant for the map that opens a front page instead (/fi/?…) fails entry', () => {
+  assert.ok(rules(site({ '/fi/index.html': { body: '<a href="/fi/?sport=mtb&amp;lang=fi">x</a>' } })).includes('entry'));
+});
+
 test('a sport page or a guide whose link into the map opens no sport (nor a shared route) fails entry', () => {
   assert.ok(rules(site({ '/about/index.html': { layout: 'sport' } })).includes('entry'));
   assert.ok(rules(site({ '/fi/index.html': { layout: 'guide' } })).includes('entry'));

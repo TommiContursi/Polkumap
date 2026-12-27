@@ -8,7 +8,9 @@ h1: "Tietoa Polusta"
 lede: "Polku on maksuton ulkoilukartta ja usean lajin reittisuunnittelija, joka yhdistää yksityiskohtaiset kartat, sääennusteet ja retkien suunnittelun. Se toimii selaimessa kaikkialla maailmassa ilman asennusta tai käyttäjätiliä."
 ---
 
-Olen [Tommi Contursi](https://github.com/TommiContursi), ja [Polku](/?lang=fi) on itsenäinen projektini, jossa yhdistyvät aika monet omista kiinnostuksenkohteistani: ulkoilu, kartat, teknologia, graafinen suunnittelu ja uusien asioiden rakentaminen. Alun perin ajatuksena oli tehdä itselleni parempi polkukartta, mutta aika nopeasti projektista kasvoi jotain huomattavasti kunnianhimoisempaa.
+Olen [Tommi Contursi](https://github.com/TommiContursi), ja [Polku](https://polkumap.com/?lang=fi) on itsenäinen projektini, jossa yhdistyvät aika monet omista kiinnostuksenkohteistani: ulkoilu, kartat, teknologia, graafinen suunnittelu ja uusien asioiden rakentaminen. Alun perin ajatuksena oli tehdä itselleni parempi polkukartta, mutta aika nopeasti projektista kasvoi jotain huomattavasti kunnianhimoisempaa.
+
+Vaikka Polun kehitys sai alkunsa Suomessa, tavoitteena on alusta asti ollut kartta, jota voisin käyttää missä tahansa. Nykyään Polussa on esimerkiksi Sveitsin, Ranskan ja Yhdysvaltain virallisia maastokarttoja, kansainvälisiä syvyysaineistoja sekä maailmanlaajuinen reititys ja sääennuste. [Ominaisuussivulle](/fi/ominaisuudet/) olen koonnut tarkemmin, mitä kaikkea Polku nykyään osaa.
 
 ## Mistä kaikki sai alkunsa?
 
@@ -34,15 +36,15 @@ Esimerkiksi Polun vesireitityksessä, eri aineistoista laskettavissa maasto-omin
 
 Uskon, että tekoälyagentit ovat jo nyt osa monen isonkin ohjelmistoyrityksen kehitystyötä ja niiden käyttö yleistyy nopeasti. Minulle tämä on ennen kaikkea mahdollisuus toteuttaa omalla ajallani sellaisia projekteja, joiden rakentaminen olisi aikaisemmin vaatinut aivan toisenlaiset resurssit.
 
-Polun ensimmäinen versio julkaistiin 2026-10-12. Jo 2026-10-14 reittisuunnittelussa pystyi yhdistämään eri lajeja ja suunnittelemaan useamman päivän retkiä taukoineen ja yöpymisineen. Ensimmäisten kahden kuukauden aikana olen rakentanut myös omaa paikkatietoinfrastruktuuria, kehittänyt vesireititystä, tuonut mukaan kansallisia kartta-aineistoja ja käyttänyt paljon aikaa olemassa olevien ominaisuuksien nopeuttamiseen ja testaamiseen. Kehitystä voi seurata [Polun muutoslokista](/en/changelog/).
+Polun ensimmäinen versio julkaistiin 2026-10-12. Jo 2026-10-14 reittisuunnittelussa pystyi yhdistämään eri lajeja ja suunnittelemaan useamman päivän retkiä taukoineen ja yöpymisineen. Ensimmäisten kahden kuukauden aikana olen rakentanut myös omaa paikkatietoinfrastruktuuria, kehittänyt vesireititystä, tuonut mukaan kansallisia kartta-aineistoja ja käyttänyt paljon aikaa olemassa olevien ominaisuuksien nopeuttamiseen ja testaamiseen. Kehitystä voi seurata [Polun muutoslokista](/fi/muutosloki/).
 
 Polkuun kuluukin tällä hetkellä käytännössä kaikki vapaa-aikani. Onneksi kyseessä on projekti, jonka kehittämisestä nautin valtavasti. Aina kun jokin mielenkiintoinen asia saadaan toimimaan, mieleen tulee yleensä monta uutta asiaa, joita sen avulla voisi tehdä.
 
 ## Mitä kaikkea yhdellä kartalla voi tehdä?
 
-Kuvitellaan esimerkiksi retki, jonka aikana pyöräilet järven rantaan, melot saaristossa, yövyt saaressa ja käyt seuraavana aamuna juoksemassa ennen matkan jatkamista. [Polussa voit suunnitella koko retken yhtenä kokonaisuutena](/?v=1&r=wxdnJwdzvCvhAf%40~f%40onE~H%7BfA&m=awa&s=mpu&a=mtb&lang=fi). Jokaisella osuudella voi olla oma lajinsa, reititysasetuksensa ja etenemisvauhtinsa, ja suunnitelmaan voi sisällyttää taukoja, lajien vaihtoja ja yöpymisiä. Polku laskee, milloin olet arviolta missäkin kohdassa, auttaa löytämään sopivia yöpymispaikkoja ja näyttää sääennusteen koko matkan varrelle.
+Kuvitellaan esimerkiksi retki, jonka aikana pyöräilet järven rantaan, melot saaristossa, yövyt saaressa ja käyt seuraavana aamuna juoksemassa ennen matkan jatkamista. [Polussa voit suunnitella koko retken yhtenä kokonaisuutena](https://polkumap.com/?v=1&r=wxdnJwdzvCvhAf%40~f%40onE~H%7BfA&m=awa&s=mpu&a=mtb&lang=fi). Jokaisella osuudella voi olla oma lajinsa, reititysasetuksensa ja etenemisvauhtinsa, ja suunnitelmaan voi sisällyttää taukoja, lajien vaihtoja ja yöpymisiä. Polku laskee, milloin olet arviolta missäkin kohdassa, auttaa löytämään sopivia yöpymispaikkoja ja näyttää sääennusteen koko matkan varrelle.
 
-Yksi Polun ominaisuuksista, josta olen itse erityisen innoissani, on reittisuunnittelun ja sään yhdistäminen. [Polussa sääennuste huomioi sen, milloin olet arviolta missäkin kohdassa reittiä](/?v=1&r=kfjvJkgbpCb%60%40juEfaAfcEzJfh%40&m=awa&a=gravel&s=gpu&lang=fi), ja esimerkiksi tuuli voi puolestaan vaikuttaa arvioituun etenemisvauhtiisi. Voit vertailla eri lähtöaikoja ja tarkastella, milloin reitillä olisi vähiten sadetta, vastatuulta, aallokkoa tai muita juuri kyseisen lajin kannalta epäsuotuisia olosuhteita. Voit myös suunnitella retken haluamasi saapumisajan perusteella tai tarkastella, kuinka suuri osa matkasta ajoittuu pimeään.
+Yksi Polun ominaisuuksista, josta olen itse erityisen innoissani, on reittisuunnittelun ja sään yhdistäminen. [Polussa sääennuste huomioi sen, milloin olet arviolta missäkin kohdassa reittiä](https://polkumap.com/?v=1&r=kfjvJkgbpCb%60%40juEfaAfcEzJfh%40&m=awa&a=gravel&s=gpu&lang=fi), ja esimerkiksi tuuli voi puolestaan vaikuttaa arvioituun etenemisvauhtiisi. Voit vertailla eri lähtöaikoja ja tarkastella, milloin reitillä olisi vähiten sadetta, vastatuulta, aallokkoa tai muita juuri kyseisen lajin kannalta epäsuotuisia olosuhteita. Voit myös suunnitella retken haluamasi saapumisajan perusteella tai tarkastella, kuinka suuri osa matkasta ajoittuu pimeään.
 
 Melontaan olen kehittänyt oman vesireititysmoottorin, joka pyrkii huomioimaan muun muassa tuulelle altistumista, arvioitua aallokkoa, syvyystietoja, vesillä olevia esteitä, väyliä, kaislikoita ja koskia niiltä osin kuin tarvittavaa aineistoa on saatavilla. [Reititystä voi mukauttaa oman vesikulkuneuvon ja mieltymysten mukaan](/fi/oppaat/melontareitti/), ja reitti voi sisältää myös osuuksia, joilla vesikulkuneuvoa täytyy siirtää maitse. Vesillä liikkuessa on usein mielekästä pysyä lähellä rantaa tai hyödyntää saarien tarjoamaa suojaa, joten myös vesillä reitittämiseen liittyy aika paljon mielenkiintoisia ongelmia ratkaistavaksi. Vesillä kannattaa aina tarkistaa viralliset merikartat ja todelliset olosuhteet.
 
@@ -54,7 +56,7 @@ Suunnitellut reitit voi tallentaa omalle laitteelle tai jakaa muille linkillä. 
 
 ## Kartta, jota on mielenkiintoista tutkia
 
-Haluan, että Polun karttaa on mielenkiintoista käyttää myös ilman, että on suunnittelemassa mitään tiettyä retkeä. Polussa voi tutkia yksityiskohtaisia maastokarttoja, ilmakuvia, korkeuskäyriä jopa metrin välein, maaston jyrkkyyttä, erilaisia metsätyyppejä, vesistöjä, rakennuksia ja luonnonmuodostumia. Kartan voi vaihtaa kolmiulotteiseksi ja tarkastella esimerkiksi Norjan vuoristoa, Kilpisjärven tuntureita tai [Kolin maisemia](/?sport=mtb&lang=fi#12.3/63.08/29.80/0/45) aivan eri tavalla kuin perinteiseltä kaksiulotteiselta kartalta.
+Haluan, että Polun karttaa on mielenkiintoista käyttää myös ilman, että on suunnittelemassa mitään tiettyä retkeä. Polussa voi tutkia yksityiskohtaisia maastokarttoja, ilmakuvia, korkeuskäyriä jopa metrin välein, maaston jyrkkyyttä, erilaisia metsätyyppejä, vesistöjä, rakennuksia ja luonnonmuodostumia. Kartan voi vaihtaa kolmiulotteiseksi ja tarkastella esimerkiksi Norjan vuoristoa, Kilpisjärven tuntureita tai [Kolin maisemia](https://polkumap.com/?sport=mtb&lang=fi#12.3/63.08/29.80/0/45) aivan eri tavalla kuin perinteiseltä kaksiulotteiselta kartalta.
 
 Yksi erityisen hauska ominaisuus on auringon sijainnin ja varjojen laskeminen. Kartalla voi tarkastella, miten maasto valaistuu eri vuorokaudenaikoina ja miten mäet, puut ja rakennukset vaikuttavat siihen, mihin aurinko paistaa. Ominaisuudesta voi olla hyötyä esimerkiksi retken taukopaikkaa valitessa, valokuvaamista suunnitellessa tai ihan vain karttaa tutkiessa. Pimeään aikaan kartalta voi puolestaan erottaa valaistut kadut ja polut ja tarkastella auringonnousun ja -laskun ajankohtia.
 
@@ -114,7 +116,7 @@ Minua kiinnostaa esimerkiksi se, miten aikaisempien retkien perusteella voisi l�
 
 Haluan kehittää edelleen offline-käyttöä, navigointia, kolmiulotteisia karttoja, vesillä liikkumista, talviurheilua, mobiilisovelluksia sekä integraatioita esimerkiksi Garminin, Stravan ja muiden ulkoilupalveluiden kanssa. Vesillä liikkumiseen liittyy vielä valtavasti mielenkiintoisia mahdollisuuksia esimerkiksi vuorovesien, virtausten, maailmanlaajuisten syvyysaineistojen ja erilaisten säämallien hyödyntämisessä.
 
-[Polku toimii jo nyt kaikkialla maailmassa](/?lang=fi). Suomessa, Ruotsissa, Norjassa ja Virossa olen panostanut erityisesti kartta-aineistojen saatavuuteen, yksityiskohtaisuuteen ja suorituskykyyn. Polulla on näistä maista omilta palvelimilta jaeltavia paikkatietoaineistoja, joiden avulla kartta toimii nopeammin ja on vähemmän riippuvainen ulkopuolisista palveluista. Maailmanlaajuisten aineistojen lisäksi Polku hyödyntää kansallisia ja paikallisia tietolähteitä, kuten Maanmittauslaitoksen maastokarttaa Suomessa, [Kartverketin karttoja](https://www.kartverket.no/) Norjassa ja monen muun maan virallisia karttoja.
+[Polku toimii jo nyt kaikkialla maailmassa](https://polkumap.com/?lang=fi). Suomessa, Ruotsissa, Norjassa ja Virossa olen panostanut erityisesti kartta-aineistojen saatavuuteen, yksityiskohtaisuuteen ja suorituskykyyn. Polulla on näistä maista omilta palvelimilta jaeltavia paikkatietoaineistoja, joiden avulla kartta toimii nopeammin ja on vähemmän riippuvainen ulkopuolisista palveluista. Maailmanlaajuisten aineistojen lisäksi Polku hyödyntää kansallisia ja paikallisia tietolähteitä, kuten Maanmittauslaitoksen maastokarttaa Suomessa, [Kartverketin karttoja](https://www.kartverket.no/) Norjassa ja monen muun maan virallisia karttoja.
 
 Yksi kansainvälisen karttapalvelun kehittämisen mielenkiintoisimmista puolista on tutkia, millaisia avoimia aineistoja eri maissa on saatavilla. En halua tyytyä siihen, että sama maailmanlaajuinen kartta näytetään kaikkialla, jos paikallisista aineistoista voidaan saada tarkempaa ja hyödyllisempää tietoa. Eri puolilla maailmaa on hyvin erilaisia maastoja, olosuhteita ja tapoja liikkua luonnossa. Juuri näiden erityispiirteiden huomioiminen tekee kehittämisestä mielenkiintoista.
 
@@ -134,6 +136,6 @@ Toivottavasti Polusta on sinulle yhtä paljon iloa luonnossa liikkuessasi kuin m
 
 [GitHub](https://github.com/TommiContursi) · [LinkedIn](https://fi.linkedin.com/in/tommicontursi/) · [feedback@polkumap.com](mailto:feedback@polkumap.com)
 
-**[Lähde tutkimaan Polkua](/?lang=fi)**
+**[Lähde tutkimaan Polkua](https://polkumap.com/?lang=fi)**
 
 Löysitkö virheen tai onko sinulla idea? [Anna palautetta]({{< relref "palaute" >}}).

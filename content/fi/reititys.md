@@ -1,11 +1,11 @@
 ---
-title: "Reititys, joka pysyy sormen mukana | Polku"
-description: "Vedä reittipistettä Polun kartalla, niin reitti seuraa millisekunneissa. Oma laitteesi laskee sen kartalla, jonka Polku on valmistellut etukäteen. Katso, miten nopea se on BRouteriin ja brouter.de-palvelimeen verrattuna."
+title: "Nopea reititys ja reittisuunnittelu ilman nettiä | Polku"
+description: "Polku laskee reitin omalla laitteellasi millisekunneissa, myös ilman nettiä. Katso mittauksista, miten nopea se on BRouteriin verrattuna."
 translationKey: "routing"
 layout: "routing"
 kind: "Reititys"
-h1: "Reitti on valmis ennen kuin nostat sormen"
-lede: "Kun vedät reittipistettä kartalla, uusi reitti ilmestyy lähes heti. Polku valmistelee kartan reittisi ympäriltä etukäteen, ja sen jälkeen oma laitteesi laskee reitin millisekunneissa. Siihen asti apuna on Polun oma reitityspalvelin."
+h1: "Nopea reititys ja reittisuunnittelu ilman nettiä"
+lede: "Reitin muokkaamisen pitäisi olla yhtä nopeaa kuin kartan liikuttamisen. Kun alueen reititysaineisto on valmiina, Polku laskee uuden reittiviivan omalla laitteellasi millisekunneissa. Sama nopeus mahdollistaa myös satojen reittivaihtoehtojen laskemisen ennen kolmen parhaan valitsemista. Alla näet oikeisiin mittauksiin perustuvan vertailun."
 open: "/?v=1&r=wzrnJof%60wCod%40fEw%7CAoK&m=aa&a=mtb"
 bench:
   where: "Valitse testialue"
@@ -72,14 +72,14 @@ speed:
       sub: "Se tapahtuu taustalla. Jyväskylässä siihen meni {prepare_jkl_lo}–{prepare_jkl_hi} sekuntia"
   foot: "Mittaukset tehtiin 2026-12-10 Polun silloisella versiolla Macin Chrome-selaimessa, jota ajettiin ilman ikkunaa. Lajina oli maastopyöräily ja aineistona Suomen reititysaineisto. Reittejä verrattiin BRouterin reitteihin Tampereen seudulla."
 how:
-  heading: "Näin reititys toimii"
+  heading: "Mitä nopea reititys mahdollistaa?"
   cards:
-    - name: "Reititysaineisto omalla laitteella"
-      items: ["Mukana ovat alueen tiet ja polut ja se, millaisia ne ovat", "Aineisto ladataan yhden asteen ruutuina, ja Polku päivittää sen viikoittain", "Kun aineisto on ladattu, reitit voi laskea ilman verkkoakin"]
-    - name: "Valmistelu taustalla"
-      items: ["Polku valmistelee tiet ja polut reittisi ympäriltä", "Se on yleensä valmis muutamassa sekunnissa alueen ensimmäisen reitin jälkeen", "Reittejä voi suunnitella sillä välin aivan tavalliseen tapaan"]
-    - name: "Reitti millisekunneissa"
-      items: ["Reitit ja lenkkiehdotukset lasketaan omalla laitteellasi, samoin reitti, jota vedät kartalla", "Polku etsii reitin samalla tavalla kuin BRouter. Kun vedät reittiä, se käyttää vielä nopeampaa hakua, joten valmis reitti voi hieman poiketa siitä, mitä näit vetäessäsi", "BRouter tarkistaa valmiin reitin laitteellasi ja vaihtaa sen, jos se löytää paremman"]
+    - name: "Suunnittelu myös ilman nettiä"
+      items: ["Lataa alueen reititysaineisto omalle laitteellesi", "Voit muuttaa suunnitelmaa ja laskea uusia reittejä myös ilman verkkoyhteyttä", "Suunnittele eri lajien reittejä siellä, missä liikut"]
+    - name: "Muokkaa reittiä suoraan kartalla"
+      items: ["Polku valmistelee reititysaineistoa taustalla samalla kun suunnittelet", "Uusi reittiviiva päivittyy nopeasti, kun vedät sitä kartalla", "Lopullinen reitti voi poiketa hieman vedon aikana näkyneestä reitistä"]
+    - name: "Paremmat reittiehdotukset"
+      items: ["Nopeus mahdollistaa suuren määrän reittivaihtoehtoja", "Polku valitsee toiveisiisi parhaiten sopivat reitit vertailtavaksi", "Vertaile matkaa, nousumetrejä, pintaa ja muita reitin ominaisuuksia"]
 where:
   heading: "Valitse, missä reittisi lasketaan"
   lede: "Valinta on kohdassa Asetukset → Tietolähteet → Missä reitit lasketaan. Valmiiksi valittuna on Automaattinen."

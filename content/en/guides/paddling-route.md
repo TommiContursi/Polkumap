@@ -6,7 +6,7 @@ layout: "guide"
 open: "/?sport=paddle#13/60.155/24.97"
 kind: "Paddling"
 h1: "Plan a paddling route"
-lede: "Polku draws the route over the water, takes you straight across the shipping lanes and finds you the hours when the wind is at its kindest."
+lede: "Plan a kayak, canoe or SUP trip on the map. Explore fairway crossings, wind, wave estimates and how changing your departure time affects the conditions along the route."
 hero:
   shot: "water.webp"
   alt: "A paddling route from Kaivopuisto to Suomenlinna on Polku’s map, straight across the fairway between the islands."
@@ -16,7 +16,7 @@ steps:
   items:
     - shot: "vesi-kartta.webp"
       name: "Draw the route from the shore"
-      line: "Choose your craft in the sport’s menu, **Sea kayak**, **Canoe** or **SUP**, and press **Draw route**. Tap the water by the shore you leave from, then the place you’re going to. The route goes round land, reeds, rocks and shallows, and overland past dams and rapids."
+      line: "Choose your craft in the sport’s menu, **Sea kayak**, **Canoe** or **SUP**, and press **Draw route**. Tap the water by the shore you leave from, then the place you’re going to. The route follows the water and finds portages around dams and rapids. It also takes mapped rocks and shallows into account where data is available."
       items:
         - "If you hit a place’s icon, its card opens: press **Start a route here** or **Add to my route** on it"
         - "Drag the line anywhere, and it finds a new way"

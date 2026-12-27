@@ -44,13 +44,11 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 ## Structure
 
 - **The front page** opens with Polku's map, moving: a film of one trip flown over in 3D while the map under it changes, every
-  map in sight at once at its start and end. On a phone the film comes first and the words after it. A map's name takes the film to
-  that map. The first story is the route generator. After it the page shows how much there is: fifteen kinds of map in one, each
-  named by what it shows, with a place only as its example; the trip from the film and what Polku knows about it
-  (`partials/trip.html`); and an entrance for each sport (it and the maps are `partials/map-cards.html`). Then the other stories, why
-  Polku was made, the topics and the last action. Nothing is folded away behind a button. The stories are the
-  `firsts` with `pull` in `data/features.json`; their words stand beside the moving picture on a desktop, side by side in turns, so
-  that a story never fills the screen alone. The trip, the maps and the sports have their words there too, each with its proof.
+  map in sight at once at its start and end. On a phone the film occupies about a third of the screen and its controls wrap above the credits. A link below the two actions leads to the founder’s story. A map's name takes the film to
+  that map. The route generator, activity history, route weather and wave estimates follow the film, followed by the map grid,
+  sport pages and the remaining interactive examples. The Alpine relay links to a real route and labels the simulated weather
+  upfront. The founder's introduction and byline appear beside his story, followed by six route planning questions (`.outings`, `.answers`) with links to the relevant map, offline instructions or interactive example. Topics and the final map action close the page.
+  The departure time stays put until the reader changes it. The stories use the interactive frames or a linked map image, with the text and picture alternating sides on desktop.
   A count belongs here when it tells people what they get, not how the work was done. The whole list of features is on Features alone.
 - **Features** (`layouts/features.html`) opens with what Polku is, a picture and one trip as an example. Then each topic in the
   front matter's `topics` has its picture, its first of the four firsts, and its items. Every item is in

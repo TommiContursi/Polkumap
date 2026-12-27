@@ -15,23 +15,25 @@
           {{ partial "open-map.html" . }}
           <a class="button button-line" href="{{ $catalog.RelPermalink }}">{{ $p.seeFeatures }}</a>
         </div>
+        <a class="why-link" href="#why-h">{{ $p.whyLink }}</a>
       </div>
       {{ partial "film.html" (dict "page" . "film" $p.film) }}
     </section>
     {{- $green := slice "stars" }}{{ $n := 0 }}
-    {{- range $i, $f := hugo.Data.features.firsts }}{{ with .pull }}
+    {{- range $i, $f := hugo.Data.features.firsts }}{{ if or $f.pull (eq $f.topic "water") }}{{ $id := $f.pull | default "waves" }}
     {{- $w := index $f $lang }}
 
-    <section class="band {{ if in $green . }}band-green{{ else if modBool $n 2 }}band-paper{{ end }}" aria-labelledby="{{ . }}-h">
+    <section class="band {{ if in $green $id }}band-green{{ else if modBool $n 2 }}band-paper{{ end }}" aria-labelledby="{{ $id }}-h">
       <div class="shell story{{ if modBool $n 2 }} story-left{{ end }}">
-        <div class="head"><h2 id="{{ . }}-h">{{ $w.sell }}</h2><div class="story-words"><p>{{ partial "facts.html" (dict "s" $w.exact) }}</p>{{ partial "story-links.html" (dict "page" $ "open" $f.open "w" $w "catalog" $catalog) }}</div></div>
-        {{ partial "pull.html" (dict "name" . "label" $w.label "alt" $w.alt) }}
+        <div class="head"><h2 id="{{ $id }}-h">{{ $w.sell }}</h2><div class="story-words"><p>{{ partial "facts.html" (dict "s" $w.exact) }}</p>{{ partial "story-links.html" (dict "page" $ "open" $f.open "w" $w "catalog" $catalog) }}</div></div>
+        {{ if $f.pull }}{{ partial "pull.html" (dict "name" $id "label" $w.label "alt" $w.alt) }}
+        {{ else }}<div class="shot">{{ partial "shot.html" (dict "page" $ "src" $f.shot "alt" $w.alt "sizes" "(max-width: 900px) 92vw, 45rem") }}</div>{{ end }}
         {{- with $w.note }}
         <p class="note">{{ . }}</p>
         {{- end }}
       </div>
     </section>
-    {{- $n = add $n 1 }}{{ if eq . "loops" }}
+    {{- $n = add $n 1 }}{{ if eq $id "waves" }}
 
     <section class="band band-green" aria-labelledby="world-h">
       <div class="shell">
@@ -40,12 +42,6 @@
         {{ partial "tally.html" (dict "page" $ "items" hugo.Data.features.worldwide.items) }}
         <p class="note">{{ $p.world.note }}</p>
         <p class="map-credit">{{ partial "map-credit.html" $ }} · {{ $p.world.credit }}</p>
-      </div>
-    </section>
-
-    <section class="band" aria-labelledby="trip-h">
-      <div class="shell trip">
-        {{ partial "trip.html" $ }}
       </div>
     </section>
 
@@ -58,10 +54,40 @@
     </section>
     {{- end }}{{ end }}{{ end }}
 
-    <section class="band" aria-labelledby="why-h">
+    <section class="band" aria-labelledby="trip-h">
+      <div class="shell trip">
+        {{ partial "trip.html" $ }}
+      </div>
+    </section>
+
+    <section class="band band-paper" aria-labelledby="why-h">
       <div class="shell head why">
-        <h2 id="why-h">{{ $p.why.heading }}</h2>
-        <div class="story-words">{{ range $p.why.text }}<p>{{ . }}</p>{{ end }}<div class="actions"><a href="{{ (site.GetPage $p.why.page).RelPermalink }}">{{ $p.why.link }}</a></div></div>
+        <div><h2 id="why-h">{{ $p.why.heading }}</h2><p class="byline">Tommi Contursi</p><p class="lede">{{ index $p.why.text 0 }}</p>
+          <div class="story-words"><p>{{ index $p.why.text 1 }}</p></div>
+        </div>
+        <div class="story-words">{{ range after 2 $p.why.text }}<p>{{ . }}</p>{{ end }}<div class="actions"><a href="{{ (site.GetPage $p.why.page).RelPermalink }}">{{ $p.why.link }}</a></div></div>
+      </div>
+    </section>
+
+    <section class="band outings" aria-labelledby="outings-h">
+      <div class="shell">
+        <h2 id="outings-h">{{ $p.questions }}</h2>
+        <div class="answers">
+          {{- range hugo.Data.outings }}
+          {{- $w := index . $lang }}
+          {{- $to := .href }}
+          {{- if hasPrefix $to "/" }}{{ $to = partial "map-link.html" (dict "page" $ "open" $to) }}
+          {{- else if eq $to "#offline" }}{{ $to = printf "%s%s" $catalog.RelPermalink $to }}{{ end }}
+          <div>
+            <h3 id="out-{{ .id }}">{{ $w.question }}</h3>
+            <p>{{ partial "facts.html" (dict "s" $w.answer) }}</p>
+            <div class="answer-links"><a href="{{ $to }}">{{ $w.link }}</a>
+              {{- if eq .id "mtb" }} <a href="{{ $catalog.RelPermalink }}#{{ if eq $lang "fi" }}pääseekö-tuon-mäen-ylös-polkemalla{{ else }}could-i-ride-up-that{{ end }}">{{ if eq $lang "fi" }}Nousujen vaikeus{{ else }}Uphill grades{{ end }}</a>{{ end }}
+              {{- if eq .id "water" }} <a href="#waves-h">{{ if eq $lang "fi" }}Aallokkoarvio{{ else }}Wave estimates{{ end }}</a>{{ end }}
+            </div>
+          </div>
+          {{- end }}
+        </div>
       </div>
     </section>
 

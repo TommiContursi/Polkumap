@@ -133,6 +133,8 @@ export function check(site, { data = 'data', base = 'https://polkumap.com', read
       }
       else if (!pages.has(base + path) && !files.includes(path)) fail('open-link', file, `${href} isn't built`);
     }
+    // (Markdown's [words](/?…) is written as /fi/?…, which opens the front page, so there it's https://polkumap.com/?…)
+    for (const [, to] of html.matchAll(/<a\b[^>]*\shref="?(\/(?:[a-z]{2}\/)\?[^"\s>]*)/g)) fail('entry', file, `${to}: opens a front page, not the map`);
     for (const m of html.matchAll(/<(?:div|figure) class="(?:screen|shot)\b[^"]*">(?!\s*<a class="shot-open")/g)) fail('entry', file, `a screenshot that isn't a link into the map: ${m[0]}`);
     for (const lang of p.alts.keys()) if (lang !== 'x-default' && lang !== p.lang && !switched.has(lang)) fail('switch', file, `no link to this page in ${lang}`);
     for (const u of loads(html)) {

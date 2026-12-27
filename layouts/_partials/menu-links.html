@@ -1,2 +1,6 @@
-{{- /* A menu item's pages as list items (the item itself when nothing is under it), the page being read marked. Takes page and entry. */ -}}
-{{- $p := .page }}{{ range cond .entry.HasChildren .entry.Children (slice .entry) }}<li><a href="{{ .URL }}"{{ if $p.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>{{ end -}}
+{{- $p := .page }}
+{{- range cond .entry.HasChildren .entry.Children (slice .entry) }}
+  {{- $href := .URL }}
+  {{- with .Params.open }}{{ $href = partial "map-link.html" (dict "page" $p "open" .) }}{{ end }}
+  <li><a href="{{ $href }}"{{ if $p.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+{{- end -}}

@@ -1,11 +1,11 @@
 ---
-title: "Routing that keeps up with your finger | Polku"
-description: "Drag a waypoint on Polku’s map and the route follows in milliseconds. Your own device works it out on a map that Polku has prepared ahead of time. See how that compares with BRouter and brouter.de."
+title: "Fast route planning and offline routing | Polku"
+description: "Polku works out your route on your own device in milliseconds, even offline. See the measurements and how they compare with BRouter."
 translationKey: "routing"
 layout: "routing"
 kind: "Routing"
-h1: "The route is ready before you lift your finger"
-lede: "Drag a waypoint on the map and the new route is there almost at once. Polku prepares the map around your route ahead of time, and after that your own device works out the route in milliseconds. Until then, Polku’s own routing server helps out."
+h1: "Fast route planning and offline routing"
+lede: "Dragging a route should feel as immediate as moving the map itself. With the local routing data ready, Polku recalculates the line in milliseconds on your device. That speed also lets Polku evaluate hundreds of possible routes before choosing the best three for you. See the measured comparison below."
 open: "/?v=1&r=wzrnJof%60wCod%40fEw%7CAoK&m=aa&a=mtb"
 bench:
   where: "Choose a test location"
@@ -72,14 +72,14 @@ speed:
       sub: "It happens in the background. In Jyväskylä it took {prepare_jkl_lo}–{prepare_jkl_hi} s"
   foot: "The measurements were made on 2026-12-10 with Polku as it was then, in Chrome on a Mac, run without a window. The sport was mountain biking, and the data was Finland’s routing data. The routes were compared with BRouter’s in the Tampere area."
 how:
-  heading: "How the routing works"
+  heading: "What fast routing makes possible"
   cards:
-    - name: "Local routing data"
-      items: ["The data has the area’s roads and trails, and what they’re like", "It’s downloaded in squares of one degree, and Polku updates it every week", "Once you have it, routes can be worked out without a connection"]
-    - name: "Preparing in the background"
-      items: ["Polku prepares the roads and trails around your route", "It’s usually ready a few seconds after your first route in an area", "You can plan as usual in the meantime"]
-    - name: "Routes in milliseconds"
-      items: ["Routes, round trips and the line you drag are worked out on your device", "Polku looks for the route the way BRouter does. While you drag, it uses a faster search, so the final route may differ a little from what you saw", "BRouter checks the final route on your device, and changes it if it finds a better one"]
+    - name: "Plan without a connection"
+      items: ["Download the routing data for an area to your own device", "Change an existing plan or calculate a completely new route offline", "Use different sport-specific routing styles wherever you travel"]
+    - name: "Edit routes directly on the map"
+      items: ["Polku prepares the routing data in the background while you plan", "The line updates quickly as you drag the route", "The final route may differ slightly from the line shown during the drag"]
+    - name: "Better route suggestions"
+      items: ["Fast routing makes it possible to evaluate many alternatives", "Polku selects the routes that best match your preferences for comparison", "Compare distance, ascent, surface and other characteristics"]
 where:
   heading: "Choose where your routes are calculated"
   lede: "You can choose it in Settings → Data sources → Where routes are worked out. It’s on Automatic to begin with."

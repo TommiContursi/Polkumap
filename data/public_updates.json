@@ -1,0 +1,54 @@
+{
+  "archive": {
+    "count": 624,
+    "from": "2026-10-12",
+    "to": "2026-12-24",
+    "note": "Count of dated third-level change headings in the private application's changelog as of 2026-12-27. Includes fixes, data updates and development changes, not just features."
+  },
+  "days": [
+    {
+      "date": "2026-12-27",
+      "fi": {"date":"27.12.2026","title":"Reittien vertailu, korkeusprofiilit ja reittisää","items":[
+        {"title":"Reittiehdotuksista näkee paljon enemmän","text":"Kolmea ehdotusta voi tarkastella ja vertailla rinnakkain. Vertailusta näet muun muassa, miten reitit eroavat toisistaan maaston, pinnan, metsän, rannan ja liikenteen suhteen. Reittiä voi muokata vetämällä sitä kartalla.","topic":"suggestions"},
+        {"title":"Korkeusprofiilissa näkyy koko reitti","text":"Pinta, väylätyyppi ja vaikeusaste näkyvät samassa profiilissa, ja monipäiväisen retken päivät erottuvat toisistaan. Puhelimella profiilin saa koko näytölle.","topic":"planning"},
+        {"title":"Sää, taukopaikat ja offline-kartat","text":"Reitin sääennustetta voi tarkastella suoraan korkeusprofiilista. Reitin varrelta löytyvät lähimmät juomavesipisteet, suojat, ruokapaikat ja WC:t. Offline-karttoihin sisältyvät myös polut, tuvat ja merkityt reitit.","topic":"offline"}
+      ]},
+      "en": {"date":"27 December 2026","title":"Route comparison, elevation profiles and route weather","items":[
+        {"title":"More detail in suggested routes","text":"Compare three suggestions side by side, including differences in terrain, surfaces, forest, shoreline and traffic. Adjust a suggestion by dragging it on the map.","topic":"suggestions"},
+        {"title":"More information in the elevation profile","text":"Surface, way type and difficulty appear together in the profile, with days labelled on multi-day trips. The profile can fill the screen on a phone.","topic":"planning"},
+        {"title":"Route weather, stops and offline maps","text":"Explore the forecast on the elevation profile, find nearby drinking water, shelter, food and toilets, and keep trails, huts and marked routes on your offline maps.","topic":"offline"}
+      ]}
+    },
+    {
+      "date":"2026-12-26",
+      "fi":{"date":"26.12.2026","title":"Junia kartalle, pyöräilyä ja uusia karttatasoja","items":[
+        {"title":"Suomen ja Norjan junat kartalla","text":"Näet junien sijainnit kartalla, niiden reitit, pysähdykset ja mahdolliset viivästykset. Reitin varrelta voi etsiä myös paluujunaa lähtöpaikan lähelle.","topic":"transport"},
+        {"title":"Tavallinen pyörä ja sähköpyörä","text":"Pyöräilyreittejä voi suunnitella tavalliselle pyörälle tai sähköpyörälle. Polku huomioi valitun pyöräilytavan reittisuunnittelussa.","topic":"planning"},
+        {"title":"Valosaaste ja tähtitaivas","text":"Tarkastele kartalta, missä keinovalo peittää tähtitaivaan, ja yhdistä valosaastekartta pilviennusteeseen.","topic":"weather"}
+      ]},
+      "en":{"date":"26 December 2026","title":"Live trains, cycling and new map layers","items":[
+        {"title":"Live trains in Finland and Norway","text":"See trains on the map, their routes, stops and delays. You can also find a direct train back towards the start of your outdoor route.","topic":"transport"},
+        {"title":"Ordinary bikes and e-bikes","text":"Plan routes for either a conventional bicycle or an electric bike. Polku takes your choice into account when planning the ride.","topic":"planning"},
+        {"title":"Light pollution and dark skies","text":"See where artificial light obscures the stars and combine the light pollution map with the cloud forecast.","topic":"weather"}
+      ]}
+    },
+    {
+      "date":"2026-12-25",
+      "fi":{"date":"25.12.2026","title":"Uusi reittisuunnittelija ja oma liikuntahistoria","items":[
+        {"title":"Strava- ja Garmin-historia osaksi suunnittelua","text":"Tuo omat suorituksesi Polkuun ja näe kartalta, missä olet liikkunut. Pyydä lenkkiä uusille poluille ja vertaile omia aikojasi tutuissa nousuissa.","topic":"suggestions"},
+        {"title":"Reitin seuraaminen ja vienti kelloon","text":"Polun uudessa käyttöliittymässä kartalle on enemmän tilaa. Voit seurata reittiä puhelimella tai viedä sen laitetyyppisi mukaisena tiedostona kelloosi tai pyörätietokoneeseen.","topic":"following"},
+        {"title":"Virallisia karttoja myös offlineen","text":"Valitse katsomasi maan virallinen kartta ja lataa tuetut kartta-aineistot mukaan retkelle ilman verkkoyhteyttä.","topic":"offline"}
+      ]},
+      "en":{"date":"25 December 2026","title":"A new route planner and your own activity history","items":[
+        {"title":"Use Strava and Garmin history to plan new routes","text":"Import your activities to see where you have been, ask for a route along unfamiliar trails, and see your own times on familiar climbs.","topic":"suggestions"},
+        {"title":"Follow a route or send it to your device","text":"The redesigned planner gives the map more room. Follow a route on your phone or export a file tailored to your watch or bike computer.","topic":"following"},
+        {"title":"Official maps offline","text":"Choose the official map of the country you are looking at and download supported maps to use without a connection.","topic":"offline"}
+      ]}
+    }
+  ],
+  "first": {
+    "date":"2026-10-12",
+    "fi":{"date":"12.10.2026","title":"Polun ensimmäinen julkaisu","text":"Polku sai alkunsa suomalaisena maastokarttana maastopyöräilyyn, gravel-pyöräilyyn, retkeilyyn ja melontaan. Jo ensimmäisessä versiossa yhdistyivät polkujen vaikeusluokitus, korkeus- ja maastotiedot, 3D-kartta, sää sekä kartalla muokattavat reitit."},
+    "en":{"date":"12 October 2026","title":"The first release of Polku","text":"Polku started as an outdoor map for Finland, for mountain biking, gravel riding, hiking and paddling. The first release already combined trail difficulty, elevation, 3D terrain, weather and routes that could be edited directly on the map."}
+  }
+}
