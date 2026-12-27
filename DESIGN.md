@@ -29,7 +29,9 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Dated list | `.dated` on a `.prose` | What's new: each date a small label in the words' face over a line, so the changes under it lead |
 | Topic | `.topics` (links to the headings), `.points` with `.lead` | the Features page: a topic's picture, what people ask for first, and then the rest |
 | Card | `.cards`, `.card`, `.step-n` | features without a picture, a guide's steps |
-| Figures | `.tally` (`.t-big`, `.t-wide`), `.teaser` | what Polku has, a closing line with the action |
+| Figures | `.tally` (`partials/tally.html`), `.teaser` | what Polku has, a closing line with the action |
+| A trip | `.legs`, `.trip-day`, `partials/trip.html` | one real trip leg by leg on the day's line (upright on a phone), and the day under the route |
+| Map cards | `.map-cards`, `partials/map-cards.html` | Polku's map in a place or for a sport: a picture that opens it, a name, two or three sentences |
 | Poju | `.poju` (the sprite), `.poju-scene` (a scene beside a picture) | Poju |
 | Field guide | `.device` (with `data-step` on the guide's parts), `.pin` on a `.shot` | Poju in a guide's corner, saying what the part in view is about; a pin makes him look at it and explain it |
 | Bench | `.bench` (`.seg`, `.pad` with `.pad-map` and `.r-new`, `.r-old`, `.r-web` over their `.halo`, `.finger`; `.bench-run`, `.legend` with each engine described in a `small`, `.bench-say`, `.bench-try` (the place's route in Polku), `.bench-note`) | a measured drag replayed over Polku's map, one line for each engine |
@@ -43,10 +45,12 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 
 - **The front page** opens with Polku's map, moving: a film of one trip flown over in 3D while the map under it changes, every
   map in sight at once at its start and end. On a phone the film comes first and the words after it. A map's name takes the film to
-  that map. Then come the stories, `firsts` in `data/features.json`: those with `pull` have their words beside the
-  moving picture on a desktop, side by side in turns, so that a story never fills the screen alone; those with `shot` come after them,
-  two beside each other (`.features-two`), and each links to its story on Features. The counts, the topics and the last action follow. The
-  whole list of features is on Features alone.
+  that map. The first story is the route generator. After it the page shows how much there is: one whole trip and what Polku
+  knows about it (`partials/trip.html`), Polku's map in six places of the world, and an entrance for each sport
+  (`partials/map-cards.html`). Then the other stories, why Polku was made, the topics and the last action. The stories are the
+  `firsts` with `pull` in `data/features.json`; their words stand beside the moving picture on a desktop, side by side in turns, so
+  that a story never fills the screen alone. The trip, the places and the sports have their words there too, each with its proof.
+  A count belongs here when it tells people what they get, not how the work was done. The whole list of features is on Features alone.
 - **Features** (`layouts/features.html`) opens with what Polku is, a picture and one trip as an example. Then each topic in the
   front matter's `topics` has its picture, its first of the four firsts, and its items. Every item is in
   sight, those with `detailOnly` last: a feature behind a button isn't read. The items' names are what the eye runs along.

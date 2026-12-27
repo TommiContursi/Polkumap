@@ -1,0 +1,7 @@
+{{- /* A tally (DESIGN.md, Figures): items as {fact, unit, en, fi}, numbers from data/facts.json. Takes page, items. */ -}}
+<ul class="tally">
+  {{- range .items }}
+  <li><b>{{ partial "number.html" (index hugo.Data.facts .fact).value }}{{ with .unit }}<small> {{ . }}</small>{{ end }}</b><span>{{ index . $.page.Language.Lang }}</span></li>
+  {{- end }}
+</ul>
+{{- /**/ -}}

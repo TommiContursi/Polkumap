@@ -26,34 +26,28 @@ film:
       at: 14.1
     - name: "Yökartta"
       at: 17.5
-counts:
-  heading: "Polku numeroina"
-  lede: "Polku toimii kaikkialla maailmassa. Tarkimmin polut näkyvät Suomessa, Ruotsissa, Norjassa ja Virossa, joiden kartta-aineiston Polku jakaa itse."
-  note: "Polkukartan kohteet on laskettu 2026-12-09 julkaistusta OpenStreetMap-aineistosta ja lähdöt 2026-12-26 haetuista aikatauluista. Nopeus on mediaani, ja se mitattiin 2026-12-09 Samsung Galaxy S26 Ultralla, kun alueen reititysaineisto oli valmiina."
-  routingLink: "Lue, miten reititys toimii"
-  routingPage: "/reititys"
-  items:
-    - fact: "trail_features_millions"
-      size: "big"
-      unit: "milj."
-      text: "polkua, metsätietä, pyörätietä ja muuta kohdetta on Suomen, Ruotsin, Norjan ja Viron polkukartalla."
-    - fact: "price_eur"
-      unit: "€"
-      text: "maksaa koko Polku, offline-kartat ja reittien vienti kelloon mukaan lukien."
-    - fact: "alert_kinds"
-      text: "eri asiasta ja muutamasta muustakin Polku osaa huomauttaa jo ennen lähtöä."
-    - fact: "phone_drag_jkl_lo"
-      endFact: "phone_drag_hki"
-      size: "wide"
-      unit: "ms"
-      text: "kuluu puhelimelta siihen, että maastopyöräreitti Jyväskylässä tai Helsingissä piirtyy uudestaan, kun vedät sitä sormella."
-    - fact: "bus_departures_millions"
-      size: "wide"
-      unit: "milj."
-      text: "bussin ja raitiovaunun lähtöä Suomessa vie tilaa vain {bus_timetables_mb} megatavua. Ne tulevat puhelimeen offline-kartan mukana, joten aikataulun näkee ilman nettiyhteyttäkin."
-    - fact: "sports"
-      size: "wide"
-      text: "lajia tavallisesta pyöräilystä ja vaelluksesta melontaan ja uintiin, vaikka kaikki samalla reitillä."
+trip:
+  heading: "Yksi retki ja mitä Polku siitä tietää"
+  lede: "Tämä on sama reitti kuin sivun alun lennossa. Matkaa Iseltwaldista Grindelwaldiin on {trip_km} kilometriä ja nousua {trip_up} metriä. Jos lähtee aamulla kahdeksalta, päivä menee näin."
+  up: "nousua"
+  note: "Reitti, nousut ja paikat ovat oikeita, mutta sää on keksitty esimerkkiä varten. Sveitsin virallisia säävaroituksia Polku ei saa, ja sen se myös kertoo reitistä."
+  alt: "Koko retki Polun 3D-kartalla: sininen viiva kajakilla pitkin Brienzinjärveä ja siitä punainen ylös Lauterbrunnenin laaksoa, Kleine Scheideggin yli ja alas Grindelwaldiin."
+world:
+  heading: "Sama kartta Coloradosta Fujille"
+  lede: "Reitin voi suunnitella missä päin maailmaa tahansa, sekä maalla että vesillä. Monessa maassa käytössä ovat lisäksi maan omat kartat ja aineistot."
+  note: "Kaikki kuvat ovat Polun omasta kartasta. Mäet saa samalla tavalla koholle kartan kolmiulotteisesta näkymästä."
+  credit: "Geospatial Information Authority of Japan · Kartverket · Government of Ontario · Suomen ympäristökeskus"
+ways:
+  heading: "Valitse lajisi"
+  lede: "Joka lajilla on omat reittityylinsä ja oma vauhtinsa, ja samaan reittiin voi yhdistää niin monta lajia kuin haluaa."
+  more: "Polussa voi suunnitella myös tavalliset pyöräretket, kävelyt, juoksulenkit ja uinnit."
+why:
+  page: "/tietoa"
+  heading: "Miksi tein Polun"
+  text:
+    - "Olen käyttänyt retkien suunnitteluun vuosien varrella lukuisia erinomaisia palveluita, kuten Trailmapiä, Stravaa, Komootia, Windy.appia, Orcaa ja Maanmittauslaitoksen karttoja. Jokaisessa on omat vahvuutensa, mutta usein olen päätynyt käyttämään useampaa palvelua saman retken suunnitteluun."
+    - "Meloessa halusin nähdä reitin, syvyystiedot ja väylät samalla kartalla ja tarkastella, mistä päin tuulee siinä vaiheessa, kun olen selällä. Samalla heräsi ajatus siitä, miksei samalla kartalla voisi suunnitella vaikka useita päiviä kestävää retkeä, jonka aikana liikkuu useammalla eri tavalla."
+  link: "Lue, miten Polku sai alkunsa"
 rest:
   heading: "Loput löytyvät aiheittain"
 privacy:

@@ -1,0 +1,16 @@
+{{- /* Polku's map in a place or for a sport, as cards: the picture that opens it, then its name and its words. Takes page, items
+  (data/features.json's world or ways). A sport's picture says which map it opens, and its card links to the sport's own page where there is one. */ -}}
+{{- $page := .page }}{{ $lang := $page.Language.Lang }}
+<ul class="map-cards">
+  {{- range .items }}{{ $w := index . $lang }}{{ $to := index (.page | default dict) $lang }}
+  <li>
+    <div class="shot">{{ partial "shot.html" (dict "page" $page "src" .shot "alt" $w.alt "words" $w.map "widths" (slice 480 720 960) "sizes" "(max-width: 640px) calc(100vw - 2.5rem), (max-width: 900px) 45vw, 23rem") }}{{ with $w.place }}<span class="place">{{ . }}</span>{{ end }}</div>
+    <h3>{{ partial "facts.html" (dict "s" $w.name) }}</h3>
+    <p>{{ partial "facts.html" (dict "s" $w.line) }}</p>
+    {{- with $to }}
+    <p class="card-links"><a href="{{ (site.GetPage .).RelPermalink }}">{{ $w.more }}</a></p>
+    {{- end }}
+  </li>
+  {{- end }}
+</ul>
+{{- /**/ -}}

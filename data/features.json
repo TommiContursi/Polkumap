@@ -2523,5 +2523,423 @@
     "items": []
    }
   ]
+ },
+ "trip": {
+  "legs": [
+   {
+    "at": "08:00",
+    "sport": "paddle",
+    "km": "trip_paddle_km",
+    "proof": {
+     "readme": "Water routes",
+     "anchor": "Paddling routes support sea kayaks, canoes and SUPs and flag sections where carrying is needed"
+    },
+    "en": {
+     "name": "Along Lake Brienz by kayak",
+     "line": "There’s a headwind of {trip_wind_lo}–{trip_wind_hi} metres per second, and Polku estimates the waves at about {trip_waves_cm} centimetres. You carry the kayak twice on the way and leave it on the shore, with a quarter of an hour set aside for changing over to the bike."
+    },
+    "fi": {
+     "name": "Kajakilla Brienzinjärveä pitkin",
+     "line": "Vastatuulta on {trip_wind_lo}–{trip_wind_hi} metriä sekunnissa, ja Polku arvioi aaltojen korkeudeksi noin {trip_waves_cm} senttiä. Kajakkia kannetaan matkalla kahdesti, ja lopulta se jää rantaan. Pyörän selkään vaihtamiseen on varattu vartti."
+    }
+   },
+   {
+    "at": "09:31",
+    "sport": "gravel",
+    "km": "trip_gravel_km",
+    "up": "trip_gravel_up",
+    "proof": {
+     "readme": "Route planning",
+     "anchor": "A route can change sports between legs"
+    },
+    "en": {
+     "name": "Up the valley on a gravel bike",
+     "line": "The climbing is still easy. The rain starts a little after ten, and about {trip_busy_m} metres of the way is on a road that’s likely to be busy, which Polku also tells you before you go."
+    },
+    "fi": {
+     "name": "Gravelilla ylös laaksoa",
+     "line": "Nousu on vielä loivaa. Sade alkaa vähän kymmenen jälkeen. Noin {trip_busy_m} metriä matkasta kulkee tietä, jolla on todennäköisesti paljon autoja, ja senkin Polku kertoo jo etukäteen."
+    }
+   },
+   {
+    "at": "10:32",
+    "sport": "mtb",
+    "km": "trip_mtb_km",
+    "up": "trip_mtb_up",
+    "proof": {
+     "readme": "Weather and conditions",
+     "anchor": "Check raises steep climbs"
+    },
+    "en": {
+     "name": "To Kleine Scheidegg on a mountain bike",
+     "line": "This is one long climb of {trip_climb_up} metres, at {trip_climb_pct} per cent on average and {trip_climb_max} at its steepest, so you’ll probably end up pushing the bike now and then, and in the rain at that. You’re at the top, at about {trip_top_m} metres, at 12:42."
+    },
+    "fi": {
+     "name": "Maastopyörällä Kleine Scheideggille",
+     "line": "Tässä noustaan yhtä mittaa {trip_climb_up} metriä. Jyrkkyyttä on keskimäärin {trip_climb_pct} ja pahimmillaan {trip_climb_max} prosenttia, joten pyörää joutuu varmaan välillä työntämään, vieläpä sateessa. Ylhäällä noin {trip_top_m} metrin korkeudessa ollaan kello 12:42."
+    }
+   },
+   {
+    "at": "12:47",
+    "sport": "hike",
+    "km": "trip_walk_km",
+    "up": "trip_walk_up",
+    "proof": {
+     "readme": "Weather and conditions",
+     "anchor": "at the estimated time you reach each part of the route"
+    },
+    "en": {
+     "name": "Down to Grindelwald on foot",
+     "line": "The bike stays at the top, and you walk on below the Eiger. The rain stops a little before two, and you’re in Grindelwald at 14:57, with hours of daylight left."
+    },
+    "fi": {
+     "name": "Jalan alas Grindelwaldiin",
+     "line": "Pyörä jää ylös, ja matka jatkuu kävellen Eigerin juurella. Sade loppuu vähän ennen kahta, ja Grindelwaldissa ollaan kello 14:57, kun päivänvaloa on vielä tuntikausia jäljellä."
+    }
+   }
+  ],
+  "along": {
+   "proof": {
+    "readme": "Offline and sharing",
+    "anchor": "counts the drinking water, shelters, food shops and toilets mapped within 300 m of the route"
+   },
+   "items": [
+    {
+     "fact": "trip_water",
+     "en": "places for water along the way",
+     "fi": "vesipaikkaa matkan varrella"
+    },
+    {
+     "fact": "trip_shelter",
+     "en": "shelters from the rain",
+     "fi": "laavua ja katosta sadetta vastaan"
+    },
+    {
+     "fact": "trip_food",
+     "en": "shops and kiosks",
+     "fi": "kauppaa ja kioskia"
+    },
+    {
+     "fact": "trip_toilets",
+     "en": "toilets",
+     "fi": "vessaa"
+    }
+   ]
+  },
+  "leave": {
+   "proof": {
+    "readme": "Weather and conditions",
+    "anchor": "puts the day under the route's profile"
+   },
+   "en": {
+    "name": "What if you left at three instead?",
+    "line": "Leave at eight in the morning and you’d have almost four hours of rain. Leave at three in the afternoon and there’d be none, it’d be {trip_dry_temp} degrees, and only the last two minutes would be in the dark. The same trip the other way round would be an hour and ten minutes faster.",
+    "alt": "Polku’s When to leave view for the trip: the hills and the lake it crosses, with the clouds, rain and winds at the hours you’d be there, and three o’clock marked as the best time to leave."
+   },
+   "fi": {
+    "name": "Entä jos lähtisikin vasta kolmelta?",
+    "line": "Jos lähtee aamulla kahdeksalta, sataa melkein neljä tuntia. Iltapäivällä kolmelta lähtiessä ei sataisi ollenkaan, lämmintä olisi {trip_dry_temp} astetta, ja vain viimeiset kaksi minuuttia kuljettaisiin pimeässä. Toiseen suuntaan sama retki olisi tunnin ja kymmenen minuuttia nopeampi.",
+    "alt": "Polun Milloin lähteä ‑näkymä retkestä: mäet ja järvi, joiden yli matka kulkee, ja niiden päällä pilvet, sade ja tuulet niiltä tunneilta, joina siellä ollaan. Kello kolme on merkitty parhaaksi lähtöajaksi."
+   }
+  },
+  "take": {
+   "proof": {
+    "readme": "Offline and sharing",
+    "anchor": "stores the map and terrain along a route"
+   },
+   "en": "When the trip’s ready, you can save its map, terrain and forecast on your phone for places without a signal, send it to a friend as a link and put it on your watch or bike computer.",
+   "fi": "Kun retki on valmis, sen kartan, maaston ja sääennusteen voi tallentaa puhelimeen verkottomia paikkoja varten. Reitin voi myös lähettää kaverille linkkinä ja viedä kelloon tai pyörätietokoneeseen."
+  }
+ },
+ "world": [
+  {
+   "shot": "world-colorado.webp",
+   "proof": {
+    "readme": "Maps and trails",
+    "anchor": "USGS Topo in all 50 US states"
+   },
+   "en": {
+    "place": "Maroon Bells, Colorado",
+    "name": "All {us_states} states",
+    "line": "In the United States you can switch to the USGS topographic map, which covers every state, and add the public lands. In the national forests you also get the Forest Service’s trails and recreation sites.",
+    "alt": "The Maroon Bells and Pyramid Peak in Colorado on Polku’s 3D map, with the trails over Buckskin Pass."
+   },
+   "fi": {
+    "place": "Maroon Bells, Colorado",
+    "name": "Kaikki {us_states} osavaltiota",
+    "line": "Yhdysvalloissa kartaksi voi vaihtaa USGS:n maastokartan, joka kattaa jokaisen osavaltion, ja sen päälle saa julkiset maat. Kansallismetsissä näkyvät myös Forest Servicen polut ja retkeilypaikat.",
+    "alt": "Maroon Bells ja Pyramid Peak Coloradossa Polun 3D-kartalla ja Buckskin Passin yli kulkevat polut."
+   }
+  },
+  {
+   "shot": "world-ontario.webp",
+   "proof": {
+    "readme": "Water routes",
+    "anchor": "Ontario's depth contours on about 3,500 of its lakes"
+   },
+   "en": {
+    "place": "Canoe Lake, Ontario",
+    "name": "About {ontario_lakes} lakes and their depths",
+    "line": "The depth contours of about {ontario_lakes} lakes in Ontario are on the map. You can plan a canoe route on the same map, with the portages from one lake to the next.",
+    "alt": "Canoe Lake in Algonquin Park on Polku’s 3D map, with the depth contours of the lake and its neighbours."
+   },
+   "fi": {
+    "place": "Canoe Lake, Ontario",
+    "name": "Noin {ontario_lakes} järven syvyydet",
+    "line": "Ontariossa kartalla näkyvät noin {ontario_lakes} järven syvyyskäyrät. Samalla kartalla voi suunnitella melontareitin, joka jatkuu järveltä toiselle kantotaipaleita pitkin.",
+    "alt": "Algonquinin puiston Canoe Lake Polun 3D-kartalla, ja siinä järven ja sen naapurien syvyyskäyrät."
+   }
+  },
+  {
+   "shot": "world-fuji.webp",
+   "proof": {
+    "readme": "Maps and trails",
+    "anchor": "side by side at a border"
+   },
+   "en": {
+    "place": "Mount Fuji, Japan",
+    "name": "The official maps of {national_maps} countries",
+    "line": "Choose National map in Layers and you see the official topographic map of the country you’re looking at, such as Japan, Norway, Switzerland or Canada. You can raise the hills on those maps as well.",
+    "alt": "Mount Fuji raised in 3D on Japan’s official topographic map in Polku, with the zigzags of the trails up its side."
+   },
+   "fi": {
+    "place": "Fuji, Japani",
+    "name": "{national_maps} maan viralliset kartat",
+    "line": "Kun valitset Tasoista Maan oman kartan, näet sen maan virallisen maastokartan, jota juuri katsot, vaikkapa Japanin, Norjan, Sveitsin tai Kanadan. Näilläkin kartoilla mäet saa koholle.",
+    "alt": "Fuji kohollaan Japanin virallisella maastokartalla Polussa, ja sen rinteellä mutkittelevat polut huipulle."
+   }
+  },
+  {
+   "shot": "world-lofoten.webp",
+   "proof": {
+    "readme": "Water routes",
+    "anchor": "Kartverket's depth areas, contours and soundings in Norway's sea"
+   },
+   "en": {
+    "place": "Svolvær, Lofoten",
+    "name": "The depths off the Norwegian coast",
+    "line": "Along the coast of Norway the depths come from Kartverket, and a paddling route goes round the shoals when it isn’t much longer that way. The buoys and lights are on the map too.",
+    "alt": "The islets and mountains of Svolvær in Lofoten on Polku’s 3D map, with the depth contours, the buoys and the sectors of the lights."
+   },
+   "fi": {
+    "place": "Svolvær, Lofootit",
+    "name": "Norjan rannikon syvyydet",
+    "line": "Norjan rannikolla syvyystiedot tulevat Kartverketilta, ja melontareitti kiertää matalikot, kun kiertotie ei ole pitkä. Poijut ja loistotkin näkyvät kartalla.",
+    "alt": "Svolværin luodot ja vuoret Lofooteilla Polun 3D-kartalla, ja vedessä syvyyskäyrät, poijut ja loistojen sektorit."
+   }
+  },
+  {
+   "shot": "world-zermatt.webp",
+   "proof": {
+    "readme": "Maps and trails",
+    "anchor": "estimated ground angles from 30° in four bands worldwide"
+   },
+   "en": {
+    "place": "The Matterhorn, Switzerland",
+    "name": "Steep slopes, wherever you go",
+    "line": "Slope colours every slope of {slope_deg} degrees or more, anywhere in the world. In Europe’s forecast regions you also see the day’s avalanche danger in winter.",
+    "alt": "The Matterhorn on Polku’s 3D map, with the steep slopes round Zermatt in yellow, red and purple."
+   },
+   "fi": {
+    "place": "Matterhorn, Sveitsi",
+    "name": "Jyrkät rinteet kaikkialla",
+    "line": "Rinteen jyrkkyys värittää vähintään {slope_deg} asteen rinteet missä päin maailmaa tahansa. Euroopan ennustealueilla näet talvella myös päivän lumivyöryvaaran.",
+    "alt": "Matterhorn Polun 3D-kartalla, jossa Zermattin ympäristön jyrkät rinteet näkyvät keltaisina, punaisina ja violetteina."
+   }
+  },
+  {
+   "shot": "world-repovesi.webp",
+   "proof": {
+    "readme": "Water routes",
+    "anchor": "about 1,900 lakes"
+   },
+   "en": {
+    "place": "Repovesi, Finland",
+    "name": "Finland’s lean-tos and lakes",
+    "line": "In Finland the map has {lean_tos} lean-tos and other shelters, the official trails and the depths of about {lakes} lakes. The routing data for the whole country takes {fi_routing_mb} megabytes, so you can plan new routes in the middle of the forest without a signal.",
+    "alt": "Repovesi National Park on Polku’s 3D map, with its lean-tos, its marked trails and the depths of its lakes."
+   },
+   "fi": {
+    "place": "Repovesi, Suomi",
+    "name": "Suomen laavut ja järvet",
+    "line": "Suomessa kartalla on {lean_tos} laavua, kotaa ja muuta suojaa, viralliset retkeilyreitit ja noin {lakes} järven syvyydet. Koko maan reititysaineisto vie {fi_routing_mb} megatavua, joten uusiakin reittejä voi suunnitella keskellä metsää ilman verkkoa.",
+    "alt": "Repoveden kansallispuisto Polun 3D-kartalla, jossa näkyvät laavut, merkityt reitit ja järvien syvyydet."
+   }
+  }
+ ],
+ "ways": [
+  {
+   "shot": "way-mtb.webp",
+   "page": {
+    "en": "/mtb-map",
+    "fi": "/maastopyoraily"
+   },
+   "proof": {
+    "readme": "Maps and trails",
+    "anchor": "estimated uphill difficulty (↑S0–↑S5)"
+   },
+   "en": {
+    "place": "Finale Ligure, Italy",
+    "name": "Mountain biking",
+    "line": "The trails are coloured by how hard they are to ride, and climbs have a scale of their own, so you can guess beforehand where you’ll be pushing the bike. Ask for flowing or technical trails, and after rain the route can go round the wet roots.",
+    "map": "Open the mountain bike map",
+    "more": "More about mountain biking",
+    "alt": "The trails above Finale Ligure on Polku’s 3D map, in green, yellow, orange and red by how hard they are to ride."
+   },
+   "fi": {
+    "place": "Finale Ligure, Italia",
+    "name": "Maastopyöräily",
+    "line": "Polut on väritetty ajettavuuden mukaan, ja nousuille on oma asteikkonsa, joten näet etukäteen, missä pyörää joutuu ehkä taluttamaan. Reitin voi pyytää sujuville tai teknisille poluille, ja sateen jälkeen se voi kiertää märät juurakot.",
+    "map": "Avaa maastopyöräkartta",
+    "more": "Lisää maastopyöräilystä",
+    "alt": "Finale Liguren yläpuolella kulkevat polut Polun 3D-kartalla, vihreinä, keltaisina, oransseina ja punaisina ajettavuuden mukaan."
+   }
+  },
+  {
+   "shot": "way-gravel.webp",
+   "page": {
+    "en": "/mtb-map",
+    "fi": "/maastopyoraily"
+   },
+   "proof": {
+    "readme": "Route planning",
+    "anchor": "unpaved ways when you ride gravel"
+   },
+   "en": {
+    "place": "Crete Senesi, Tuscany",
+    "name": "Gravel riding",
+    "line": "Dirt and gravel roads stand out from tarmac on the map, and a gravel route uses as many of them as it can. When the route’s ready, you can see how much of it is gravel and where to fill your bottles.",
+    "map": "Open the gravel map",
+    "more": "More about gravel riding",
+    "alt": "The white roads of the Crete Senesi in Tuscany on Polku’s 3D map."
+   },
+   "fi": {
+    "place": "Crete Senesi, Toscana",
+    "name": "Gravel",
+    "line": "Hiekkatiet erottuvat kartalla asfaltista, ja gravel-reitti käyttää niitä niin paljon kuin pystyy. Valmiista reitistä näet, kuinka suuri osa siitä on soraa ja missä pullot voi täyttää.",
+    "map": "Avaa gravel-kartta",
+    "more": "Lisää gravelista",
+    "alt": "Toscanan Crete Senesin hiekkatiet Polun 3D-kartalla."
+   }
+  },
+  {
+   "shot": "way-road.webp",
+   "proof": {
+    "readme": "Weather and conditions",
+    "anchor": "unpaved ways on a road bike"
+   },
+   "en": {
+    "place": "Stelvio Pass, the Alps",
+    "name": "Road cycling",
+    "line": "Polku looks for its loops on tarmac and tells you if any part of the route isn’t paved. Start into the wind and it helps you home, and you can see how many minutes a headwind costs you.",
+    "map": "Open the road cycling map",
+    "alt": "The hairpins up to the Stelvio Pass in the Alps on Polku’s 3D map."
+   },
+   "fi": {
+    "place": "Stelvion sola, Alpit",
+    "name": "Maantiepyöräily",
+    "line": "Lenkit haetaan asfaltilta, ja Polku kertoo, jos jokin osa reitistä on päällystämätöntä. Kun lähtee ensin vastatuuleen, tuuli auttaa kotimatkalla, ja reitistä näkee senkin, montako minuuttia vastatuuli vie.",
+    "map": "Avaa maantiepyöräkartta",
+    "alt": "Stelvion solan serpentiinit Alpeilla Polun 3D-kartalla."
+   }
+  },
+  {
+   "shot": "way-hiking.webp",
+   "proof": {
+    "readme": "Route planning",
+    "anchor": "Polku finds nearby lean-tos, huts and campsites"
+   },
+   "en": {
+    "place": "Tre Cime, the Dolomites",
+    "name": "Hiking",
+    "line": "The map has marked hiking trails from all over the world, and a trail’s card tells you its hiking grade if somebody has mapped it. Divide a longer hike into days, and Polku finds the lean-tos, huts and campsites near where you’d stop for the night.",
+    "map": "Open the hiking map",
+    "alt": "The marked trails round the Tre Cime di Lavaredo in the Dolomites on Polku’s 3D map."
+   },
+   "fi": {
+    "place": "Tre Cime, Dolomiitit",
+    "name": "Vaellus",
+    "line": "Kartalle saa merkityt vaellusreitit eri puolilta maailmaa, ja polun kortista näkee vaellusluokan, jos joku on merkinnyt sen karttaan. Pidemmän vaelluksen voi jakaa päiviin, ja Polku etsii laavut, tuvat ja leirintäalueet läheltä sitä paikkaa, johon jäisit yöksi.",
+    "map": "Avaa vaelluskartta",
+    "alt": "Dolomiittien Tre Cime di Lavaredon merkityt vaellusreitit Polun 3D-kartalla."
+   }
+  },
+  {
+   "shot": "way-trailrun.webp",
+   "proof": {
+    "readme": "Route planning",
+    "anchor": "favours paths when you run on trails or ride MTB"
+   },
+   "en": {
+    "place": "Chamonix, France",
+    "name": "Trail running",
+    "line": "Say how long you’d like to run, and Polku suggests loops with as much trail as it can find. The times go by your own pace, and you can see which part of the run would be in the dark and whether there are lights.",
+    "map": "Open the trail running map",
+    "alt": "The trails above Chamonix on Polku’s 3D map, with the Tour du Mont Blanc in purple."
+   },
+   "fi": {
+    "place": "Chamonix, Ranska",
+    "name": "Polkujuoksu",
+    "line": "Kerro, kauanko haluat juosta, niin Polku ehdottaa lenkkejä, joilla on mahdollisimman paljon polkua. Ajat lasketaan oman vauhtisi mukaan, ja näet, mikä osa lenkistä osuisi pimeään ja onko siellä valot.",
+    "map": "Avaa polkujuoksukartta",
+    "alt": "Chamonix’n yläpuolella kulkevat polut Polun 3D-kartalla, violettina Tour du Mont Blanc."
+   }
+  },
+  {
+   "shot": "way-paddling.webp",
+   "page": {
+    "en": "/guides/paddling-route",
+    "fi": "/oppaat/melontareitti"
+   },
+   "proof": {
+    "readme": "Water routes",
+    "anchor": "Paddling routes support sea kayaks, canoes and SUPs"
+   },
+   "en": {
+    "place": "Suomenlinna, Helsinki",
+    "name": "Paddling",
+    "line": "A route can stay close to the shore or keep out of the wind, and it goes round dams and rapids over land. Polku estimates the waves for when you’ll be on the open water, and tells you if they’re small for a sea kayak, a canoe or a SUP.",
+    "map": "Open the paddling map",
+    "more": "How to plan a paddling route",
+    "alt": "The sea off Helsinki and Suomenlinna on Polku’s 3D map, with its depths, fairways and buoys."
+   },
+   "fi": {
+    "place": "Suomenlinna, Helsinki",
+    "name": "Melonta ja SUP",
+    "line": "Reitti voi pysyä lähellä rantaa tai tuulelta suojassa, ja padot ja kosket se ohittaa maitse. Polku arvioi aallot sille hetkelle, jolloin olet selällä, ja kertoo, ovatko ne kajakille, kanootille tai SUP-laudalle pieniä.",
+    "map": "Avaa melontakartta",
+    "more": "Näin suunnittelet melontareitin",
+    "alt": "Helsingin ja Suomenlinnan edusta Polun 3D-kartalla, jossa näkyvät syvyydet, väylät ja poijut."
+   }
+  }
+ ],
+ "worldwide": {
+  "proof": {
+   "readme": "Maps and trails",
+   "anchor": "18 base maps"
+  },
+  "items": [
+   {
+    "fact": "base_maps",
+    "en": "base maps, from detailed trail maps to aerial photos and a night map",
+    "fi": "karttapohjaa tarkasta polkukartasta ilmakuviin ja yökarttaan"
+   },
+   {
+    "fact": "sports",
+    "en": "sports, and one route can have several of them",
+    "fi": "lajia, ja samassa reitissä niitä voi olla useampia"
+   },
+   {
+    "fact": "forecast_days",
+    "en": "days of weather ahead for every part of your route",
+    "fi": "päivän sääennuste reitin joka kohtaan"
+   },
+   {
+    "fact": "price_eur",
+    "unit": "€",
+    "en": "for all of it, offline maps and files for your watch included",
+    "fi": "on kaiken tämän hinta, ilman verkkoa toimivat kartat mukaan lukien"
+   }
+  ]
  }
 }

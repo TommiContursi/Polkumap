@@ -28,7 +28,7 @@
 //   image      no picture a page loads is over 250 kB (a picture's sharpness comes first, up to there)
 //   weight     what a page loads on a phone before Poju plays stays under 110 kB, compressed as it's served (260 kB on the front page, whose film comes after)
 //   slot       What's new (/en/changelog/) is built with one empty slot for the map's build to fill, and no other page has one
-//   claims     every claim in data/features.json (one of the firsts, a section, an item) has its proof: a section of Polku's README and a phrase
+//   claims     every claim in data/features.json (one of the firsts, a section, an item, a leg of the front page's trip, a place, a sport) has its proof: a section of Polku's README and a phrase
 //              from it, never a path or a link (Polku's tests check the phrase stands in that section); and each item a
 //              selling line and an exact line in every language
 //   catalog    both feature reference pages render every item, the detail-only ones too, as HTML (the firsts are the front page's)
@@ -229,6 +229,7 @@ function expectedFeatures(features, lang) {
 /** Every claim in data/features.json as [where, object, is it an item]: each of the firsts, each section and each item, the sport pages' too. */
 const claims = (features) => [...(features.firsts || []).map((f, i) => [`firsts[${i}]`, f, true]), ...features.sections.flatMap((s, i) => [[`sections[${i}]`, s, false], ...s.items.map((it, j) => [`sections[${i}].items[${j}]`, it, true])]),
   ...features.cards.flatMap((c, i) => c.items.map((it, j) => [`cards[${i}].items[${j}]`, it, true])),
+  ...['world', 'ways'].flatMap((k) => (features[k] || []).map((f, i) => [`${k}[${i}]`, f, false])), ...(features.worldwide ? [['worldwide', features.worldwide, false]] : []), ...(features.trip ? [...features.trip.legs.map((f, i) => [`trip.legs[${i}]`, f, false]), ...['along', 'leave', 'take'].map((k) => [`trip.${k}`, features.trip[k], false])] : []),
   ...Object.entries(features.sports || {}).flatMap(([k, ss]) => ss.flatMap((s, i) => [[`sports.${k}[${i}]`, s, false], ...s.items.map((it, j) => [`sports.${k}[${i}].items[${j}]`, it, true])]))];
 
 const README_START = '<!-- features: made from data/features.json by node tools/check.mjs --readme; change that file, not this list -->', README_END = '<!-- /features -->';

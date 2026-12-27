@@ -200,25 +200,34 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
   .story-left .head{grid-column:2}.story-left .pull,.story-left .note{grid-column:1}
   .story .pull-leave,.pull-leave+.note{width:min(100%,29rem);justify-self:center}
 }
-/* the front page's features with a picture: two beside each other on a desktop, a phone's picture cut at the same height */
-@media(min-width:901px){
-  .features-two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,4vw,3.5rem) clamp(2rem,4vw,3.5rem)}
-  .features-two .feature,.features-two .feature:nth-of-type(even){display:block;padding:0;border:0}
-  .features-two .shot{aspect-ratio:16/10;margin-bottom:1.2rem}.features-two .shot-phone{aspect-ratio:auto;height:min(21rem,25.4vw);margin-inline:auto;border-bottom:0;border-radius:1.6rem 1.6rem 0 0}
-  .features-two .feature p{max-width:56ch}
-}
 .story-words p{margin:0;color:var(--muted);font-size:1.12rem;line-height:1.6;max-width:56ch}.band-green .story-words p{color:var(--on-green)}
 .story-words .actions{margin-top:1.1rem}.story .actions,.feature .actions{align-items:center;gap:.8rem 1.2rem}
 
+/* One trip: its picture, its legs along the day's line, what's along the way, and the day under the route */
+.only-phone{display:none}
+.trip>.shot{border-radius:1.2rem}
+.legs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:clamp(1.6rem,3vw,2.4rem) 0;padding:0;list-style:none}
+.legs li{--c:#d0006f;position:relative;padding:1.3rem 1.5rem 0 0;border-top:.3rem solid var(--c)}.legs .leg-paddle{--c:#1f6fa8}.legs .leg-hike{--c:#17803d}.legs .leg-gravel{--c:#a35a12}
+.legs li::before{content:"";position:absolute;top:-.8rem;left:0;width:1.3rem;height:1.3rem;border:.3rem solid var(--c);border-radius:50%;background:var(--tuohi)}
+.legs time{font:800 var(--step-1)/1 var(--face-display);letter-spacing:-.03em;color:var(--kuusi);font-variant-numeric:tabular-nums}
+.legs h3{margin:.55rem 0 .35rem;font-size:1.25rem}.legs b{font-variant-numeric:tabular-nums}
+.legs p{margin:.45rem 0 0;color:var(--muted);line-height:1.5}
+.trip-day{margin-top:clamp(1.6rem,3vw,2.4rem)}.trip-day .shot{padding:.9rem;background:#fff}
+.trip-day .open-tag{position:static;display:flex;width:fit-content;margin:.7rem 0 0 auto} /* under the picture, whose corners all say something */
+.trip-words{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:.8rem 2.5rem;margin-top:1.4rem}.trip-words p{margin:0;color:var(--muted);font-size:1.06rem}
+/* Polku's map in places and for sports: a picture that opens it, its name and its words */
+.map-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.8rem,3.2vw,2.8rem) clamp(1.2rem,2.4vw,2rem);margin:0;padding:0;list-style:none}
+.map-cards .shot{margin-bottom:1rem}.map-cards p{margin:.5rem 0 0;color:var(--muted)}.band-green .map-cards h3{color:var(--lakka)}.band-green .map-cards p{color:var(--on-green)}.band-green .shot{border-color:var(--green-edge)}
+.place{position:absolute;left:.5rem;bottom:.5rem;padding:.25rem .6rem;border-radius:.5rem;background:#01322ae6;color:var(--tuohi);font-weight:700;font-size:.85rem;pointer-events:none}
+.map-cards .card-links{margin-top:.35rem}.map-cards+.tally{margin-top:clamp(2rem,4vw,3rem)}.card-links a{display:inline-block;padding-block:.45rem;color:var(--kuusi);font-weight:700}
+.head.why{margin-bottom:0;align-items:start}.why .story-words{margin:0}.why p+p{margin-top:.9rem}
+
 /* Figures: a tally of what Polku has */
-.tally{grid-auto-flow:dense;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--edge);border:1px solid var(--edge);border-radius:1.2rem;overflow:hidden}
+.tally{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--edge);border:1px solid var(--edge);border-radius:1.2rem;overflow:hidden}
 .tally li{display:flex;flex-direction:column;gap:.45rem;padding:1.2rem 1.25rem 1.3rem;background:var(--paper)}
 .tally b{font:800 var(--figure)/1 var(--face-display);letter-spacing:-.045em;color:var(--kuusi);font-variant-numeric:tabular-nums}
 .tally b small{font-size:.45em;letter-spacing:-.02em}
 .tally span{color:var(--muted);font-size:.97rem;line-height:1.4}
-.tally .t-big{grid-column:span 2;grid-row:span 2;background:var(--kuusi);justify-content:flex-end}
-.tally .t-big b{font-size:clamp(4.5rem,11vw,8.5rem);color:var(--lakka)}.tally .t-big span{color:var(--on-green);font-size:1.1rem;max-width:30ch}
-.tally .t-wide{grid-column:span 2}
 .teaser{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem 2rem}
 
 /* Poju in a hero */
@@ -295,14 +304,16 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
   .film-hero{display:flex;flex-direction:column;min-height:0}
   .film{order:-1;position:relative;inset:auto;height:max(18rem,56svh)}
   .film-words{width:auto;padding:1.6rem clamp(1.25rem,4vw,3.5rem) 2.6rem}.film-words::before{display:none}
-  .tally,.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tally,.cards,.map-cards,.legs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .legs{gap:1.8rem 0}.trip-words{grid-template-columns:1fr}
   .stats{grid-template-columns:1fr}
 }
 @media(max-width:640px){
   .masthead-inner{min-height:3.75rem;gap:.5rem .6rem}
   .wordmark{font-size:1.8rem;gap:.45rem}.wordmark img{width:2.1rem;height:2.1rem;border-radius:.6rem}
-  .tally .t-big{grid-row:auto}
-  .cards,.prose .points{grid-template-columns:1fr}
+  .cards,.prose .points,.map-cards{grid-template-columns:1fr}
+  .only-wide{display:none}.only-phone{display:block}.trip-day .shot{padding:.4rem}
+  .legs{grid-template-columns:1fr;gap:0}.legs li{padding:0 0 1.6rem 1.7rem;border-top:0;border-left:.3rem solid var(--c)}.legs li::before{top:0;left:-.8rem}
   .device{left:.5rem;right:.5rem;bottom:.5rem;width:auto;border-radius:1rem}
   .device-head{padding-block:.35rem .25rem}
   .device-screen{grid-template-columns:3.6rem 1fr;padding:.35rem .5rem .35rem .2rem}

@@ -146,5 +146,21 @@
   "look": {
    "trailColors": "off"
   }
- }
+ },
+ "trip.webp": {"open": "/?v=1&r=scb%7CGgjro%40fgCbkLnoQsoAju%40kmIksFgvM&m=waaa&a=hike&s=pgmh", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}},
+ "trip-tall.webp": {"open": "/?v=1&r=scb%7CGgjro%40fgCbkLnoQsoAju%40kmIksFgvM&m=waaa&a=hike&s=pgmh", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}},
+ "trip-day.webp": {"open": "/?v=1&r=scb%7CGgjro%40fgCbkLnoQsoAju%40kmIksFgvM&m=waaa&a=hike&s=pgmh", "at": "2026-07-11T08:00+02:00", "step": "leave"},
+ "trip-day-phone.webp": {"open": "/?v=1&r=scb%7CGgjro%40fgCbkLnoQsoAju%40kmIksFgvM&m=waaa&a=hike&s=pgmh", "at": "2026-07-11T08:00+02:00", "step": "leave", "frame": "phone"},
+ "world-colorado.webp": {"open": "/?sport=hike&layers=trailsUs,recUs#12.3/39.09/-106.985/-160/58", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}},
+ "world-ontario.webp": {"open": "/?sport=paddle&layers=depthContours#12.5/45.55/-78.715/20/52", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}},
+ "world-fuji.webp": {"open": "/?sport=hike#11.4/35.365/138.735/-10/62", "at": "2026-07-11T10:00+02:00", "look": {"terrain3d": true, "hillShadows": true, "base": "national"}},
+ "world-lofoten.webp": {"open": "/?sport=paddle&layers=depthAreas,depthContours,nautical#12.1/68.226/14.585/-35/58", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}},
+ "world-zermatt.webp": {"open": "/?sport=hike&layers=slope#11.9/45.985/7.68/-160/62", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}},
+ "world-repovesi.webp": {"open": "/?sport=hike&layers=lipasRoutes,lipasPoints,depthAreas#12.7/61.185/26.87/20/54", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}},
+ "way-mtb.webp": {"open": "/?sport=mtb#13.6/44.193/8.352/-20/56", "at": "2026-07-11T10:00+02:00", "look": {"trailColors": "both", "terrain3d": true, "hillShadows": true}},
+ "way-gravel.webp": {"open": "/?sport=gravel#13.4/43.2535/11.555/10/56", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}},
+ "way-road.webp": {"open": "/?sport=road#13.7/46.5325/10.459/-130/58", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}},
+ "way-hiking.webp": {"open": "/?sport=hike&layers=wmtHiking#12.7/46.620/12.30/170/60", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}},
+ "way-trailrun.webp": {"open": "/?sport=trailrun&layers=wmtHiking#12.1/45.93/6.88/140/60", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}},
+ "way-paddling.webp": {"open": "/?sport=paddle&layers=depthAreas,nautical,fairways#12.8/60.152/24.975/-15/52", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}}
 }

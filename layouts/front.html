@@ -31,33 +31,37 @@
         {{- end }}
       </div>
     </section>
-    {{- $n = add $n 1 }}{{ end }}{{ end }}
+    {{- $n = add $n 1 }}{{ if eq . "loops" }}
 
-    <section class="band band-paper" aria-label="{{ $p.seeFeatures }}">
-      <div class="shell features-two">
-        {{- range hugo.Data.features.firsts }}{{ if .shot }}
-        {{- $w := index . $lang }}{{ $phone := eq .kind "phone" }}
-        <div class="feature{{ if $phone }} feature-phone{{ end }}">
-          <div class="shot{{ if $phone }} shot-phone{{ end }}">
-            {{- partial "shot.html" (dict "page" $ "src" .shot "alt" $w.alt "widths" (cond $phone (slice 300 480 600) (slice 480 640 960 1440)) "sizes" (cond $phone "17rem" "(max-width: 900px) calc(100vw - 3rem), 42rem")) -}}
-          </div>
-          <div><h2 class="h3">{{ $w.sell }}</h2><p>{{ partial "facts.html" (dict "s" $w.exact) }}</p>
-            {{ partial "story-links.html" (dict "page" $ "open" (index hugo.Data.shots .shot).open "w" $w "catalog" $catalog) }}</div>
-        </div>
-        {{- end }}{{ end }}
+    <section class="band" aria-labelledby="trip-h">
+      <div class="shell trip">
+        {{ partial "trip.html" $ }}
       </div>
     </section>
 
-    <section class="band" aria-labelledby="counts-h" data-figures>
+    <section class="band band-green" aria-labelledby="world-h">
       <div class="shell">
-        <div class="head"><h2 id="counts-h">{{ $p.counts.heading }}<span aria-hidden="true">.</span></h2><p class="lede">{{ $p.counts.lede }}</p></div>
-        <ul class="tally">
-          {{- range $p.counts.items }}
-          {{- $f := index hugo.Data.facts .fact }}{{ if not $f }}{{ errorf "%s: no fact %q in data/facts.json" $.File.Path .fact }}{{ end }}
-          <li{{ with .size }} class="t-{{ . }}"{{ end }}><b>{{ partial "number.html" $f.value }}{{ with .endFact }}{{ $last := index hugo.Data.facts . }}{{ if not $last }}{{ errorf "%s: no fact %q in data/facts.json" $.File.Path . }}{{ end }}–{{ partial "number.html" $last.value }}{{ end }}{{ with .unit }}<small> {{ . }}</small>{{ end }}</b><span>{{ partial "facts.html" (dict "s" .text) }}</span></li>
-          {{- end }}
-        </ul>
-        <p class="note">{{ $p.counts.note }} <a href="{{ (site.GetPage $p.counts.routingPage).RelPermalink }}">{{ $p.counts.routingLink }}</a>.</p>
+        <div class="head"><h2 id="world-h">{{ $p.world.heading }}</h2><p class="lede">{{ $p.world.lede }}</p></div>
+        {{ partial "map-cards.html" (dict "page" $ "items" hugo.Data.features.world) }}
+        {{ partial "tally.html" (dict "page" $ "items" hugo.Data.features.worldwide.items) }}
+        <p class="note">{{ $p.world.note }}</p>
+        <p class="map-credit">{{ partial "map-credit.html" $ }} · {{ $p.world.credit }}</p>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="ways-h">
+      <div class="shell">
+        <div class="head"><h2 id="ways-h">{{ $p.ways.heading }}</h2><p class="lede">{{ $p.ways.lede }}</p></div>
+        {{ partial "map-cards.html" (dict "page" $ "items" hugo.Data.features.ways) }}
+        <p class="note">{{ $p.ways.more }}</p>
+      </div>
+    </section>
+    {{- end }}{{ end }}{{ end }}
+
+    <section class="band" aria-labelledby="why-h">
+      <div class="shell head why">
+        <h2 id="why-h">{{ $p.why.heading }}</h2>
+        <div class="story-words">{{ range $p.why.text }}<p>{{ . }}</p>{{ end }}<div class="actions"><a href="{{ (site.GetPage $p.why.page).RelPermalink }}">{{ $p.why.link }}</a></div></div>
       </div>
     </section>
 

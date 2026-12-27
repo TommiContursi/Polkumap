@@ -26,34 +26,28 @@ film:
       at: 14.1
     - name: "Night map"
       at: 17.5
-counts:
-  heading: "Polku in numbers"
-  lede: "Polku works all over the world, and its trail map is at its most detailed in Finland, Sweden, Norway and Estonia, the countries whose map data comes from Polku itself."
-  note: "The features on the trail map were counted from the OpenStreetMap data published on 2026-12-09, and the departures from timetables fetched on 2026-12-26. The speed is a median, measured on 2026-12-09 on a Samsung Galaxy S26 Ultra once it had the area’s routing data ready."
-  routingLink: "See how the routing works"
-  routingPage: "/routing"
-  items:
-    - fact: "trail_features_millions"
-      size: "big"
-      unit: "million"
-      text: "paths, tracks, cycleways and other features are on the trail map of Finland, Sweden, Norway and Estonia."
-    - fact: "price_eur"
-      unit: "€"
-      text: "is what all of Polku costs, offline maps and files for your watch included."
-    - fact: "alert_kinds"
-      text: "kinds of things Polku can tell you about before you go, and a few more besides."
-    - fact: "phone_drag_jkl_lo"
-      endFact: "phone_drag_hki"
-      size: "wide"
-      unit: "ms"
-      text: "is all a phone needs to redraw a mountain bike route in Jyväskylä or Helsinki as you drag it with your finger."
-    - fact: "bus_departures_millions"
-      size: "wide"
-      unit: "million"
-      text: "bus and tram departures in Finland take up only {bus_timetables_mb} megabytes. They come with an offline map, so you can look one up without a connection."
-    - fact: "sports"
-      size: "wide"
-      text: "sports, from everyday cycling and hiking to paddling and swimming, all on the same route if you like."
+trip:
+  heading: "One trip, and what Polku knows about it"
+  lede: "This is the route in the film at the top of the page, {trip_km} kilometres and {trip_up} metres of climbing from Iseltwald to Grindelwald. If you leave at eight in the morning, this is how the day goes."
+  up: "up"
+  note: "The route, the climbs and the places are real, but the weather was made up for the example. Polku doesn’t have Switzerland’s official weather warnings, and it says so on the route."
+  alt: "The whole trip on Polku’s 3D map: a blue line by kayak along Lake Brienz, and from there a red one up the Lauterbrunnen valley, over Kleine Scheidegg and down to Grindelwald."
+world:
+  heading: "One map, from Colorado to Mount Fuji"
+  lede: "You can plan a route anywhere in the world, on land and on water. In many countries you also get that country’s own maps and data."
+  note: "The pictures are all Polku’s own map. To see the hills raised like this, turn on the map’s three-dimensional view."
+  credit: "Geospatial Information Authority of Japan · Kartverket · Government of Ontario · Finnish Environment Institute"
+ways:
+  heading: "Pick your sport"
+  lede: "Every sport has its own route styles and its own speed, and you can put as many of them as you like in the same route."
+  more: "You can plan ordinary bike rides, walks, runs and swims in Polku too."
+why:
+  page: "/about"
+  heading: "Why I made Polku"
+  text:
+    - "Over the years I’ve used a number of excellent services to plan my trips, including Trailmap, Strava, Komoot, Windy.app, Orca and the maps of the National Land Survey of Finland. Each has its strengths, but I often ended up using several of them to plan a single trip."
+    - "When paddling, I wanted to see the route, the depths and the fairways on the same map, and find out which way the wind would be blowing by the time I reached open water. I also began wondering why I couldn’t plan a trip lasting several days, involving several different sports, on the very same map."
+  link: "Read how Polku came about"
 rest:
   heading: "The rest, by topic"
 privacy:

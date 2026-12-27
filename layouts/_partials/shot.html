@@ -2,7 +2,7 @@
   src (under assets/_p/shots/, the page's language's own under assets/_p/shots/<lang>/ where there is one), alt, sizes,
   widths (default 480, 640, 960, 1440), first, class; with page, it's a link into the map as the picture shows it
   (data/shots.json's, else the page's own: map-link.html), or with decor too, a picture beside one, which names its map
-  in data-map for the script that takes the pictures. */ -}}
+  in data-map for the script that takes the pictures. words is what the link says instead of "Open the map". */ -}}
 {{- $img := resources.Get (printf "_p/shots/%s/%s" site.Language.Lang .src) | default (resources.Get (printf "_p/shots/%s" .src)) }}
 {{- if not $img }}{{ errorf "no picture assets/_p/shots/%s" .src }}{{ end }}
 {{- $widths := .widths | default (slice 480 640 960 1440) }}
@@ -13,5 +13,5 @@
 {{- $map := "" }}{{ with .page }}{{ $map = partial "map-link.html" (dict "page" . "open" $shot.open) }}{{ end }}
 {{- if and $map (not .decor) }}<a class="shot-open" href="{{ $map }}">{{ end -}}
 <img{{ with .class }} class="{{ . }}"{{ end }}{{ if and $map .decor }} data-map="{{ $map }}"{{ end }} src="{{ $last.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="{{ .sizes | default "100vw" }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ .alt }}"{{ if .first }} fetchpriority="high"{{ else }} loading="lazy" decoding="async"{{ end }}>
-{{- if and $map (not .decor) }}<span class="open-tag"><span class="open-word">{{ T "openMap" }}</span> <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></span></a>{{ end }}
+{{- if and $map (not .decor) }}<span class="open-tag">{{ with .words }}{{ . }}{{ else }}<span class="open-word">{{ T "openMap" }}</span>{{ end }} <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></span></a>{{ end }}
 {{- /**/ -}}
