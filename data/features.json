@@ -7,7 +7,7 @@
    "open": "/?sport=trailrun#11.7/62.2585/25.69",
    "en": {
     "sell": "Two hours to spare and no plan",
-    "exact": "Choose how much time you’ve got, and the map lights up the roads and trails you can get to and back from in it. Every hill and surface counts, and so does your own speed, so a lean-to on the far side of a bog can stay dark even if it’s very close as the crow flies. Tap a lit trail and Polku makes you a route there.",
+    "exact": "Choose how much time you’ve got, and the map lights up the roads and trails you can reach and still get back from in time. Every hill and surface counts, and so does your own speed, so a lean-to on the far side of a bog can stay dark even if it’s very close as the crow flies. Tap a lit trail and Polku makes you a route there.",
     "button": "Open the map at Laajavuori",
     "alt": "Polku’s night map of Jyväskylä. The trails within reach of Laajavuori on a trail run are lit.",
     "anchor": "two-hours-to-spare-and-no-plan",
@@ -32,7 +32,7 @@
    "open": "/?sport=hike#12.4/63.1/29.815",
    "en": {
     "sell": "The trails I haven’t been on yet",
-    "exact": "Add your activity history to Polku as a single zip file from Strava or Garmin, and every road and trail you’ve been on lights up on the map. Then ask for a loop from where you usually start, and Polku looks for one on the trails that are still dark. For each suggestion you see how much of it is new to you. Your history stays on your own device, and all the calculating happens there too.",
+    "exact": "Strava and Garmin will both send you your whole activity history as a single zip file. Add it to Polku, and every road and trail you’ve been on starts to glow on the map. Then ask for a loop from where you usually start, and Polku uses the trails that are still dark wherever it can. For each suggestion you see how much of it is new to you. Your history stays on your own device, because that’s where all of this is worked out.",
     "button": "Open the map at Koli",
     "alt": "Polku’s night map of the Koli hills. The trails somebody has been on glow, and a suggested loop runs along ones that are new.",
     "anchor": "the-trails-i-havent-been-on-yet",
@@ -41,7 +41,7 @@
    },
    "fi": {
     "sell": "Polut, joilla en ole vielä käynyt",
-    "exact": "Kun lisäät Polkuun liikuntahistoriasi yhtenä zip-tiedostona Stravasta tai Garminilta, kartalla syttyvät ne tiet ja polut, joilla olet käynyt. Sen jälkeen voit pyytää lenkkiä sieltä, mistä yleensä lähdet, ja Polku etsii sen mieluummin niiltä poluilta, jotka ovat vielä pimeinä. Jokaisesta ehdotuksesta näet, kuinka suuri osa siitä on sinulle uutta. Historiasi pysyy omalla laitteellasi, ja kaikki tämä myös lasketaan siellä.",
+    "exact": "Stravasta ja Garminilta saa pyydettyä koko liikuntahistoriansa yhtenä zip-tiedostona, ja kun lisäät sen Polkuun, kaikki tiet ja polut, joilla olet käynyt, alkavat hehkua kartalla. Sen jälkeen voit pyytää lenkkiä sieltä, mistä yleensä lähdet, ja Polku etsii sen mieluummin niiltä poluilta, jotka ovat vielä pimeinä. Jokaisesta ehdotuksesta näet, kuinka suuri osa siitä on sinulle uutta. Liikuntahistoriasi pysyy omalla laitteellasi, koska kaikki tämä lasketaan siellä.",
     "button": "Avaa kartta Kolilta",
     "alt": "Kolin vaarat Polun yökartalla. Kuljetut polut hehkuvat, ja ehdotettu lenkki kulkee uusia polkuja pitkin.",
     "anchor": "polut-joilla-en-ole-vielä-käynyt",
@@ -59,7 +59,7 @@
    "open": "/?v=1&r=_dldLk_%7D%7DBnF_sIoF~rI&m=aa&a=hike&fly=1",
    "en": {
     "sell": "Fly your route before you go",
-    "exact": "When your route is finished, you can fly over the whole of it. The hills rise around you, the route stands up from the ground as a see-through wall, and the nearest peaks and lakes have their names. You can stop anywhere to see what time you’d be there and what the weather would be like. It’s fun just to watch, but it also gives you a pretty good idea of the day ahead.",
+    "exact": "When your route is finished, you can fly over the whole of it. The hills rise around you, the route stands up from the ground as a see-through wall, and the nearest peaks and lakes are labelled. You can stop anywhere to see what time you’d be there and whether it’d be sunny or raining. It’s fun just to watch, but it also gives you a pretty good idea of the day ahead.",
     "button": "Fly up Saana",
     "alt": "A flight along the route up Saana fell in Kilpisjärvi over an aerial photo, with the route as a wall rising from the ground.",
     "anchor": "fly-your-route-before-you-go",
@@ -67,7 +67,7 @@
    },
    "fi": {
     "sell": "Lennä reitti ennen kuin lähdet",
-    "exact": "Kun reitti on valmis, sen voi lentää alusta loppuun. Mäet nousevat ympärilläsi, reitti kohoaa maasta läpikuultavana seinänä, ja lähimpien huippujen ja järvien nimet näkyvät maisemassa. Missä tahansa kohdassa voi pysähtyä katsomaan, mihin aikaan olisit siellä ja millainen sää silloin on. Lentoa on ihan vain hauska katsella, mutta samalla saa aika hyvän käsityksen siitä, millainen päivä on edessä.",
+    "exact": "Kun reitti on valmis, sen voi lentää alusta loppuun. Mäet nousevat ympärilläsi, reitti kohoaa maasta läpikuultavana seinänä, ja lähimpien huippujen ja järvien nimet näkyvät maisemassa. Missä tahansa kohdassa voi pysähtyä katsomaan, mihin aikaan olisit siellä ja paistaako silloin aurinko vai sataako. Lentoa on ihan vain hauska katsella, mutta samalla saa aika hyvän käsityksen siitä, millainen päivä on edessä.",
     "button": "Lennä Saanalle",
     "alt": "Lento Saanan reitillä Kilpisjärvellä ilmakuvan yllä. Reitti kohoaa maasta seinänä.",
     "anchor": "lennä-reitti-ennen-kuin-lähdet",
@@ -84,7 +84,7 @@
    "open": "/?layers=darkSky#6.7/67.5/28.5",
    "en": {
     "sell": "Where to wait for the northern lights",
-    "exact": "Polku can also show you how starry the sky gets when the lights of towns aren’t in the way. In the centre of Helsinki you’d see about {stars_helsinki} stars on a clear night with no moon, and in the wilderness of eastern Lapland about {stars_lapland}. Turn on the clouds as well, and stars stay on the map only where the sky is clear at the time you’ve chosen. Polku can’t forecast the northern lights, but at least you’ll know where to wait for them.",
+    "exact": "Polku can also show you where it’s dark enough to see the stars. In the centre of Helsinki you’d see a couple of hundred on a clear night with no moon, and in the wilderness of eastern Lapland close to {stars_lapland}. Turn on the clouds as well, and stars stay on the map only where the sky is clear at the time you’ve chosen. Polku can’t forecast the northern lights, but at least you’ll know where to wait for them.",
     "button": "Open the night sky map",
     "alt": "Finland on Polku’s map at night. The towns glow yellow, and stars show where it’s dark.",
     "anchor": "a-map-you-can-just-look-at",
@@ -92,7 +92,7 @@
    },
    "fi": {
     "sell": "Missä revontulia kannattaisi odottaa",
-    "exact": "Polku osaa näyttää senkin, missä tähtiä näkyy, kun kaupunkien valot eivät ole tiellä. Helsingin keskustassa niitä näkyy kirkkaana ja kuuttomana yönä noin {stars_helsinki}, Itä-Lapin erämaassa noin {stars_lapland}. Kun laitat päälle myös pilvet, tähdet jäävät kartalle vain sinne, missä on valitsemallasi hetkellä selkeää. Revontulia Polku ei osaa ennustaa, mutta ainakin tiedät, missä niitä kannattaisi odottaa.",
+    "exact": "Polun kartalta voi katsoa, missä on niin pimeää, etteivät kaupunkien valot peitä tähtiä näkyvistä. Helsingin keskustassa niitä näkyy kirkkaana ja kuuttomana yönä parisataa, Itä-Lapin erämaassa lähes {stars_lapland}. Kun laitat päälle myös pilvet, tähdet jäävät kartalle vain sinne, missä on valitsemallasi hetkellä selkeää. Revontulia Polku ei osaa ennustaa, mutta ainakin tiedät, missä niitä kannattaisi odottaa.",
     "button": "Avaa pimeän taivaan kartta",
     "alt": "Suomi Polun kartalla yöllä. Kaupungit hehkuvat keltaisina, ja pimeillä alueilla näkyy tähtiä.",
     "anchor": "kartta-jota-voi-jäädä-katselemaan",
@@ -109,14 +109,14 @@
    "kind": "plain",
    "en": {
     "sell": "What will the waves be like when I get there?",
-    "exact": "Eight metres per second behind an island is nothing like eight metres per second on open water. Polku measures from the map how far the wind has had to work on the water, and estimates the waves for the time you’ll be making the crossing.",
+    "exact": "A wind of eight metres per second behind an island is nothing like the same wind on open water. Polku measures from the map how much open water the wind has had to work on, and estimates the waves for when you’ll be making the crossing.",
     "button": "Open a paddling route",
     "alt": "A paddling route on Polku’s map from Kaivopuisto to Suomenlinna, straight across the fairway between the islands.",
     "anchor": "what-will-the-waves-be-like-when-i-get-there"
    },
    "fi": {
     "sell": "Millaiset aallot selällä on, kun olen siellä?",
-    "exact": "Kahdeksan metriä sekunnissa on saaren suojassa aivan eri asia kuin selällä. Polku mittaa kartalta, kuinka pitkältä matkalta tuuli pääsee puhaltamaan avovettä pitkin, ja arvioi aallot sille hetkelle, jolloin olet ylittämässä selkää.",
+    "exact": "Kahdeksan metrin tuuli on saaren suojassa aivan eri asia kuin selällä. Polku mittaa kartalta, kuinka pitkän matkan tuuli pääsee puhaltamaan avovettä pitkin, ja arvioi aallot sille hetkelle, jolloin olet ylittämässä selkää.",
     "button": "Avaa melontareitti",
     "alt": "Melontareitti Polun kartalla Kaivopuistosta Suomenlinnaan, suoraan saarten välisen väylän yli.",
     "anchor": "millaiset-aallot-selällä-on-kun-olen-siellä"
@@ -132,15 +132,15 @@
    "kind": "plain",
    "en": {
     "sell": "Could I ride up that?",
-    "exact": "OpenStreetMap often tells you how hard a trail is to ride, but much less often how hard it is to pedal up. Polku estimates that from the shape of the ground, even on trails nobody has graded. How slippery the roots are today, it has no idea.",
-    "button": "Look at the climbs",
+    "exact": "OpenStreetMap often tells you how hard a trail is to ride, but much less often how hard it is to pedal up. Polku estimates that from the shape of the ground, even where nobody has graded the trails. It has no idea how slippery the roots are today.",
+    "button": "Open the map at Laajavuori",
     "alt": "Trails on a forest hill in 3D on Polku’s map, coloured by how hard they are to climb on a bike.",
     "anchor": "could-i-ride-up-that"
    },
    "fi": {
     "sell": "Pääseekö tuon mäen ylös polkemalla?",
-    "exact": "OpenStreetMapiin on monesti merkitty, miten vaikea polku on ajaa, mutta paljon harvemmin se, miten raskasta sitä on polkea ylös. Polku arvioi sen maaston korkeuksista, myös poluille, joita kukaan ei ole luokitellut. Sitä, kuinka liukkaita juuret tänään ovat, se ei tiedä.",
-    "button": "Katso nousuja",
+    "exact": "OpenStreetMapiin on monesti merkitty, miten vaikea polku on ajaa, mutta paljon harvemmin se, miten raskasta sitä on polkea ylös. Polku arvioi nousun raskauden maaston korkeuksista sielläkin, missä kukaan ei ole polkuja luokitellut, mutta sitä, kuinka liukkaita juuret tänään ovat, se ei tiedä.",
+    "button": "Avaa kartta Laajavuoresta",
     "alt": "Metsäisen mäen polut 3D:nä Polun kartalla, värit kertovat ylämäen vaikeuden pyörällä.",
     "anchor": "pääseekö-tuon-mäen-ylös-polkemalla"
    },
@@ -155,14 +155,14 @@
    "kind": "phone",
    "en": {
     "sell": "By bike to the shore, by kayak to the island",
-    "exact": "You can plan the whole day as one route: cycle to the shore, paddle to an island and go for a run while you’re there. Each leg goes at its own speed, and Polku remembers where you left the bike.",
+    "exact": "You can plan a day like that from start to finish as one route, and still fit in a run on the island. Each leg goes at its own speed, and Polku remembers where you left the bike.",
     "button": "Open a ride, a paddle and a run",
     "alt": "A ride, a paddle and a run as one route on a phone, with the change from the bike to the kayak in the list.",
     "anchor": "by-bike-to-the-shore-by-kayak-to-the-island"
    },
    "fi": {
     "sell": "Pyörällä rantaan ja meloen saareen",
-    "exact": "Koko päivän voi suunnitella yhtenä reittinä, vaikka pyöräilisit rantaan, meloisit saareen ja kävisit siellä vielä juoksemassa. Joka osuudella on oma vauhtinsa, ja Polku pitää mielessä senkin, mihin pyörä jäi.",
+    "exact": "Tällaisen päivän voi suunnitella alusta loppuun yhtenä reittinä, ja mukaan mahtuu vielä juoksulenkki saaressa. Joka osuudella on oma vauhtinsa, ja Polku pitää mielessä senkin, mihin pyörä jäi.",
     "button": "Avaa monen lajin reitti",
     "alt": "Pyöräily, melonta ja juoksu yhtenä reittinä puhelimessa. Listassa näkyy vaihto pyörästä kajakkiin.",
     "anchor": "pyörällä-rantaan-ja-meloen-saareen"
@@ -178,15 +178,15 @@
    "kind": "plain",
    "en": {
     "sell": "What might I run into on the way?",
-    "exact": "Thunder and a steep hill you’d probably think of yourself. A shooting range beside the trail or an island that’s closed just then for nesting birds might not occur to you. If a source doesn’t answer, Polku tells you that too.",
+    "exact": "When your route is finished, Polku looks along it for things worth knowing before you go. You’d probably think of thunder or a steep hill yourself, but a shooting range beside the trail, or a Swedish island that’s closed for nesting birds when you get there, might not occur to you. If a source doesn’t answer, Polku tells you that too.",
     "button": "Open a route with alerts",
     "alt": "A mountain bike route on Polku’s map with its alerts listed beside it, each of them marked on the route.",
     "anchor": "what-might-i-run-into-on-the-way"
    },
    "fi": {
     "sell": "Mitä matkalla voi tulla vastaan?",
-    "exact": "Ukkonen ja jyrkkä mäki tulisivat varmaan mieleen itsellekin. Ampumarataa polun vieressä tai saarta, joka on juuri silloin suljettu lintujen pesinnän takia, ei välttämättä tulisi ajatelleeksi. Jos jokin tietolähde ei vastaa, Polku kertoo senkin.",
-    "button": "Avaa reitti ja sen huomiot",
+    "exact": "Kun reitti on valmis, Polku etsii sen varrelta asioita, joista on hyvä tietää jo ennen lähtöä. Ukkonen ja jyrkkä mäki tulisivat varmaan mieleen itsellekin, mutta ampumarataa polun vieressä tai ruotsalaista saarta, joka on juuri silloin suljettu lintujen pesinnän takia, ei välttämättä tulisi ajatelleeksi. Jos jokin tietolähde ei vastaa, Polku kertoo senkin.",
+    "button": "Avaa reitti, jolla on huomioita",
     "alt": "Maastopyöräreitti Polun kartalla. Vieressä on lista reitin huomioista, jotka on merkitty myös reitille.",
     "anchor": "mitä-matkalla-voi-tulla-vastaan"
    },

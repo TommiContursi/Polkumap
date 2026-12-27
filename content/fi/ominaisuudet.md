@@ -66,7 +66,7 @@ Samalta kartalta voi katsoa, missä yöllä näkyy tähtiä, kun laittaa tasoist
 
 ## Lennä reitti ennen kuin lähdet
 
-Korkeusprofiilista näkee, että mäki on jyrkkä, mutta on vähän eri asia nähdä se edessään. Kun reitti on valmis, paina **Lennä**. Kamera laskeutuu lähtöpaikalle ja kulkee koko matkan ilmakuvan yllä, ja mäet nousevat ympärilläsi. Reitti kohoaa maasta läpikuultavana seinänä, jonka väri voi kertoa jyrkkyyden tai polun vaikeuden, ja lähimpien huippujen, kylien ja järvien nimet näkyvät maisemassa. Nousuissa lento hidastuu. 25 kilometrin reitin lentää noin puolessa minuutissa, ja profiilista vetämällä pääsee mihin tahansa kohtaan katsomaan, mihin aikaan olisit siellä ja millainen sää silloin on. Lentoa on ihan vain hauska katsella, mutta samalla saa aika hyvän käsityksen siitä, millainen päivä on edessä.
+Korkeusprofiilista näkee, että mäki on jyrkkä, mutta on vähän eri asia nähdä se edessään. Kun reitti on valmis, paina **Lennä**. Kamera laskeutuu lähtöpaikalle ja kulkee koko matkan ilmakuvan yllä, ja mäet nousevat ympärilläsi. Reitti kohoaa maasta läpikuultavana seinänä, jonka väri voi kertoa jyrkkyyden tai polun vaikeuden, ja lähimpien huippujen, kylien ja järvien nimet näkyvät maisemassa. Nousuissa lento hidastuu. 25 kilometrin reitin lentää noin puolessa minuutissa, ja profiilista vetämällä pääsee mihin tahansa kohtaan katsomaan, mihin aikaan olisit siellä ja paistaako silloin aurinko vai sataako. Lentoa on ihan vain hauska katsella, mutta samalla saa aika hyvän käsityksen siitä, millainen päivä on edessä.
 
 ## Pyörällä rantaan ja meloen saareen
 

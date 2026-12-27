@@ -243,6 +243,7 @@ export function readmeSection(features, facts) {
 const numbersOut = (s) => s.replace(/\{\w+\}/g, '#').replace(/\d(?:[\d   .,]*\d)?/g, '#');
 
 /** The numbers people read in the sections marked data-figures, made comparable ("1 900" and "1,900" → 1900). */
+// (a digit straight after a letter is a name's: Galaxy S26)
 export function figures(html, lang) {
   const secs = [...html.matchAll(/<section[^>]*data-figures[^>]*>([\s\S]*?)<\/section>/g)].map((m) => m[1]).join(' ');
   let text = secs.replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/\b\d{4}-\d{2}-\d{2}\b/g, ' ');
@@ -250,7 +251,7 @@ export function figures(html, lang) {
   const parts = new Intl.NumberFormat(lang).formatToParts(12345.6), sep = (t) => parts.find((p) => p.type === t).value;
   const group = sep('group').trim() ? sep('group') : '\\s\\u00a0\\u202f', dec = sep('decimal');
   text = text.replace(new RegExp(`(\\d)[${group}](\\d{3})(?!\\d)`, 'g'), '$1$2');
-  return [...text.matchAll(new RegExp(`\\d+(?:\\${dec}\\d+)?`, 'g'))].map((m) => Number(m[0].replace(dec, '.'))).sort((a, b) => a - b);
+  return [...text.matchAll(new RegExp(`(?<![A-Za-z]\\d*)\\d+(?:\\${dec}\\d+)?`, 'g'))].map((m) => Number(m[0].replace(dec, '.'))).sort((a, b) => a - b);
 }
 
 function walk(dir) {

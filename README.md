@@ -15,35 +15,35 @@ The code is under the [MIT licence](LICENSE), the words and pictures under
 
 ### Two hours to spare and no plan
 
-Choose how much time you’ve got, and the map lights up the roads and trails you can get to and back from in it. Every hill and surface counts, and so does your own speed, so a lean-to on the far side of a bog can stay dark even if it’s very close as the crow flies. Tap a lit trail and Polku makes you a route there.
+Choose how much time you’ve got, and the map lights up the roads and trails you can reach and still get back from in time. Every hill and surface counts, and so does your own speed, so a lean-to on the far side of a bog can stay dark even if it’s very close as the crow flies. Tap a lit trail and Polku makes you a route there.
 
 ### The trails I haven’t been on yet
 
-Add your activity history to Polku as a single zip file from Strava or Garmin, and every road and trail you’ve been on lights up on the map. Then ask for a loop from where you usually start, and Polku looks for one on the trails that are still dark. For each suggestion you see how much of it is new to you. Your history stays on your own device, and all the calculating happens there too.
+Strava and Garmin will both send you your whole activity history as a single zip file. Add it to Polku, and every road and trail you’ve been on starts to glow on the map. Then ask for a loop from where you usually start, and Polku uses the trails that are still dark wherever it can. For each suggestion you see how much of it is new to you. Your history stays on your own device, because that’s where all of this is worked out.
 
 ### Fly your route before you go
 
-When your route is finished, you can fly over the whole of it. The hills rise around you, the route stands up from the ground as a see-through wall, and the nearest peaks and lakes have their names. You can stop anywhere to see what time you’d be there and what the weather would be like. It’s fun just to watch, but it also gives you a pretty good idea of the day ahead.
+When your route is finished, you can fly over the whole of it. The hills rise around you, the route stands up from the ground as a see-through wall, and the nearest peaks and lakes are labelled. You can stop anywhere to see what time you’d be there and whether it’d be sunny or raining. It’s fun just to watch, but it also gives you a pretty good idea of the day ahead.
 
 ### Where to wait for the northern lights
 
-Polku can also show you how starry the sky gets when the lights of towns aren’t in the way. In the centre of Helsinki you’d see about 200 stars on a clear night with no moon, and in the wilderness of eastern Lapland about 4,000. Turn on the clouds as well, and stars stay on the map only where the sky is clear at the time you’ve chosen. Polku can’t forecast the northern lights, but at least you’ll know where to wait for them.
+Polku can also show you where it’s dark enough to see the stars. In the centre of Helsinki you’d see a couple of hundred on a clear night with no moon, and in the wilderness of eastern Lapland close to 4,000. Turn on the clouds as well, and stars stay on the map only where the sky is clear at the time you’ve chosen. Polku can’t forecast the northern lights, but at least you’ll know where to wait for them.
 
 ### What will the waves be like when I get there?
 
-Eight metres per second behind an island is nothing like eight metres per second on open water. Polku measures from the map how far the wind has had to work on the water, and estimates the waves for the time you’ll be making the crossing.
+A wind of eight metres per second behind an island is nothing like the same wind on open water. Polku measures from the map how much open water the wind has had to work on, and estimates the waves for when you’ll be making the crossing.
 
 ### Could I ride up that?
 
-OpenStreetMap often tells you how hard a trail is to ride, but much less often how hard it is to pedal up. Polku estimates that from the shape of the ground, even on trails nobody has graded. How slippery the roots are today, it has no idea.
+OpenStreetMap often tells you how hard a trail is to ride, but much less often how hard it is to pedal up. Polku estimates that from the shape of the ground, even where nobody has graded the trails. It has no idea how slippery the roots are today.
 
 ### By bike to the shore, by kayak to the island
 
-You can plan the whole day as one route: cycle to the shore, paddle to an island and go for a run while you’re there. Each leg goes at its own speed, and Polku remembers where you left the bike.
+You can plan a day like that from start to finish as one route, and still fit in a run on the island. Each leg goes at its own speed, and Polku remembers where you left the bike.
 
 ### What might I run into on the way?
 
-Thunder and a steep hill you’d probably think of yourself. A shooting range beside the trail or an island that’s closed just then for nesting birds might not occur to you. If a source doesn’t answer, Polku tells you that too.
+When your route is finished, Polku looks along it for things worth knowing before you go. You’d probably think of thunder or a steep hill yourself, but a shooting range beside the trail, or a Swedish island that’s closed for nesting birds when you get there, might not occur to you. If a source doesn’t answer, Polku tells you that too.
 
 ### Detailed terrain and trail maps
 

@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
-import { check, pick, readmeSection } from './check.mjs';
+import { check, pick, readmeSection, figures } from './check.mjs';
 
 const B = 'https://polkumap.com';
 const facts = { _note: '', lakes: { value: 1900 }, days: { value: 10 } };
@@ -179,4 +179,8 @@ test('a screenshot (in a .screen or .shot) that isn\'t a link into the map fails
   assert.ok(rules(site({ '/about/index.html': { body: `<div class="shot">${img}</div>` } })).includes('entry'));
   assert.ok(rules(site({ '/about/index.html': { body: `<figure class="shot">${img}</figure>` } })).includes('entry'));
   assert.deepEqual(rules(site({ '/about/index.html': { body: `<div class="screen"><a class="shot-open" href="/">${img}</a></div>` } })), []);
+});
+
+test('a phone’s name isn’t a figure, a number beside it is', () => {
+  assert.deepEqual(figures('<section data-figures><p>9–17 ms, Galaxy S26, 2026-12-09, 1,1 Mt</p></section>', 'fi'), [1.1, 9, 17]);
 });

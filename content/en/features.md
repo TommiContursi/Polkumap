@@ -66,7 +66,7 @@ The same map can show you where to see stars at night when you turn on **Dark sk
 
 ## Fly your route before you go
 
-An elevation profile will tell you a hill is steep, but it's not quite the same as having it there in front of you. When your route is finished, press **Fly**. The camera comes down to the start and follows the whole route over an aerial photo, with the hills rising around you. The route itself is a see-through wall rising from the ground, coloured by gradient or by how hard the trail is if you like, and the nearest peaks, villages and lakes are labelled. The flight slows down on the climbs. A 25-kilometre route takes about half a minute to fly, and you can drag the profile to any point to see what time you'd be there and what the weather would be like. It's fun just to watch, but it also gives you a pretty good idea of the day ahead.
+An elevation profile will tell you a hill is steep, but it's not quite the same as having it there in front of you. When your route is finished, press **Fly**. The camera comes down to the start and follows the whole route over an aerial photo, with the hills rising around you. The route itself is a see-through wall rising from the ground, coloured by gradient or by how hard the trail is if you like, and the nearest peaks, villages and lakes are labelled. The flight slows down on the climbs. A 25-kilometre route takes about half a minute to fly, and you can drag the profile to any point to see what time you'd be there and whether it'd be sunny or raining. It's fun just to watch, but it also gives you a pretty good idea of the day ahead.
 
 ## By bike to the shore, by kayak to the island
 
