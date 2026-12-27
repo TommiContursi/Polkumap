@@ -18,11 +18,7 @@
     <section class="band" aria-label="{{ $p.kind }}">
       <div class="shell prose" data-feature-reference>
 {{ partial "facts.html" (dict "s" .Content) | safeHTML }}
-        <nav aria-label="{{ $p.topicsLabel }}"><ul class="topics">
-          {{- range $p.topics }}{{ range where $groups "id" . }}
-          <li><a href="#{{ .id }}">{{ (index . $lang).name }}</a></li>
-          {{- end }}{{ end }}
-        </ul></nav>
+        {{ partial "topics.html" (dict "page" . "to" "") }}
         {{- range $id := $p.topics }}{{ range where $groups "id" $id }}
         {{- $w := index . $lang }}
         <h3 id="{{ $id }}">{{ $w.name }}</h3>

@@ -1,0 +1,3 @@
+{{- /* A story's two links: its map in Polku, and its own story on Features. Takes page, open (the entry link), w (its words), catalog. */ -}}
+<div class="actions"><a class="button button-lakka button-small" href="{{ partial "map-link.html" (dict "page" .page "open" .open) }}">{{ .w.button }} <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></a> <a href="{{ .catalog.RelPermalink }}#{{ .w.anchor }}" aria-label="{{ .page.Params.more }}: {{ .w.sell }}">{{ .page.Params.more }}</a></div>
+{{- /**/ -}}

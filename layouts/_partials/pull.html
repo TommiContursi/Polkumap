@@ -1,0 +1,17 @@
+{{- /* Frames of Polku's own map that you pull through (DESIGN.md, Pull): the still first, then a slider once pages.js is there.
+  Takes page, name (its frames in assets/_p/pull/ and its entry in data/pulls.json), label (the slider's), alt, first. */ -}}
+{{- $lang := site.Language.Lang }}{{ $p := index hugo.Data.pulls .name }}{{ if not $p }}{{ errorf "no pull %q in data/pulls.json" .name }}{{ end }}
+{{- $says := index $p $lang | default $p.says }}{{ $sets := dict }}{{ $stills := dict }}
+{{- $name := .name }}{{ $of := cond (isset $p "views") $p.views (slice $lang) }}
+{{- range $of }}
+  {{- $view := . }}{{ $list := slice }}
+  {{- range $i, $_ := $says }}{{ $f := printf "_p/pull/%s-%s-%02d.avif" $name $view $i }}{{ with resources.Get $f }}{{ $list = $list | append (. | fingerprint).RelPermalink }}{{ else }}{{ errorf "no frame assets/%s" $f }}{{ end }}{{ end }}
+  {{- $sets = merge $sets (dict $view $list) }}
+  {{- $s := resources.Get (printf "_p/pull/%s-%s.webp" $name $view) }}{{ if not $s }}{{ errorf "no still for %s-%s" $name $view }}{{ end }}{{ $stills = merge $stills (dict $view $s) }}
+{{- end }}
+{{- $main := index $stills (index $of 0) }}
+<div class="pull pull-{{ .name }}" data-pull="{{ jsonify (dict "sets" $sets "still" $p.still "from" $p.from "to" $p.to "blend" ($p.blend | default false)) }}">
+  <div class="pull-pic"><picture>{{ with index $stills "tall" }}{{ $t := . | fingerprint }}<source media="(max-width:640px)" srcset="{{ $t.RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}">{{ end }}<img src="{{ ($main | fingerprint).RelPermalink }}" width="{{ $main.Width }}" height="{{ $main.Height }}" alt="{{ .alt }}"{{ if .first }} fetchpriority="high"{{ else }} loading="lazy" decoding="async"{{ end }}></picture></div>
+  <div class="pull-run" hidden><label for="pull-{{ .name }}">{{ .label }}</label><output for="pull-{{ .name }}"></output><input id="pull-{{ .name }}" type="range" min="0" max="{{ sub (len $says) 1 }}" step="any" value="{{ $p.still }}" data-says="{{ jsonify $says }}"></div>
+</div>
+{{- /**/ -}}

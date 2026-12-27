@@ -32,6 +32,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Poju | `.poju` (the sprite), `.poju-scene` (a scene beside a picture) | Poju |
 | Field guide | `.device` (with `data-step` on the guide's parts), `.pin` on a `.shot` | Poju in a guide's corner, saying what the part in view is about; a pin makes him look at it and explain it |
 | Bench | `.bench` (`.seg`, `.pad` with `.pad-map` and `.r-new`, `.r-old`, `.r-web` over their `.halo`, `.finger`; `.bench-run`, `.legend` with each engine described in a `small`, `.bench-say`, `.bench-try` (the place's route in Polku), `.bench-note`) | a measured drag replayed over Polku's map, one line for each engine |
+| Pull | `.pull` (`.pull-pic`, `.pull-run` with its label, value and slider), `partials/pull.html` | frames of Polku's own map or of one of its views, moved by the slider or by a finger on the picture |
 | Strips | `.strips`, `.strip` with `.cells` | one recorded drag, a cell a move, lit where a line was drawn |
 | Stats | `.stats` | three measured figures, each with its range and a line on it |
 | Notes | `.lede`, `.note` | under a heading, sources |
@@ -39,8 +40,10 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 
 ## Structure
 
-- **The front page** says what Polku is and does, and leads on: the four firsts (`firsts` in `data/features.json`) in the
-  hero's list and then each with its picture, its exact line and a button into that map, before the counts and the rest.
+- **The front page** lets a visitor move Polku's own map before reading about it. The hero is a pull: the day under a route, with the
+  departure time in your hand. Then come the stories, `firsts` in `data/features.json`: those with `pull` fill the page's width, those
+  with `shot` stand beside a picture, and each links to its story on Features. The counts, the topics and the last action follow. The
+  whole list of features is on Features alone.
 - **Features** (`layouts/features.html`) opens with what Polku is, a picture and one trip as an example. Then each topic in the
   front matter's `topics` has its picture, its first of the four firsts, and its items. An item with `detailOnly` is folded under
   Show more, so a topic is read in a few seconds. It works without JavaScript.
@@ -77,6 +80,10 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 - **Poju appears where he helps:** in a page's hero, beside the picture he acts out, and on a guide as the field guide in
   the corner, which folds away. He is a still picture until someone reaches for him; without his sprite the page reads the
   same.
+- **A pull shows Polku itself, never a drawing of it.** Its frames are captured from the app and stand in `assets/_p/pull/`, its
+  values in `data/pulls.json`, and a note says when the weather or the history in it is made up. The first picture is there without
+  JavaScript. The frames load when it comes near, and with data saving on only when someone takes hold of it. It moves once by
+  itself when it's in view, for under five seconds, and not at all with reduced motion.
 - **A bench replays what was measured and says so.** Its data loads when someone reaches for it; Play and a time slider
   drive it by touch, mouse and keyboard; with reduced motion it shows the end, still; the result is said once, at the end.
   Its lines differ by pattern and width, never by colour alone, and each has a halo so it reads over the map.

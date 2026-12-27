@@ -252,6 +252,59 @@
     if (win.IntersectionObserver) new win.IntersectionObserver((es) => { inView = es[es.length - 1].isIntersecting; first(); }, { threshold: 0.5 }).observe(box.querySelector('.pad'));
   }
 
+  /* A pull: frames of Polku's own map, moved by a slider or by a finger on the picture. The frames load as it comes near, or with
+     data saving on when you take hold of it; it runs once by itself in view, but not with reduced motion. */
+  function pulls(doc, win) {
+    const still = win.matchMedia('(prefers-reduced-motion: reduce)'), small = win.matchMedia('(max-width: 640px)');
+    for (const box of doc.querySelectorAll('[data-pull]')) {
+      const o = JSON.parse(box.dataset.pull), pic = box.querySelector('.pull-pic'), range = box.querySelector('input'), out = box.querySelector('output');
+      const says = JSON.parse(range.dataset.says), last = says.length - 1, canvas = doc.createElement('canvas'), ctx = canvas.getContext('2d');
+      let frames = null, view = '', at = o.still, run = 0, mine = false, seen = false, asked = 0;
+      const there = (i) => { for (let d = 0; d <= last; d++) for (const k of [i - d, i + d]) if (frames[k]?.is) return frames[k]; return null; };
+      function draw() {
+        asked = 0;
+        const i = o.blend ? Math.floor(at) : Math.round(at), f = o.blend ? at - i : 0, one = frames && there(i), k = Math.round(at);
+        range.value = at; out.value = says[k]; range.setAttribute('aria-valuetext', says[k]);
+        if (!one) return;
+        if (canvas.width !== one.naturalWidth) { canvas.width = one.naturalWidth; canvas.height = one.naturalHeight; }
+        ctx.globalAlpha = 1; ctx.drawImage(one, 0, 0);
+        if (f && frames[i + 1]?.is) { ctx.globalAlpha = f; ctx.drawImage(frames[i + 1], 0, 0); }
+        if (!canvas.isConnected) pic.append(canvas);
+      }
+      const show = (to) => { at = Math.max(0, Math.min(last, to)); asked ||= win.requestAnimationFrame(draw); };
+      function load() {
+        const now = !o.sets.tall ? Object.keys(o.sets)[0] : small.matches ? 'tall' : 'wide';
+        if (view === now) return;
+        view = now; canvas.remove();
+        const mineNow = (frames = o.sets[now].map((src) => { const im = new win.Image(); im.decoding = 'async'; im.src = src; return im; }));
+        let left = mineNow.length;
+        for (const im of mineNow) im.decode().then(() => { im.is = true; }, () => {}).then(() => { left--; if (frames === mineNow && (mine || !left)) show(at); if (frames === mineNow && !left) play(); });
+      }
+      const take = () => { mine = true; win.cancelAnimationFrame(run); load(); };
+      function play() {
+        if (mine || !seen || still.matches || !frames?.every((im) => im.is)) return;
+        mine = true;
+        const t0 = win.performance.now(), ms = 4500;
+        const step = (now) => { const q = Math.min(1, (now - t0) / ms); show(o.from + (o.to - o.from) * (0.5 - Math.cos(Math.PI * q) / 2)); if (q < 1) run = win.requestAnimationFrame(step); };
+        run = win.requestAnimationFrame(step);
+      }
+      range.addEventListener('input', () => { take(); show(+range.value); });
+      range.addEventListener('keydown', (e) => {
+        const by = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 4, PageDown: -4 }[e.key];
+        if (by) { e.preventDefault(); take(); show(Math.round(at) + by); }
+      });
+      let x0 = null, at0 = 0;
+      pic.addEventListener('pointerdown', (e) => { if (e.button) return; take(); x0 = e.clientX; at0 = at; pic.setPointerCapture(e.pointerId); });
+      pic.addEventListener('pointermove', (e) => { if (x0 !== null) show(at0 + ((e.clientX - x0) / pic.clientWidth) * last * 1.1); });
+      for (const type of ['pointerup', 'pointercancel']) pic.addEventListener(type, () => { x0 = null; });
+      small.addEventListener('change', () => { if (view) load(); });
+      box.classList.add('is-ready'); box.querySelector('.pull-run').hidden = false; draw();
+      if (!win.IntersectionObserver) { load(); continue; }
+      if (!win.navigator.connection?.saveData) { const near = new win.IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { near.disconnect(); load(); } }, { rootMargin: '700px 0px' }); near.observe(box); }
+      new win.IntersectionObserver((es) => { seen = es[es.length - 1].isIntersecting; play(); }, { threshold: 0.6 }).observe(pic);
+    }
+  }
+
   /* Poju: each canvas shows his still at once; wake() loads the sheet and brings him to life. */
   function poju(doc, win) {
     const canvases = [...doc.querySelectorAll('[data-poju]')];
@@ -349,6 +402,7 @@
     scenes(doc, root); // first, so a guide's device can't keep the scenes from playing
     device(doc, root, poju(doc, root));
     bench(doc, root);
+    pulls(doc, root);
     menus(doc);
   }
 })(typeof globalThis !== 'undefined' ? globalThis : this);

@@ -13,21 +13,37 @@ The code is under the [MIT licence](LICENSE), the words and pictures under
 
 <!-- features: made from data/features.json by node tools/check.mjs --readme; change that file, not this list -->
 
-### The weather where you’ll be by then
+### Two hours to spare and no plan
 
-Polku works out when you’ll be at each part of your route and looks up the forecast for that place and time, up to 10 days ahead. A headwind slows you down and a tailwind helps, so the wind also affects when you’ll arrive. What if you didn’t leave until two? Drag the day sideways, and the rain, the wind and the dark move over your route while your arrival time changes with them.
+Choose how much time you’ve got, and the map lights up the roads and trails you can get to and back from in it. Every hill and surface counts, and so does your own speed, so a lean-to on the far side of a bog can stay dark even if it’s very close as the crow flies. Tap a lit trail and Polku makes you a route there.
 
-### What might be in the way
+### The trails I haven’t been on yet
 
-Polku goes through your route and looks for more than 60 kinds of things, going by when you’ll be at each part of it. It can point out thunder, a tree that’s fallen across the trail, a shooting range or an island that’s closed just then for nesting birds. You can go round many of them by pressing Avoid it. If a source doesn’t answer, you’ll see that too, so you know what’s left to check yourself.
+Add your activity history to Polku as a single zip file from Strava or Garmin, and every road and trail you’ve been on lights up on the map. Then ask for a loop from where you usually start, and Polku looks for one on the trails that are still dark. For each suggestion you see how much of it is new to you. Your history stays on your own device, and all the calculating happens there too.
 
-### A route on the water, and the waves along it
+### Fly your route before you go
 
-Plan a route for a sea kayak, a canoe or a SUP, or for an open-water swim. Polku measures from the map how far the wind has blown over open water, and tells you what waves to expect at the time you’ll be making the crossing. The route goes round mapped rocks and shallows, and takes you ashore round dams and rapids. The water routes work anywhere in the world, but they don’t take currents or tides into account.
+When your route is finished, you can fly over the whole of it. The hills rise around you, the route stands up from the ground as a see-through wall, and the nearest peaks and lakes have their names. You can stop anywhere to see what time you’d be there and what the weather would be like. It’s fun just to watch, but it also gives you a pretty good idea of the day ahead.
 
-### One trip, many sports
+### Where to wait for the northern lights
 
-Cycle to the shore, paddle to an island and continue on foot, all on one route. Each leg has its own route style and speed, and the times include the changeovers as well. If the route would leave your bike or boat somewhere you don’t come back to, Polku warns you.
+Polku can also show you how starry the sky gets when the lights of towns aren’t in the way. In the centre of Helsinki you’d see about 200 stars on a clear night with no moon, and in the wilderness of eastern Lapland about 4,000. Turn on the clouds as well, and stars stay on the map only where the sky is clear at the time you’ve chosen. Polku can’t forecast the northern lights, but at least you’ll know where to wait for them.
+
+### What will the waves be like when I get there?
+
+Eight metres per second behind an island is nothing like eight metres per second on open water. Polku measures from the map how far the wind has had to work on the water, and estimates the waves for the time you’ll be making the crossing.
+
+### Could I ride up that?
+
+OpenStreetMap often tells you how hard a trail is to ride, but much less often how hard it is to pedal up. Polku estimates that from the shape of the ground, even on trails nobody has graded. How slippery the roots are today, it has no idea.
+
+### By bike to the shore, by kayak to the island
+
+You can plan the whole day as one route: cycle to the shore, paddle to an island and go for a run while you’re there. Each leg goes at its own speed, and Polku remembers where you left the bike.
+
+### What might I run into on the way?
+
+Thunder and a steep hill you’d probably think of yourself. A shooting range beside the trail or an island that’s closed just then for nesting birds might not occur to you. If a source doesn’t answer, Polku tells you that too.
 
 ### Detailed terrain and trail maps
 

@@ -1,0 +1,9 @@
+{{- /* The features page's topics as links, in its front matter's order. Takes page (the features page), to (what stands before
+  each #topic: nothing on that page itself). */ -}}
+{{- $groups := hugo.Data.features.sections | append hugo.Data.features.cards }}{{ $to := .to }}{{ $lang := .page.Language.Lang -}}
+<nav aria-label="{{ .page.Params.topicsLabel }}"><ul class="topics">
+          {{- range .page.Params.topics }}{{ range where $groups "id" . }}
+          <li><a href="{{ $to }}#{{ .id }}">{{ (index . $lang).name }}</a></li>
+          {{- end }}{{ end }}
+        </ul></nav>
+{{- /**/ -}}

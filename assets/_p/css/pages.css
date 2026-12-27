@@ -120,6 +120,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 /* A feature: its picture, then its name, one line and a list of what it does */
 .feature{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(1.4rem,4vw,3.5rem);align-items:center;padding-block:clamp(1.4rem,3vw,2.2rem);border-top:1px solid var(--edge)}
 .feature:nth-of-type(even){grid-template-columns:.8fr 1.2fr}.feature:nth-of-type(even)>:first-child{order:2}
+.feature h2.h3{font-size:var(--step-1);letter-spacing:-.03em;line-height:1.08}.feature .actions{margin-top:1.1rem}
 .feature p{margin:.6rem 0 0;color:var(--muted);font-size:1.06rem;max-width:42ch}
 .shot{position:relative;border-radius:var(--radius);border:1px solid #c9d3cc;box-shadow:var(--shadow);overflow:hidden}
 .shot-phone{max-width:17rem;justify-self:center;border:.4rem solid #122420;border-radius:1.6rem}
@@ -159,6 +160,25 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .card h3{font-size:1.3rem}
 .card .ticks{font-size:.97rem}
 .step-n{display:inline-grid;place-items:center;width:2.2rem;height:2.2rem;margin-bottom:.8rem;border-radius:50%;background:var(--lakka);font:800 1.1rem/1 var(--face-display)}
+
+/* A pull: frames of Polku's own map, moved by the slider under them or by a finger on them; a story is a pull or a picture with its words */
+.pull{margin:0;min-width:0}
+.pull-pic{position:relative;overflow:hidden;border-radius:var(--radius);background:var(--kuusi-2);box-shadow:var(--shadow)}
+.pull-pic img,.pull-pic canvas{display:block;width:100%;height:auto}.pull-pic canvas{position:absolute;inset:0;height:100%}
+.pull.is-ready .pull-pic{cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.pull-run:not([hidden]){display:grid;grid-template-columns:1fr auto;gap:0 1rem;align-items:baseline;margin-top:.9rem;font-weight:700}
+.pull-run output{font:800 var(--step-1)/1 var(--face-display);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.pull-run input{grid-column:1/-1;width:100%;height:2.75rem;margin:0;background:none;appearance:none;-webkit-appearance:none;cursor:pointer}
+.pull-run input::-webkit-slider-runnable-track{height:.45rem;border-radius:1rem;background:var(--track,#c3cfc6)}
+.pull-run input::-moz-range-track{height:.45rem;border-radius:1rem;background:var(--track,#c3cfc6)}
+.pull-run input::-webkit-slider-thumb{-webkit-appearance:none;width:1.9rem;height:1.9rem;margin-top:-.725rem;border:.22rem solid var(--kuusi);border-radius:50%;background:var(--lakka);box-shadow:0 .2rem .5rem rgba(0,0,0,.3)}
+.pull-run input::-moz-range-thumb{box-sizing:border-box;width:1.9rem;height:1.9rem;border:.22rem solid var(--kuusi);border-radius:50%;background:var(--lakka);box-shadow:0 .2rem .5rem rgba(0,0,0,.3)}
+.pull-stars .pull-pic::after{content:"";position:absolute;top:50%;left:50%;width:4rem;height:4rem;margin:-2rem;border:.16rem solid var(--lakka);border-radius:50%;pointer-events:none}
+.band-green .pull-run{--track:var(--green-edge)}
+.hero-pull{grid-template-columns:1fr minmax(0,34rem)}.pull-leave .pull-pic{background:#fff;box-shadow:0 1.6rem 3rem -1.2rem rgba(0,0,0,.55)}
+.story{display:grid;gap:clamp(1.4rem,3vw,2.2rem)}.story .head{margin:0;align-items:start}
+.story-words p{margin:0;color:var(--muted);font-size:1.12rem;line-height:1.6;max-width:56ch}.band-green .story-words p{color:var(--on-green)}
+.story-words .actions{margin-top:1.1rem}.story .actions,.feature .actions{align-items:center;gap:.8rem 1.2rem}
 
 /* Figures: a tally of what Polku has */
 .tally{grid-auto-flow:dense;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--edge);border:1px solid var(--edge);border-radius:1.2rem;overflow:hidden}
@@ -242,6 +262,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
   .hero,.head,.feature,.feature:nth-of-type(even),.feature-phone{grid-template-columns:1fr}
   .feature:nth-of-type(even)>:first-child{order:0}
   .phone{width:26%;left:-2%}
+  .hero-pull{grid-template-columns:1fr}
   .tally,.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
   .stats{grid-template-columns:1fr}
 }
@@ -259,6 +280,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
   .pin{width:1.75rem;height:1.75rem;font-size:.82rem}
   .strip{grid-template-columns:1fr auto}.strip .cells{grid-column:1/-1;grid-row:2;grid-template-columns:repeat(60,1fr)}
   .bench{padding:.7rem}
+  .story .pull-pic{width:100vw;margin-inline:calc(50% - 50vw);border-radius:0}
 }
 @media(prefers-reduced-motion:reduce){.button,.poju,.pin,.device-track li{transition:none}.masthead *{transition:none!important}}
 @media(max-width:359px){.wordmark span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
