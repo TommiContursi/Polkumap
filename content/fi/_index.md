@@ -1,10 +1,10 @@
 ---
-title: "Polku | Maksuton ulkoilukartta ja reittisuunnittelu"
-description: "Maksuton maailmanlaajuinen ulkoilukartta ja reittisuunnittelija pyöräilyyn, vaellukseen, juoksuun ja melontaan. Maasto- ja merikartat, reittisää ja offline-kartat."
+title: "Polku | Ilmainen ulkoilukartta ja reittisuunnittelu"
+description: "Suunnittele pyörä-, juoksu-, vaellus- ja melontareitit maksutta. Vertaa reittejä, tarkista sää matkan varrelta ja lataa kartat puhelimeen ilman käyttäjätiliä."
 translationKey: "front"
 layout: "front"
 h1: "Yksi kartta kaikkeen ulkoiluun"
-lede: "Polku on maksuton ulkoilukartta ja reittisuunnittelija kävelyyn, pyöräilyyn, vaellukseen, juoksuun ja melontaan. Saat käyttöösi polku- ja maastokartat, merikartat, syvyyskäyrät, reittisään ja offline-kartat. Polku toimii selaimessa ympäri maailmaa ilman käyttäjätiliä."
+lede: "Polku on maksuton ulkoilukartta ja reittisuunnittelija pyöräilyyn, kävelyyn, vaellukseen, juoksuun ja melontaan. Voit yhdistää useita lajeja samalle reitille, tarkistaa sään matkan varrelta ja ottaa kartan mukaan ilman nettiyhteyttä. Polku toimii selaimessa ympäri maailmaa ilman käyttäjätiliä."
 whyLink: "Miksi Polku on ilmainen?"
 faq:
   heading: "Usein kysyttyä"
@@ -64,20 +64,20 @@ film:
     - name: "Yökartta"
       at: 17.5
 trip:
-  heading: "Esimerkkireitti Sveitsin Alpeilla"
-  lede: "Tässä on Polulla suunniteltu esimerkkireitti Iseltwaldista Grindelwaldiin. Jos järjestäisimme kaveriporukalla viestin, yksi meistä meloisi, toinen ajaisi gravelpyörällä, kolmas maastopyörällä ja neljäs jatkaisi jalan. Matkaa meille kertyisi yhteensä {trip_km} km ja nousua {trip_up} metriä. Näin päivä etenisi Polun arvion mukaan, jos lähtisimme aamukahdeksalta."
+  heading: "Monilajireitti Sveitsin Alpeilla"
+  lede: "Polulla suunniteltu esimerkkireitti Iseltwaldista Grindelwaldiin alkaa melonnalla Brienzinjärvellä ja jatkuu gravelpyörällä, maastopyörällä ja lopuksi jalan. Matkaa kertyy {trip_km} km ja nousua {trip_up} metriä. Polku laskee kullekin osuudelle oman matka-ajan ja näyttää, missä olet päivän mittaan, kun lähdet liikkeelle aamukahdeksalta."
   openWords: "Kokeile esimerkkireittiä Polussa"
   up: "nousua"
   note: "Esimerkissä käytetty sää on kuvitteellinen. Reitin pituudet, nousut, matka-ajat ja arviot sään vaikutuksesta ovat Polun laskemia. Sveitsin viralliset säävaroitukset eivät ole mukana."
   alt: "Koko retki Polun 3D-kartalla: sininen viiva kajakilla pitkin Brienzinjärveä ja siitä punainen ylös Lauterbrunnenin laaksoa, Kleine Scheideggin yli ja alas Grindelwaldiin."
 world:
-  heading: "Maastokartat, merikartat ja paljon muuta"
-  lede: "Jos suunnittelet vaellusta Sveitsissä, näet maan virallisella maastokartalla myös merkityt vaellusreitit ja sen, mitkä reittiosuudet on suljettu. Suomessa ja Norjassa voit katsoa jo reittiä suunnitellessasi, mihin junaan ehtisit, jos päättäisitkin vaelluksen seuraavalle asemalle."
-  note: "Kaikki kuvat ovat Polusta. Kokeile kartan 3D-painiketta vaikka omilla kotikulmillasi."
+  heading: "Maastokartat, merikartat ja paikalliset kartta-aineistot"
+  lede: "Polku yhdistää OpenStreetMapin teihin ja polkuihin eri maiden virallisia karttoja ja ajantasaisia tietoja. Sveitsissä näet vaellusreittien sulut ja kiertotiet, Yhdysvalloissa metsäpolkujen käyttörajoitukset ja Norjassa junan, johon ehdit vaelluksen päätteeksi."
+  note: "Kuvat ovat Polusta. Avaa esimerkkialue kartalla ja tutki, mitä tietoja saat näkyviin karttatasoista."
   credit: "Kartverket · GSI · © swisstopo, Suisse Rando · © FEDRO, SwitzerlandMobility · © FOEN · USGS The National Map · USGS PAD-US · U.S. Geological Survey · NOAA National Weather Service · National Interagency Fire Center · Government of Ontario · Entur · EAWS · Open-Meteo"
 ways:
-  heading: "Valitse lajisi"
-  lede: "Jos pyöräilet järven rantaan ja jatkat siitä meloen, voit suunnitella koko retken kerralla. Jokaiselle osuudelle voit valita oman lajin, reittityylin ja vauhdin sekä varata aikaa taukoihin ja yöpymisiin."
+  heading: "Kartat ja reittisuunnittelu eri lajeihin"
+  lede: "Lajin ja reittityylin valinta vaikuttaa siihen, mitä teitä ja polkuja Polku suosii. Maastopyörällä voit etsiä teknisesti vaativia polkuja ja gravelpyörällä pitkiä soratieosuuksia. Vesillä voit suosia tuulelta suojaisia rantoja."
   more: "Polulla voit suunnitella myös pyöräretkiä, kävely- ja juoksulenkkejä sekä uintireittejä."
 why:
   page: "/tietoa"
@@ -93,5 +93,5 @@ rest:
   heading: "Tutustu kaikkiin Polun ominaisuuksiin"
 privacy:
   heading: "Suunnittele oma reittisi"
-  lede: "Kokeile vaikka, millaista lenkkiä Polku ehdottaisi kotioveltasi, jos sinulla olisi tunti aikaa. Valitse kartalta lähtöpaikka, laji ja lenkin kesto. Polkua voi käyttää maksutta ilman käyttäjätiliä."
+  lede: "Valitse kartalta lähtöpaikka, laji ja lenkin kesto. Voit muokata ehdotuksia, tallentaa kartan puhelimeen ja viedä reitin kelloon maksutta ilman käyttäjätiliä."
 ---

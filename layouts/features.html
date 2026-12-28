@@ -19,10 +19,10 @@
       <div class="shell prose feature-reference" data-feature-reference>
         {{ if eq $lang "fi" }}
         <h2 id="kaikki-ominaisuudet-aiheittain">Kaikki ominaisuudet aiheittain</h2>
-        <p>Polku kehittyy vauhdilla. Luettelo on päivitetty 2026-12-27. Viimeisimmät uudistukset löydät <a href="/fi/muutosloki/">muutoslokista</a>. Alempana on myös <a href="#examples">esimerkkejä siitä, miten ominaisuudet toimivat yhdessä</a>.</p>
+        <p>Polku kehittyy vauhdilla. Luettelo on päivitetty 2026-12-28. Viimeisimmät uudistukset löydät <a href="/fi/muutosloki/">muutoslokista</a>. Alempana on myös <a href="#examples">esimerkkejä siitä, miten ominaisuudet toimivat yhdessä</a>.</p>
         {{ else }}
         <h2 id="all-features-by-topic">All features by topic</h2>
-        <p>Polku is developing rapidly. This list was updated on 2026-12-27. Find the latest additions in <a href="/en/changelog/">What's new</a>, or read <a href="#examples">examples of the features working together</a> further down the page.</p>
+        <p>Polku is developing rapidly. This list was updated on 2026-12-28. Find the latest additions in <a href="/en/changelog/">What's new</a>, or read <a href="#examples">examples of the features working together</a> further down the page.</p>
         {{ end }}
         <div id="topics">{{ partial "topics.html" (dict "page" . "to" "") }}</div>
         {{- range $id := $p.topics }}{{ range where $groups "id" $id }}
@@ -32,14 +32,14 @@
         <p><a href="#{{ if eq $lang "fi" }}pääseekö-tuon-mäen-ylös-polkemalla{{ else }}could-i-ride-up-that{{ end }}">{{ if eq $lang "fi" }}Katso, miten Polku arvioi maastopyöräpolun vaikeuden ylämäkeen{{ else }}See how Polku grades a mountain bike trail uphill{{ end }}</a></p>
         {{ else if eq $id "offline" }}
         {{ if eq $lang "fi" }}
-        <p>Jos lähdet vaikkapa Nuuksioon, etsi lähtöpaikka jo kotona. Avaa <strong>Asetukset → Offline-kartat → Lataa alue</strong>. Rajaa kartalle myös ne polut, joita pitkin voisit palata, jos muutat suunnitelmaa. Valitse kartan lisäksi reititysaineisto, jotta voit laskea uuden reitin ilman kenttää.</p>
+        <p>Lataa offline-kartta ennen lähtöä. Avaa <strong>Asetukset → Offline-kartat → Lataa alue</strong>. Rajaa kartalle myös ne polut, joita pitkin voisit palata, jos muutat suunnitelmaa. Valitse kartan lisäksi reititysaineisto, jotta voit laskea uuden reitin ilman kenttää.</p>
         <p>Jos reitti on jo valmis, paina sen kortista <strong>Offline</strong>. Polku tallentaa reitin ympäriltä myös reititysaineiston. Tarkista offline-esikatselussa, mihin asti tallennettu kartta ulottuu. Paikkahaku ja tuore sääennuste tarvitsevat verkkoyhteyden.</p>
         {{ else }}
-        <p>Heading to Nuuksio? Look up your starting point while you still have a signal. Go to <strong>Settings → Offline maps → Download an area</strong>. Include the paths you might take back if you change your mind. Select the routing data as well as the map so you can plan a new route offline.</p>
-        <p>Already planned your walk? Choose <strong>Offline</strong> on the route card. Polku saves the routing data along the route too. Use <strong>Preview offline</strong> to check where your saved map ends. Searching for places and getting a fresh forecast still require a connection.</p>
+        <p>Download an offline map while you have a connection. Go to <strong>Settings → Offline maps → Download an area</strong>. Include the paths you might take back if you change your mind. Select the routing data as well as the map so you can plan a new route offline.</p>
+        <p>If you already have a route, choose <strong>Offline</strong> on the route card. Polku saves the routing data along the route too. Use <strong>Preview offline</strong> to check where your saved map ends. Searching for places and getting a fresh forecast still require a connection.</p>
         {{ end }}
         {{ else if eq $id "suggestions" }}
-        <p><a href="{{ site.Home.RelPermalink }}#loops-h">{{ if eq $lang "fi" }}Vaihda lenkin pituutta ja katso, miten kaikki kolme reittiä muuttuvat{{ else }}Try changing the distance and watch all three routes change{{ end }}</a></p>
+        <p><a href="{{ site.Home.RelPermalink }}#loops-h">{{ if eq $lang "fi" }}Vertaa reittigeneraattorin maastopyörälenkkejä kartalla{{ else }}Compare three mountain bike rides on the route generator map{{ end }}</a></p>
         {{ end }}
         {{- with $w.line }}
         <p>{{ partial "facts.html" (dict "s" .) }}</p>
