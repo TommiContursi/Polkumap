@@ -44,7 +44,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 ## Structure
 
 - **The front page** opens with Polku's map, moving: a film of one trip flown over in 3D while the map under it changes, every
-  map in sight at once at its start and end. On a phone the film occupies about a third of the screen and its controls wrap above the credits. A link below the two actions leads to the founder’s story. A map's name takes the film to
+  map in sight at once at its start and end. Up to 900 px wide the film is above the words, in full, down to an edge that leans: only Play and the link to the trip are on it, and its maps' names and the credits are under it. Every feature below reads in one order at every width: the words, the picture with its slider, then the button to the map. A link below the two actions leads to the founder’s story. A map's name takes the film to
   that map. The route generator, activity history, route weather and wave estimates follow the film, followed by the map grid,
   sport pages and the remaining interactive examples. The Alpine relay links to a real route and labels the simulated weather
   upfront. The founder's introduction and byline appear beside his story, followed by six route planning questions (`.outings`, `.answers`) with links to the relevant map, offline instructions or interactive example. Topics and the final map action close the page.
