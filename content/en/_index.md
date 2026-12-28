@@ -52,7 +52,6 @@ film:
   pause: "Pause the flight"
   open: "/?v=1&r=scb%7CGgjro%40fgCbkLnoQsoAju%40kmIksFgvM&m=waaa&a=hike&s=pgmh"
   openWords: "Open the example route in Polku"
-  credit: "Esri, Vantor, Earthstar Geographics · Mapterhorn"
   maps:
     - name: "Aerial photo"
       at: 3.9
