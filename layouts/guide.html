@@ -1,50 +1,62 @@
 {{ define "data" }}
-{{- $order := slice }}{{ range .Params.device.steps }}{{ $order = $order | append (dict "id" .step "state" .state "msg" (partial "facts.html" (dict "s" .say)) "read" (apply .read "partial" "device-read.html" ".")) }}{{ end }}
-<script type="application/json" id="opas">{{ $order | jsonify | safeJS }}</script>
+{{- with .Params.device }}{{ $order := slice }}{{ range .steps }}{{ $order = $order | append (dict "id" .step "state" .state "msg" (partial "facts.html" (dict "s" .say)) "read" (apply .read "partial" "device-read.html" ".")) }}{{ end }}
+<script type="application/json" id="opas">{{ $order | jsonify | safeJS }}</script>{{ end }}
 {{ end }}
 
 {{ define "main" }}
+{{- if .Params.field }}{{ partial "ride.html" . }}{{ else }}
 {{- $p := .Params }}
-    <section class="band band-green" aria-labelledby="h1" data-step="alku">
-      <div class="shell hero">
-        <div>
-          <p class="crumbs">{{ $p.kind }}</p>
-          {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
-          <div class="actions">{{ partial "open-map.html" . }}</div>
-        </div>
-        <figure class="hero-shot">
-          <figcaption class="map-credit">{{ partial "map-credit.html" . }}</figcaption>
-          <div class="screen">{{ partial "shot.html" (dict "page" . "src" $p.hero.shot "alt" $p.hero.alt "first" true "sizes" "(max-width: 900px) calc(100vw - 3.6rem), 43rem") }}</div>{{ partial "poju-scene.html" (dict "kind" "paddle" "placement" "hero") }}</figure>
-      </div>
-    </section>
-
-    <section class="band" aria-labelledby="steps-h">
+{{- $fi := eq site.Language.Lang "fi" }}
+<section class="shell chapter pair field-intro" aria-labelledby="h1" data-step="alku">
+  <div>
+    <p class="eyeline">{{ if $fi }}Opas{{ else }}Guide{{ end }} · {{ $p.kind }}</p>
+    <h1 id="h1">{{ $p.h1 }}</h1>
+    <p class="lede">{{ $p.lede }}</p>
+    <div class="actions"><a class="button button-lakka" href="#start">{{ if $fi }}Näytä vaiheet{{ else }}Show me how{{ end }} ↓</a>
+      <a class="jump" href="{{ partial "map-link.html" (dict "page" .) }}">{{ T "openMap" }} ↗</a></div>
+  </div>
+  <div class="sample">
+    {{ partial "shot.html" (dict "page" . "src" $p.hero.shot "alt" $p.hero.alt "first" true "quality" "q53" "widths" (slice 520 728 1090 1440) "sizes" "(max-width: 752px) 92vw, 54vw") }}
+    <div class="field-credit">{{ partial "map-credit.html" . }}</div>
+  </div>
+</section>
+<section class="band band-green walkthrough" id="start" aria-labelledby="steps-h">
       <div class="shell">
-        <div class="head"><h2 id="steps-h">{{ $p.steps.heading }}</h2><p class="lede">{{ $p.steps.lede }}</p></div>
+        <h2 id="steps-h">{{ $p.steps.heading }}</h2>
+        <p class="lede">{{ $p.steps.lede }}</p>
+        <nav aria-labelledby="steps-h"><ol class="step-index">
+          {{ range $i, $s := $p.steps.items }}<li><a href="#step-{{ add $i 1 }}">{{ .name }}</a></li>{{ end }}
+        </ol></nav>
         {{- range $i, $s := $p.steps.items }}{{ $n := add $i 1 }}
-        <div class="feature" data-step="askel-{{ $n }}">
-          <div class="shot{{ if .card }} shot-card{{ end }}">{{ partial "shot.html" (dict "page" $ "src" .shot "alt" .name "sizes" (cond (isset . "card") "(max-width: 432px) 100vw, 26rem" "(max-width: 900px) calc(100vw - 3rem), 42rem") "widths" (cond (isset . "card") (slice 480 712) nil)) }}
+        <div class="feature{{ if .phone }} feature-phone{{ end }}{{ if not .shot }} feature-words{{ end }}" id="step-{{ $n }}" data-step="askel-{{ $n }}">
+          {{- if .shot }}
+          <div class="shot{{ if .card }} shot-card{{ end }}{{ if .phone }} shot-phone{{ end }}">{{ partial "shot.html" (dict "page" $ "src" .shot "alt" (.alt | default .name) "sizes" (cond (isset . "phone") "17rem" (cond (isset . "card") "(max-width: 432px) 100vw, 26rem" "(max-width: 900px) calc(100vw - 3rem), 42rem")) "widths" (cond (isset . "card") (slice 480 712) (cond (isset . "phone") (slice 300 480 600) nil))) }}
             {{- range $k, $pin := .pins }}<button class="pin" type="button" style="--x:{{ index $pin 0 }}%;--y:{{ index $pin 1 }}%" {{ $tip := partial "facts.html" (dict "s" (index $pin 2)) }}data-tip="{{ $tip }}" aria-label="{{ add $k 1 }}: {{ $tip }}">{{ add $k 1 }}</button>{{ end }}
-            {{- if eq $n 1 }}{{ partial "poju-scene.html" (dict "kind" "map" "placement" "step") }}{{ end -}}
+            {{- if and (eq $n 1) $p.device }}{{ partial "poju-scene.html" (dict "kind" "map" "placement" "step") }}{{ end -}}
           </div>
-          <div><span class="step-n" aria-hidden="true">{{ $n }}</span><h3>{{ .name }}</h3><p>{{ partial "facts.html" (dict "s" .line) | markdownify }}</p><ul class="ticks">{{ range .items }}<li>{{ partial "facts.html" (dict "s" .) | markdownify }}</li>{{ end }}</ul></div>
+          {{- end }}
+          <div><span class="step-n" aria-hidden="true">{{ $n }}</span><h3>{{ .name }}</h3><p>{{ partial "facts.html" (dict "s" .line) | markdownify }}</p>{{ with .items }}<ul class="ticks">{{ range . }}<li>{{ partial "facts.html" (dict "s" .) | markdownify }}</li>{{ end }}</ul>{{ end }}</div>
         </div>
         {{- end }}
       </div>
     </section>
 
+{{ partial "field-notes.html" . }}
+{{- with $p.before }}
     <section class="band band-green" aria-labelledby="before-h" data-step="lahto">
       <div class="shell head">
-        <h2 id="before-h">{{ $p.before.heading }}</h2>
-        <p class="lede">{{ $p.before.lede | markdownify }}</p>
+        <h2 id="before-h">{{ .heading }}</h2>
+        <p class="lede">{{ .lede | markdownify }}</p>
       </div>
     </section>
-
-    <aside class="device" aria-label="{{ $p.device.label }}" data-device data-hide="{{ $p.device.hide }}" data-show="{{ $p.device.show }}">
+{{- end }}
+{{ partial "field-end.html" . }}
+{{- with $p.device }}
+    <aside class="device" aria-label="{{ .label }}" data-device data-hide="{{ .hide }}" data-show="{{ .show }}">
       <div class="device-head">
         <span class="device-led" aria-hidden="true"></span>
-        <span class="device-name">{{ replace $p.device.name " · " " <b aria-hidden=\"true\">·</b> " | safeHTML }}</span>
-        <button class="device-toggle" type="button" aria-expanded="true" aria-controls="device-body" data-device-toggle>{{ $p.device.hide }}</button>
+        <span class="device-name">{{ replace .name " · " " <b aria-hidden=\"true\">·</b> " | safeHTML }}</span>
+        <button class="device-toggle" type="button" aria-expanded="true" aria-controls="device-body" data-device-toggle>{{ .hide }}</button>
       </div>
       <div class="device-body" id="device-body">
         <div class="device-screen">
@@ -54,4 +66,6 @@
         <ol class="device-track" aria-hidden="true" data-device-track></ol>
       </div>
     </aside>
+{{- end }}
+{{ end }}
 {{ end }}

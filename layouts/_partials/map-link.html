@@ -7,4 +7,5 @@
   {{- $href = printf "%s%slang=%s" $query (cond (in $query "?") "&" "?") $lang }}
   {{- with after 1 $parts }}{{ $href = printf "%s#%s" $href (delimit . "#") }}{{ end }}
 {{- end }}
+{{- if hugo.IsServer }}{{ $href = printf "https://polkumap.com%s" $href }}{{ end }}
 {{- return $href }}

@@ -1,23 +1,80 @@
 ---
 title: "Vaelluskartta ja monipäiväisten retkien suunnittelu | Polku"
-description: "Viralliset maastokartat, merkityt vaellusreitit, maaston korkeustiedot, tuvat ja leirintäalueet. Suunnittele monipäiväinen vaellus sääennusteiden ja offline-karttojen avulla."
+description: "Ilmainen vaelluskartta: maastokartat, merkityt reitit, tuvat ja laavut, rinteiden jyrkkyys, monipäiväisen vaelluksen suunnittelu ja offline-kartat."
 translationKey: "sport-hike"
 layout: "sport"
 open: "/?sport=hike"
-kind: "Vaellus"
-h1: "Vaelluskartta ja monipäiväisten retkien suunnittelu"
-lede: "Viralliset maastokartat, merkityt vaellusreitit, maaston korkeustiedot, tuvat ja leirintäalueet. Suunnittele monipäiväinen vaellus sääennusteiden ja offline-karttojen avulla."
-end: "Suunnittele seuraava reittisi"
+kind: "Vaelluskartta ja retken suunnittelu"
+h1: "Missä yöpyisit?"
+lede: "Kartalla seuraava tupa näyttää olevan ihan lähellä. Väliin mahtuu silti melkoinen nousu. Polussa näet, paljonko kullekin vaelluspäivälle kertyy nousua, mihin aikaan olet perillä ja missä kohtaa matkaa aurinko laskee."
+end: "Mille polulle lähdet?"
 hero:
+  place: "Tre Cime"
   shot: "way-hiking.webp"
   alt: "Dolomiittien Tre Cime di Lavaredon merkityt vaellusreitit Polun 3D-kartalla."
+guides: ["/oppaat/reitin-suunnittelu", "/oppaat/offline-kartta", "/oppaat/reitin-saa"]
 ---
 
-## Maastokartat ja merkityt vaellusreitit ympäri maailmaa
-Polussa maailmanlaajuista OpenStreetMap-aineistoa täydentävät monien maiden viralliset maastokartat, kuten Sveitsin, Ranskan, Norjan ja Yhdysvaltain kartat. Tutki korkeuskäyriä, rinteitä, merkittyjä vaellusreittejä ja polkujen retkeilyluokituksia. Reittiprofiilista näet, missä ovat vaativammat nousut ja tekniset osuudet.
-## Suunnittele kerralla vaikka useampi päivä
-Valitse oma vauhtisi ja jaa vaellus päiviksi. Polku etsii laavuja, tupia ja leirintäalueita suunniteltujen yöpymispaikkojen läheltä, laskee saapumisajat ja näyttää reitin varrella olevia palveluita. Tarkastele päivänvaloa ja sääennustetta eri reittiosuuksilla, myös tauoilla ja yöpymispaikoissa.
-## Kartat ja reititys mukaan ilman nettiä
-Jos päätätkin kiertää järven toista kautta, näet tallennetulta kartalta, missä polut kulkevat. Kun otat mukaan myös reititysaineiston, Polku osaa laskea sinulle uuden reitin ilman kenttää. Paina valmiin reitin kortista **Offline** tai lataa laajempi alue kohdasta **Asetukset → Offline-kartat**. [Tarkista ennen lähtöä, mitä voit käyttää ilman nettiä](/fi/ominaisuudet/#offline).
+## Maastokartta ja merkityt reitit yhdessä
+Polun oma kartta kattaa koko maailman. Valitse **Tasot** ja **Maan oma kartta**, niin näet esimerkiksi Ranskan ja Sveitsin rajalla kummankin maan maastokartan vierekkäin. Voit myös vaihtaa pohjakartaksi esimerkiksi Suomen, Norjan, Sveitsin, Ranskan, Saksan, Itävallan, Japanin, Kanadan tai Yhdysvaltain virallisen maastokartan. Saat merkityt vaellusreitit näkyviin sen päälle.
 
-[Tutustu kaikkiin Polun ominaisuuksiin](/fi/ominaisuudet/)
+Avaa **Tasot** ja vaihda pohjakarttaa. Pohjakartta on se, jonka päälle reitti ja muut tiedot piirretään. Kokeile samaa paikkaa ensin maastokartalla ja sitten ilmakuvassa. Maastokartan korkeuskäyrä yhdistää samalla korkeudella olevat paikat. Mitä lähempänä viivat ovat toisiaan, sitä jyrkempi rinne.
+
+## Mitä vaellusreitin T1, T2 tai T3 tarkoittaa?
+Napauta polkua ja katso, miten hyvin se erottuu maastosta ja onko sille merkitty vaativuusluokka. Etenkin Alpeilla vastaan tulee Sveitsin alppikerhon eli SAC:n asteikko.
+
+- **T1** on helppo kävelyreitti, jolla polku yleensä erottuu selvästi.
+- **T2** on jo vuoristovaellusta. Polku voi olla jyrkkä ja rinteen puolella voi olla pudotus.
+- **T3**-reitillä voit tarvita käsiä tasapainon pitämiseen. Polku voi kadota välillä näkyvistä.
+- **T4–T6** ovat alppireittejä, joilla vastaan voi tulla kiipeilyä ja poluttomia osuuksia.
+
+Jos luokkaa ei näy, sitä ei välttämättä ole kartoitettu. [Tutustu SAC-luokitukseen tarkemmin](https://wiki.openstreetmap.org/wiki/Key:sac_scale).
+
+## Miten Polku valitsee polut?
+Kävelyreittiä suunnitellessa Polku suosii polkuja ja antaa hieman etusijaa merkityille reiteille. Valintaan vaikuttavat myös nousut, polun vaativuus ja se, miten hyvin polku erottuu maastosta.
+
+- **Tasapainoinen** kulkee polkuja ja suosii hieman merkittyjä
+- **Luontopolut** hakeutuu metsään, veden ääreen ja hiljaisempiin paikkoihin
+- **Helpot polut** välttää kohdat, joissa pitäisi kiivetä
+- **Vuoristo** sallii myös polut, joilla tarvitaan käsiä
+
+**Hienosäädä**-kohdassa voit kiertää heikot ja umpeen kasvaneet polut, päättää lautoista ja kertoa, vältetäänkö sateen jälkeen märkää maata. Suomessa voit myös lähteä valmiille reitille: valitse merkitty reitti kartalta ja paina **Seuraa tätä reittiä**.
+
+## Ehdinkö seuraavalle tuvalle ennen pimeää?
+Piirrä ensin koko vaellusreitti ja lisää sitten yöpymiset. Polku ehdottaa reitin varrelta tupia, laavuja ja leirintäalueita. Kun valitset yöpaikat, näet jokaiselle päivälle erikseen matkan, nousumetrit, lähtö- ja saapumisajan sekä sään.
+
+Napauta reittipistettä tuvan kohdalla ja lisää kortista yöpyminen. Jos ensimmäiselle päivälle jää kaikki retken nousu, kokeile edellistä tupaa. Tarkista sitten toisen päivän lähtöaika ja se, ehditkö vielä paluubussiin.
+
+**Reitin varrella** luettelee juomaveden, kaupat, laavut ja vessat siinä järjestyksessä, jossa tulet niiden luo. Siitä näet myös pisimmän välin ilman vettä tai kauppaa. Pisteille voi kirjoittaa omia muistiinpanoja, vaikka sen, mistä tuvan avain löytyy.
+
+## Miltä nousu näyttää maastossa?
+Kokeile alla, miltä reitti Saanalle näyttää ilmasta. Seuraa viivaa Kilpisjärven rannasta kohti lakea. Omalla reitilläsi pääset vastaavaan näkymään valitsemalla **Lennä** valmiin reitin kortista.
+
+{{< demo "fly" >}}
+
+## Karttatasot, joista on apua vaelluksella
+Osa näistä on valmiiksi päällä, kun lajina on kävely. Linkit avaavat kartan niin, että taso näkyy heti.
+
+- [**Merkityt retkeilyreitit**](https://polkumap.com/?sport=hike&layers=wmtHiking&lang=fi) näyttää viitoitetut reitit ympäri maailmaa.
+- [**Viralliset reitit**](https://polkumap.com/?sport=hike&layers=lipasRoutes&lang=fi) tuo Suomesta LIPAS-rekisterin retkeilyreitit ja luontopolut sekä Sveitsistä maan omat vaellusreitit.
+- [**Laavut, tuvat, nuotio- ja rantautumispaikat (LIPAS)**](https://polkumap.com/?sport=hike&layers=lipasPoints&lang=fi) auttaa löytämään tauko- ja yöpaikat Suomessa. [**Vuoristomajat**](https://polkumap.com/?sport=hike&layers=huts&lang=fi) tekee saman Alpeilla ja muualla vuoristossa.
+- [**Rinteen jyrkkyys**](https://polkumap.com/?sport=hike&layers=slope&lang=fi) värittää vähintään {slope_deg} asteen rinteet neljällä värillä.
+- [**Lumivyöryvaara**](https://polkumap.com/?sport=hike&layers=avalanche&lang=fi) näyttää talvella päivän vaara-asteen Euroopan ennustealueilla, myös Suomen tuntureilla.
+- [**Eläinten takia suljetut alueet**](https://polkumap.com/?sport=hike&layers=closedAreas&lang=fi) kertoo Sveitsissä, Norjassa ja Ruotsissa, missä ei saa liikkua esimerkiksi pesintäaikaan.
+- [**Junat**](https://polkumap.com/?sport=hike&layers=trains&lang=fi) näyttää Suomen ja Norjan asemat ja junat. Se on kätevä, kun vaellus alkaa yhdeltä asemalta ja päättyy toiselle.
+- [**Pimeä taivas**](https://polkumap.com/?sport=hike&layers=darkSky&lang=fi) auttaa valitsemaan yöpaikan, josta näkee tähdet.
+
+Korkeuskäyrät ja rinnevarjostuksen saa päälle erikseen, ja 3D-kartalla näkee hyvin, minkä harjanteen yli reitti kulkee.
+
+## Mistä löydän vaellusreittejä Yhdysvalloissa?
+Valitse pohjakartaksi USGS Topo ja etsi lähistöltä Yhdysvaltain metsäpalvelun (US Forest Service) reittejä. Polusta voit tarkistaa, mihin vuodenaikaan reitti on käytössä, saako siellä myös pyöräillä ja mitä pinnasta ja jyrkkyydestä tiedetään. Kartalla näkyvät myös polkujen lähtöpaikat ja leirintäalueet.
+
+## Millaista säätä harjanteella on luvassa?
+Laaksossa voi hyvin tarjeta t-paidassa, vaikka ylhäällä olisi jo kylmä. Polku ottaa ennusteessa huomioon sekä reitin korkeuden että arvioidun saapumisajan. Näet sateen, tuulen ja lämpötilan jopa {forecast_days} päivän päähän.
+
+**Huomiot** kertoo kahluupaikoista, jyrkistä osuuksista, suljetuista alueista, sotilasalueista ja virallisista säävaroituksista siinä kohdassa, jossa ne tulevat vastaan. Usein samassa kortissa on nappi, joka suunnittelee kiertotien.
+
+## Kartat ja reititys mukaan ilman verkkoa
+Paina valmiin reitin kortista **Offline**. Jos haluat päättää vasta rannalla, kummalta puolelta kierrät järven, lataa kartta molemmilta rannoilta. Valitse asetuksista **Offline-kartat**, sitten **Lataa alue** ja tarkista, että **Reititystiedot** on valittu. [Tarkista ennen lähtöä, mitä voit käyttää ilman nettiä](/fi/ominaisuudet/#offline).
+
+Jos reitille jää kaksi mahdollista yöpaikkaa, tarkista esikatselusta, että kartta kattaa molemmat ja myös niiden välisen polun. [Näin tallennat kokonaisen alueen puhelimeen](/fi/oppaat/offline-kartta/).

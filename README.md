@@ -209,7 +209,7 @@ Polku evaluates hundreds or thousands of possible routes around your starting po
 
 ### Offline maps and offline routing
 
-- **Offline maps along a route.** You can save the map, the terrain and the forecast along your route, and you see the size of the download first.
+- **Offline maps along a route.** Choose Offline on a finished route to save the map, routing data and forecast along the way. You can include terrain and see the size before you download.
 - **Download entire map regions.** Download an area directly from the map, including selected official maps: Finland’s terrain map, Norway’s Norgeskart and Sjøkart, USGS Topo, France’s Plan IGN, Austria’s basemap.at, the official maps of Germany and Spain, and maps of Queensland and Tasmania. In Finland you can also download the terrain and routing data of the whole country.
 - **Offline routing and route planning.** Save the routing data and you can plan new routes offline as well. For all of Finland it’s 127 MB.
 - **Check offline coverage before leaving.** Before you leave, you can check at home what will still work when there’s no signal.

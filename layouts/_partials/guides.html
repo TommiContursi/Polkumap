@@ -1,0 +1,14 @@
+{{- /* The guides that go on from a page, as cards: its front matter's guides names them by their file's name in the language.
+  Takes page. */ -}}
+{{- with .page.Params.guides }}
+    <section class="band" aria-labelledby="guides-h">
+      <div class="shell">
+        <h2 id="guides-h">{{ T "guides" }}</h2>
+        <div class="cards">
+          {{- range . }}{{ $g := site.GetPage . }}{{ if not $g }}{{ errorf "no guide %s" . }}{{ end }}
+          <a class="card card-link" href="{{ $g.RelPermalink }}"><h3>{{ $g.Params.h1 }}</h3><p>{{ $g.Params.short }}</p></a>
+          {{- end }}
+        </div>
+      </div>
+    </section>
+{{ end -}}

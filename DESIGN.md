@@ -1,6 +1,6 @@
 # Polku's pages: their design system
 
-The pages beside the map (the front page, the sport pages and Poju's guides) have a design system of their own, apart
+The pages beside the map (the front page, the sport pages and the guides) have a design system of their own, apart
 from the map's. They share the map's two typefaces and the brand's colours. Everything below is in
 `assets/_p/css/pages.css`, written once; a page adds no styles of its own.
 
@@ -35,11 +35,15 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Poju | `.poju` (the sprite), `.poju-scene` (a scene beside a picture) | Poju |
 | Field guide | `.device` (with `data-step` on the guide's parts), `.pin` on a `.shot` | Poju in a guide's corner, saying what the part in view is about; a pin makes him look at it and explain it |
 | Bench | `.bench` (`.seg`, `.pad` with `.pad-map` and `.r-new`, `.r-old`, `.r-web` over their `.halo`, `.finger`; `.bench-run`, `.legend` with each engine described in a `small`, `.bench-say`, `.bench-try` (the place's route in Polku), `.bench-note`) | a measured drag replayed over Polku's map, one line for each engine |
-| Pull | `.pull` (`.pull-pic`, `.pull-run` with its label, value and slider), `partials/pull.html` | frames of Polku's own map or of one of its views, moved by the slider or by a finger on the picture |
+| Pull | `.pull` (`.pull-pic`, `.pull-run` with its label, value and slider), `partials/pull.html` | frames of Polku's own map or of one of its views, moved by the slider or by a finger on the picture. The track uses `--kuusi-3` on light surfaces and `--on-green-2` on green. Forced colours keep the native slider. |
 | Strips | `.strips`, `.strip` with `.cells` | one recorded drag, a cell a move, lit where a line was drawn |
 | Stats | `.stats` | three measured figures, each with its range and a line on it |
 | Notes | `.lede`, `.note` | under a heading, sources |
 | Footer | `.footer`, `.footer-links` | two columns (one on phones): what Polku is and its alternative addresses, links from `hugo.toml` (`menus.footer`), visible social links and a separate copyright and licences line; imagery credits beside the maps |
+
+## Field pages
+
+Sport pages open with the terrain spread, guides with an example and numbered steps. Keep the whole manual readable in normal document order. The contents list links to headings. Any sliders, pins or map switches are optional. The mountain biking page and the route generator use custom examples (field: true) with the same notes and onward links.
 
 ## Structure
 
@@ -53,10 +57,14 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 - **Features** (`layouts/features.html`) opens with what Polku is, a picture and one trip as an example. Then each topic in the
   front matter's `topics` has its picture, its first of the four firsts, and its items. Every item is in
   sight, those with `detailOnly` last: a feature behind a button isn't read. The items' names are what the eye runs along.
-- **Sport pages** say what Polku does for one sport, for searches like "maastopyöräilykartta": a hero, then its claims
-  from `data/features.json`'s `sports` (the front matter's `features`) as headings, lines, ticks and pictures, then the
-  action again.
-- **Poju's guides** take one trip from start to finish, for searches like "melontareitin suunnittelu".
+- **Sport pages** say what Polku does for one sport, for searches like "maastopyöräilykartta", not how to do the sport. A
+  hero, then their words in Markdown, in the same order on each: what the map shows, the layers that help (each name opens
+  the map with that layer on), how the route is chosen in the background and its styles, suggested routes, the profile and
+  the weather, offline and the watch. Two pages may say the same thing. Then the guides that go on from there (`guides`).
+- **Guides** show how one thing is done, step by step, for searches like "reitin suunnittelu": numbered steps (`steps`),
+  each with the picture of that step from a phone (`phone`) where there's one, and every button by the name it has in the
+  app, in bold. Then, in Markdown, what happens in the background and what people ask. Poju's field guide (`device`) is on
+  the paddling guide.
 - **Feature pages** show one thing Polku does and let the reader try it, such as the drag bench on Routing.
 - **Plain pages** (About, Data and credits, Privacy) are a heading on the green and their words in Markdown. The credits list comes
   from `data/credits.json` through the `credits` shortcode, and `tools/check.mjs` fails a credits page that leaves a source out.

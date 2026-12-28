@@ -1,0 +1,10 @@
+{{- $fi := eq site.Language.Lang "fi" -}}
+<div class="shell chapter field-notes" id="manual">
+  <aside>
+    <p class="eyeline">{{ if eq .Layout "guide" }}{{ if $fi }}Lisää aiheesta{{ else }}A closer look{{ end }}{{ else }}{{ if $fi }}Kartan käyttöohje{{ else }}How to use the map{{ end }}{{ end }}</p>
+    {{ .TableOfContents }}
+    <a class="field-link" href="{{ if $fi }}/fi/reititys/{{ else }}/en/routing/{{ end }}">{{ if $fi }}Näin reititys toimii{{ else }}How routing works{{ end }} →</a>
+    <a class="field-link" href="{{ if $fi }}/fi/ominaisuudet/{{ else }}/en/features/{{ end }}">{{ if $fi }}Kaikki ominaisuudet{{ else }}All features{{ end }} →</a>
+  </aside>
+  <div class="prose">{{ partial "facts.html" (dict "s" .Content) | safeHTML }}</div>
+</div>
