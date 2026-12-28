@@ -16,13 +16,13 @@
 <meta property="og:description" content="{{ .Description }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:locale" content="{{ if eq .Language.Lang "fi" }}fi_FI{{ else }}en_GB{{ end }}">
-{{- /* The picture people see when they share a link: the page's own first picture, else the trip's */ -}}
-{{- $hero := .Params.hero | default dict }}{{ $src := $hero.shot | default "trip.webp" }}
-{{- with resources.Get (printf "_p/shots/%s/%s" .Language.Lang $src) | default (resources.Get (printf "_p/shots/%s" $src)) }}{{ with .Fill "1200x630 Top jpg q82" }}
+{{- /* The picture people see when they share a link (tools/share.py) */ -}}
+{{- with resources.Get (printf "_p/img/share-%s.jpg" .Language.Lang) | fingerprint }}
 <meta property="og:image" content="{{ .Permalink }}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-{{- end }}{{ end }}
+<meta property="og:image:width" content="{{ .Width }}">
+<meta property="og:image:height" content="{{ .Height }}">
+{{- end }}
+<meta property="og:image:alt" content="{{ site.Home.Params.h1 }}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{{ (resources.Get "_p/img/icon.svg" | fingerprint).RelPermalink }}" type="image/svg+xml">
 <link rel="preload" href="{{ (resources.Get "_p/fonts/bricolage-grotesque-700.woff2" | fingerprint).RelPermalink }}" as="font" type="font/woff2" crossorigin>
