@@ -4,19 +4,20 @@ description: "Plan a ride, hike or paddle. Compare alternative routes, use your 
 translationKey: "routing"
 layout: "routing"
 kind: "Routing"
-h1: "How Polku chooses a route"
-lede: "Sometimes I know exactly which trails I want to ride. More often I know how much time I have and what sort of riding I feel like doing. I usually let Polku suggest a few rides and drag the route onto any trails I particularly want to include."
+h1: "Route planning on land and water"
+lede: "Choose an activity and mark your start and destination on the map. You can favour technical trails on a mountain bike, paved roads on a road bike or sheltered stretches of shoreline in a kayak. If you only have a starting point in mind, Polku can suggest routes based on time or distance."
 contents: "On this page"
 links:
   - {id: "loops-h", name: "Route generator"}
   - {id: "alternatives-h", name: "Alternative routes"}
-  - {id: "been-h", name: "New trails from your ride history"}
-  - {id: "reach-h", name: "How far can I go?"}
+  - {id: "been-h", name: "Strava and Garmin history"}
+  - {id: "reach-h", name: "Travel time map"}
   - {id: "water-h", name: "Routing on water"}
   - {id: "speed-h", name: "Routing speed comparison"}
   - {id: "where-h", name: "Offline routing"}
 open: "/?v=1&r=wzrnJof%60wCod%40fEw%7CAoK&m=aa&a=mtb"
 bench:
+  heading: "Routing speed as you drag a waypoint"
   where: "Choose a test location"
   hint: "Play the comparison, or go through it move by move with the slider."
   done: "This is how many routes made it onto the map during the test: Polku {new}, BRouter on your device {old}, brouter.de {web}."
@@ -60,37 +61,40 @@ bench:
       linesWeb: "{drag_jkl_lines_web} / {drag_spots}"
 examples:
   - id: "loops"
-    heading: "How the route generator picks three rides"
+    heading: "Generate routes by time or distance"
     text:
-      - "If I've got an hour to go mountain biking, I'd like to spend as much of it on trails as possible. Especially if I'm somewhere I've never ridden before, I'd also quite like to see some different trails on the way back."
-      - "Tap **Suggest routes** and choose a duration or distance. You can head in a particular direction, favour a surface or pick a spot you'd like to visit along the way. Polku can work out hundreds, sometimes thousands, of rides on your device. It looks at how long each ride would take, how much of it you'd spend on trails and how much ground you'd cover twice. You get to compare the three distinct rides that come closest to what you asked for."
-      - "Try adding a few kilometres to a ride from Finale Ligure in Italy and see which trails you could fit in."
+      - "Choose **Suggest routes**, mark your starting point and set a time or distance. For a two-hour mountain bike ride, for example, you can ask for as much singletrack as possible. You can include a place you want to visit or ask to ride into the wind on the way out."
+      - "Polku can calculate hundreds, sometimes thousands, of rides on your device. It compares the estimated riding time with the two hours you asked for, works out how much of each ride is on trails and checks how much ground you'd cover twice. Polku picks the three distinct rides that best match your preferences. If your device cannot run the search, the routing server suggests rides in different directions."
+    label: "Mountain bike ride distance"
+    note: "Finale Ligure, Italy. Each colour marks a different ride. Change the distance to compare the three suggestions at each length."
     guide: {page: "/guides/route-generator", label: "Generate your own route"}
   - id: "been"
     heading: "Find new trails with your Strava or Garmin history"
     text:
-      - "How many trails close to home have you managed to miss over the years? Import your activities from Strava or Garmin as a single ZIP file to see where you've already been. Your activity history stays on your device."
-      - "The part I find most interesting is being able to choose **New to me** and ask Polku to plan my next ride using as many of the trails I've missed as possible. You can see how much of each suggested ride would be new to you."
+      - "Import your Strava or Garmin activity history as a ZIP file to see the roads and trails you've already covered. The route generator can then use that same map to find trails you've missed. Choose **New to me** and Polku will look for rides or runs that cover as much new ground as possible."
+      - "Each suggestion shows the percentage of the route that would be new to you. Your activity history stays on your device."
     guide: {page: "/guides/new-trails", label: "Import your activities"}
   - id: "reach"
-    heading: "How far could you go and still get home in time?"
+    heading: "Travel time map for running and cycling"
     text:
-      - "A shelter might be just across the lake, but the trail to get there could take you halfway round it. And if you start your run with a long descent, you'll probably want to allow a little extra time for the climb home."
-      - "Move the slider to see which roads and trails you could reach and get back from in the time you have. Polku accounts for your pace, the hills and the surface underfoot. The estimate excludes wind, stops and ferries. Tap a highlighted trail in Polku to plan a route there."
+      - "Polku shows which roads and trails you can reach at your own pace. Open **How far can I go?** and set a time limit for a one-way trip or a round trip. You can also set a specific time to be back at your starting point."
+      - "Polku calculates travel times on your device using the local road and trail network. Your activity, route style, the gradient and the surface all affect which roads and trails appear highlighted. Tap any highlighted trail to plan a route there."
+    label: "Trail running, total time out and back"
+    note: "The green marker shows the start in Laajavuori, Jyväskylä. Yellow lines show where you could run and still get back within the time shown. The estimate excludes wind and stops. Routes avoid ferries."
   - id: "water"
     heading: "Paddling routes for kayaks, canoes and SUPs"
     text:
-      - "I built a separate routing engine for paddling and swimming. In a kayak I'd happily paddle a little further if it meant spending most of the trip sheltered from the wind. Try **Keep sheltered** in **Route style** and compare the route Polku suggests for a sea kayak with the one you'd get for a canoe or a SUP."
-      - "On lakes and among islands, Polku estimates wave heights from the distance the wind can blow across open water and the wind forecast for the time you expect to make each crossing. Try leaving later or stopping for lunch on an island and see what that does to the forecast for the paddle home."
+      - "Polku uses a separate routing engine for paddling and swimming. Mark your start and destination and Polku finds a route around islands and headlands. Choose **Keep sheltered** under **Route style** to favour stretches sheltered from the wind, even if it means paddling a little further."
+      - "On lakes and among islands, Polku estimates wave heights using the forecast wind speed and direction at the time of each crossing and the distance the wind can blow across open water. If you change your departure time or add a stop, the forecast updates to match your new itinerary."
     guide: {page: "/guides/paddling-route", label: "Plan a paddling route"}
 compare:
   heading: "Alternative routes for a whole ride or just one section"
-  lede: "Sometimes the only thing I'd change about a ride is the stretch of busy road on the way home. You can compare entire rides or ask Polku for another way between two points and keep the rest of the ride as it is."
+  lede: "Pause briefly after adding or moving a waypoint and Polku can show alternative routes to the same place. On a bike, you might see a route that follows the cycleway alongside a main road or one with less climbing."
   steps:
     - name: "Compare three rides"
       shot: "loops-compare.webp"
       alt: "Elevation profiles of three rides on the same scale, with the distance at the hardest trail grade on each ride."
-      text: "Tap **Compare** and choose **Hardest trail**. Two rides might have the same difficulty rating, but on one you might have to push your bike a few metres and on the other you'd be getting off every few minutes. Pin your favourite and tap **More routes** to compare it with new suggestions."
+      text: "Tap **Compare** to see the elevation profiles side by side, then choose **Hardest trail**. You can see the highest trail difficulty grade on each ride and whether you'll be riding a few metres or several kilometres at that grade. Pin your favourite and tap **More routes** to compare it with new suggestions."
       page: "/guides/route-generator"
       label: "See the Tampere example"
     - name: "Replace one section"
@@ -107,7 +111,7 @@ what:
     - "Check conditions and traffic on the water before crossing a fairway. Polku is no substitute for an official nautical chart."
 speed:
   heading: "How quickly the route follows your finger"
-  lede: "I wanted to know how often the line on the map actually changes as I drag a point. I compared Polku with BRouter on the same Mac using the same data, and with the public BRouter server at brouter.de."
+  lede: "Polku recalculates the route as you drag it. This comparison shows how often Polku and BRouter updated the route on screen during the same drag on the same Mac using the same map data. It also shows the results for the public BRouter server at brouter.de."
   strips: "In each test the waypoint was moved {drag_spots} times, {drag_per_second} times a second. Each square is one move, and a filled square means that the new route made it onto the map."
   note: "You can replay this measurement on the map at the top of the page. When you let go, Polku calculates the final route, which can differ slightly from the preview."
   stats:

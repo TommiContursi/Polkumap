@@ -4,19 +4,20 @@ description: "Suunnittele pyörä-, kävely- tai melontareitti, vertaa vaihtoeht
 translationKey: "routing"
 layout: "routing"
 kind: "Reititys"
-h1: "Näin Polku valitsee reitin"
-lede: "Välillä tiedän polun tarkkuudella, mistä haluan ajaa. Useimmiten tiedän lähinnä sen, paljonko minulla on aikaa ja millaisessa maastossa tekisi mieli ajaa. Silloin annan Polun ehdottaa muutamaa lenkkiä ja vedän reittiviivaa sormella, jos haluan käydä vielä jossain matkan varrella."
+h1: "Reittisuunnittelu maalla ja vesillä"
+lede: "Valitse laji ja merkitse kartalle, mistä lähdet ja minne olet menossa. Maastopyörällä voit suosia teknisiä polkuja, maantiepyörällä asfalttia ja meloessa tuulelta suojaisia rantoja. Jos tiedät vasta lähtöpaikan, Polku voi ehdottaa sinulle lenkkejä ajan tai matkan perusteella."
 contents: "Tällä sivulla"
 links:
   - {id: "loops-h", name: "Reittigeneraattori"}
   - {id: "alternatives-h", name: "Vaihtoehtoiset reitit"}
-  - {id: "been-h", name: "Uusia polkuja omasta historiasta"}
-  - {id: "reach-h", name: "Kuinka pitkälle ehdin?"}
+  - {id: "been-h", name: "Uudet polut ja oma liikuntahistoria"}
+  - {id: "reach-h", name: "Saavutettavuuskartta"}
   - {id: "water-h", name: "Vesireititys"}
   - {id: "speed-h", name: "Nopeusvertailu"}
   - {id: "where-h", name: "Reititys ilman nettiä"}
 open: "/?v=1&r=wzrnJof%60wCod%40fEw%7CAoK&m=aa&a=mtb"
 bench:
+  heading: "Reitityksen nopeus reittiviivaa vedettäessä"
   where: "Valitse testialue"
   hint: "Käynnistä vertailu tai käy se läpi siirto kerrallaan liukusäätimellä."
   done: "Näin monta reittiä ehti testin aikana kartalle: Polku {new}, BRouter laitteella {old}, brouter.de {web}."
@@ -60,37 +61,40 @@ bench:
       linesWeb: "{drag_jkl_lines_web} / {drag_spots}"
 examples:
   - id: "loops"
-    heading: "Reittigeneraattori etsii kolme erilaista lenkkiä"
+    heading: "Reittigeneraattori ajan tai matkan mukaan"
     text:
-      - "Jos pyydän tunnin maastopyörälenkkiä, ajaisin mielelläni mahdollisimman suuren osan siitä poluilla. Etenkin vieraalla paikkakunnalla olisi myös kiva nähdä vähän muutakin kuin samat polut paluumatkalla toiseen suuntaan."
-      - "Valitse **Ehdota reittejä** ja kerro, kuinka kauan tai kuinka pitkälle haluat ajaa. Voit valita suunnan, suosia tietynlaista alustaa tai pyytää lenkin vaikka näköalapaikan kautta. Polku voi laskea laitteellasi satoja, joskus tuhansiakin lenkkejä. Se vertaa muun muassa ajoaikaa, polkujen osuutta ja sitä, kuinka paljon joutuisit ajamaan samaa reittiä kahteen kertaan. Saat vertailtavaksi kolme keskenään erilaista lenkkiä, jotka vastaavat parhaiten toiveitasi."
-      - "Kokeile, miten lenkit muuttuvat, kun annat itsellesi muutaman kilometrin lisää ajettavaa Italian Finale Liguressa."
+      - "Valitse **Ehdota reittejä**, merkitse lähtöpaikka ja anna lenkille tavoiteaika tai pituus. Voit pyytää esimerkiksi kahden tunnin maastopyörälenkkiä, jolla pääsisit ajamaan mahdollisimman paljon polkuja. Voit valita matkan varrelta paikan, jossa haluat käydä, tai pyytää Polkua suunnittelemaan menomatkan vastatuuleen."
+      - "Polku voi laskea omalla laitteellasi satoja, joskus tuhansiakin lenkkejä. Se vertaa arvioitua ajoaikaa toiveeseesi, laskee polkujen osuuden ja selvittää, kuinka paljon joutuisit ajamaan samaa reittiä kahteen kertaan. Kartalle Polku valitsee kolme toiveisiisi parhaiten sopivaa, keskenään erilaista lenkkiä. Jos laskenta ei onnistu laitteellasi, reitityspalvelin etsii lenkkejä eri suunnista."
+    label: "Maastopyörälenkin pituus"
+    note: "Finale Ligure, Italia. Värit erottavat kolme reittiehdotusta. Muuta matkaa nähdäksesi, miten reitit vaihtuvat."
     guide: {page: "/oppaat/reittigeneraattori", label: "Näin teet oman lenkin"}
   - id: "been"
-    heading: "Löydä uusia polkuja Stravan tai Garminin avulla"
+    heading: "Uusia reittejä Stravan ja Garminin liikuntahistorian avulla"
     text:
-      - "Monellako kotisi lähellä olevalla polulla et ole vielä käynyt? Kun tuot Stravasta tai Garminista liikuntahistoriasi zip-tiedostona, voit katsoa kartalta, missä olet vuosien varrella liikkunut. Historia pysyy omalla laitteellasi."
-      - "Minusta tässä on erityisen hauskaa se, että voin valita **Minulle uutta** ja pyytää Polkua suunnittelemaan seuraavan lenkkini mahdollisimman pitkälti niitä polkuja pitkin, jotka ovat tähän asti jääneet ajamatta. Jokaisesta ehdotuksesta näet, kuinka suuri osa lenkistä on sinulle uutta."
+      - "Kun tuot Stravasta tai Garminista liikuntahistoriasi zip-tiedostona, näet samalla kartalla kaikki tiet ja polut, joita pitkin olet liikkunut. Voit käyttää näitä tietoja myös reittisuunnittelussa. Valitse reittigeneraattorissa **Minulle uutta**, niin Polku etsii lenkkejä, joilla pääset kulkemaan mahdollisimman paljon sinulle uusia teitä ja polkuja."
+      - "Jokaisesta ehdotuksesta näet, kuinka suuri osa reitistä on sinulle uutta. Liikuntahistoriasi pysyy omalla laitteellasi."
     guide: {page: "/oppaat/uusia-polkuja", label: "Tuo omat lenkkisi Polkuun"}
   - id: "reach"
-    heading: "Kuinka kaukana ehdit käydä?"
+    heading: "Saavutettavuuskartta juoksuun ja pyöräilyyn"
     text:
-      - "Vastarannalla näkyvälle laavulle voi olla linnuntietä muutama sata metriä. Polkua pitkin sinne päästäkseen saattaa joutua kiertämään puoli järveä. Ja jos juokset menomatkan alamäkeen, sinulla pitäisi olla aikaa kiivetä sama mäki vielä takaisin."
-      - "Kokeile vaihtaa lenkin kestoa. Kartalla näkyvät ne tiet ja polut, joille ehdit Polun arvion mukaan juosta ja joilta ehdit myös ajoissa takaisin. Polku huomioi vauhtisi, mäet ja alustan, mutta ei tuulta, taukoja eikä lauttoja. Kun napautat Polussa korostettua polkua, saat reitin sinne."
+      - "Polun saavutettavuuskartalta näet, mille teille ja poluille ehdit omalla vauhdillasi. Valitse **Kuinka pitkälle pääsen?** ja aseta pyörälenkin kestoksi esimerkiksi tunti. Voit laskea ajan pelkälle menomatkalle tai meno- ja paluumatkalle yhteensä. Voit myös kertoa, mihin kellonaikaan sinun pitää olla takaisin."
+      - "Polku laskee omalla laitteellasi, kuinka kauan matka kestäisi alueen teitä ja polkuja pitkin. Laji, reittityyli, korkeuserot ja alusta vaikuttavat siihen, mitkä reitit kartalla korostuvat. Napauta kiinnostavaa polkua, niin saat reitin sinne."
+    label: "Polkujuoksu, meno ja paluu yhteensä"
+    note: "Vihreä merkki on lähtöpaikka Laajavuoressa Jyväskylässä. Keltaisella näkyvät tiet ja polut, joille ehdit juosta ja joilta ehdit takaisin valitussa ajassa. Arvio ei huomioi taukoja eikä tuulta. Lauttayhteydet jäävät pois reiteiltä."
   - id: "water"
     heading: "Vesireititys kajakille, kanootille ja SUP-laudalle"
     text:
-      - "Melontaan ja uintiin tein oman reititysmoottorin. Meloisin itse mielelläni vähän pidemmän matkan, jos pääsisin samalla saaren suojaan. Valitse reittityyliksi **Pysy suojassa** ja kokeile, mistä Polku veisi sinut merikajakilla ja mistä kanootilla tai SUP-laudalla."
-      - "Järvillä ja saaristossa Polku arvioi aallokkoa sen perusteella, kuinka pitkän matkan tuuli pääsee puhaltamaan avovettä pitkin ja miten kovaa tuulee siinä vaiheessa, kun olet ylittämässä selkää. Kokeile siirtää lähtöä tai lisätä saareen lounastauko ja katso, miltä paluumatka näyttää sen jälkeen."
+      - "Polulla on oma reititysmoottori melontaan ja uintiin. Kun merkitset lähtöpaikan ja määränpään kartalle, Polku etsii reitin vesitse saarten ja niemien ohi. Valitsemalla reittityyliksi **Pysy suojassa** voit suosia tuulelta suojaisia osuuksia, vaikka melontamatka hieman pitenisi."
+      - "Järvillä ja saaristossa Polku arvioi aallokkoa sen perusteella, mistä suunnasta ja kuinka kovaa tuulee ylityksen aikaan ja kuinka pitkän matkan tuuli pääsee puhaltamaan avovettä pitkin. Jos siirrät lähtöä tai lisäät reitille tauon, näet ennusteen uuden aikataulusi mukaan."
     guide: {page: "/oppaat/melontareitti", label: "Suunnittele melontareitti"}
 compare:
   heading: "Vaihtoehtoiset reitit koko lenkille tai yhdelle osuudelle"
-  lede: "Muuten hyvästä lenkistä vaihtaisin joskus vain sen vilkasliikenteisen tienpätkän kotimatkalla. Voit vertailla kokonaisia lenkkejä tai pyytää Polulta toista reittiä kahden pisteen välille ja jättää muun lenkin ennalleen."
+  lede: "Kun lisäät tai siirrät reittipistettä ja pysähdyt hetkeksi, Polku voi näyttää kartalla myös muita tapoja päästä samaan paikkaan. Pyöräillessä vaihtoehtona voi olla esimerkiksi maantien vieressä kulkeva pyörätie tai reitti, jolla on vähemmän nousua."
   steps:
     - name: "Vertaa kolmea lenkkiä"
       shot: "loops-compare.webp"
       alt: "Kolme maastopyörälenkkiä samassa mittakaavassa. Profiilien alta näkee, kuinka pitkä matka kunkin lenkin vaikeinta polkua on."
-      text: "Napauta **Vertaa** ja valitse **Vaikein polku**. Kaksi lenkkiä voi näyttää yhtä vaativilta, vaikka toisella joutuisit taluttamaan pyörää vain muutaman metrin ja toisella vähän väliä. Voit kiinnittää suosikkisi nastalla ja pyytää sen rinnalle uusia ehdotuksia valitsemalla **Lisää reittejä**."
+      text: "Napauta **Vertaa**, niin näet lenkkien korkeusprofiilit rinnakkain. Valitse **Vaikein polku**. Näet kunkin lenkin vaikeimman polun vaativuusluokan ja sen, onko sellaista polkua matkalla muutama metri vai useita kilometrejä. Voit kiinnittää suosikkisi nastalla ja pyytää sen rinnalle uusia ehdotuksia valitsemalla **Lisää reittejä**."
       page: "/oppaat/reittigeneraattori"
       label: "Katso esimerkki Tampereelta"
     - name: "Vaihda vain hankala pätkä"
@@ -107,7 +111,7 @@ what:
     - "Tarkista olosuhteet ja väylien ylitykset paikan päällä, sillä Polku ei korvaa virallista merikarttaa."
 speed:
   heading: "Reitityksen nopeus käytännössä"
-  lede: "Minua kiinnosti, kuinka moni puhelimen tai tietokoneen laskemista reiteistä ehtii oikeasti näkyä kartalla ennen kuin sormi on jo seuraavassa kohdassa. Vertailin Polkua ja BRouteria samalla Macilla ja samalla aineistolla. Mukana on myös BRouterin julkinen palvelin brouter.de."
+  lede: "Kun vedät reittiviivaa kartalla, Polku laskee reitin uudelleen jo vedon aikana. Vertailussa näkyy, kuinka monta kertaa reitti ehti päivittyä saman vedon aikana Polussa ja BRouterissa samalla Macilla ja samalla aineistolla. Mukana on myös BRouterin julkinen palvelin brouter.de."
   strips: "Jokaisessa testissä reittipistettä siirrettiin {drag_spots} kertaa, {drag_per_second} kertaa sekunnissa. Yksi ruutu on yksi siirto, ja täytetty ruutu tarkoittaa, että uusi reitti ehti kartalle."
   note: "Sivun alussa voit toistaa saman mittauksen kartalla. Lopullinen reitti lasketaan, kun päästät irti, ja se voi poiketa hieman vedon aikana näkyneestä reitistä."
   stats:

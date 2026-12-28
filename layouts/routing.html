@@ -12,6 +12,7 @@
         </div>
         <figure class="hero-shot bench" data-bench data-src="{{ $drag.RelPermalink }}" data-done="{{ $b.done }}" data-hint="{{ $b.hint }}" data-play="{{ $b.play }}" data-pause="{{ $b.pause }}" data-again="{{ $b.again }}">
           <div class="bench-bar">
+            <strong>{{ $b.heading }}</strong>
             <div class="seg" role="group" aria-label="{{ $b.where }}">
               {{- range $i, $pl := $b.places }}<button type="button" aria-pressed="{{ eq $i 0 }}" data-place="{{ .id }}">{{ .name }}</button>{{ end -}}
             </div>
@@ -60,11 +61,11 @@
           {{ range .text }}<div class="story-words"><p>{{ . | markdownify }}</p></div>{{ end }}
         </div>
         {{ if $feature.pull }}
-          {{ partial "pull.html" (dict "name" .id "label" $words.label "alt" $words.alt "manual" true) }}
+          {{ partial "pull.html" (dict "name" .id "label" (.label | default $words.label) "alt" $words.alt "manual" true) }}
         {{ else }}
           <div class="shot">{{ partial "shot.html" (dict "page" $ "src" $feature.shot "alt" $words.alt "sizes" "(max-width: 900px) 92vw, 45rem") }}</div>
         {{ end }}
-        {{ with $words.note }}<p class="note">{{ . }}</p>{{ end }}
+        {{ with .note | default $words.note }}<p class="note">{{ . }}</p>{{ end }}
         <div class="actions">
           <a class="button button-lakka button-small" href="{{ partial "map-link.html" (dict "page" $ "open" $feature.open) }}">{{ $words.button }} ↗</a>
           {{ with .guide }}<a href="{{ (site.GetPage .page).RelPermalink }}">{{ .label }}</a>{{ end }}
