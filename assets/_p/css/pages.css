@@ -137,7 +137,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .film-maps button[aria-pressed=true]{background:var(--lakka);color:var(--ink)}
 @media(hover:hover){.film-maps button:not([aria-pressed=true]):hover{background:#ffffff1f}}
 .film-maps .film-play{display:grid;place-items:center;width:2.75rem;padding:0}.film-play svg{width:1.05rem;fill:currentColor}.film-play .i-pause,.is-playing .film-play .i-play{display:none}.is-playing .film-play .i-pause{display:inline}
-.film-note{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:.1rem 1rem;margin:0;padding:.15rem .6rem;border-radius:.4rem;background:#01322ae6;color:var(--tuohi);font-size:.8rem}.film-note>a{font-size:.94rem;font-weight:700}
+.film-note{margin:0;padding:.3rem .7rem;border-radius:.6rem;background:#01322ae6;color:var(--tuohi);font-size:.94rem;font-weight:700}
 
 /* A feature: its picture, then its name, one line and a list of what it does */
 .feature{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(1.4rem,4vw,3.5rem);align-items:center;padding-block:clamp(1.4rem,3vw,2.2rem);border-top:1px solid var(--edge)}
@@ -316,7 +316,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
   .film-maps{flex-wrap:nowrap;gap:0;padding:.35rem clamp(.5rem,2vw,1rem) 0;background:none}
   .film-maps button{flex:1 1 auto;min-width:0;min-height:2.75rem;padding:.2rem .25rem;font-size:clamp(.78rem,3.25vw,.84rem);line-height:1.1}
   .film-maps .film-play{position:absolute;top:calc(var(--h) - 5.7rem);right:.9rem;width:2.75rem;border-radius:50%;background:#01322ad9}
-  .film-note{justify-content:start;background:none;padding:.35rem clamp(1.25rem,4vw,3.5rem) 0;font-size:.7rem;color:#a8cdc2}
+  .film-note{padding:0;background:none}
   .film-note>a{position:absolute;top:.8rem;right:.8rem;display:flex;align-items:center;min-height:2.2rem;padding:.3rem .75rem;border-radius:.6rem;background:#fffdf7;color:var(--ink);font-size:.8rem;text-decoration:none;box-shadow:0 2px 8px #0004}
   .film-note>a::after{content:"↗";margin-left:.4rem}
   .story{gap:1rem}.story .note{margin:-.5rem 0 0}

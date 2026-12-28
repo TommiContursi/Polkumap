@@ -44,7 +44,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 ## Structure
 
 - **The front page** opens with Polku's map, moving: a film of one trip flown over in 3D while the map under it changes, every
-  map in sight at once at its start and end. Up to 900 px wide the film is above the words, in full, down to an edge that leans: only Play and the link to the trip are on it, and its maps' names and the credits are under it. Every feature below reads in one order at every width: the words, the picture with its slider, then the button to the map. A link below the two actions leads to the founder’s story. A map's name takes the film to
+  map in sight at once at its start and end. Up to 900 px wide the film is above the words, in full, down to an edge that leans: only Play and the link to the trip are on it, and its maps' names are under it. The film's credits are in the front page's footer, at every width. Every feature below reads in one order at every width: the words, the picture with its slider, then the button to the map. A link below the two actions leads to the founder’s story. A map's name takes the film to
   that map. The route generator, activity history, route weather and wave estimates follow the film, followed by the map grid,
   sport pages and the remaining interactive examples. The Alpine relay links to a real route and labels the simulated weather
   upfront. The founder's introduction and byline appear beside his story, followed by the frequently asked questions (`.faq`): what somebody new asks before using Polku, each opening to a short answer that says plainly what doesn't work. They are in the front page's own text (`faq`). Topics and the final map action close the page.
@@ -92,7 +92,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
   itself when it's in view, for under five seconds, and not at all with reduced motion.
 - **The film shows Polku itself too.** It's captured from the app a frame at a time, the same camera path on each map, and joined in
   bands (`assets/_p/film/`). Its still is there at once; the film is fetched when the page is up, a smaller one on a phone, plays without sound and has a
-  Pause. With reduced motion or data saving on it's fetched only when someone asks for it. The words, names and credits are HTML.
+  Pause. With reduced motion or data saving on it's fetched only when someone asks for it. The words and names are HTML.
 - **A bench replays what was measured and says so.** Its data loads when someone reaches for it; Play and a time slider
   drive it by touch, mouse and keyboard; with reduced motion it shows the end, still; the result is said once, at the end.
   Its lines differ by pattern and width, never by colour alone, and each has a halo so it reads over the map.
