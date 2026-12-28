@@ -4,6 +4,7 @@
 {{ end }}
 
 {{ define "main" }}
+{{- if .Params.field }}{{ partial "ride.html" . }}{{ else }}
 {{- $p := .Params }}
     <section class="band band-green" aria-labelledby="h1" data-step="alku">
       <div class="shell hero">
@@ -73,4 +74,5 @@
       </div>
     </aside>
 {{- end }}
+{{ end }}
 {{ end }}

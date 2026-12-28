@@ -395,3 +395,116 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .release-archive p{margin:.5rem auto;max-width:55ch;color:var(--muted)}
 .release-archive .archive-interval{font-weight:700;color:var(--ink)}
 @media(max-width:640px){.release-day{grid-template-columns:1fr;gap:.6rem;padding:1.5rem 0}.release-feed{width:min(59rem,100% - 2.5rem)}}
+
+{{ if .Params.field }}
+/* Field pages. A map spread, a comparison and a guided example. */
+.chapter{padding-block:clamp(3.2rem,6.6vw,6.2rem)}
+.pair{display:grid;grid-template-columns:minmax(0, .91fr) minmax(0,1.09fr);gap:clamp(2rem,6vw,6rem);align-items:center}
+.pair>div>p:not([class]),.walk-text p{font-size:1.13rem;line-height:1.55;max-width:51ch}
+.pair>div>p:last-child{margin-bottom:0}
+.eyeline{font-size:.87rem;font-weight:700;letter-spacing:.085em;text-transform:uppercase;display:flex;align-items:center;gap:.7rem;line-height:1.25;color:var(--kuusi-3);margin:0 0 1.25rem}
+.band-green .eyeline{color:var(--lakka)}
+.field-link,.jump{display:inline-flex;align-items:center;font:700 1.05rem/1.26 var(--face-text);color:var(--kuusi);border:0;background:none;text-decoration:underline;text-underline-offset:.28em;min-height:44px;cursor:pointer;padding:0}
+.field-link:hover,.jump:hover{text-decoration-thickness:.16em}
+.jump{margin-inline:.55rem}.band-green .jump{color:var(--paper)}.band-green .field-link{color:var(--lakka)}
+.field-credit{font-size:.79rem;line-height:1.45;color:var(--muted);padding-top:.75rem}
+.band-green .field-credit{color:var(--on-green-2)}
+.terrain-copy{width:46%;padding-block:clamp(3rem,6.4vw,6rem)}
+.terrain-copy h1,.field-intro h1{font-size:clamp(3rem,5.7vw,5.2rem);line-height:.98;letter-spacing:-.05em;overflow-wrap:anywhere}
+.terrain-copy h1 span{display:inline-block;max-width:100%}
+.terrain-copy .lede{max-width:38ch;text-wrap:pretty}
+.terrain-window{background:var(--lakka);position:absolute;inset:0 0 0 49%;clip-path:polygon(10% 0,100% 0,100% 100%,0 100%)}
+.terrain-view{position:absolute;inset:0 0 0 .38rem;clip-path:polygon(10% 0,100% 0,100% 100%,0 100%);background:var(--edge)}
+.terrain-view a{height:100%;overflow:hidden}
+.terrain-view img{width:100%;height:100%;object-fit:cover;object-position:49% 50%}
+.terrain-view .open-tag{top:1.2rem;right:5%;padding:.68rem .9rem;border-radius:4rem;font-size:.9rem}
+.terrain-view .shot-open:focus-visible .open-tag{outline:.2rem solid var(--kuusi)}
+.switcher:not([hidden]){display:inline-flex;max-width:100%;align-items:center;gap:.125rem;padding:.28rem;background:var(--kuusi-2);color:var(--paper);border:1px solid var(--green-edge);border-radius:2rem}
+.switcher button{color:inherit;background:none;cursor:pointer;border:none;font:700 1rem/1.1 var(--face-text);border-radius:1.6rem;min-height:2.75rem;padding:.55rem 1rem}
+.switcher button:hover{background:var(--kuusi-3)}
+.switcher button[aria-pressed=true]{color:var(--ink);background:var(--lakka)}
+.terrain-window .switcher{position:absolute;bottom:2rem;left:53%;transform:translateX(-50%);white-space:nowrap;box-shadow:0 .4rem 1.3rem #141d2340}
+.grades{margin:0;background:var(--paper);border:1px solid var(--edge);border-radius:var(--radius);padding:clamp(1.25rem,3vw,2.4rem);color:var(--kuusi)}
+.grades figcaption{font:800 var(--step-1)/1.13 var(--face-display);letter-spacing:-.03em}
+.grade{--route:#2761ce;margin-top:1.6rem;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:.5rem .7rem;font-size:1.1rem;font-weight:600}
+.grade:nth-of-type(2){--route:#bd4d09}.grade:nth-of-type(3){--route:#a62778}
+.grade b,.walk summary b{display:grid;place-items:center;width:1.85rem;height:1.85rem;color:white;background:var(--route);border-radius:50%;font-size:1rem}
+.grade strong{font:800 1.55rem/1 var(--face-display);font-variant-numeric:tabular-nums}
+.grade meter{grid-column:2/-1;appearance:none;width:100%;height:.65rem;background:#ebe6da;border:0;border-radius:1rem}
+.grade meter::-webkit-meter-bar{background:none;border:none;height:.65rem}
+.grade meter::-webkit-meter-optimum-value{background:var(--route);border-radius:1rem}
+.grade meter::-moz-meter-bar{background:var(--route);border-radius:1rem}
+.grades .note{margin:1.8rem 0 0}
+.field-notes{align-items:start}
+.fold{border-block-start:1px solid var(--edge)}
+.fold:last-child{border-block-end:1px solid var(--edge)}
+.fold summary{display:flex;align-items:center;gap:1rem;color:var(--kuusi);padding:1.35rem 0;font:700 clamp(1.15rem,1.65vw,1.4rem)/1.18 var(--face-display);letter-spacing:-.018em}
+.fold summary::after{content:"+";font:400 1.6rem/1 var(--face-text);margin-left:auto}
+.fold[open] summary::after{content:"−"}
+.fold summary:hover{text-decoration:underline;text-underline-offset:.18em}
+.fold .prose{padding:0 0 1.5rem}
+.fold .prose p:first-child{margin:0}
+.field-intro{color:var(--kuusi);grid-template-columns:minmax(0, .81fr) minmax(0,1.19fr);gap:4vw}
+.field-intro .pull-run{font-size:1.08rem;margin-top:1.3rem}
+.field-intro .pull-run output{color:var(--kuusi)}
+.sample{position:relative}
+.sample .pull-pic{border:.35rem solid var(--paper);outline:1px solid var(--edge);box-shadow:0 .65rem 1.8rem -.9rem #00352d55}
+.sample .field-credit{padding:0}
+.walkthrough h2{max-width:23ch}
+.walk{position:relative;min-height:39rem;display:grid;align-content:center;margin-top:2rem}
+.walk .fold{width:53%;border-color:var(--green-edge)}
+.walk .fold summary{color:var(--on-green);font-size:clamp(1.25rem,2.1vw,1.8rem);padding:1.15rem 0}
+.walk .fold summary b{flex:none;color:var(--on-green);border:1px solid var(--green-edge);width:2.25rem;height:2.25rem}
+.walk .fold[open] summary{color:var(--lakka)}
+.walk .fold[open] summary b{color:var(--ink);background:var(--lakka);border-color:var(--lakka)}
+.walk [data-next][hidden]{display:none}.walk [data-next]{margin:0 0 1rem 3.25rem}
+.walk-text{padding:0 0 .5rem 3.25rem;color:var(--on-green)}
+.walk-text p{margin:0}
+.walk-text ul{padding-left:1.2rem;line-height:1.45;font-size:1.04rem}
+.walk-text li{margin:.44rem 0}.walk-text li::marker{color:var(--lakka)}
+.walk-text strong{color:var(--paper)}
+.walk-text .button{margin-top:1.2rem}
+.walk-photo{position:absolute;right:9%;top:50%;transform:translateY(-50%);width:min(33%,18rem);border:.33rem solid var(--kuusi-2);border-radius:1.7rem;box-shadow:0 0 0 1px var(--green-edge),0 1.5rem 3rem -1rem #001810aa}
+.walk-photo img{border-radius:1.35rem;width:100%}
+.walk-photo .open-tag{top:50%;right:-1.55rem;width:2.9rem;height:2.9rem;border-radius:50%;justify-content:center;transform:translateY(-50%);font-size:1.15rem;background:var(--lakka)}
+.walk-photo .open-word{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.walkthrough .field-credit{margin-top:1.8rem}
+.ride-edit p:first-child{margin-top:0}
+@media(min-width:47.01em) and (max-width:69em){
+  .terrain-copy .actions{gap:.25rem}
+  .terrain-window .switcher button{padding-inline:.65rem;font-size:.92rem}
+  .terrain-copy h1,.field-intro h1{font-size:5.7vw}
+  .walk-photo{right:6%}
+}
+@media(max-width:47em){
+  .pair{grid-template-columns:100%;gap:1.8rem}
+  .terrain-copy,.walk .fold{width:100%}
+  .terrain-copy{padding-block:2.45rem 1.5rem}
+  .terrain-copy h1,.field-intro h1{font-size:clamp(2.4rem,11vw,3.8rem);max-width:16ch}
+  .terrain-copy .lede,.field-intro .lede{margin-top:1rem;line-height:1.43;max-width:44ch}
+  .terrain-copy .actions,.field-intro .actions{margin-top:1.2rem}
+  .eyeline{margin-bottom:.85rem;font-size:.8rem}
+  .terrain-window{position:relative;inset:auto;height:clamp(19.5rem,80vw,25rem);clip-path:polygon(0 6%,100% 0,100% 100%,0 100%)}
+  .terrain-view{inset:.26rem 0 0;clip-path:inherit}
+  .terrain-view .open-tag{top:1.9rem;font-size:.8rem}
+  .terrain-window .switcher{bottom:1.2rem;left:50%}
+  .switcher button{font-size:.9rem;padding-inline:.77rem}
+  .field-intro{padding-block:2.4rem}
+  .sample .pull-pic{max-height:24rem}
+  .sample .pull-pic img,.sample .pull-pic canvas{object-fit:cover;object-position:50% 77%;max-height:24rem}
+  .walk{display:block;min-height:0;margin-top:1.5rem}
+  .walk-text{padding:0}
+  .walk-photo{position:relative;inset:auto;transform:none;width:min(88%,17rem);margin:1.5rem auto 1.8rem}
+  .walk [data-next]{margin:0 0 .75rem}
+  .sample .pull{display:flex;flex-direction:column}
+  .sample .pull-run{order:-1;margin:0 0 .4rem}
+  .sample .field-credit{padding-top:.75rem}
+  .walkthrough .field-credit{margin-top:1rem}
+  .field-notes{gap:.7rem}
+}
+@media(max-width:27em){
+  .switcher button{padding-inline:.57rem;font-size:.85rem}
+  .jump{margin:0;font-size:.96rem}
+  .terrain-copy .actions{gap:.25rem .7rem}
+}
+{{ end }}

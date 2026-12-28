@@ -1,0 +1,11 @@
+{{- $fi := eq site.Language.Lang "fi" -}}
+{{- $names := cond $fi (slice "Eniten polkua" "Hepovuori" "Helpoimmat polut") (slice "Most on paths" "Hepovuori" "Easiest trails") -}}
+<figure class="grades">
+  <figcaption>{{ if $fi }}Erittäin vaikeaa polkua (S3){{ else }}Very difficult trail (S3){{ end }}</figcaption>
+  {{- range $i, $letter := slice "A" "B" "C" }}
+    {{- $v := (index hugo.Data.facts (printf "mtb_s3_%s" (lower $letter))).value }}
+    <div class="grade"><b>{{ $letter }}</b> {{ index $names $i }} <strong>{{ $v }} m</strong>
+      <meter min="0" max="{{ hugo.Data.facts.mtb_s3_b.value }}" value="{{ $v }}" aria-label="{{ index $names $i }}">{{ $v }} m</meter></div>
+  {{- end }}
+  <p class="note">{{ if $fi }}Polun kolme reittiehdotusta samasta lähtöpaikasta.{{ else }}Three suggestions from the same starting point in Polku.{{ end }}</p>
+</figure>

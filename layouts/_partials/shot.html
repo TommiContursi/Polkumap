@@ -5,9 +5,10 @@
   in data-map for the script that takes the pictures. words is what the link says instead of "Open the map". */ -}}
 {{- $img := resources.Get (printf "_p/shots/%s/%s" site.Language.Lang .src) | default (resources.Get (printf "_p/shots/%s" .src)) }}
 {{- if not $img }}{{ errorf "no picture assets/_p/shots/%s" .src }}{{ end }}
+{{- with .crop }}{{ $img = $img.Crop . }}{{ end }}
 {{- $widths := .widths | default (slice 480 640 960 1440) }}
 {{- $set := slice }}{{ $last := "" }}
-{{- range $widths }}{{ if le . $img.Width }}{{ $r := $img.Process (printf "resize %dx webp" .) }}{{ $set = $set | append (printf "%s %dw" $r.RelPermalink .) }}{{ $last = $r }}{{ end }}{{ end }}
+{{- range $widths }}{{ if le . $img.Width }}{{ $r := $img.Process (printf "resize %dx webp %s" . (cond (lt . 800) ($.quality | default "") "")) }}{{ $set = $set | append (printf "%s %dw" $r.RelPermalink .) }}{{ $last = $r }}{{ end }}{{ end }}
 {{- if not $last }}{{ $last = $img.Process "webp" }}{{ $set = slice (printf "%s %dw" $last.RelPermalink $img.Width) }}{{ end }}
 {{- $shot := index hugo.Data.shots .src | default dict }}
 {{- $map := "" }}{{ with .page }}{{ $map = partial "map-link.html" (dict "page" . "open" $shot.open) }}{{ end }}

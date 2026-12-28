@@ -5,57 +5,41 @@ translationKey: "guide-routes"
 layout: "guide"
 open: "/?sport=mtb#12.4/61.512/23.83"
 kind: "Opas"
-h1: "Näin käytät reitti\u00adgeneraattoria"
-short: "Pyydä kolme erilaista lenkkiä ja vedä suosikkisi haluamasi polun kautta."
-lede: "Pari tuntia aikaa, mahdollisimman paljon polkuja ja kotimatkalla järvenrantaan. Polku voi vertailla tuhansia vaihtoehtoja ja ehdottaa kolmea erilaista lenkkiä, jotka sopivat parhaiten toiveisiisi."
-hero:
-  shot: "roundtrip.webp"
-  alt: "Kolme lenkkiä samasta lähtöpaikasta Polun kartalla ja niiden tiedot vieressä."
+field: true
+h1: "Kolme lenkkiä samasta paikasta"
+short: "Kokeile reittigeneraattoria ja vertaa kolmea maastopyörälenkkiä Tampereella."
+lede: "Kokeile, millaisia lenkkejä Polku ehdottaa Italian Finale Liguressa, kun muutat matkaa. Sen jälkeen voit tehdä saman vaikka omalta kotioveltasi."
 steps:
-  heading: "Näin saat lenkkiehdotuksia"
-  lede: "Kokeillaan maastopyörälenkkiä Tampereella. Voit vaihtaa lähtöpaikaksi vaikka oman kotiovesi."
   items:
     - shot: "loops-choices.webp"
       phone: true
       alt: "Reittiehdotusten valinnat Polussa puhelimella: lähtö, laji, lenkki, matka ja suunta."
-      name: "Kerro, millaista lenkkiä haluat"
-      line: "Paina **Ehdota reittejä**. Lähtöpaikkana on kartan keskikohta tai oma sijaintisi, ja sen voi siirtää napauttamalla karttaa. Valitse sitten laji ja se, kuinka pitkälle haluat."
+      name: "Valitse lähtöpaikka ja matka"
+      line: "Napauta **Ehdota reittejä** ja valitse lähtöpaikka kartalta. Tässä esimerkissä lähdetään Tampereelta maastopyörällä ja palataan samaan paikkaan."
       items:
-        - "Valitse **Matka** tai **Aika** sen mukaan, haluatko ajaa esimerkiksi parikymmentä kilometriä vai pari tuntia"
-        - "**Lenkki** palaa lähtöön, **Yhteen suuntaan** vie muualle"
-        - "Valitse ilmansuunta kompassista. Pyöräillessä voit myös valita **Ensin vastatuuleen**."
-        - "**Paikan kautta** vie lenkin haluamasi näköalapaikan tai kahvilan ohi"
-        - "Valitse kohdasta **Tyyli ja alusta**, haluatko ajaa poluilla, hiekkateillä vai asfaltilla"
+        - "Valitse **MTB**, **Lenkki** ja **Matka**. Napauta **Muu…** ja anna matkaksi {mtb_demo_km} km."
+        - "Voit jättää suunnan vapaaksi tai pyytää lenkin tietyn paikan kautta. Kohdassa **Tyyli ja alusta** voit suosia polkuja."
     - shot: "loops-three.webp"
       phone: true
       alt: "Kolme lenkkiehdotusta listana ja kartalla Polussa puhelimella."
-      name: "Paina Ehdota 3 reittiä"
-      line: "Vertaa kartalla ehdotuksia A, B ja C. Näet kunkin matkan, keston, nousumetrit, vaikeuden ja korkeusprofiilin. Nimi, kuten **Eniten polkua**, kertoo, mikä reitissä erottuu muista."
+      name: "Pyydä kolme ehdotusta"
+      line: "Napauta **Ehdota 3 reittiä**. Polku etsii toiveisiisi parhaiten sopivat, keskenään erilaiset lenkit. Tampereella eniten polkua osui tällä kertaa reitille A."
       items:
-        - "Paina lenkkiä listassa tai kartalla, niin se nousee esiin"
-        - "Varoituskolmio kertoo, että matkalla on jotain huomioitavaa"
-        - "**Lisää reittejä** hakee kolme uutta. Nasta pitää suosikkisi kartalla sillä aikaa."
+        - "Napauta kirjainta kartalla, niin näet, mistä kyseinen lenkki kulkee."
+        - "Kiinnitä suosikkisi nastalla ja napauta **Lisää reittejä**, jos haluat verrata sitä uusiin ehdotuksiin."
     - shot: "loops-compare.webp"
       phone: true
       alt: "Kolmen lenkin vertailu Polussa puhelimella: profiilit rinnakkain ja vaikeimmat polut."
-      name: "Vertaa reittejä rinnakkain"
-      line: "Napauta **Vertaa**. Korkeusprofiilit näkyvät samassa mittakaavassa. Voit verrata vaikkapa reittien vaikeimpia polkuja tai katsoa, kuinka suuri osa matkasta kulkee metsässä, rannassa tai rauhallisilla teillä."
+      name: "Etsi vaikeimmat pätkät"
+      line: "Napauta **Vertaa** ja valitse **Vaikein polku**. Korkeusprofiilit ovat samassa mittakaavassa. Niiden alta näet, kuinka monta metriä vaikeinta polkua kullakin lenkillä on."
       items:
-        - "Kartalla näkyy, missä kohdassa kutakin on"
-        - "Valitse **Kaikki tiedot**, niin näet erot taulukkona"
+        - "Katso kartalta, mihin kohtiin vaikeimmat osuudet osuvat."
+        - "Vaihda vertailukohteeksi **Polkua** tai **Rannassa**, jos haluat nähdä, mitä kautta ajaisit eniten metsäpolkuja tai rantoja pitkin."
     - shot: "loops-look.webp"
       phone: true
       alt: "Yksi lenkkiehdotus avattuna Polussa puhelimella: profiili, raskain nousu ja paluuaika."
-      name: "Tutki yhtä ehdotusta tarkemmin"
-      line: "**Katso A** avaa lenkin kokonaan. Näet raskaimman nousun, pinnat, osuudet järjestyksessä ja sen, mihin aikaan olet takaisin. Kun painat osuutta, se näkyy kartalla."
-    - name: "Vedä reitti järvenrantaan"
-      line: "Tartu kartalla reitin kirjaimeen ja vedä se rantapolulle. Näet jo vetäessäsi, mistä reitti kulkisi ja paljonko matkaa kertyisi."
-      items:
-        - "Voit myös napauttaa karttaa lenkin vierestä ja valita **A tätä kautta**"
-        - "**Kumoa** peruu muutokset yksi kerrallaan"
-        - "Muut lenkit pysyvät ennallaan, joten vertailu ei katoa"
-    - name: "Valitse reitti"
-      line: "Napauta **Käytä A**. Voit nyt muokata ja tallentaa reitin, tarkistaa sään ja huomiot tai ladata offline-kartan. Pääset takaisin vertailuun valitsemalla **Ehdotukset**."
+      name: "Katso reitin A raskain nousu"
+      line: "Napauta **Katso A** ja valitse korkeusprofiilin alta **Raskain nousu**. Näet kartalta, mihin kohtaan lenkkiä se osuu. Tarkista myös varoituskolmiot. Tällä reitillä on esimerkiksi kaatuneita puita."
 guides: ["/oppaat/uusia-polkuja", "/oppaat/reitin-suunnittelu", "/oppaat/reitin-saa"]
 end: "Minne tänään?"
 ---
@@ -72,5 +56,3 @@ Joskus lähtöpaikan ympärillä on liian vähän teitä tai välissä on järvi
 
 ## Entä jos tiedän vain, paljonko minulla on aikaa?
 Valitse matkan tilalle **Aika**. Toinen tapa on **Kuinka pitkälle pääsen?**, joka sytyttää kartalle kaikki polut ja tiet, joille ehdit ja joilta ehdit takaisin. Napauta niistä yhtä, niin saat sinne reitin, tai pyydä lenkkiä sen paikan kautta.
-
-![Kuinka pitkälle pääsen: Polun kartta, jossa hehkuvat polut kertovat, minne ehtii polkujuosten kahdessa tunnissa ja takaisin.](reach.webp)

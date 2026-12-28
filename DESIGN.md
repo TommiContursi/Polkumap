@@ -41,6 +41,10 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Notes | `.lede`, `.note` | under a heading, sources |
 | Footer | `.footer`, `.footer-links` | two columns (one on phones): what Polku is and its alternative addresses, links from `hugo.toml` (`menus.footer`), visible social links and a separate copyright and licences line; imagery credits beside the maps |
 
+## Field pages
+
+A sport or guide with `field: true` uses the shared terrain spread (`.terrain`), map switcher (`.switcher`), ride example (`.sample`), measured trail comparison (`.grades`) and expandable notes (`.fold`). The guide pairs each step with its own phone screenshot, inline on small screens. Its distance slider uses existing Polku recordings and waits for interaction to load frames. The styles are part of the shared sheet and compiled only for these pages.
+
 ## Structure
 
 - **The front page** opens with Polku's map, moving: a film of one trip flown over in 3D while the map under it changes, every

@@ -1,0 +1,61 @@
+{{- $fi := eq site.Language.Lang "fi" -}}
+<section class="shell chapter pair field-intro" aria-labelledby="h1">
+  <div>
+    <p class="eyeline"><svg width="29" height="22" viewBox="0 0 29 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="4" cy="17" r="3"/><circle cx="25" cy="5" r="3"/><path d="M7 17h11a3 3 0 0 0 0-6h-8a3 3 0 0 1 0-6h12" stroke-dasharray="3 2"/></svg>{{ if $fi }}Opas · Reittigeneraattori{{ else }}Guide · Route generator{{ end }}</p>
+    <h1 id="h1">{{ .Params.h1 }}<span>.</span></h1>
+    <p class="lede">{{ .Params.lede }}</p>
+    <div class="actions"><a class="button button-lakka" href="#start">{{ if $fi }}Näytä vaiheet{{ else }}Show me how{{ end }} ↓</a>
+      <a class="jump" href="{{ partial "map-link.html" (dict "page" . "open" "/?sport=mtb#12.4/44.19/8.33") }}">Finale Ligure ↗</a></div>
+  </div>
+  <div class="sample">
+    {{ partial "pull.html" (dict "page" . "name" "loops" "compact" true "first" true "label" (cond $fi "Lenkin pituus" "Ride distance") "alt" (cond $fi "Kolme reittiehdotusta Ligurian rannikolta vuorille ja takaisin" "Three suggested rides from the Ligurian coast into the hills and back")) }}
+    <div class="field-credit">{{ partial "map-credit.html" . }}</div>
+  </div>
+</section>
+<section class="band band-green walkthrough" id="start" aria-labelledby="steps-h">
+  <div class="shell">
+    <p class="eyeline">{{ if $fi }}Esimerkki · Maastopyöräily{{ else }}Example · Mountain biking{{ end }}</p>
+    <h2 id="steps-h">{{ if $fi }}Tehdään lenkki Tampereella{{ else }}Plan a ride in Tampere{{ end }}</h2>
+    <div class="walk">
+      {{- range $i, $step := .Params.steps.items }}
+      <details class="fold" name="lesson" {{ if not $i }}open{{ end }}>
+        <summary><b>{{ add $i 1 }}</b>{{ $step.name }}</summary>
+        <div class="walk-text"><p>{{ $step.line | markdownify }}</p>
+          {{ with $step.items }}<ul>{{ range . }}<li>{{ partial "facts.html" (dict "s" .) | markdownify }}</li>{{ end }}</ul>{{ end }}
+          {{ if eq $i 3 }}<a class="button button-lakka" href="{{ partial "map-link.html" (dict "page" $) }}">{{ if $fi }}Avaa Tampere kartalla{{ else }}Open Tampere on the map{{ end }} ↗</a>
+          {{ end }}
+        </div>
+        <div class="walk-photo">
+          {{ partial "shot.html" (dict "page" $ "src" $step.shot "alt" $step.alt "sizes" "19rem" "widths" (slice 480 600)) }}
+        </div>
+        {{ if lt $i 3 }}<button class="field-link" type="button" data-next hidden>{{ if $fi }}Seuraava vaihe{{ else }}Next step{{ end }} →</button>{{ end }}
+      </details>
+      {{- end }}
+    </div>
+    <div class="field-credit">{{ partial "map-credit.html" . }}</div>
+  </div>
+</section>
+<section class="shell chapter pair">
+  <div>
+    <p class="eyeline">{{ if $fi }}Reittien vertailu{{ else }}Comparing the rides{{ end }}</p>
+    <h2>{{ if $fi }}Miksi valitsisin reitin A?{{ else }}Why would I pick A?{{ end }}</h2>
+    <p class="lede">{{ if $fi }}Jos lähtisin ajamaan näistä kolmesta, katsoisin ensimmäiseksi, paljonko lenkillä on kaikkein vaikeinta polkua. Tässä esimerkissä A:lla sitä on vähiten ja polkuja kaikkiaan eniten.{{ else }}I’d start by checking how much of each ride is on the toughest trails. Here, A has the shortest stretch at the highest grade and the most trail overall.{{ end }}</p>
+    <p>{{ if $fi }}Vertailussa näkyy myös, että B:n ja C:n varrella on kohtia, joissa pyöräily on kielletty. Tarkista siis huomiot ennen lähtöä ja kierrä kielletyt osuudet.{{ else }}The comparison also flags sections of B and C where cycling isn’t allowed. Check the alerts and reroute around those sections before setting off.{{ end }}</p>
+    <a class="field-link" href="{{ if $fi }}/fi/maastopyoraily/{{ else }}/en/mtb-map/{{ end }}">{{ if $fi }}Tutustu maastopyöräilykarttaan{{ else }}Explore the mountain bike map{{ end }} →</a>
+  </div>
+  {{ partial "grades.html" . }}
+</section>
+<div class="band-paper ride-edit">
+  <div class="shell chapter pair">
+    <div><p class="eyeline">{{ if $fi }}Reitin muokkaaminen{{ else }}Editing the ride{{ end }}</p>
+    <h2>{{ if $fi }}Entä jos ajaisikin rantaa pitkin?{{ else }}What if you took the lakeside trail?{{ end }}</h2></div>
+    <div>{{ if $fi }}
+      <p>Tartu kartalla A-kirjaimeen ja vedä se rantapolulle. Näet jo vetäessäsi, mistä ajaisit ja paljonko matkaa kertyisi. Voit myös napauttaa polkua ja valita <strong>A tätä kautta</strong>. B ja C säilyvät ennallaan.</p>
+      <p>Kun olet tyytyväinen, valitse <strong>Käytä A</strong>. Nyt voit tarkistaa reitin sään, tallentaa kartan offline-käyttöön ja siirtää reitin kelloon.</p>
+    {{ else }}
+      <p>Drag the letter A onto the lakeside trail. The route and distance update as you drag. You can also tap the trail and choose <strong>A through here</strong>. B and C stay as they were.</p>
+      <p>Once you’re happy, tap <strong>Use A</strong>. You can now check the forecast, save an offline map and send the ride to your watch.</p>
+    {{ end }}</div>
+  </div>
+</div>
+{{ partial "field-notes.html" . }}

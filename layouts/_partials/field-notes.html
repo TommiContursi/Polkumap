@@ -1,0 +1,18 @@
+{{- $fi := eq site.Language.Lang "fi" }}
+<section class="shell chapter pair field-notes">
+  <div>
+    <p class="eyeline">{{ if $fi }}Hyvä tietää{{ else }}Good to know{{ end }}</p>
+    <h2>{{ if eq .Layout "guide" }}{{ if $fi }}Mistä ehdotukset tulevat?{{ else }}How does it work?{{ end }}{{ else }}{{ if $fi }}Näin luet maasto&shy;pyöräilykarttaa{{ else }}Get to know the MTB map{{ end }}{{ end }}</h2>
+    <p><a class="field-link" href="{{ if $fi }}/fi/reititys/{{ else }}/en/routing/{{ end }}">{{ if $fi }}Näin nopea reititys toimii{{ else }}How routing works{{ end }} →</a></p>
+  </div>
+  <div>
+    {{- range after 1 (split .RawContent "## ") }}
+    {{ $parts := split . "\n" }}
+    <details class="fold"><summary>{{ index $parts 0 }}</summary>
+      <div class="prose">{{ $.RenderString (dict "display" "block") (partial "facts.html" (dict "s" (delimit (after 1 $parts) "\n"))) }}</div>
+    </details>
+    {{- end }}
+  </div>
+</section>
+<div class="band-paper">{{ partial "guides.html" (dict "page" .) }}</div>
+<section class="shell chapter teaser"><h2>{{ .Params.end }}</h2>{{ partial "open-map.html" . }}</section>

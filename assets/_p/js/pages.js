@@ -323,6 +323,12 @@
       for (const type of ['pointerup', 'pointercancel']) pic.addEventListener(type, () => { x0 = null; });
       small.addEventListener('change', () => { if (view) load(); });
       box.classList.add('is-ready'); box.querySelector('.pull-run').hidden = false; draw();
+      if (box.hasAttribute('data-manual')) {
+        range.step = '1';
+        box.addEventListener('pointerenter', take, { once: true });
+        range.addEventListener('focus', take, { once: true });
+        continue;
+      }
       if (!win.IntersectionObserver) { load(); continue; }
       if (!win.navigator.connection?.saveData) { const near = new win.IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { near.disconnect(); load(); } }, { rootMargin: '700px 0px' }); near.observe(box); }
       new win.IntersectionObserver((es) => { seen = es[es.length - 1].isIntersecting; play(); }, { threshold: 0.6 }).observe(pic);
@@ -429,5 +435,24 @@
     film(doc, root);
     pulls(doc, root);
     menus(doc);
+    for (const group of doc.querySelectorAll('[data-views]')) {
+      const tabs = group.querySelector('.switcher');
+      tabs.hidden = false;
+      for (const choice of tabs.querySelectorAll('button')) choice.addEventListener('click', () => {
+        for (const button of tabs.querySelectorAll('button')) button.setAttribute('aria-pressed', String(button === choice));
+        for (const panel of group.querySelectorAll('[data-panel]')) panel.hidden = panel.id !== choice.getAttribute('aria-controls');
+      });
+    }
+    for (const next of doc.querySelectorAll('[data-next]')) {
+      next.hidden = false;
+      next.addEventListener('click', () => {
+        const current = next.closest('details'), target = current.nextElementSibling;
+        current.open = false;
+        target.open = true;
+        target.querySelector('summary').focus({ preventScroll: true });
+        if (root.matchMedia('(max-width:47em)').matches) target.scrollIntoView({ block: 'start' });
+        else target.parentElement.scrollIntoView({ block: 'nearest' });
+      });
+    }
   }
 })(typeof globalThis !== 'undefined' ? globalThis : this);

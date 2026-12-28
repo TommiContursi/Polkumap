@@ -1,0 +1,56 @@
+{{- $fi := eq site.Language.Lang "fi" -}}
+{{- $places := slice "Jyväskylä" "Tampere" "Finale Ligure" -}}
+{{- $alts := cond $fi (slice "Laajavuoren polut ja niiden noususuunnat Jyväskylässä" "Tampereen Kaupin polut vaikeusluokittain" "Polkuja Finale Liguren rinteillä Italiassa") (slice "Climbing grades on Laajavuori in Jyväskylä" "Trails by difficulty in Kauppi, Tampere" "Hillside trails above Finale Ligure, Italy") -}}
+<section class="band-green terrain" aria-labelledby="h1" data-views>
+  <div class="shell">
+    <div class="terrain-copy">
+      <p class="eyeline"><svg viewBox="0 0 32 22" width="32" height="22" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="15" r="5"/><circle cx="26" cy="15" r="5"/><path d="M6 15 11 6l5 9H6m10 0 6-10H11l-1-2H7m19 12L21 2h4"/></g></svg>{{ .Params.kind }}</p>
+      {{ $accent := cond $fi "ajamalla?" "up that hill?" }}
+      <h1 id="h1">{{ strings.TrimSuffix $accent .Params.h1 }}<span>{{ $accent }}</span></h1>
+      <p class="lede">{{ .Params.lede }}</p>
+      <div class="actions"><a class="button button-lakka" href="{{ partial "map-link.html" (dict "page" .) }}">{{ if $fi }}Avaa MTB-kartta{{ else }}Open the MTB map{{ end }} ↗</a>
+      <a class="jump" href="#rides">{{ if $fi }}Vertaa lenkkejä{{ else }}Compare rides{{ end }} ↓</a></div>
+    </div>
+  </div>
+  <div class="terrain-window">
+    {{- range $i, $file := slice "uphill.webp" "trails.webp" "way-mtb.webp" }}
+      <div class="terrain-view" data-panel id="place-{{ $i }}" {{ if $i }}hidden{{ end }}>
+        {{ partial "shot.html" (dict "page" $ "src" $file "alt" (index $alts $i) "first" (eq $i 0) "crop" (cond (lt $i 2) "1090x688 Center" "") "quality" "q50" "sizes" "(max-width: 752px) 100vw, 70vw" "widths" (slice 520 728 1090 1200) "words" (printf "%s · %s" (index $places $i) (T "openMap"))) }}
+      </div>
+    {{- end }}
+    <div class="switcher" role="group" aria-label="{{ if $fi }}Vaihda paikkaa{{ else }}Change location{{ end }}" hidden>
+      {{ range $i, $place := $places }}<button type="button" aria-controls="place-{{ $i }}" aria-pressed="{{ eq $i 0 }}">{{ $place }}</button>{{ end }}
+    </div>
+  </div>
+</section>
+<div class="shell field-credit">{{ partial "map-credit.html" . }}</div>
+<section class="shell chapter pair" id="rides" aria-labelledby="ride-h">
+  <div>
+    <p class="eyeline">{{ if $fi }}Reittiehdotukset · Tampere{{ else }}Suggested rides · Tampere{{ end }}</p>
+    <h2 id="ride-h">{{ if $fi }}Kuinka pitkä se vaikea pätkä on?{{ else }}All three hit S3. For how long?{{ end }}</h2>
+    <p class="lede">{{ if $fi }}Tässä on kolme Polun ehdottamaa maastopyörälenkkiä Tampereella. Kaikki ovat lähes samanmittaisia ja jokaisella on erittäin vaikeaksi luokiteltua polkua.{{ else }}Here are three rides Polku suggested in Tampere. They’re almost the same length and they all include a section graded very difficult.{{ end }}</p>
+    <p>{{ if $fi }}Vertailusta näet, kuinka paljon vaikeaa polkua on ja missä se tulee vastaan. Lyhyen kivikon voi vaikka taluttaa, jos sen takana on kilometritolkulla hyvää ajettavaa.{{ else }}Open the comparison to see how much of each ride is that technical and where those sections are. I’d happily push over a few rocks for miles of good singletrack on the other side.{{ end }}</p>
+    <a class="field-link" href="{{ (site.GetPage (index .Params.guides 0)).RelPermalink }}">{{ if $fi }}Kokeile reittigeneraattoria{{ else }}Try the route generator{{ end }} →</a>
+  </div>
+  {{ partial "grades.html" . }}
+</section>
+<section class="band band-green">
+  <div class="shell pair" data-views>
+    <div>
+      <p class="eyeline">{{ if $fi }}Ennen lähtöä · Ukko-Koli{{ else }}Before you go · Ukko-Koli{{ end }}</p>
+      <h2>{{ if $fi }}Missä kohtaa kannattaa vaihtaa reittiä?{{ else }}Where would you change the route?{{ end }}</h2>
+      <p class="lede">{{ if $fi }}Tällä lenkillä on kohta, jossa pyöräily on kielletty. Napauta huomiota, niin näet paikan kartalla. Voit vetää reitin toiselle polulle ja nähdä heti, paljonko kiertotie lisää matkaa.{{ else }}There’s a stretch of this ride where cycling isn’t allowed. Tap the alert to find it on the map. Drag the route onto another trail and you can see the extra distance as you go.{{ end }}</p>
+      <p>{{ if $fi }}Vaihda säänäkymään. Mihin kohtaan lenkkiä sadekuuro osuu, jos lähdet nyt?{{ else }}Switch to the forecast. Where would you be when the shower hits if you left now?{{ end }}</p>
+      <div class="switcher" role="group" aria-label="{{ if $fi }}Reitin näkymä{{ else }}Route view{{ end }}" hidden>
+        <button type="button" aria-controls="ride-alerts" aria-pressed="true">{{ if $fi }}Huomiot{{ else }}Alerts{{ end }}</button>
+        <button type="button" aria-controls="ride-weather" aria-pressed="false">{{ if $fi }}Reitin sää{{ else }}Route weather{{ end }}</button>
+      </div>
+    </div>
+    <div>
+      <div id="ride-alerts" class="screen" data-panel>{{ partial "shot.html" (dict "page" . "src" "alerts.webp" "alt" (cond $fi "Ukko-Kolin reitin kulkurajoitus ja jyrkät mäet" "A cycling restriction and steep hills at Ukko-Koli") "sizes" "(max-width: 800px) 94vw, 50vw") }}</div>
+      <div id="ride-weather" class="screen" data-panel hidden>{{ partial "shot.html" (dict "page" . "src" "mtb-weather.webp" "alt" (cond $fi "Sadekuuro Ukko-Kolin reitin korkeusprofiilissa" "A shower on the elevation profile at Ukko-Koli") "sizes" "(max-width: 800px) 94vw, 50vw") }}</div>
+      <p class="note">{{ if $fi }}Esimerkki Polulla tehdystä reitistä. Karttalinkki avaa reitin, jolla voit kokeilla tämänhetkistä ennustetta.{{ else }}An example ride planned in Polku. Open the route on the map to check the latest forecast.{{ end }}</p>
+    </div>
+  </div>
+</section>
+{{ partial "field-notes.html" . }}

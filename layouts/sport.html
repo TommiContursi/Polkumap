@@ -1,6 +1,7 @@
 {{- /* A sport page: its hero from the front matter, its words from the Markdown with numbers as {key}, then the guides its
   front matter names (guides). */ -}}
 {{ define "main" }}
+{{- if .Params.field }}{{ partial "trail.html" . }}{{ else }}
 {{- $p := .Params }}
     <section class="band band-green" aria-labelledby="h1">
       <div class="shell hero">
@@ -29,4 +30,5 @@
         {{ partial "open-map.html" . }}
       </div>
     </section>
+{{ end }}
 {{ end }}

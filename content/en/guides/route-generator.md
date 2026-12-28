@@ -5,57 +5,41 @@ translationKey: "guide-routes"
 layout: "guide"
 open: "/?sport=mtb#12.4/61.512/23.83"
 kind: "Guide"
-h1: "How to use the route generator"
-short: "Compare three routes, then drag your favourite onto a trail you want to try."
-lede: "Two hours to ride, as much singletrack as possible and a stretch by the lake on the way home. Polku can try thousands of combinations and pick the three distinct rides that come closest to what you asked for."
-hero:
-  shot: "roundtrip.webp"
-  alt: "Three routes from the same start on Polku’s map, with their details beside them."
+field: true
+h1: "One start, three different rides"
+short: "Try the route generator, then compare three mountain bike rides in Tampere."
+lede: "Change the distance to see which rides Polku suggests in Finale Ligure, Italy. Then try the same thing from your own front door."
 steps:
-  heading: "How to get route suggestions"
-  lede: "We’ll use a mountain bike ride in Tampere, Finland. Try the same steps from your own front door."
   items:
     - shot: "loops-choices.webp"
       phone: true
       alt: "The choices for suggested routes in Polku on a phone: start, sport, round trip, distance and direction."
-      name: "Choose your starting point and sport"
-      line: "Tap **Suggest routes**. The start is either your current location or the centre of the map. Tap anywhere on the map to move it, then choose your sport and how far you’d like to go."
+      name: "Choose a start and a distance"
+      line: "Tap **Suggest routes** and choose a starting point on the map. We’ll plan a mountain bike ride in Tampere, Finland, finishing where we started."
       items:
-        - "**Distance** or **Time**: ask for twenty kilometres, or for two hours"
-        - "**Round trip** comes back to the start, **One way** takes you somewhere else"
-        - "Pick a direction on the compass. On a bike you can also choose **Into the wind first**."
-        - "Use **Through a place** to include a particular viewpoint or café"
-        - "**Style and ground** says whether you’d like paths, dirt roads or asphalt"
+        - "Select **MTB**, **Round trip** and **Distance**. Set the distance to {mtb_demo_km} km."
+        - "Leave the direction open or choose a place to ride through. Choose **Style and ground** to favour trails."
     - shot: "loops-three.webp"
       phone: true
       alt: "Three suggested routes as a list and on the map in Polku on a phone."
-      name: "Press Suggest 3 routes"
-      line: "Look for A, B and C on the map. Each suggestion has a distance, estimated time, total ascent, difficulty and a small elevation profile. A label such as **Most on paths** tells you what sets it apart."
+      name: "Ask for three rides"
+      line: "Tap **Suggest 3 routes**. Polku picks three distinct rides that best match your preferences. In this example, A has the most trail."
       items:
-        - "Tap a route in the list or on the map to highlight it"
-        - "A warning triangle means there’s something to know on the way"
-        - "**More routes** finds three new ones. The pin keeps your favourite on the map meanwhile."
+        - "Tap a letter on the map to highlight that ride."
+        - "Pin your favourite and tap **More routes** to compare it with new suggestions."
     - shot: "loops-compare.webp"
       phone: true
       alt: "Three routes compared in Polku on a phone: their profiles side by side and the hardest trails."
-      name: "Compare them side by side"
-      line: "Tap **Compare** to put the elevation profiles side by side at the same scale. Compare the toughest trail on each ride or see how much of it follows quiet roads, woodland paths or the shoreline."
+      name: "Find the toughest sections"
+      line: "Tap **Compare** and choose **Hardest trail**. The elevation profiles use the same scale. Below each one you’ll see how far you’d have to ride at the hardest grade."
       items:
-        - "The map highlights the sections you’re comparing"
-        - "**Everything** lists the differences in rows"
+        - "Check the map to see where the difficult sections are."
+        - "Try **Paths** or **By the water** to see how much of each ride follows trails or the shoreline."
     - shot: "loops-look.webp"
       phone: true
       alt: "One suggested route opened in Polku on a phone: its profile, hardest climb and the time you’re back."
-      name: "Take a closer look at one ride"
-      line: "Tap **Look at A** to check the hardest climb, the surfaces you’ll ride on and the time you’d get back. Tap a section to find it on the map."
-    - name: "Drag your route down to the lake"
-      line: "Drag the letter A onto the lakeside trail. As you move your finger, the route redraws and the distance updates beside it."
-      items:
-        - "You can also tap the map beside the route and choose **A through here**"
-        - "**Undo** takes back your changes one at a time"
-        - "The other suggestions stay put so you can still compare them"
-    - name: "Choose your ride"
-      line: "Tap **Use A** to edit or save the route, check the forecast and alerts or download an offline map. Tap **Suggestions** to go back to the other options."
+      name: "Check the hardest climb on A"
+      line: "Tap **Look at A** and find the hardest climb under the elevation profile. Check where it falls on the ride and look at the warnings too. On this route there are fallen trees on the trail."
 guides: ["/guides/new-trails", "/guides/plan-a-route", "/guides/route-weather"]
 end: "Where to today?"
 ---
@@ -72,5 +56,3 @@ A lake or a sparse road network can limit your choices. If Polku can only find a
 
 ## What if I only know how much time I have?
 Choose **Time** and enter how long you have. You can also open **How far can I go?** to see the paths and roads you could reach and still get back in time. Tap a path to plan a route there or ask for a round trip that includes it.
-
-![How far can I go: Polku’s map with the paths lit that a trail runner can reach and return from in two hours.](reach.webp)

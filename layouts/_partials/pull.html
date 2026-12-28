@@ -10,8 +10,12 @@
   {{- $s := resources.Get (printf "_p/pull/%s-%s.webp" $name $view) }}{{ if not $s }}{{ errorf "no still for %s-%s" $name $view }}{{ end }}{{ $stills = merge $stills (dict $view $s) }}
 {{- end }}
 {{- $main := index $stills (index $of 0) }}
-<div class="pull pull-{{ .name }}" data-pull="{{ jsonify (dict "sets" $sets "still" $p.still "from" $p.from "to" $p.to "blend" ($p.blend | default false)) }}">
-  <div class="pull-pic"><picture>{{ with index $stills "tall" }}{{ $t := . | fingerprint }}<source media="(max-width:640px)" srcset="{{ $t.RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}">{{ end }}<img src="{{ ($main | fingerprint).RelPermalink }}" width="{{ $main.Width }}" height="{{ $main.Height }}" alt="{{ .alt }}"{{ if .first }} fetchpriority="high"{{ else }} loading="lazy" decoding="async"{{ end }}></picture></div>
+{{- if .compact }}
+  {{- $main = $main.Resize "704x webp q68" }}
+  {{- $stills = merge $stills (dict "tall" ((index $stills "tall").Resize "540x webp q65")) }}
+{{- end }}
+<div {{ if .compact }}data-manual {{ end }}class="pull pull-{{ .name }}" data-pull="{{ jsonify (dict "sets" $sets "still" $p.still "from" $p.from "to" $p.to "blend" ($p.blend | default false)) }}">
+  <div class="pull-pic"><picture>{{ with index $stills "tall" }}{{ $t := . | fingerprint }}<source media="(max-width:640px)" srcset="{{ $t.RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}">{{ end }}<img src="{{ ($main | fingerprint).RelPermalink }}"{{ if .compact }} srcset="{{ ($main | fingerprint).RelPermalink }} 704w, {{ ((index $stills "wide") | fingerprint).RelPermalink }} {{ (index $stills "wide").Width }}w" sizes="(max-width: 752px) 92vw, 54vw"{{ end }} width="{{ $main.Width }}" height="{{ $main.Height }}" alt="{{ .alt }}"{{ if .first }} fetchpriority="high"{{ else }} loading="lazy" decoding="async"{{ end }}></picture></div>
   <div class="pull-run" hidden><label for="pull-{{ .name }}">{{ .label }}</label><output for="pull-{{ .name }}"></output><input id="pull-{{ .name }}" type="range" min="0" max="{{ sub (len $says) 1 }}" step="any" value="{{ $p.still }}" data-says="{{ jsonify $says }}"></div>
 </div>
 {{- /**/ -}}
