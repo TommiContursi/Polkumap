@@ -93,8 +93,8 @@ compare:
   steps:
     - name: "Compare three rides"
       shot: "loops-compare.webp"
-      alt: "Elevation profiles of three rides on the same scale, with the distance at the hardest trail grade on each ride."
-      text: "Tap **Compare** to see the elevation profiles side by side, then choose **Hardest trail**. You can see the highest trail difficulty grade on each ride and whether you'll be riding a few metres or several kilometres at that grade. Pin your favourite and tap **More routes** to compare it with new suggestions."
+      alt: "Elevation profiles for three mountain bike rides near Tampere on the same scale."
+      text: "Tap **Compare** to see the elevation profiles side by side. Compare trail difficulty, how much of each ride follows the shoreline and which sections have street lighting. The map shows where those sections are. Tap **More routes** to get new suggestions."
       page: "/guides/route-generator"
       label: "See the Tampere example"
     - name: "Replace one section"

@@ -93,8 +93,8 @@ compare:
   steps:
     - name: "Vertaa kolmea lenkkiä"
       shot: "loops-compare.webp"
-      alt: "Kolme maastopyörälenkkiä samassa mittakaavassa. Profiilien alta näkee, kuinka pitkä matka kunkin lenkin vaikeinta polkua on."
-      text: "Napauta **Vertaa**, niin näet lenkkien korkeusprofiilit rinnakkain. Valitse **Vaikein polku**. Näet kunkin lenkin vaikeimman polun vaativuusluokan ja sen, onko sellaista polkua matkalla muutama metri vai useita kilometrejä. Voit kiinnittää suosikkisi nastalla ja pyytää sen rinnalle uusia ehdotuksia valitsemalla **Lisää reittejä**."
+      alt: "Kolmen Tampereen seudun maastopyörälenkin korkeusprofiilit samassa mittakaavassa."
+      text: "Napauta **Vertaa**, niin näet lenkkien korkeusprofiilit rinnakkain. Voit vertailla polkujen vaativuutta, katsoa, kuinka suuri osa lenkistä kulkee rantaa pitkin ja tarkistaa kartalta, mitkä osuudet on valaistu. Uusia ehdotuksia saat valitsemalla **Lisää reittejä**."
       page: "/oppaat/reittigeneraattori"
       label: "Katso esimerkki Tampereelta"
     - name: "Vaihda vain hankala pätkä"
