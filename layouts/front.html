@@ -62,11 +62,11 @@
     </section>
 
     <section class="band band-paper" aria-labelledby="why-h">
-      <div class="shell head why">
-        <div><h2 id="why-h">{{ $p.why.heading }}</h2><p class="byline">Tommi Contursi</p><p class="lede">{{ index $p.why.text 0 }}</p>
-          <div class="story-words"><p>{{ index $p.why.text 1 }}</p></div>
-        </div>
-        <div class="story-words">{{ range after 2 $p.why.text }}<p>{{ . }}</p>{{ end }}<div class="actions"><a href="{{ (site.GetPage $p.why.page).RelPermalink }}">{{ $p.why.link }}</a></div></div>
+      <div class="shell why">
+        <h2 id="why-h">{{ $p.why.heading }}</h2>
+        <p class="byline">Tommi Contursi</p>
+        <div class="story-words">{{ range $p.why.text }}<p>{{ . }}</p>{{ end }}</div>
+        <div class="actions"><a href="{{ (site.GetPage $p.why.page).RelPermalink }}">{{ $p.why.link }} <span aria-hidden="true">→</span></a></div>
       </div>
     </section>
 
