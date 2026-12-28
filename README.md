@@ -8,24 +8,24 @@ Polku is a free outdoor map and route planner. It works worldwide in your browse
 
 ## Try the route planner
 
-| [Mountain biking in Finale Ligure, Italy][ride] | [Trail running in Jyväskylä, Finland][run] |
+| [Compare the three best rides][ride] | [How far can I run and still get back?][run] |
 | --- | --- |
-| [![Three mountain bike routes in the hills above the coast][rides]][ride] | [![Reachable trails light up around Laajavuori on the night map][trails]][run] |
-| Change the distance and compare the three rides Polku picks from hundreds of possible routes. | How far can you run and still get home in time? Change the time and watch the trails light up. |
+| [![Three mountain bike routes above Finale Ligure, Italy][rides]][ride] | [![Trails within reach light up around Laajavuori in Jyväskylä, Finland][trails]][run] |
+| Change the distance and see which three rides Polku picks from hundreds of possibilities in Finale Ligure, Italy. | Give yourself an extra half hour and see which trails light up in the hills around Jyväskylä, Finland. |
 
-## Four places to explore
+## Hiking trails, ski runs and depth contours
 
 Select a picture to open the map there.
 
-| [Grindelwald, Switzerland][grindelwald] | [Whistler Blackcomb, Canada][whistler] |
+| [Check for trail closures][grindelwald] | [Compare ski runs][whistler] |
 | --- | --- |
 | [![Marked hiking trails in the Bernese Alps][swiss]][grindelwald] | [![Ski runs and lifts on both sides of the valley][canada]][whistler] |
-| Follow the marked hiking trails and check for closures. | Compare ski runs by difficulty and find the lifts. |
+| Explore the marked hiking trails around Grindelwald in the Swiss Alps. | See the runs by difficulty and find the lifts at Whistler Blackcomb, Canada. |
 
-| [Svolvær, Norway][sv] | [Canoe Lake, Canada][lake] |
+| [Read a nautical chart][sv] | [See beneath the surface][lake] |
 | --- | --- |
 | [![Depth contours and navigation marks among the islands of Lofoten][norway]][sv] | [![Depth contours on Canoe Lake in Algonquin Provincial Park][ontario]][lake] |
-| Find the channel between the islands of Lofoten. | See where the lake bed drops away from the shore. |
+| Find the buoys and fairways among the islands off Svolvær in Norway. | Follow the depth contours on Canoe Lake in Algonquin Park, Canada. |
 
 [ride]: https://polkumap.com/en/#loops-h
 [run]: https://polkumap.com/en/#reach-h
