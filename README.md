@@ -58,7 +58,7 @@ The code is under the [MIT licence](LICENSE), the words and pictures under
 
 ### Personalised routes from hundreds of possibilities
 
-You have two hours for a mountain bike ride and want to spend as much of it on trails as possible. Polku can calculate hundreds, sometimes thousands, of routes on your device. It ranks them by how closely they match your preferences, including ride time, the proportion on trails and how much ground you'd cover twice. You can compare the three best distinct routes side by side, right down to their elevation profiles, and drag any of them on the map to make changes.
+If I have a couple of hours to go mountain biking, I'd like to spend as much of that time as I can on trails. Polku can calculate hundreds, sometimes thousands, of possible rides on your phone. It compares how long each ride would take, how much of it you'd spend on trails and how much of the route you'd cover twice, among other things. It then picks the three different rides that come closest to what you asked for. You can compare their elevation profiles side by side and drag any of the routes on the map to make changes.
 
 ### Find new trails with your Strava or Garmin history
 
@@ -74,15 +74,15 @@ You can be paddling in calm water behind an island while the same wind is buildi
 
 ### How far could you go in two hours?
 
-Choose how much time you've got, and the map lights up the roads and trails you can reach and still get back from in time. Every hill and surface counts, and so does your own speed, so a lean-to on the far side of a bog can stay dark even if it's very close as the crow flies. Tap a lit trail and Polku makes you a route there.
+A shelter might be just across the marsh from where you are, but the nearest trail could take you all the way round it. Tell Polku how much time you have and it highlights the roads and trails you could reach and still get back in time. It takes your pace, the hills and the surface underfoot into account. Tap any highlighted trail to plan a route there.
 
 ### Fly over your route in 3D
 
-When your route is finished, you can fly over the whole of it. The hills rise around you, the route stands up from the ground as a see-through wall, and the nearest peaks and lakes are labelled. You can stop anywhere to see what time you'd be there and whether it'd be sunny or raining. It's fun just to watch, but it also gives you a pretty good idea of the day ahead.
+Even with the map and elevation profile in front of me, I still enjoy flying over a route I've just planned and seeing what the terrain looks like along the way. You can pause the flight on a summit, for example, and check what time you'd get there and what the forecast is for that particular hour. You can also see the names of the surrounding peaks and lakes.
 
 ### Find dark skies and clear nights
 
-Polku uses light pollution data to estimate how many stars you might see at a particular spot on a clear, moonless night. In central Helsinki it's around 200; in the wilderness of eastern Lapland it's close to 4,000. Combine this with the cloud forecast and the map shows where the sky is expected to be clear at your chosen time. Rather useful for finding somewhere to photograph the night sky or watch the northern lights.
+On a clear, moonless night you might see around 200 stars in central Helsinki and close to 4,000 in the wilderness of eastern Lapland, according to Polku's estimates based on light pollution. If you're going out to photograph the night sky or watch the northern lights, it would be a shame to drive all the way to a beautifully dark spot only to find it covered in cloud. You can add the cloud forecast to the map to see just the places where the sky is expected to be clear at the time you have in mind.
 
 ### Climbing difficulty, calculated trail by trail
 
