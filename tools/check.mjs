@@ -3,6 +3,7 @@
 // `--weights` also prints what each page loads before Poju plays. Each finding is printed as "rule: file: what's wrong", and any finding exits 1. Node's standard library only.
 //
 //   one-h1     every page has exactly one <h1>
+//   long-word  no word of the <h1> is over 18 letters without a soft hyphen: on a phone it's wider than the screen
 //   canonical  every page's canonical is its own address
 //   hreflang   a page names itself and each translation, each of them exists and names it back, and x-default is there
 //   sitemap    /_p/sitemap.xml lists every page with the same pairs as the page
@@ -91,6 +92,7 @@ export function check(site, { data = 'data', base = 'https://polkumap.com', read
     const { file, html } = p;
     const h1 = (html.match(/<h1[\s>]/g) || []).length;
     if (h1 !== 1) fail('one-h1', file, `${h1} <h1> elements`);
+    for (const word of (html.match(/<h1\b[\s\S]*?<\/h1>/)?.[0] ?? '').replace(/<[^>]*>|&shy;/g, '\u00ad').match(/\p{L}{19,}/gu) || []) fail('long-word', file, `${word} in the heading has no soft hyphen`);
     for (const [key] of html.replace(/<(script|style)\b[\s\S]*?<\/\1>|\sdata-[\w-]+=("[^"]*"|'[^']*')/gi, '').matchAll(/\{[a-z]\w*\}/g)) fail('numbers', file, `${key} is on the page instead of its number`);
     const part = (re) => (html.match(re) || [])[1];
     const foot = part(/<footer[^>]*>([\s\S]*?)<\/footer>/);
