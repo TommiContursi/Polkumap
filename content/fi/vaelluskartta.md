@@ -75,6 +75,6 @@ Laaksossa voi hyvin tarjeta t-paidassa, vaikka ylhäällä olisi jo kylmä. Polk
 **Huomiot** kertoo kahluupaikoista, jyrkistä osuuksista, suljetuista alueista, sotilasalueista ja virallisista säävaroituksista siinä kohdassa, jossa ne tulevat vastaan. Usein samassa kortissa on nappi, joka suunnittelee kiertotien.
 
 ## Kartat ja reititys mukaan ilman verkkoa
-Paina valmiin reitin kortista **Offline**, niin kartta, maasto ja reititystiedot tallentuvat puhelimeen. Jos päätätkin kiertää järven toista kautta, voit laskea uuden reitin siinä rannalla ilman verkkoa. Laajemman alueen saa ladattua asetuksista. [Tarkista ennen lähtöä, mitä voit käyttää ilman nettiä](/fi/ominaisuudet/#offline).
+Paina valmiin reitin kortista **Offline**. Jos haluat päättää vasta rannalla, kummalta puolelta kierrät järven, lataa kartta molemmilta rannoilta. Valitse asetuksista **Offline-kartat**, sitten **Lataa alue** ja tarkista, että **Reititystiedot** on valittu. [Tarkista ennen lähtöä, mitä voit käyttää ilman nettiä](/fi/ominaisuudet/#offline).
 
 Jos reitille jää kaksi mahdollista yöpaikkaa, tarkista esikatselusta, että kartta kattaa molemmat ja myös niiden välisen polun. [Näin tallennat kokonaisen alueen puhelimeen](/fi/oppaat/offline-kartta/).

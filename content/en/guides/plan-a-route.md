@@ -73,7 +73,7 @@ steps:
     - name: "Save it, share it and go"
       line: "Tap **Save** to keep the route on this device without an account. Use **Share** to send a friend a link they can open and edit, or **Watch** to transfer the route to a watch or bike computer."
       items:
-        - "**Offline** saves the map, the terrain and the routing data round the route"
+        - "**Offline** downloads the map and routing data along your route. You can include terrain too."
         - "**Go** follows you along the route"
         - "You can both save and import GPX files"
 guides: ["/guides/route-generator", "/guides/route-weather", "/guides/offline-maps"]

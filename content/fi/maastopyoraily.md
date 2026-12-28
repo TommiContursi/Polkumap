@@ -69,6 +69,6 @@ Jos polun poikki on kaatunut puu, kiertotie saattaa viedä yllättävän kauas a
 
 ![Reitin ympäriltä tallennettavan alueen leveyden valinta.](off-save.webp "phone")
 
-Valitse **Kokeile ilman verkkoa** ja katso, mahtuuko mahdollinen kiertotie mukaan. Reititystiedot tallentuvat kartan mukana, joten voit laskea ladatulla alueella uuden reitin myös metsässä ilman puhelinverkkoa.
+Valitse **Kokeile ilman verkkoa** ja vedä reitti viereiselle polulle. Jos kiertotie jää kartan ulkopuolelle, [lataa laajempi alue reititystietoineen](/fi/oppaat/offline-kartta/).
 
 Jos seuraat reittiä mieluummin kellolla tai pyörätietokoneella, valitse **Kelloon** ja oma laitteesi. Garminiin, Suuntoon ja Wahooseen saat mukaan myös käännökset.

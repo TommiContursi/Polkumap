@@ -73,7 +73,7 @@ steps:
     - name: "Tallenna, jaa ja lähde matkaan"
       line: "**Tallenna** pitää reitin omissa reiteissäsi tällä laitteella. Tiliä ei tarvita. **Jaa** tekee linkin, josta kaveri saa saman reitin auki ja muokattavaksi, ja **Kelloon** vie sen kelloon tai pyörätietokoneeseen."
       items:
-        - "**Offline** tallentaa kartan, maaston ja reititystiedot reitin ympäriltä"
+        - "**Offline** lataa kartan ja reititystiedot reitin varrelta. Voit ottaa mukaan myös maaston."
         - "**Matkaan** seuraa kulkuasi reitillä"
         - "GPX-tiedoston voi sekä tallentaa että tuoda Polkuun"
 guides: ["/oppaat/reittigeneraattori", "/oppaat/reitin-saa", "/oppaat/offline-kartta"]

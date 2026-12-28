@@ -2068,15 +2068,15 @@
     {
      "en": {
       "sell": "Offline maps along a route",
-      "exact": "You can save the map, the terrain and the forecast along your route, and you see the size of the download first."
+      "exact": "Choose Offline on a finished route to save the map, routing data and forecast along the way. You can include terrain and see the size before you download."
      },
      "fi": {
       "sell": "Offline-kartat reitin varrelta",
-      "exact": "Reitin varren kartan, maaston ja sääennusteen voi tallentaa laitteelle, ja latauksen koon näkee etukäteen."
+      "exact": "Valmiin reitin Offline-painikkeella saat mukaan reitin varren kartan, reititystiedot ja sääennusteen. Voit valita mukaan myös maaston. Näet latauksen koon etukäteen."
      },
      "proof": {
       "readme": "Offline and sharing",
-      "anchor": "with its size shown first"
+      "anchor": "It also downloads the routing data along the route"
      }
     },
     {
@@ -2795,12 +2795,12 @@
    },
    "en": {
     "name": "Offline maps and route planning",
-    "line": "The map and terrain for the {trip_km} km Swiss route on this page take up about {trip_offline_mb} MB on a phone. Download the routing data for the area as well and you can plan new routes without a connection.",
+    "line": "The map and terrain for the {trip_km} km Swiss route on this page take up about {trip_offline_mb} MB on a phone. Polku also downloads routing data along the route so you can plan a detour without a signal.",
     "alt": "Save offline in Polku for the trip from Iseltwald to Grindelwald: a kilometre on either side of the route with its terrain, about 22 megabytes."
    },
    "fi": {
     "name": "Offline-kartat ja reititys ilman nettiä",
-    "line": "Tämän sivun esimerkkireitille Sveitsissä kertyy matkaa {trip_km} km. Reitin varren kartta ja maastotiedot vievät puhelimesta noin {trip_offline_mb} Mt. Kun lataat myös alueen reititysaineiston, voit suunnitella uusia reittejä ilman nettiä.",
+    "line": "Tämän sivun esimerkkireitille Sveitsissä kertyy matkaa {trip_km} km. Reitin varren kartta ja maastotiedot vievät puhelimesta noin {trip_offline_mb} Mt. Polku lataa samalla reitin varrelta reititystiedot, joten voit suunnitella kiertotien ilman nettiä.",
     "alt": "Polun Tallenna offlineen ‑näkymä Iseltwaldin ja Grindelwaldin väliselle retkelle: kilometri reitin kummallekin puolelle ja maasto mukaan, noin 22 megatavua."
    }
   }

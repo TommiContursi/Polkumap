@@ -23,14 +23,15 @@ steps:
       items:
         - "Mukaan tulevat kartta, reitti, korkeusprofiili ja ennuste sellaisena kuin se tallennushetkellä oli"
         - "**Maasto** lisää korkeuskäyrät, rinnevarjostuksen ja 3D-kartan"
-        - "Mukaan tallentuvat myös reititystiedot. Voit muuttaa reittiä tallennetulla alueella ilman verkkoa."
+        - "Polku lataa reitin varrelta myös reititystiedot automaattisesti. Niiden avulla voit suunnitella kiertotien ilman verkkoa."
     - name: "Tai lataa kokonainen alue"
       line: "Jos et tiedä vielä, mihin lähdet, avaa **Asetukset** ja sieltä **Offline-kartat**. **Lataa alue** ottaa talteen kartalla näkyvän alueen tai kokonaisen maakunnan Suomesta. Voit valita, mitä ladataan, ja näet jokaisen osan koon."
       items:
+        - "Jos haluat suunnitella reittejä ilman verkkoa, tarkista, että myös **Reititystiedot** on valittu"
         - "Jos suljet sivun kesken latauksen, voit jatkaa myöhemmin siitä, mihin jäit"
         - "Monen maan virallisen maastokartan voi ottaa mukaan"
     - name: "Kokeile ennen lähtöä"
-      line: "Valitse **Kokeile ilman verkkoa**. Katso kartalta myös mahdollinen kiertotie. Jos se jää lataamasi alueen ulkopuolelle, ehdit vielä laajentaa aluetta."
+      line: "Tarkista ensin **Offline-kartat**-näkymästä, puuttuuko alueelta reititystietoja. Jos niitä puuttuu, tallenna alue uudelleen. Valitse sitten **Kokeile ilman verkkoa** ja katso kartalta myös mahdollinen kiertotie. Jos se jää lataamasi alueen ulkopuolelle, ehdit vielä laajentaa aluetta."
       items:
         - "iPhonessa Polku kannattaa lisätä Koti-valikkoon. Se auttaa säilyttämään kartat laitteella."
     - shot: "send.webp"

@@ -23,14 +23,15 @@ steps:
       items:
         - "You get the map, the route, its elevation profile and the forecast as it was when you saved it"
         - "**Terrain** adds contour lines, hillshade and the 3D map"
-        - "Polku saves routing data too, so you can change your route within the downloaded area"
+        - "Polku automatically downloads routing data along the route so you can plan a detour without a signal"
     - name: "Or download a whole area"
       line: "For more room to explore, open **Settings**, then **Offline maps**. Choose **Download an area** to save the area you see on the map. You can choose what to include and check the size of each download."
       items:
+        - "To plan routes offline, make sure **Routing data** is selected too"
         - "If you close the page during a download, you can pick up where you left off"
         - "Official topographic maps are available offline in several countries"
     - name: "Try it before you leave"
-      line: "Tap **Preview offline** and check a possible detour as well as your route. If it falls outside the area you’ve saved, you can download more of the map before you go."
+      line: "Check **Offline maps** for a warning about missing routing data. If you see one, save the area again. Then tap **Preview offline** and check a possible detour as well as your route. If it falls outside the area you’ve saved, you can download more of the map before you go."
       items:
         - "On an iPhone, adding Polku to your home screen helps keep downloaded maps on your device"
     - shot: "send.webp"

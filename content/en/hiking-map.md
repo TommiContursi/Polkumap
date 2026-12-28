@@ -75,6 +75,6 @@ It can be warm enough for a T-shirt in the valley and cold up on the pass. Polku
 **Alerts** tells you about fords, steep stretches, closed areas, military areas and official weather warnings, each at the point where you’d meet it. Many of them come with a button that plans a way round.
 
 ## Maps and routing without a signal
-Press **Offline** on the finished route’s card, and the map, the terrain and the routing data are saved on your phone. If you decide halfway round a lake to take a different path back, you can work out a new route right there on the shore. Larger areas can be downloaded from the settings. [Check what will work without a signal](/en/features/#offline).
+Tap **Offline** on the finished route to save the map along the way. Want to decide which side of the lake to walk along when you get there? Download both shores. In **Settings**, open **Offline maps**, choose **Download an area** and make sure **Routing data** is selected. [Check what will work without a signal](/en/features/#offline).
 
 Still deciding between two huts? Check the preview includes both and the path between them. [Save a whole area on your phone](/en/guides/offline-maps/).

@@ -69,6 +69,6 @@ A fallen tree can send you quite a way off your planned route. Open the finished
 
 ![Choosing how much of the map to save on either side of a ride.](off-save.webp "phone")
 
-Tap **Preview offline** and check whether a possible detour fits inside the area. The download includes routing data, so you can plan a new way back anywhere inside it without a signal.
+Tap **Preview offline** and drag the route onto a nearby trail. If the detour takes you off the saved map, [download a larger area with routing data](/en/guides/offline-maps/).
 
 To follow the ride on a watch or bike computer, tap **Watch** and choose your device. Turn directions are included for Garmin, Suunto and Wahoo.
