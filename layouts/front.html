@@ -70,23 +70,12 @@
       </div>
     </section>
 
-    <section class="band outings" aria-labelledby="outings-h">
-      <div class="shell">
-        <h2 id="outings-h">{{ $p.questions }}</h2>
-        <div class="answers">
-          {{- range hugo.Data.outings }}
-          {{- $w := index . $lang }}
-          {{- $to := .href }}
-          {{- if hasPrefix $to "/" }}{{ $to = partial "map-link.html" (dict "page" $ "open" $to) }}
-          {{- else if eq $to "#offline" }}{{ $to = printf "%s%s" $catalog.RelPermalink $to }}{{ end }}
-          <div>
-            <h3 id="out-{{ .id }}">{{ $w.question }}</h3>
-            <p>{{ partial "facts.html" (dict "s" $w.answer) }}</p>
-            <div class="answer-links"><a href="{{ $to }}">{{ $w.link }}</a>
-              {{- if eq .id "mtb" }} <a href="{{ $catalog.RelPermalink }}#{{ if eq $lang "fi" }}pääseekö-tuon-mäen-ylös-polkemalla{{ else }}could-i-ride-up-that{{ end }}">{{ if eq $lang "fi" }}Nousujen vaikeus{{ else }}Uphill grades{{ end }}</a>{{ end }}
-              {{- if eq .id "water" }} <a href="#waves-h">{{ if eq $lang "fi" }}Aallokkoarvio{{ else }}Wave estimates{{ end }}</a>{{ end }}
-            </div>
-          </div>
+    <section class="band" aria-labelledby="faq-h">
+      <div class="shell faq">
+        <h2 id="faq-h">{{ $p.faq.heading }}</h2>
+        <div>
+          {{- range $p.faq.items }}
+          <details><summary>{{ .q }}<svg class="chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></summary><p>{{ .a }}{{ if .link }} <a href="{{ .to }}">{{ .link }}</a>{{ end }}</p></details>
           {{- end }}
         </div>
       </div>
