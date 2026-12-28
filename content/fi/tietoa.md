@@ -60,7 +60,7 @@ Kun valitsen kartalta vaikkapa polun, tien tai järven, haluan nähdä, mitä si
 
 ## Milloin jokin ominaisuus on valmis?
 
-Haluaisin tehdä Polusta yhden maailman parhaista kartta- ja reittisuunnittelupalveluista. Olen miettinyt aika paljon sitä, että vaikka saisin Polkuun mahtumaan kaikki ne ominaisuudet, joiden takia itse käytän useampaa eri palvelua, saattaisin edelleen päätyä käyttämään niitä ihan samoja palveluita. Jos saan jollain toisella palvelulla suunniteltua parempia maastopyörälenkkejä, niin totta kai suunnittelen lenkkini sillä. Ja melontaretkelle lähtiessäni vertaan Polkua parhaaseen tuntemaani melontakarttaan.
+Haluaisin tehdä Polusta yhden maailman parhaista kartta- ja reittisuunnittelupalveluista. Olen vuosien varrella käyttänyt useita erinomaisia, johonkin yksittäiseen lajiin keskittyviä palveluita ja haluaisin, että Polku pärjäisi kussakin lajissa vertailussa niistä parhaiden kanssa. Olen tainnut siinä mielessä tehdä tästä itselleni melkoisen työlään harrastuksen. Jo pelkästään siihen, millaisia maastopyörälenkkejä Polku minulle ehdottaa, saisin varmaan käytettyä loputtomasti aikaa.
 
 Yksi yllättävän vaikea kysymys on ollut, kuinka paljon olen valmis ajamaan ylimääräistä päästäkseni polulle, jolla en ole koskaan käynyt. En viitsisi ajaa toiselle puolelle Jyväskylää muutaman sadan metrin takia. Jos sieltä sen sijaan löytyy kokonainen polkuverkosto, jolla en ole käynyt, lähden sinne oikein mielelläni. Kun tuon omat lenkkini Stravasta tai Garminista Polkuun, voin kokeilla käytännössä, millaisia reittejä se ehdottaa ja kuinka suuri osa kustakin lenkistä olisi minulle uutta.
 

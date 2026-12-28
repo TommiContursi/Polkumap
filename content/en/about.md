@@ -60,7 +60,7 @@ When I tap a trail, road or lake on the map, I'd like to know what someone has t
 
 ## When is a feature finished?
 
-I'd like to build one of the best outdoor maps and route planners in the world. Something I've given a lot of thought to is that I could quite easily end up with all the features I use in several different apps and still carry on using exactly the same apps I do now. If I can plan better mountain bike rides with one of them, of course I'll use it. And when I'm planning a weekend away in my kayak, I'll be comparing Polku with the best paddling app I know.
+I'd like to build one of the best outdoor maps and route planners in the world. Over the years I've used some excellent apps dedicated to a single sport and I'd like Polku to compare favourably with the best of them in each of those sports. I suspect I've made this a fairly time-consuming hobby for myself. I could probably spend years just working on the mountain bike rides Polku suggests.
 
 One of the things I've found surprisingly difficult to work out is how far I'd be willing to go out of my way to ride a trail I've never been on. I doubt I'd cycle across Jyväskylä for a couple of hundred metres of singletrack, but I'd happily go just as far for a whole network of trails I'd somehow missed. Having imported my rides from Strava or Garmin, I can see what Polku suggests, how much of each ride would be new to me and whether I'd consider it worth the detour.
 
