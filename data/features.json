@@ -341,20 +341,6 @@
     },
     {
      "en": {
-      "sell": "Nordic and Estonian terrain data",
-      "exact": "In Sweden, Norway and Estonia you see the names of islets, bogs, capes, hills and valleys, and also power lines, masts, dams, car parks, and the stones and rapids in the water. Tap a power line or a mast, for example, and you see what it is. These aren’t saved with an offline map yet."
-     },
-     "fi": {
-      "sell": "Ruotsin, Norjan ja Viron maastoaineistot",
-      "exact": "Ruotsissa, Norjassa ja Virossa kartalla näkyvät luotojen, soiden, niemien, mäkien ja laaksojen nimet sekä sähkölinjat, mastot, padot, parkkipaikat ja vesien kivet ja kosket. Kun napautat vaikka sähkölinjaa tai mastoa, näet, mikä se on. Nämä eivät vielä tallennu offline-kartan mukana."
-     },
-     "proof": {
-      "readme": "Maps and trails",
-      "anchor": "In Sweden, Norway and Estonia the map draws OpenStreetMap's power lines and pylons"
-     }
-    },
-    {
-     "en": {
       "sell": "Trails missing from OpenStreetMap",
       "exact": "In Finland the map also shows, as thin dashed lines, trails that are in the National Land Survey’s data but not in OpenStreetMap. Routes don’t follow them."
      },
@@ -1125,11 +1111,11 @@
     {
      "en": {
       "sell": "Animated wave and river-flow maps",
-      "exact": "The water moves on the map too. At sea the waves and currents follow the forecast, on lakes Polku estimates the waves from the wind, and you see which way the rivers flow."
+      "exact": "Turn on Moving water, and you see it on the map too. At sea the waves and currents follow the forecast, on lakes Polku estimates the waves from the wind, and you see which way the rivers flow."
      },
      "fi": {
       "sell": "Animoitu aallokko ja jokien virtaus kartalla",
-      "exact": "Vesikin liikkuu kartalla. Merellä aallot ja virtaukset tulevat ennusteesta, järvillä Polku arvioi aallot tuulesta, ja jokien virtaussuunnankin näkee kartalta."
+      "exact": "Laita Liikkuva vesi päälle, niin vesikin liikkuu kartalla. Merellä aallot ja virtaukset tulevat ennusteesta, järvillä Polku arvioi aallot tuulesta, ja jokien virtaussuunnankin näkee kartalta."
      },
      "proof": {
       "readme": "Weather and conditions",
