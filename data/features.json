@@ -1472,11 +1472,11 @@
    },
    "en": {
     "name": "Route generator and personalised routes",
-    "line": "Choose your sport and direction, then set a distance or duration. You can ask for more gravel roads or trails you haven't used before. Compare three routes, pin your favourite and generate alternatives alongside it."
+    "line": "Choose your sport and direction, then set a distance or duration. You can ask for more gravel roads or trails you haven't used before. Compare the three routes side by side, edit a suggestion on the map or ask for more routes."
    },
    "fi": {
     "name": "Reittigeneraattori ja yksilölliset reittiehdotukset",
-    "line": "Valitse lenkin kesto tai matka, suunta ja laji. Voit pyytää esimerkiksi reittiä, jolla on mahdollisimman paljon sorateitä tai sinulle uusia polkuja. Vertaa kolmea ehdotusta, kiinnitä suosikkisi ja pyydä uusia vaihtoehtoja sen rinnalle."
+    "line": "Valitse lenkin kesto tai matka, suunta ja laji. Voit pyytää esimerkiksi reittiä, jolla on mahdollisimman paljon sorateitä tai sinulle uusia polkuja. Voit vertailla kolmea reittiä rinnakkain, muokata ehdotuksia kartalla tai pyytää lisää vaihtoehtoja."
    },
    "items": [
     {

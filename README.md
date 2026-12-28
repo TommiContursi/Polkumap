@@ -200,7 +200,7 @@ Explore nautical charts, depth contours and soundings along your paddling route.
 
 ### Route generator and personalised routes
 
-Choose your sport and direction, then set a distance or duration. You can ask for more gravel roads or trails you haven't used before. Compare three routes, pin your favourite and generate alternatives alongside it.
+Choose your sport and direction, then set a distance or duration. You can ask for more gravel roads or trails you haven't used before. Compare the three routes side by side, edit a suggestion on the map or ask for more routes.
 
 - **Automatic round-trip generator.** Tell Polku how far or how long you want to go, in which direction and on what kind of terrain. On land it evaluates hundreds or thousands of possible routes, ranks them by your preferences and selects the three strongest distinct candidates. Compare them, change a suggestion or request more. Where local calculation is not practical, the routing server suggests alternatives.
 - **Time-based reachability map.** Set a one-way travel time, a round-trip duration or a time to be back. Tap a highlighted road or trail to plan a route there. Travel times exclude wind and stops. Routes avoid ferries.
