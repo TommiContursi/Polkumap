@@ -80,9 +80,11 @@ One of the hardest parts of this project for me as a designer is deciding what t
 
 When I added my first trails to OpenStreetMap, it never occurred to me that I'd end up building an entire mapping service on top of it. I can now sit at home in Jyväskylä and plan a trip on the other side of the world largely because someone else spent their spare time mapping the area where they live. I still think that's incredible.
 
-With a degree in business, I do have a few ideas about how I could make money from Polku. I've paid for plenty of mapping, weather and route planning services myself, and I know how much work goes into developing and running them. I have occasionally wondered how many subscriptions I need just to plan a trip, check the weather and take a decent topographic map with me.
+Having studied economics and business administration and spent much of my career developing digital services, I understand what it costs to build and maintain them. I've paid for several mapping, route planning and weather services myself over the years. I have occasionally wondered how many separate subscriptions I need to plan a single trip, though. What bothers me most is the idea that being able to take a decent topographic map on a hike somewhere without mobile coverage might depend on whether you can afford a monthly subscription.
 
-I don't think your income should determine whether you can find your way outdoors or prepare for the conditions you'll encounter. I develop Polku in my spare time and pay for the servers, domain names and other running costs myself. The essentials, including route planning and offline maps, will remain free to use without an account.
+For me, developing Polku is first and foremost a hobby. I spend my spare time on it and pay for the servers, domain names and other running costs myself. In many ways it's very similar to how I used to spend my evenings contributing to OpenStreetMap. Once I'd taken the time to map a trail, anyone could use it.
+
+I'd love to hear that someone took up a new hobby, ventured somewhere they'd never been or used Polku to plan a trip that would previously have required several paid services. I don't think your income should determine whether you can find your way safely outdoors. Polku is free to use and you don't need an account.
 
 ## What can we do with open data?
 

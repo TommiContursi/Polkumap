@@ -80,9 +80,11 @@ Graafisena suunnittelijana pidän yhtenä koko projektin vaikeimmista tehtävist
 
 Kun lisäsin ensimmäisiä polkujani OpenStreetMapiin, en tietenkään osannut kuvitella, että rakentaisin joskus kokonaisen karttapalvelun sen aineiston varaan. Nyt voin istua kotona Jyväskylässä ja suunnitella retkeä toisella puolella maapalloa pitkälti sen ansiosta, että joku muukin on käyttänyt vapaa-aikaansa lähialueensa kartoittamiseen. Minusta siinä on edelleen jotain aivan uskomattoman hienoa.
 
-Kauppatieteiden maisterina minulla on toki muutamakin ajatus siitä, miten Polulla voisi tehdä rahaa. Olen itsekin maksanut vuosien varrella lukuisista kartta-, sää- ja reittipalveluista ja ymmärrän varsin hyvin, että niiden kehittäminen ja ylläpito maksaa. Välillä olen tosin ihmetellyt, kuinka monta kuukausimaksua minun pitäisi maksaa, jotta voisin suunnitella yhden retken, tarkistaa sään ja ottaa kunnollisen maastokartan mukaan metsään.
+Kauppatieteiden maisterina ja erilaisia verkkopalveluita työkseni kehittäneenä ymmärrän varsin hyvin, että tällaisten palveluiden kehittäminen ja ylläpito maksavat. Olen itsekin maksanut vuosien varrella useista kartta-, reitti- ja sääpalveluista. Välillä olen tosin ihmetellyt, kuinka monta erillistä maksullista tilausta saatan tarvita yhden retken suunnitteluun. Erityisesti ajatus siitä, että mahdollisuus ottaa kunnollinen maastokartta mukaan metsään ilman verkkoyhteyttä riippuisi siitä, onko varaa maksaa kuukausimaksua, sotii aika vahvasti omaa ajatusmaailmaani vastaan.
 
-Minusta mahdollisuus liikkua luonnossa, löytää perille ja varautua olosuhteisiin ei saisi riippua siitä, paljonko ihmisellä on rahaa. Kehitän Polkua vapaa-ajallani ja maksan itse palvelimet, verkkotunnukset ja muut kulut. Polun keskeiset ominaisuudet, kuten reittisuunnittelu ja offline-kartat, pysyvät maksuttomina ja niitä voi käyttää ilman käyttäjätiliä.
+Minulle Polku on ennen kaikkea harrastus. Kehitän sitä vapaa-ajallani ja maksan itse palvelimet, verkkotunnukset ja muut kulut. Ajatus ei lopulta eroa kovinkaan paljon siitä, kun aikanaan käytin iltojani OpenStreetMapin täydentämiseen. Silloinkin minusta oli hienoa, että kun olin kerran nähnyt vaivan, kuka tahansa muukin pystyi hyödyntämään sitä.
+
+Minusta olisi hienoa, jos joku löytäisi Polun avulla uuden harrastuksen, uskaltautuisi tutkimaan uusia paikkoja tai pystyisi suunnittelemaan sellaisen retken, johon olisi aikaisemmin tarvinnut useita maksullisia palveluita. Luonnossa liikkumisen, reitin löytämisen ja turvallisen retkeilyn ei mielestäni pitäisi riippua ihmisen tulotasosta. Polkua voi käyttää maksutta ilman käyttäjätiliä.
 
 ## Mitä kaikkea avoimella tiedolla voi tehdä?
 
