@@ -18,7 +18,7 @@ body{{width:1200px;height:630px;overflow:hidden;background:#173f37;position:rela
 .map{{position:absolute;left:400px;top:0;width:800px;height:630px;clip-path:polygon(150px 0,100% 0,100% 100%,0 100%);background:#fff}}
 .map i{{position:absolute;inset:0;clip-path:polygon(156px 0,100% 0,100% 100%,6px 100%);background:url({(A / 'film/alps.webp').as_uri()}) -205px -118px/1178px auto}}
 .logo{{position:absolute;left:60px;top:54px;display:flex;align-items:center;gap:14px;font-size:46px;letter-spacing:-.05em}}.logo svg{{width:58px;height:58px;border-radius:15px;box-shadow:0 0 0 2px #ffffff30}}
-h1{{position:absolute;left:58px;bottom:66px;font-size:{size}px;line-height:.95;letter-spacing:-.045em}}h1 b{{color:#febf1f}}
+h1{{position:absolute;left:58px;top:328px;transform:translateY(-50%);font-size:{size}px;line-height:.95;letter-spacing:-.045em}}h1 b{{color:#febf1f}}
 p{{position:absolute;left:60px;bottom:22px;font:10.5px Arial;color:#8fa9a0}}
 </style><div class="map"><i></i></div><div class="logo">{(A / 'img/icon.svg').read_text()}polku</div><h1>{'<br>'.join(lines)}<b>.</b></h1><p>© OpenStreetMap · Esri, Vantor, Earthstar Geographics · Mapterhorn</p>''')
         subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--hide-scrollbars', '--allow-file-access-from-files', f'--user-data-dir={tmp}/profile',
