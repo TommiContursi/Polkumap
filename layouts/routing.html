@@ -1,10 +1,10 @@
-{{- /* The Routing page: the drag bench in its hero, the recorded drags it replays, how and where routes are worked out.
+{{- /* Routing reuses the map examples from Features and the recorded drag comparison.
   Its words are in the front matter, its numbers in data/facts.json, the recorded drags in data/drag.json. */ -}}
 {{ define "main" }}
-{{- $p := .Params }}{{ $b := $p.bench }}{{ $f := hugo.Data.facts }}
+{{- $p := .Params }}{{ $b := $p.bench }}{{ $lang := .Language.Lang }}
 {{- $drag := resources.FromString "_p/data/drag.json" (jsonify hugo.Data.drag) | fingerprint }}
     <section class="band band-green" aria-labelledby="h1" data-figures>
-      <div class="shell hero">
+      <div class="shell hero routing-hero">
         <div>
           <p class="crumbs">{{ $p.kind }}</p>
           {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
@@ -18,7 +18,7 @@
           </div>
           <div class="pad">
             {{- range $i, $pl := $b.places }}
-            {{ partial "shot.html" (dict "src" (printf "routing-%s.webp" .id) "alt" .alt "sizes" "(max-width: 640px) 84vw, (max-width: 1100px) 46vw, 560px" "widths" (slice 640 960 1334) "first" (eq $i 0) "class" (printf "pad-map%s" (cond (eq $i 0) "" " is-hidden")) "page" $ "decor" true) }}
+            {{ partial "shot.html" (dict "src" (printf "routing-%s.webp" .id) "alt" .alt "sizes" "(max-width: 640px) 84vw, (max-width: 1100px) 46vw, 560px" "widths" (slice 608 960 1334) "quality" "q50" "first" (eq $i 0) "class" (printf "pad-map%s" (cond (eq $i 0) "" " is-hidden")) "page" $ "decor" true) }}
             {{- end }}
             <svg viewBox="67 0 667 500" aria-hidden="true">
               {{- range slice "web" "old" "new" }}<path class="halo halo-{{ . }}" data-halo="{{ . }}" d=""/><path class="r-{{ . }}" data-line="{{ . }}" d=""/>{{ end }}
@@ -43,8 +43,55 @@
           {{- end }}
           <figcaption class="bench-note">{{ partial "facts.html" (dict "s" $b.note) }} <a href="https://brouter.de/">brouter.de</a> {{ $b.credit }}<span class="map-credit">{{ partial "map-credit.html" . }}</span></figcaption>
         </figure>
+        <nav class="route-index" aria-label="{{ $p.contents }}">
+          {{ range $p.links }}<a href="#{{ .id }}">{{ .name }}</a>{{ end }}
+        </nav>
       </div>
     </section>
+
+    {{- range $i, $example := $p.examples }}
+    {{- $match := where hugo.Data.features.firsts "pull" .id }}
+    {{- if eq .id "water" }}{{ $match = where hugo.Data.features.firsts "topic" "water" }}{{ end }}
+    {{- $feature := index $match 0 }}{{ $words := index $feature $lang }}
+    <section class="band{{ if modBool $i 2 }} band-paper{{ end }}" aria-labelledby="{{ .id }}-h">
+      <div class="shell story{{ if modBool $i 2 }} story-left{{ end }}">
+        <div class="head">
+          <h2 id="{{ .id }}-h">{{ .heading }}</h2>
+          {{ range .text }}<div class="story-words"><p>{{ . | markdownify }}</p></div>{{ end }}
+        </div>
+        {{ if $feature.pull }}
+          {{ partial "pull.html" (dict "name" .id "label" $words.label "alt" $words.alt "manual" true) }}
+        {{ else }}
+          <div class="shot">{{ partial "shot.html" (dict "page" $ "src" $feature.shot "alt" $words.alt "sizes" "(max-width: 900px) 92vw, 45rem") }}</div>
+        {{ end }}
+        {{ with $words.note }}<p class="note">{{ . }}</p>{{ end }}
+        <div class="actions">
+          <a class="button button-lakka button-small" href="{{ partial "map-link.html" (dict "page" $ "open" $feature.open) }}">{{ $words.button }} ↗</a>
+          {{ with .guide }}<a href="{{ (site.GetPage .page).RelPermalink }}">{{ .label }}</a>{{ end }}
+        </div>
+      </div>
+    </section>
+    {{- if eq .id "loops" }}
+    <section class="band band-green walkthrough" aria-labelledby="alternatives-h">
+      <div class="shell">
+        <h2 id="alternatives-h">{{ $p.compare.heading }}</h2>
+        <p class="lede">{{ $p.compare.lede }}</p>
+        <div class="walk">
+          {{- range $p.compare.steps }}
+          <div class="lesson">
+            <div class="walk-text">
+              <h3>{{ .name }}</h3>
+              <p>{{ .text | markdownify }}</p>
+              <a class="field-link" href="{{ (site.GetPage .page).RelPermalink }}">{{ .label }} →</a>
+            </div>
+            <div class="walk-photo">{{ partial "shot.html" (dict "page" $ "src" .shot "alt" .alt "sizes" "17rem" "widths" (slice 480 600)) }}</div>
+          </div>
+          {{- end }}
+        </div>
+        <div class="field-credit">{{ partial "map-credit.html" . }}</div>
+      </div>
+    </section>
+    {{- end }}{{ end }}
 
     <section class="band band-paper" aria-labelledby="what-h">
       <div class="shell prose">
@@ -83,7 +130,9 @@
         <div class="head"><h2 id="how-h">{{ $p.how.heading }}</h2></div>
         <div class="cards">
           {{- range $i, $c := $p.how.cards }}
-          <div class="card"><span class="step-n" aria-hidden="true">{{ add $i 1 }}</span><h3>{{ .name }}</h3><ul class="ticks">{{ range .items }}<li>{{ . }}</li>{{ end }}</ul></div>
+          <div class="card"><span class="step-n" aria-hidden="true">{{ add $i 1 }}</span><h3>{{ .name }}</h3><ul class="ticks">{{ range .items }}<li>{{ . }}</li>{{ end }}</ul>
+            <a class="field-link" href="{{ (site.GetPage .page).RelPermalink }}">{{ .label }} →</a>
+          </div>
           {{- end }}
         </div>
       </div>
@@ -92,7 +141,7 @@
     <section class="band" aria-labelledby="where-h">
       <div class="shell">
         <div class="head"><h2 id="where-h">{{ $p.where.heading }}</h2><p class="lede">{{ $p.where.lede }}</p></div>
-        <ul class="ticks">{{ range $p.where.items }}<li>{{ . }}</li>{{ end }}</ul>
+        <ul class="ticks">{{ range $p.where.items }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
         {{ partial "poju-scene.html" (dict "kind" "bike") }}
       </div>
     </section>

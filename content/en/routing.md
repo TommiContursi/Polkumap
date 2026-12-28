@@ -1,11 +1,20 @@
 ---
-title: "Fast route planning and offline routing | Polku"
-description: "Polku works out your route on your own device in milliseconds, even offline. See the measurements and how they compare with BRouter."
+title: "Route generator, alternative routes and offline routing | Polku"
+description: "Plan a ride, hike or paddle. Compare alternative routes, use your Strava or Garmin history to find new trails and see how Polku calculates routes offline."
 translationKey: "routing"
 layout: "routing"
 kind: "Routing"
-h1: "Fast route planning and offline routing"
-lede: "Dragging a route should feel as immediate as moving the map itself. With the local routing data ready, Polku recalculates the line in milliseconds on your device. That speed also lets Polku evaluate hundreds of possible routes before choosing the best three for you. See the measured comparison below."
+h1: "How Polku chooses a route"
+lede: "Sometimes I know exactly which trails I want to ride. More often I know how much time I have and what sort of riding I feel like doing. I usually let Polku suggest a few rides and drag the route onto any trails I particularly want to include."
+contents: "On this page"
+links:
+  - {id: "loops-h", name: "Route generator"}
+  - {id: "alternatives-h", name: "Alternative routes"}
+  - {id: "been-h", name: "New trails from your ride history"}
+  - {id: "reach-h", name: "How far can I go?"}
+  - {id: "water-h", name: "Routing on water"}
+  - {id: "speed-h", name: "Routing speed comparison"}
+  - {id: "where-h", name: "Offline routing"}
 open: "/?v=1&r=wzrnJof%60wCod%40fEw%7CAoK&m=aa&a=mtb"
 bench:
   where: "Choose a test location"
@@ -26,7 +35,7 @@ bench:
     new: "Polku"
     old: "BRouter on-device"
     web: "brouter.de"
-  note: "This is a replay of a measurement made on 2026-12-10, and no routes are being worked out as you watch. The waypoint was moved {drag_per_second} times a second, and each route appears on the map at the moment it did in the measurement. The public server was asked for one route at a time, {drag_web_pause} seconds apart, and the replay shows them one after another."
+  note: "This recording shows a test run on 2026-12-10. The waypoint was moved {drag_per_second} times a second, and each route appears on the map at the moment it did in the measurement. The public server was asked for one route at a time, {drag_web_pause} seconds apart, and the replay shows them one after another."
   credit: "is BRouter’s public routing service."
   places:
     - id: "hki"
@@ -49,45 +58,93 @@ bench:
       linesNew: "{drag_jkl_lines_new} / {drag_spots}"
       linesOld: "{drag_jkl_lines_old} / {drag_spots}"
       linesWeb: "{drag_jkl_lines_web} / {drag_spots}"
+examples:
+  - id: "loops"
+    heading: "How the route generator picks three rides"
+    text:
+      - "If I've got an hour to go mountain biking, I'd like to spend as much of it on trails as possible. Especially if I'm somewhere I've never ridden before, I'd also quite like to see some different trails on the way back."
+      - "Tap **Suggest routes** and choose a duration or distance. You can head in a particular direction, favour a surface or pick a spot you'd like to visit along the way. Polku can work out hundreds, sometimes thousands, of rides on your device. It looks at how long each ride would take, how much of it you'd spend on trails and how much ground you'd cover twice. You get to compare the three distinct rides that come closest to what you asked for."
+      - "Try adding a few kilometres to a ride from Finale Ligure in Italy and see which trails you could fit in."
+    guide: {page: "/guides/route-generator", label: "Generate your own route"}
+  - id: "been"
+    heading: "Find new trails with your Strava or Garmin history"
+    text:
+      - "How many trails close to home have you managed to miss over the years? Import your activities from Strava or Garmin as a single ZIP file to see where you've already been. Your activity history stays on your device."
+      - "The part I find most interesting is being able to choose **New to me** and ask Polku to plan my next ride using as many of the trails I've missed as possible. You can see how much of each suggested ride would be new to you."
+    guide: {page: "/guides/new-trails", label: "Import your activities"}
+  - id: "reach"
+    heading: "How far could you go and still get home in time?"
+    text:
+      - "A shelter might be just across the lake, but the trail to get there could take you halfway round it. And if you start your run with a long descent, you'll probably want to allow a little extra time for the climb home."
+      - "Move the slider to see which roads and trails you could reach and get back from in the time you have. Polku accounts for your pace, the hills and the surface underfoot. The estimate excludes wind, stops and ferries. Tap a highlighted trail in Polku to plan a route there."
+  - id: "water"
+    heading: "Paddling routes for kayaks, canoes and SUPs"
+    text:
+      - "I built a separate routing engine for paddling and swimming. In a kayak I'd happily paddle a little further if it meant spending most of the trip sheltered from the wind. Try **Keep sheltered** in **Route style** and compare the route Polku suggests for a sea kayak with the one you'd get for a canoe or a SUP."
+      - "On lakes and among islands, Polku estimates wave heights from the distance the wind can blow across open water and the wind forecast for the time you expect to make each crossing. Try leaving later or stopping for lunch on an island and see what that does to the forecast for the paddle home."
+    guide: {page: "/guides/paddling-route", label: "Plan a paddling route"}
+compare:
+  heading: "Alternative routes for a whole ride or just one section"
+  lede: "Sometimes the only thing I'd change about a ride is the stretch of busy road on the way home. You can compare entire rides or ask Polku for another way between two points and keep the rest of the ride as it is."
+  steps:
+    - name: "Compare three rides"
+      shot: "loops-compare.webp"
+      alt: "Elevation profiles of three rides on the same scale, with the distance at the hardest trail grade on each ride."
+      text: "Tap **Compare** and choose **Hardest trail**. Two rides might have the same difficulty rating, but on one you might have to push your bike a few metres and on the other you'd be getting off every few minutes. Pin your favourite and tap **More routes** to compare it with new suggestions."
+      page: "/guides/route-generator"
+      label: "See the Tampere example"
+    - name: "Replace one section"
+      shot: "plan-ways.webp"
+      alt: "Polku shows alternatives A and B between the same two waypoints."
+      text: "Tap the route and choose **Alternatives** to see up to two other ways between the same points. Compare distance, time, climbing and the proportion on trails. You can go back to your original route, drag the line onto a trail yourself or draw around an area you want to avoid."
+      page: "/guides/plan-a-route"
+      label: "Edit a route"
 what:
-  heading: "Where the speed comes from"
+  heading: "Shallow water, shipping lanes and portages"
   text:
-    - "On land, Polku works out routes with BRouter, an open-source router. Its profiles know what each road or trail is like and how you’re moving: a mountain biker’s dream trail is no place for a road bike."
-    - "While you drag a waypoint, the route has to be worked out again many times a second. The speed also helps when you ask for route suggestions, because Polku goes through hundreds of round trips, sometimes thousands, before it shows you three."
-    - "With routing on Automatic, Polku downloads the routing data for the area you’re planning in. WebAssembly lets BRouter run right in your browser, and Polku prepares the data around your route in the background. Once that’s ready, your routes are worked out on your own device and your waypoints needn’t go to a server. Until then, Polku’s server works out most routes."
+    - "When you ask for a paddling route that brings you back to your launch point, you can choose a distance and a direction. Of the routes close to the distance you asked for, Polku shows the one with the fewest shipping lane crossings first."
+    - "You can stay close to shore and set your preferences for rocks, rapids and portages. Where suitable depth data is available, Polku can take your paddling route around shallow water. If there's a dam in the way, it can look for a path or a quiet road where you could carry your boat around it."
+    - "Check conditions and traffic on the water before crossing a fairway. Polku is no substitute for an official nautical chart."
 speed:
-  heading: "Routing performance in practice"
-  lede: "The comparison has Polku’s own routing, plain BRouter on the same computer with the same data, and BRouter’s public server, brouter.de."
+  heading: "How quickly the route follows your finger"
+  lede: "I wanted to know how often the line on the map actually changes as I drag a point. I compared Polku with BRouter on the same Mac using the same data, and with the public BRouter server at brouter.de."
   strips: "In each test the waypoint was moved {drag_spots} times, {drag_per_second} times a second. Each square is one move, and a filled square means that the new route made it onto the map."
-  note: "The comparison above replays the recorded measurement."
+  note: "You can replay this measurement on the map at the top of the page. When you let go, Polku calculates the final route, which can differ slightly from the preview."
   stats:
-    - label: "round trips tried for one request"
+    - label: "rides compared per request"
       figure: "{loops_tried_lo}–{loops_tried_hi}"
       sub: "Three suggestions were ready in {loops_on_lo}–{loops_on_hi} s in Jyväskylä, and in {loops_off_lo}–{loops_off_hi} s with nothing prepared"
-    - label: "routes as good as BRouter’s"
+    - label: "route sections with the same score as BRouter"
       figure: "{compare_legs}<small> / {compare_legs}</small>"
       sub: "{compare_same_line} of them were exactly the same, and the rest were just as good by BRouter’s own measure"
-    - label: "preparing the map in Helsinki"
+    - label: "to prepare the routing network in Helsinki"
       figure: "{prepare_hki_lo}–{prepare_hki_hi}<small> s</small>"
       sub: "It happens in the background. In Jyväskylä it took {prepare_jkl_lo}–{prepare_jkl_hi} s"
   foot: "The measurements were made on 2026-12-10 with Polku as it was then, in Chrome on a Mac, run without a window. The sport was mountain biking, and the data was Finland’s routing data. The routes were compared with BRouter’s in the Tampere area."
 how:
-  heading: "What fast routing makes possible"
+  heading: "One trip by bike, on foot and by kayak"
   cards:
-    - name: "Plan without a connection"
-      items: ["Download the routing data for an area to your own device", "Change an existing plan or calculate a completely new route offline", "Use different sport-specific routing styles wherever you travel"]
-    - name: "Edit routes directly on the map"
-      items: ["Polku prepares the routing data in the background while you plan", "The line updates quickly as you drag the route", "The final route may differ slightly from the line shown during the drag"]
-    - name: "Better route suggestions"
-      items: ["Fast routing makes it possible to evaluate many alternatives", "Polku selects the routes that best match your preferences for comparison", "Compare distance, ascent, surface and other characteristics"]
+    - name: "Choose a route style"
+      items: ["Favour flowing or technical trails on a mountain bike, or gravel roads on a gravel bike.", "Change the style for one leg or switch sports along the way. Polku allows time for breaks, changeovers and overnight stays."]
+      page: "/guides/plan-a-route"
+      label: "Plan your route"
+    - name: "Try a later start"
+      items: ["Polku checks the forecast for each part of the trip at the time you expect to get there.", "If a headwind slows you down, Polku recalculates your arrival times and checks the forecast again."]
+      page: "/guides/route-weather"
+      label: "Compare departure times"
+    - name: "Take the map offline"
+      items: ["Download the map and routing data in advance and you can plan a detour without a signal.", "Follow the route on your phone or export it to your watch or bike computer."]
+      page: "/guides/offline-maps"
+      label: "Download offline maps"
 where:
-  heading: "Choose where your routes are calculated"
-  lede: "You can choose it in Settings → Data sources → Where routes are worked out. It’s on Automatic to begin with."
+  heading: "Offline routing on your own device"
+  lede: "On land, Polku uses BRouter, an open source routing engine. WebAssembly lets it run in the browser on your phone. Polku prepares the local road and trail network in the background so it can find a new route while you're still dragging the line on the map."
   items:
-    - "Automatic: your device works out the route if it can do so at once from the prepared map. Otherwise your waypoints go to Polku’s routing server, and if the server is slow, your device starts on the route too, as long as it has the data. The route you see while dragging, alternative routes and suggestions are worked out on your device whenever the data is there"
-    - "On this device: every route on land is worked out on your device, and no waypoints are sent to a routing server. You need a connection to download the data for a new area, and the browser’s data saver has to be off. If a route is too long for the data your device can hold, add waypoints along the way or switch to Automatic"
-    - "On the server: Polku’s routing server works out every route. Your device does it only if no server answers in time and it already has the data"
-    - "When a server is allowed, Polku can turn to BRouter’s public server if its own doesn’t answer and your device doesn’t have the data. If BRouter doesn’t answer or can’t find a route, Polku asks another open-source router, Valhalla. Alerts tells you when Valhalla has worked out part of your route"
+    - "Go to **Settings → Data sources → Where routes are worked out**. This setting applies to routes on land."
+    - "**Automatic** is the default. If your device can't calculate the route immediately, Polku sends the waypoints to its own routing server. If the server is slow and the data is available locally, your device starts calculating too. With the data downloaded, your device also calculates route suggestions, alternatives and previews while you drag."
+    - "**On this device** keeps your waypoints off routing servers. You'll need a connection to download data for a new area and your browser's data saver must be off. If a long route needs more data than your device can hold, add waypoints or switch to Automatic."
+    - "**On the server** sends routes to Polku's server. Your device only calculates a route if no server answers in time and the data is already on your device."
+    - "When you allow server routing, Polku may ask BRouter's public server if its own server doesn't respond and the data isn't on your device. If BRouter doesn't respond or can't find a route, Polku tries Valhalla. Check Alerts to see if Valhalla calculated part of your route."
 end: "Try route planning in Polku"
 endLede: "Polku is free and works right in your browser. There’s nothing to install, and you don’t need an account."
 ---

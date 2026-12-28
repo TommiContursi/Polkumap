@@ -68,7 +68,7 @@ weight = 8
 [[languages.en.menus.main]]
 identifier = "guides"
 name = "Guides"
-weight = 2
+weight = 3
 [[languages.en.menus.main]]
 parent = "guides"
 name = "Planning a route"
@@ -102,16 +102,15 @@ weight = 6
 [[languages.en.menus.main]]
 identifier = "polku"
 name = "Polku"
-weight = 3
+weight = 4
 [[languages.en.menus.main]]
 name = "Features"
 pageRef = "/features"
 weight = -1
 [[languages.en.menus.main]]
-parent = "polku"
 name = "Routing"
 pageRef = "/routing"
-weight = 1
+weight = 2
 [[languages.en.menus.main]]
 parent = "polku"
 name = "About Polku"
@@ -220,7 +219,7 @@ weight = 8
 [[languages.fi.menus.main]]
 identifier = "guides"
 name = "Oppaat"
-weight = 2
+weight = 3
 [[languages.fi.menus.main]]
 parent = "guides"
 name = "Reitin suunnittelu"
@@ -254,16 +253,15 @@ weight = 6
 [[languages.fi.menus.main]]
 identifier = "polku"
 name = "Polku"
-weight = 3
+weight = 4
 [[languages.fi.menus.main]]
 name = "Ominaisuudet"
 pageRef = "/ominaisuudet"
 weight = -1
 [[languages.fi.menus.main]]
-parent = "polku"
 name = "Reititys"
 pageRef = "/reititys"
-weight = 1
+weight = 2
 [[languages.fi.menus.main]]
 parent = "polku"
 name = "Tietoa Polusta"
