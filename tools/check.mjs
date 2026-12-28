@@ -234,8 +234,7 @@ function expectedFeatures(features, lang) {
 /** Every claim in data/features.json as [where, object, is it an item]: each of the firsts, each section and each item, the sport pages' too. */
 const claims = (features) => [...(features.firsts || []).map((f, i) => [`firsts[${i}]`, f, true]), ...features.sections.flatMap((s, i) => [[`sections[${i}]`, s, false], ...s.items.map((it, j) => [`sections[${i}].items[${j}]`, it, true])]),
   ...features.cards.flatMap((c, i) => c.items.map((it, j) => [`cards[${i}].items[${j}]`, it, true])),
-  ...['world', 'ways'].flatMap((k) => (features[k] || []).map((f, i) => [`${k}[${i}]`, f, false])), ...(features.worldwide ? [['worldwide', features.worldwide, false]] : []), ...(features.trip ? [...features.trip.legs.map((f, i) => [`trip.legs[${i}]`, f, false]), ...['along', 'leave', 'take'].map((k) => [`trip.${k}`, features.trip[k], false])] : []),
-  ...Object.entries(features.sports || {}).flatMap(([k, ss]) => ss.flatMap((s, i) => [[`sports.${k}[${i}]`, s, false], ...s.items.map((it, j) => [`sports.${k}[${i}].items[${j}]`, it, true])]))];
+  ...['world', 'ways'].flatMap((k) => (features[k] || []).map((f, i) => [`${k}[${i}]`, f, false])), ...(features.worldwide ? [['worldwide', features.worldwide, false]] : []), ...(features.trip ? [...features.trip.legs.map((f, i) => [`trip.legs[${i}]`, f, false]), ...['along', 'leave', 'take'].map((k) => [`trip.${k}`, features.trip[k], false])] : [])];
 
 const README_START = '<!-- features: made from data/features.json by node tools/check.mjs --readme; change that file, not this list -->', README_END = '<!-- /features -->';
 /** README.md's feature section, in English, with data/facts.json's numbers as the pages print them in English. */

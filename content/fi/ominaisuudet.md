@@ -9,6 +9,7 @@ lede: "Maksuton maailmanlaajuinen ulkoilukartta ja reittisuunnittelija. Virallis
 hero:
   shot: "weather.webp"
   alt: "Gravel-reitti Savonlinnasta Punkaharjulle Polun kartalla. Sääkortissa päivän sää näkyy yhtenä kuvana reitin mäkien päällä: pilvet, tuuli ja sadekuuro silloin, kun olet niiden kohdalla."
+guides: ["/oppaat/reitin-suunnittelu", "/oppaat/reittigeneraattori", "/oppaat/reitin-saa", "/oppaat/offline-kartta", "/oppaat/uusia-polkuja", "/oppaat/melontareitti"]
 topicsLabel: "Aiheet"
 topics: [maps, planning, suggestions, weather, water, alerts, offline, transport, following, places, winter, files, light]
 end: "Suunnittele ensimmäinen reittisi"

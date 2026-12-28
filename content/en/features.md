@@ -9,6 +9,7 @@ lede: "A free worldwide outdoor map and route planner. Official topographic maps
 hero:
   shot: "weather.webp"
   alt: "A gravel ride from Savonlinna to Punkaharju on Polku’s map. The weather card has the day as one picture over the route’s hills, with the clouds, the wind and a shower at the times you’d be there."
+guides: ["/guides/plan-a-route", "/guides/route-generator", "/guides/route-weather", "/guides/offline-maps", "/guides/new-trails", "/guides/paddling-route"]
 topicsLabel: "Topics"
 topics: [maps, planning, suggestions, weather, water, alerts, offline, transport, following, places, winter, files, light]
 end: "Plan your first route"

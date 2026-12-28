@@ -171,5 +171,144 @@
  "way-road.webp": {"open": "/?sport=road#13.7/46.5325/10.459/-130/58", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}},
  "way-hiking.webp": {"open": "/?sport=hike&layers=wmtHiking#12.7/46.620/12.30/170/60", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}},
  "way-trailrun.webp": {"open": "/?sport=trailrun&layers=wmtHiking#12.1/45.93/6.88/140/60", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}},
- "way-paddling.webp": {"open": "/?sport=paddle&layers=depthAreas,nautical,fairways#12.8/60.152/24.975/-15/52", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}}
+ "way-paddling.webp": {"open": "/?sport=paddle&layers=depthAreas,nautical,fairways#12.8/60.152/24.975/-15/52", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}},
+ "plan-sport.webp": {
+  "open": "/?sport=mtb#12.2/60.305/24.52",
+  "frame": "phone",
+  "at": "2026-07-10T13:00+03:00",
+  "look": {
+   "livingWater": false
+  },
+  "step": "sports"
+ },
+ "plan-ways.webp": {
+  "open": "/?v=1&r=gklvJoigpCix%40qpBnFm%7CB&m=aa&a=mtb",
+  "frame": "phone",
+  "at": "2026-07-10T13:00+03:00",
+  "look": {
+   "livingWater": false
+  },
+  "step": "ways"
+ },
+ "plan-style.webp": {
+  "open": "/?v=1&r=gklvJoigpCix%40qpBnFm%7CB&m=aa&a=mtb",
+  "frame": "phone",
+  "at": "2026-07-10T13:00+03:00",
+  "look": {
+   "livingWater": false
+  },
+  "step": "style"
+ },
+ "plan-done.webp": {
+  "open": "/?v=1&r=gklvJoigpCix%40qpBnFm%7CB&m=aa&a=mtb",
+  "frame": "phone",
+  "at": "2026-07-10T13:00+03:00",
+  "look": {
+   "livingWater": false
+  },
+  "step": "done"
+ },
+ "loops-choices.webp": {
+  "open": "/?sport=mtb#12.4/61.512/23.83",
+  "frame": "phone",
+  "at": "2026-07-10T13:00+03:00",
+  "look": {
+   "livingWater": false
+  },
+  "step": "choices"
+ },
+ "loops-three.webp": {
+  "open": "/?sport=mtb#12.4/61.512/23.83",
+  "frame": "phone",
+  "at": "2026-07-10T13:00+03:00",
+  "look": {
+   "livingWater": false
+  },
+  "step": "three"
+ },
+ "loops-compare.webp": {
+  "open": "/?sport=mtb#12.4/61.512/23.83",
+  "frame": "phone",
+  "at": "2026-07-10T13:00+03:00",
+  "look": {
+   "livingWater": false
+  },
+  "step": "compared"
+ },
+ "loops-look.webp": {
+  "open": "/?sport=mtb#12.4/61.512/23.83",
+  "frame": "phone",
+  "at": "2026-07-10T13:00+03:00",
+  "look": {
+   "livingWater": false
+  },
+  "step": "looked"
+ },
+ "off-save.webp": {
+  "open": "/?v=1&r=gklvJoigpCix%40qpBnFm%7CB&m=aa&a=mtb",
+  "frame": "phone",
+  "at": "2026-07-10T13:00+03:00",
+  "look": {
+   "livingWater": false
+  },
+  "step": "offline"
+ },
+ "send.webp": {
+  "open": "/?v=1&r=gklvJoigpCix%40qpBnFm%7CB&m=aa&a=mtb",
+  "frame": "phone",
+  "at": "2026-07-10T13:00+03:00",
+  "look": {
+   "livingWater": false
+  },
+  "step": "send"
+ },
+ "route-weather.webp": {
+  "open": "/?v=1&r=gklvJoigpCix%40qpBnFm%7CB&m=aa&a=mtb",
+  "frame": "phone",
+  "at": "2026-07-10T13:00+03:00",
+  "look": {
+   "livingWater": false
+  },
+  "step": "routeweather"
+ },
+ "reach.webp": {
+  "open": "/?sport=trailrun#12.2/60.305/24.52",
+  "at": "2026-07-10T13:00+03:00",
+  "look": {
+   "livingWater": false
+  },
+  "step": "reach"
+ },
+ "been.webp": {
+  "open": "/?sport=hike#12.6/63.092/29.8216",
+  "at": "2026-07-10T13:00+03:00",
+  "look": {
+   "livingWater": false
+  },
+  "step": "been"
+ },
+ "gravel-surface.webp": {
+  "open": "/?v=1&r=%7B%7DrxJoxhoDzfU__cB&m=aa&a=gravel",
+  "at": "2026-07-10T13:00+03:00",
+  "look": {
+   "livingWater": false
+  },
+  "step": "surface"
+ },
+ "gravel-loops.webp": {
+  "open": "/?sport=gravel#11/43.29/11.40",
+  "at": "2026-07-10T13:00+03:00",
+  "look": {
+   "livingWater": false
+  },
+  "step": "loops60"
+ },
+ "road-loops.webp": {
+  "open": "/?sport=road#11/41.985/2.80",
+  "at": "2026-07-10T13:00+03:00",
+  "look": {
+   "livingWater": false
+  },
+  "step": "loops60"
+ }
 }

@@ -153,7 +153,8 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .shot-open:hover .open-tag{border-color:var(--kuusi);text-decoration:underline}
 .shot-open:focus-visible{outline:3px solid var(--kuusi);outline-offset:-3px}
 .screen .shot-open{border-radius:.75rem}.screen .shot-open:focus-visible{outline-color:var(--lakka);outline-offset:2px}
-.feature-phone{grid-template-columns:.45fr 1fr}
+.feature.feature-phone{grid-template-columns:.45fr 1fr}.feature.feature-phone>:first-child{order:0} /* a guide's steps on a phone: every picture on the same side, like a line to follow */
+.feature.feature-words{grid-template-columns:minmax(0,1fr)}.feature-words p{max-width:62ch}
 .ticks,.prose ul{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.45rem}
 .ticks li,.prose li{position:relative;padding-left:1.6rem;line-height:1.4}
 .ticks li::before,.prose li::before{content:"";position:absolute;left:0;top:.32em;width:.95rem;height:.95rem;border-radius:50%;background:var(--kuusi) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.4 6.8 11 12 5.2' fill='none' stroke='%23febf1f' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
@@ -177,7 +178,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 /* Cards: the features without a picture */
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:clamp(1.8rem,4vw,2.8rem)}
 .card{padding:1.3rem 1.3rem 1.4rem;border:1px solid var(--edge);border-radius:var(--radius);background:var(--paper)}
-.card h3{font-size:1.3rem}
+.card h3{font-size:1.3rem}.card-link{color:var(--ink);text-decoration:none}.card-link p{margin:.5rem 0 0;color:var(--muted);line-height:1.5}.card-link:hover{border-color:var(--kuusi)}.card-link:hover h3{text-decoration:underline}
 .card .ticks{font-size:.97rem}
 .step-n{display:inline-grid;place-items:center;width:2.2rem;height:2.2rem;margin-bottom:.8rem;border-radius:50%;background:var(--lakka);font:800 1.1rem/1 var(--face-display)}
 
@@ -303,7 +304,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .device.is-folded{width:auto}.device.is-folded .device-body{display:none}
 
 @media(max-width:900px){
-  .hero,.head,.feature,.feature:nth-of-type(even),.feature-phone{grid-template-columns:minmax(0,1fr)}
+  .hero,.head,.feature,.feature:nth-of-type(even),.feature.feature-phone{grid-template-columns:minmax(0,1fr)}
   .feature:nth-of-type(even)>:first-child{order:0}
   .phone{width:26%;left:-2%}
   .film-hero{display:flex;flex-direction:column;min-height:0}
