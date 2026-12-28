@@ -6,14 +6,14 @@ layout: "guide"
 open: "/?v=1&r=gklvJoigpCix%40qpBnFm%7CB&m=aa&a=mtb"
 kind: "Opas"
 h1: "Offline-kartta ja reitti kelloon"
-short: "Kartta, maasto ja reititys mukaan sinne, missä verkko katkeaa, ja reitti kelloon."
-lede: "Parhaat polut ovat usein siellä, missä puhelin ei saa verkkoa. Tallenna kartta ja reitti ennen lähtöä, niin näet missä olet ja voit vielä vaihtaa suunnitelmaa matkalla."
+short: "Lataa kartta puhelimeen, kokeile reititystä ilman verkkoa ja siirrä reitti kelloon."
+lede: "Entä jos silta onkin poikki ja puhelin on ollut ilman kenttää jo tunnin? Kun olet ladannut offline-kartan reititystietoineen, voit suunnitella kiertotien paikan päällä."
 hero:
   shot: "world-offline.webp"
   alt: "Reitin varrelle tallennettu offline-kartta Polussa."
 steps:
   heading: "Näin otat kartan ja reitin mukaan"
-  lede: "Tee tämä kotona hyvällä yhteydellä. Lyhyen reitin kartta latautuu hetkessä."
+  lede: "Pelkkä reitin tallennus säilyttää reitin laitteellasi. Jos haluat myös kartan ja reitityksen mukaan, valitse valmiin reitin kortista Offline ennen lähtöä."
   items:
     - shot: "off-save.webp"
       phone: true
@@ -23,16 +23,16 @@ steps:
       items:
         - "Mukaan tulevat kartta, reitti, korkeusprofiili ja ennuste sellaisena kuin se tallennushetkellä oli"
         - "**Maasto** lisää korkeuskäyrät, rinnevarjostuksen ja 3D-kartan"
-        - "Reititystiedot tallentuvat samalla, joten uuden reitin voi suunnitella matkallakin"
+        - "Mukaan tallentuvat myös reititystiedot. Voit muuttaa reittiä tallennetulla alueella ilman verkkoa."
     - name: "Tai lataa kokonainen alue"
       line: "Jos et tiedä vielä, mihin lähdet, avaa **Asetukset** ja sieltä **Offline-kartat**. **Lataa alue** ottaa talteen kartalla näkyvän alueen tai kokonaisen maakunnan Suomesta. Voit valita, mitä ladataan, ja näet jokaisen osan koon."
       items:
-        - "Lataus jatkuu siitä, mihin se jäi, vaikka sulkisit sivun välillä"
+        - "Jos suljet sivun kesken latauksen, voit jatkaa myöhemmin siitä, mihin jäit"
         - "Monen maan virallisen maastokartan voi ottaa mukaan"
     - name: "Kokeile ennen lähtöä"
-      line: "**Kokeile ilman verkkoa** näyttää kartan juuri sellaisena kuin se on maastossa ilman yhteyttä. Jos jotain puuttuu, huomaat sen vielä kotona."
+      line: "Valitse **Kokeile ilman verkkoa**. Katso kartalta myös mahdollinen kiertotie. Jos se jää lataamasi alueen ulkopuolelle, ehdit vielä laajentaa aluetta."
       items:
-        - "iPhonessa Polku kannattaa lisätä koti-valikkoon, niin puhelin ei siivoa karttoja pois"
+        - "iPhonessa Polku kannattaa lisätä Koti-valikkoon. Se auttaa säilyttämään kartat laitteella."
     - shot: "send.webp"
       phone: true
       alt: "Reitin lähettäminen kelloon Polussa puhelimella: COROS, Garmin, Hammerhead, Polar, Strava, Suunto ja Wahoo."
@@ -41,23 +41,23 @@ steps:
       items:
         - "Garminiin, Suuntoon ja Wahooseen lähtevät mukaan myös käännökset"
         - "Mukana ovat myös COROS, Hammerhead Karoo, Polar ja Strava"
-        - "Kaikille muille on GPX-tiedosto"
+        - "Voit myös ladata reitin GPX-tiedostona"
     - shot: "phone-follow.webp"
       phone: true
       alt: "Reitin seuraaminen Polussa puhelimella: jäljellä oleva matka ja seuraava käännös."
       name: "Seuraa reittiä puhelimella"
-      line: "Paina perillä lähtöpaikassa **Matkaan**. Näet isoilla numeroilla, paljonko matkaa ja nousua on jäljellä ja milloin olet perillä. Seuraava käännös, juomavesi tai kahluupaikka näkyy hyvissä ajoin."
+      line: "Paina lähtöpaikalla **Matkaan**. Näet, paljonko matkaa ja nousua on jäljellä ja mihin aikaan olet perillä. Polku näyttää myös seuraavan käännöksen, vesipisteen tai kahluupaikan."
       items:
         - "Jos eksyt reitiltä, Polku kertoo suunnan takaisin"
-        - "Reitin seuraaminen toimii tallennetulla alueella ilman verkkoa"
+        - "Voit seurata reittiä ilman verkkoa tallennetulla alueella. Pidä puhelimen näyttö päällä."
 guides: ["/oppaat/reitin-suunnittelu", "/oppaat/reitin-saa", "/oppaat/reittigeneraattori"]
 end: "Suunnittele reitti ja ota se mukaan"
 ---
 
 ## Mitä offline-kartalla voi tehdä?
-Kartta toimii kuten verkossakin: voit zoomata, napauttaa polkua ja katsoa sen tietoja, avata korkeusprofiilin ja nähdä oman sijaintisi. Suomessa mukaan tallentuvat Maanmittauslaitoksen maastotiedot, kuten suot, kalliot ja jyrkänteet. Myös reititys toimii, koska laskenta tehdään omassa laitteessasi. Jos polku on tulvan alla, voit suunnitella kiertotien siinä paikassa.
+Voit tarkistaa sijaintisi, tutkia korkeuskäyriä, jos latasit maaston, ja avata reitin korkeusprofiilin. Myös reititys toimii vesillä ja maalla siellä, minne latasit reititystiedot.
 
-Verkkoa tarvitaan edelleen uuteen ennusteeseen, sadetutkaan, liikennetietoihin ja ilmakuviin.
+Paikkahaku, uusi sääennuste, sääkartta, liikennetiedot ja ilmakuvat tarvitsevat verkkoyhteyden. Tallennetusta ennusteesta näet, milloin se on haettu.
 
 ## Kuinka paljon tilaa kartta vie?
 Se riippuu kaistan leveydestä ja maastosta. Polku näyttää koon ennen tallennusta, ja **Offline-kartat** kertoo, paljonko tilaa on käytössä. Vanhan alueen voi poistaa samasta paikasta. Reittisi, asetuksesi ja karttasi pysyvät omassa laitteessasi, eikä niihin tarvita tiliä.

@@ -1,33 +1,33 @@
 ---
 title: "Weather along a route and the best time to leave | Polku"
-description: "See the rain, wind and temperature at every point of a route for when you’ll be there. How to find the best time to leave and compare directions in Polku."
+description: "Check the forecast along your route. Compare start times, see where you might hit rain and find out whether reversing the route saves you a headwind."
 translationKey: "guide-weather"
 layout: "guide"
 open: "/?v=1&r=gklvJoigpCix%40qpBnFm%7CB&m=aa&a=mtb"
 kind: "Guide"
 h1: "Weather along your route"
-short: "Rain and wind for where you’ll be at each moment, and the hour to set off."
-lede: "On a long day out the weather has time to change more than once. Polku works out the forecast for every point of your route at the time you’ll be there, and helps you choose when to leave and which way round to go."
+short: "See where you’d meet the rain if you left an hour earlier."
+lede: "There’s rain in the forecast at home this afternoon. By then you’ll be on the far side of the lake. Polku checks the forecast for when you’ll reach each part of your route. Try leaving an hour earlier or going the other way round."
 hero:
   shot: "mtb-weather.webp"
   alt: "Weather along a route on Polku’s map: clouds, wind and a shower over the ride’s hills, with the temperatures below."
 steps:
   heading: "How to choose when to leave"
-  lede: "All you need is a finished route. If you don’t have one yet, open one of the pictures below on the map and try with that."
+  lede: "Use your own route or open one of the examples below on the map."
   items:
     - shot: "plan-done.webp"
       phone: true
       alt: "A finished route’s card in Polku on a phone: departure, weather and arrival."
-      name: "Find your departure on the route’s card"
-      line: "The card has the time you leave, the weather on the way and the time you arrive. Press **Leave now** if you’re going later."
+      name: "Check your departure time"
+      line: "The route card shows when you’ll arrive if you set off now. Tap **Leave now** to change the time."
       items:
-        - "**Leave at** is for when you know when you’ll set off"
+        - "Choose **Leave at** if you already have a start time in mind"
         - "**Arrive by** works out when to leave to catch a train or be home for dinner"
         - "**Best time to leave** finds a good hour for you"
     - shot: "route-weather.webp"
       phone: true
       alt: "The weather card of a route in Polku on a phone: tailwind, crosswind and headwind over the elevation profile."
-      name: "Read the weather over your own hills"
+      name: "See where you might hit rain"
       line: "The weather card draws the sky, the rain and the wind over your route’s elevation profile. Slide a finger across the picture and the map shows where you’ll be at that moment."
       items:
         - "The wind is given for the way you’re heading: headwind, crosswind or tailwind"
@@ -36,16 +36,16 @@ steps:
     - shot: "trip-day-phone.webp"
       phone: true
       alt: "When to leave in Polku on a phone: the weather over the route and the day’s hours as bars."
-      name: "Drag the day and find the moment"
-      line: "**When to leave** opens the whole day under your route. Drag it sideways, and the rain, the light and the wind move along the route. Each bar is an hour, and the taller it is, the better the time to leave."
+      name: "Compare departure times"
+      line: "Open **When to leave** and slide the timeline sideways. Watch where rain, wind and darkness fall along your route as you change the start time. Each bar represents a possible departure hour. Taller bars mean better conditions for your trip."
       items:
         - "The green bar is the best start of the day"
         - "A red one is an hour Polku advises against, because of thunder or waves that are too high, for example"
         - "The days are side by side, so you see at once whether it’s worth waiting for tomorrow"
     - name: "Say what matters most to you"
-      line: "Choose **Dry**, **Daylight**, **Tailwind** or **Cool**, and the best time to leave follows it. Polku remembers your choice for each sport, so you can look for a cool hour for a run and a tailwind for a road ride."
+      line: "Choose **Dry**, **Daylight**, **Tailwind** or **Cool**. Polku remembers your preference for each sport, so you can look for a cooler time to run and a tailwind on the bike."
     - name: "Try it the other way round"
-      line: "**Reverse** shows the same route in the other direction and what that does to your time and the wind. On a windy day the direction alone often decides whether you come home with the wind or against it."
+      line: "Tap **Reverse** and compare the travel times. A long stretch into a headwind on the way home might be reason enough to ride the other way round."
     - shot: "weather.webp"
       alt: "The weather map in Polku: rain radar, wind and the timeline."
       name: "Watch the rain move on the map"
@@ -54,13 +54,13 @@ guides: ["/guides/plan-a-route", "/guides/offline-maps", "/guides/paddling-route
 end: "See when it’s worth leaving"
 ---
 
-## Why isn’t the town’s forecast enough?
-An ordinary forecast tells you about the weather in one place. On a ride or a hike you’re somewhere else every hour, perhaps at another height and heading in another direction. Polku first works out when you’ll be at each point and then reads the forecast for that place and that moment. High in the mountains, that also means colder and windier than down in the valley.
+## Why does leaving later change how long the trip takes?
+The same stretch of road might have a tailwind in the morning and a headwind by the afternoon. Polku first estimates when you’ll reach each point, then checks the forecast for that place and time.
 
-The wind in turn affects how fast you go. Polku therefore works out your time again with the wind in it, and reads the forecast once more for the new times. That’s why your arrival can change when you move the start or turn the route round.
+Once it knows the wind speed and direction, Polku updates your travel time. If you’re now due at the top of the hill a little later, it checks the forecast again for the new arrival time.
 
 ## How far ahead does the forecast go?
-It reaches {forecast_days} days ahead. The next few days are of course more certain than a week from now, so check a long trip again the evening before. Sunset and darkness are worked out for any day.
+You can see the forecast up to {forecast_days} days ahead. For a longer trip, check again the evening before you go. You can check daylight and sunset for any date.
 
 ## What does Polku warn about?
-**Alerts** on the route brings together thunder, strong gusts, cold and stretches in the dark for the time you’re out, and in many countries the official weather warnings as well. Each one is shown at the point of the route where you’d meet it. For a route you’ve saved offline, you can see the forecast without a signal, along with when it was fetched.
+Open **Alerts** to see where you might encounter thunderstorms, strong gusts, cold or darkness. Where official weather warnings are available, Polku checks both the area covered and whether the warning will still be in force when you get there. An offline map includes the forecast as it was when you saved it, with the time it was last updated.

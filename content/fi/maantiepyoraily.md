@@ -6,7 +6,7 @@ layout: "sport"
 open: "/?sport=road"
 kind: "Maantiepyöräily"
 h1: "Maantiepyöräilyn kartta ja reittisuunnittelu"
-lede: "Polku hakee maantielenkille päällystettyjä teitä ja kiertää vilkkaita, kun se on mahdollista. Näet nousujen pituuden ja jyrkkyyden, tuulen suunnan jokaisella osuudella ja tietyöt matkan varrella, ja saat halutessasi valmiit lenkkiehdotukset."
+lede: "Ajaisitko lenkin toisin päin, jos säästyisit pitkältä vastatuuliosuudelta kotimatkalla? Polku näyttää, mistä suunnasta tuulee, kun olet kullakin tieosuudella. Samalla näet nousujen pituudet ja jyrkkyydet sekä sen, missä asfaltti vaihtuu soraksi."
 end: "Suunnittele seuraava reittisi"
 hero:
   shot: "way-road.webp"
@@ -15,16 +15,16 @@ guides: ["/oppaat/reitin-saa", "/oppaat/reittigeneraattori", "/oppaat/reitin-suu
 ---
 
 ## Tiet, liikenne ja nousut samalla kartalla
-Maantiepyöräilijää kiinnostavat pinta, liikenne ja mäet. Polussa päällystetyt ja päällystämättömät tiet erottuvat kartalla, ja Suomessa ja Norjassa vilkkaat tiet näkyvät valmiiksi, kun lajina on maantiepyöräily. Napauta tietä, niin näet pinnan, leveyden ja sen, miten jyrkkä mäki on juuri siinä kohdassa.
+Napauta tietä, niin näet sen pinnan, leveyden ja mäen jyrkkyyden juuri siinä kohdassa. Kartalla päällystetyt tiet erottuvat päällystämättömistä. Suomessa ja Norjassa näet myös vilkkaimmat tiet heti, kun valitset lajiksi maantiepyöräilyn.
 
-Kolmiulotteinen kartta on hauska tapa tutustua vuoriteihin etukäteen. Kun reitti on valmis, **Lennä** kuljettaa sinut koko matkan läpi ilmasta käsin.
+Missä kohtaa nousu oikein loppuu? Avaa valmis reitti ja paina **Lennä**, niin voit seurata vuoristotien mutkia ilmasta 3D-kartalla.
 
 ## Karttatasot, joista on apua maantiellä
 Linkit avaavat kartan niin, että taso on jo päällä. Myöhemmin samat löytyvät kohdasta **Tasot**.
 
 - [**Vilkkaat tiet**](https://polkumap.com/?sport=road&layers=sfTraffic&lang=fi) näyttää, missä autoja kulkee eniten.
 - [**Tietyöt**](https://polkumap.com/?sport=road&layers=sfRoadworks&lang=fi) ja [**Onnettomuudet ja häiriöt**](https://polkumap.com/?sport=road&layers=sfIncidents&lang=fi) kertovat, missä kannattaa kiertää.
-- [**Liukkaat ja huonot ajokelit**](https://polkumap.com/?sport=road&layers=sfRoadcond&lang=fi) on hyödyllinen keväällä ja syksyllä, kun aamulla on pakkasta. [**Kelikamerat**](https://polkumap.com/?sport=road&layers=sfCameras&lang=fi) näyttävät tien pinnan omin silmin.
+- [**Liukkaat ja huonot ajokelit**](https://polkumap.com/?sport=road&layers=sfRoadcond&lang=fi) on hyödyllinen keväällä ja syksyllä, kun aamulla on pakkasta. [**Kelikamerat**](https://polkumap.com/?sport=road&layers=sfCameras&lang=fi) näyttävät tienpinnan eri puolilla Suomea.
 - [**Nopeusrajoitukset**](https://polkumap.com/?sport=road&layers=drSpeed&lang=fi) auttaa vertaamaan kahta samansuuntaista tietä.
 - [**Päällystetyt tiet**](https://polkumap.com/?sport=road&layers=drPaved&lang=fi) näyttää, mihin asfaltti päättyy.
 - [**Merkityt pyöräilyreitit**](https://polkumap.com/?sport=road&layers=wmtCycling&lang=fi) tuo kartalle viitoitetut pyöräreitit ympäri maailmaa.
@@ -33,28 +33,28 @@ Linkit avaavat kartan niin, että taso on jo päällä. Myöhemmin samat löytyv
 Vilkkaat tiet näkyvät Suomessa ja Norjassa. Tietyöt, häiriöt, ajokeli, nopeusrajoitukset ja päällystettyjen teiden taso ovat Suomen aineistoja. Muualla päällysteet, pyöräreitit ja kaupat tulevat OpenStreetMapista.
 
 ## Miten Polku valitsee tiet?
-Maantiepyörällä päällystämätön tie on reititykselle kallis ja hyvä asfaltti halpa. Myös liikenne ja nousut nostavat hintaa, joten reitti kulkee mieluummin rinnakkaistietä kuin vilkasta kantatietä, jos kierros pysyy kohtuullisena. Reittityylejä on kolme:
+Polku suosii asfalttia. Jos vilkkaan kantatien vieressä kulkee rauhallisempi tie, Polku voi ohjata sinut sinne, vaikka matka hieman pitenisi. Valintaan vaikuttavat myös nousut ja valitsemasi reittityyli.
 
-- **Päällystetyt tiet** pysyy asfaltilla ja kiertää vilkkaita teitä, kun voi
+- **Päällystetyt tiet** suosii asfalttia ja välttää vilkkaita teitä mahdollisuuksien mukaan
 - **Vähemmän mäkiä** valitsee loivemman tien
 - **Myös soratiet** sallii välillä soraa, jos se on selvästi järkevämpi reitti
 
-Jos reitille jää silti päällystämätön pätkä, näet sen profiilissa ja huomioissa. Voit vetää viivan toiselle tielle tai pyytää **Vaihtoehdot** pelkästään sille osuudelle.
+Jos reitille osuu sorapätkä, näet sen korkeusprofiilissa ja reitin huomioissa. Vedä reitti toiselle tielle tai napauta sorapätkää ja valitse **Vaihtoehdot**. Voit vaihtaa pelkästään sen osuuden.
 
 [Valitse tavallinen pyöräily](https://polkumap.com/?sport=citybike&lang=fi), jos haluat ajaa mieluummin pyöräteitä ja rauhallisia katuja pitkin, esimerkiksi töihin. Polku kiertää silloin vilkkaat tiet, kun kiertomatka on kohtuullinen, ja näyttää, paljonko niitä jäi reitille.
 
-## Nousut kannattaa katsoa etukäteen
+## Kuinka kauan tähän nousuun viimeksi meni?
 Korkeusprofiili näyttää, kuinka pitkiä ja jyrkkiä matkan nousut ovat. Kun viet sormen profiilin päälle, sama paikka näkyy kartalla. Nousut saa myös listana, joten päivän kovin mäki ei tule yllätyksenä.
 
 Jos olet tuonut Strava- tai Garmin-historiasi Polkuun, tuttujen nousujen kohdalla lukevat omat aikaisemmat aikasi, vaikka reitti olisi muuten uusi. Matka-aika lasketaan omasta nopeudestasi, jyrkkyydestä ja tuulesta.
 
-## Kotiin myötätuulessa
-Tasaisella tuuli ratkaisee enemmän kuin mäet. Polku laskee vasta-, sivu- ja myötätuulen reitin jokaiselle osuudelle siihen hetkeen, jolloin olet siellä, ja huomioi tuulen myös matka-ajassa. **Milloin lähteä** näyttää päivän tunnit rinnakkain, ja valinnalla **Myötätuulta** paras lähtöaika haetaan tuulen mukaan. Näet myös, mitä lenkin ajaminen toisin päin muuttaisi.
+## Kumpaan suuntaan tänään?
+Tuuli voi ehtiä kääntyä lenkin aikana. Polku laskee vasta-, sivu- ja myötätuulen kullekin osuudelle arvioidun ajoajan mukaan. Kokeile kääntää reitti ja vertaa ajoaikoja. Jos lähtöaika joustaa, avaa **Milloin lähteä** ja valitse **Myötätuulta**.
 
 ![Sääkortti lenkin vieressä Polun kartalla: pilvet, tuuli ja sadekuuro yhtenä kuvana mäkien päällä.](weather.webp)
 
-## Lenkkiehdotuksia maantielle
-Kerro lähtöpaikka ja se, montako kilometriä tai tuntia haluat ajaa. Polku kokeilee satoja tai tuhansia lenkkejä ja valitsee kolme erilaista, joilla on paljon hyvää asfalttia ja vähän samaa tietä kahteen kertaan. Vertailussa näet nousumetrit, rauhalliset tiet ja tasaisimman vaihtoehdon. Uudella paikkakunnalla tämä on nopein tapa löytää paikallisten lenkkiteitä.
+## Maantielenkki suoraan hotellin ovelta
+Valitse lähtöpaikka ja kerro, montako kilometriä tai tuntia haluat ajaa. Polku käy läpi satoja tai tuhansia vaihtoehtoja ja valitsee kolme erilaista lenkkiä, jotka sopivat toiveisiisi. Vertaa nousumetrejä ja rauhallisten teiden osuutta. Mallorcallakin voit lähteä samasta paikasta joko tasaiselle lenkille tai vuorille.
 
 ![Kolme maantielenkkiä samasta lähtöpaikasta Mallorcalla Polun kartalla, vieressä niiden pituudet ja nousut.](road-loops.webp)
 

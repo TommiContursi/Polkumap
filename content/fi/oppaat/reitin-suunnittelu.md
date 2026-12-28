@@ -1,19 +1,19 @@
 ---
 title: "Reitin suunnittelu kartalla vaihe vaiheelta | Polku"
-description: "Näin suunnittelet reitin Polulla: valitse laji ja reittityyli, vertaa vaihtoehtoja, tarkista huomiot ja sää ja tallenna reitti. Samalla näet, mitä reititys tekee."
+description: "Suunnittele reitti kartalla, vertaa vaihtoehtoja ja muokkaa yksittäistä osuutta vetämällä. Tarkista nousut ja sää ja lähetä reitti kelloon."
 translationKey: "guide-plan"
 layout: "guide"
 open: "/?sport=mtb#12.2/60.305/24.52"
 kind: "Opas"
 h1: "Suunnittele reitti kartalla"
-short: "Lajista reittityyliin, vaihtoehdoista huomioihin ja valmiista reitistä omaan kelloon."
-lede: "Reitin saa valmiiksi kahdella napautuksella. Tästä oppaasta näet, miten valitset siihen mieleisesi polut, tiet ja nousut, ja mitä Polku laskee sillä aikaa taustalla."
+short: "Valitse laji, vedä reitti haluamallesi polulle ja vertaa vaihtoehtoja."
+lede: "Kokeile valita samat lähtö- ja päätepisteet ensin maastopyörälle ja sitten maantiepyörälle. Reitti voi vaihtua melkein kokonaan. Jos haluat muuttaa vain yhtä kohtaa, voit vetää sen sormella toiselle tielle."
 hero:
   shot: "gravel-surface.webp"
   alt: "Gravel-reitti Polun kartalla ja sen korkeusprofiili, jossa asfaltti ja sora näkyvät eri väreillä."
 steps:
   heading: "Näin suunnittelet reitin"
-  lede: "Avaa kartta tämän sivun viereen ja tee vaiheet samalla kun luet. Kuvat ovat puhelimesta, mutta samat napit löytyvät myös tietokoneelta."
+  lede: "Kuvat ovat puhelimesta. Voit kokeilla samoja vaiheita myös tietokoneella."
   items:
     - shot: "plan-sport.webp"
       phone: true
@@ -27,11 +27,11 @@ steps:
     - shot: "phone-planner.webp"
       phone: true
       alt: "Reitin pisteet Polun kartalla puhelimessa."
-      name: "Napauta lähtö ja määränpää"
-      line: "Paina **Piirrä reitti** ja napauta karttaa siitä, mistä lähdet. Seuraava napautus on jo määränpää, ja Polku etsii niiden välille lajiisi sopivan reitin. Lisää pisteitä niin monta kuin haluat, tai hae paikka nimellä."
+      name: "Valitse lähtöpaikka ja määränpää"
+      line: "Paina **Piirrä reitti** ja napauta kartalta lähtöpaikkaa ja määränpäätä. Polku piirtää niiden välille lajiisi sopivan reitin. Voit lisätä välietappeja kartalta tai hakea paikan nimellä."
       items:
         - "**Polkuja pitkin** seuraa polkuja ja teitä. Se on valmiiksi päällä."
-        - "**Jäljitä** on sitä varten, että tiedät tarkalleen, mitä polkua haluat kulkea. Piirrä se sormella, niin reitti seuraa viivaasi."
+        - "Valitse **Jäljitä**, kun tiedät jo, mitä polkua haluat kulkea. Piirrä se sormella kartalle."
         - "**Vapaa piirto** vetää suoran viivan, kun aiot kulkea polun ulkopuolella"
         - "**Kumoa** peruu viimeisimmän muutoksen, joten kaikkea voi kokeilla"
     - shot: "plan-style.webp"
@@ -50,13 +50,13 @@ steps:
       line: "Napauta reitistä kohtaa, joka mietityttää, ja valitse **Vaihtoehdot**. Polku piirtää kartalle enintään kaksi muuta tietä ja näyttää, miten matka, aika, nousu ja polkujen osuus eroavat."
       items:
         - "Voit myös tarttua reittiin ja vetää sen haluamasi polun kautta"
-        - "**Vältä** kiertää paikan, ja kiellettävän alueen voi piirtää itse"
+        - "Valitse **Vältä**, jos haluat kiertää tietyn paikan. Voit myös rajata kokonaisen alueen kartalta."
         - "**Palaa lähtöön** lisää paluumatkan, ja **Käännä reitti** vaihtaa suunnan"
     - shot: "plan-done.webp"
       phone: true
       alt: "Valmiin reitin kortti Polussa puhelimella: matka, aika, nousu, varoitus, sää ja korkeusprofiili."
       name: "Paina Valmis ja tutki reittiä"
-      line: "**Valmis** kokoaa reitin yhdelle kortille. Näet matkan, ajan ja nousun, sään ajankohdalle, jolloin olet perillä kussakin kohdassa, ja korkeusprofiilin."
+      line: "Paina **Valmis**. Reitin kortista näet matkan, arvioidun keston, nousumetrit ja korkeusprofiilin. Näet myös, millaista säätä reitin eri kohdissa on luvassa, kun saavut niihin."
       items:
         - "Vedä sormea profiilin päällä, niin sama kohta näkyy kartalla"
         - "**Väritys** vaihtaa profiilin värit: jyrkkyys, pinta, vaikeus, leveys tai vaikka tuuli"
@@ -65,11 +65,11 @@ steps:
     - shot: "alerts.webp"
       alt: "Reitin huomiot Polun kartalla: lista yllätyksistä ja niiden paikat reitillä."
       name: "Käy läpi huomiot"
-      line: "Polku tarkistaa valmiin reitin puolestasi. **Huomiot** kertoo, mitä reitillä on vastassa, missä kohdassa ja mihin aikaan olet siellä."
+      line: "Avaa **Huomiot**. Napauta esimerkiksi porttia tai kahluupaikkaa, niin näet sen kartalla ja saat arvion siitä, milloin olet sen kohdalla."
       items:
         - "Mukana ovat esimerkiksi kielletyt väylät, suljetut portit, kaatuneet puut, kahluupaikat, jyrkät osuudet, tietyöt ja viralliset varoitukset"
         - "**Vältä tätä** suunnittelee kiertotien"
-        - "**Mitä Polku tarkisti** luettelee kaiken, mitä käytiin läpi, ja senkin, mistä ei ollut tietoa"
+        - "Kohdasta **Mitä Polku tarkisti** näet, mitä tietoja oli saatavilla ja mitä puuttui"
     - name: "Tallenna, jaa ja lähde matkaan"
       line: "**Tallenna** pitää reitin omissa reiteissäsi tällä laitteella. Tiliä ei tarvita. **Jaa** tekee linkin, josta kaveri saa saman reitin auki ja muokattavaksi, ja **Kelloon** vie sen kelloon tai pyörätietokoneeseen."
       items:
@@ -80,10 +80,10 @@ guides: ["/oppaat/reittigeneraattori", "/oppaat/reitin-saa", "/oppaat/offline-ka
 end: "Suunnittele ensimmäinen reittisi"
 ---
 
-## Mitä tapahtuu, kun lisäät pisteen?
-Polku ei hae kahden pisteen välille lyhintä tietä. Reititin käy läpi polkujen ja teiden verkkoa ja antaa jokaiselle pätkälle hinnan sen mukaan, kuinka hyvin se sopii lajiisi ja reittityyliisi. Metsäpolku on maastopyörälle halpa ja maantiepyörälle kallis. Nousut, pinta, leveys, vaikeus ja liikenne vaikuttavat hintaan, ja reitiksi valitaan kokonaisuus, joka maksaa vähiten.
+## Miksi reitti vaihtuu, kun vaihdan lajia?
+Kuvittele, että järven toiselle puolelle pääsee rantapolkua, soratietä ja asfalttitietä. Maastopyörällä rantapolku voi olla koko lenkin paras osuus. Maantiepyörällä haluat todennäköisesti pysyä asfaltilla, vaikka matkaa tulisi vähän enemmän.
 
-Pyöräily, juoksu ja vaellus lasketaan samasta verkosta mutta eri säännöillä, joten sama lähtö ja määränpää voivat antaa useamman aivan erilaisen reitin. Vesillä teitä ei ole. Siellä Polku jakaa veden pieniksi ruuduiksi ja etsii reitin saarten, kivien, matalikkojen ja väylien välistä.
+Polku vertaa teitä ja polkuja osuus kerrallaan. Lajin ja reittityylin lisäksi se ottaa huomioon muun muassa pinnan, leveyden, jyrkkyyden, vaikeuden ja liikenteen. Siksi myös pelkkä reittityylin vaihto voi viedä sinut aivan eri puolelle järveä.
 
 ## Miksi reitti muuttuu heti, kun vedät sitä?
 Kun suunnittelet jollain alueella, laitteesi lataa sen reititystiedot muistiin ja laskee reitin itse. Siksi viiva seuraa sormeasi, eikä jokaista muutosta tarvitse kysyä palvelimelta. Ennen kuin tiedot ovat ladattuina, reitin laskee Polun oma palvelin. Reititystiedot voi myös tallentaa etukäteen, jolloin uuden reitin voi suunnitella ilman verkkoa. [Lue, miten reitityksestä tehtiin nopea](/fi/reititys/).

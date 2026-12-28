@@ -1,5 +1,5 @@
 ---
-title: "Planning a paddling route with Poju | Polku"
+title: "How to plan a paddling route and check wind and waves | Polku"
 description: "How to plan a paddle with Polku, step by step: a route over the water, the shipping lanes it crosses, the best time to leave and the wind on the way back."
 translationKey: "guide-paddle"
 layout: "guide"
@@ -8,20 +8,20 @@ kind: "Paddling"
 h1: "Plan a paddling route"
 short: "A route over the water, fairway crossings, waves and the calmest hour to leave."
 scene: "paddle"
-lede: "Plan a kayak, canoe or SUP trip on the map. Explore fairway crossings, wind, wave estimates and how changing your departure time affects the conditions along the route."
+lede: "Which side of the island will be sheltered on the way back? Plan a kayak, canoe or paddleboard trip off Helsinki and see what happens when you change the route or set off a little later."
 hero:
   shot: "water.webp"
   alt: "A paddling route from Kaivopuisto to Suomenlinna on Polku’s map, straight across the fairway between the islands."
 steps:
-  heading: "Seven steps"
-  lede: "Open the map beside this page and do them as you read. It takes a couple of minutes."
+  heading: "Plan your paddle"
+  lede: "Follow the Helsinki example or start from your own launch point."
   items:
     - shot: "vesi-kartta.webp"
       name: "Draw the route from the shore"
-      line: "Choose your craft in the sport’s menu, **Sea kayak**, **Canoe** or **SUP**, and press **Draw route**. Tap the water by the shore you leave from, then the place you’re going to. The route follows the water and finds portages around dams and rapids. It also takes mapped rocks and shallows into account where data is available."
+      line: "Choose **Sea kayak**, **Canoe** or **SUP** from the sports menu and tap **Draw route**. Tap the water just off your launch point, then your destination. Polku takes mapped rocks and shallows into account and looks for portages around dams and rapids."
       items:
         - "If you hit a place’s icon, its card opens: press **Start a route here** or **Add to my route** on it"
-        - "Drag the line anywhere, and it finds a new way"
+        - "Try dragging the route to the other side of an island"
         - "When the route is the way you want it, press the yellow **Done** button"
       pins:
         - [6.9, 16.7, "The route starts here. Before you go, make sure you can get on the water from the shore."]
@@ -31,12 +31,12 @@ steps:
       line: "Open **Route style** and choose **Near the shore** or **No carries**, for example. **Fine-tune** has separate choices for wind, fairways, rocks, rapids and carries, and the route is worked out again as soon as you change one."
       items:
         - "Turn on **Depth areas** in Layers to see where the water is shallow"
-        - "**Keep sheltered** goes round water where the wind would raise waves too big for your craft"
+        - "**Keep sheltered** favours stretches where the waves are forecast to be smaller"
         - "Polku keeps a SUP or a canoe to calmer water than a sea kayak"
     - shot: "vesi-heads-up.webp"
       card: true
-      name: "See what you’ll cross"
-      line: "Open **Alerts** on the route’s card. When the route has to cross a shipping lane, Polku takes it straight over and tells you where. When to go is up to you: watch the traffic and give way."
+      name: "Check shipping lane crossings"
+      line: "Open **Alerts** on the route card and tap a crossing to find it on the map. Check the traffic on the water before you cross."
       items:
         - "Every alert is marked on the route too"
         - "Tap one to see where it is and what to do about it"
@@ -46,7 +46,7 @@ steps:
     - shot: "vesi-saa.webp"
       card: true
       name: "Choose when to leave"
-      line: "Press **Leave now** on the route’s card, and the day opens under your route. Drag the day sideways, and the rain and the wind move along your route. Each bar below is an hour, and the taller it is, the better the time to leave."
+      line: "Tap **Leave now** on the route card and scroll through the departure times. Watch the wind and waves at the crossing. Each bar represents a departure hour. Taller bars mean more favourable conditions."
       items:
         - "Press a day to go to its best time to leave"
         - "You can also set when you want to be there, and Polku works out when to leave"
@@ -62,17 +62,17 @@ steps:
         - "Zoom out, turn on **Places** and tap a town for its own forecast"
       pins:
     - name: "Make it a round trip"
-      line: "**Back to start** adds the way home to the same route. If you haven’t decided where to go, press **Suggest routes** instead. Give it a shore and a distance, and you get three loops on the water to compare."
+      line: "Tap **Back to start** to include the return leg. To explore other ways round the islands, tap **Suggest routes** and choose a launch point and a distance."
       items:
-        - "You can choose the direction a loop sets off in, such as the side where the shore keeps its shelter"
+        - "You can ask for routes in a particular direction, for instance along a sheltered shore"
         - "On a longer trip you can add breaks and nights, and the weather is worked out for what comes after them too"
     - name: "Save the map before you go"
-      line: "Press **Offline** on the finished route’s card, and the map, the route and the mapped rocks are saved on your phone. You can see your position on the map without a signal."
+      line: "Tap **Offline** on the finished route and save the surrounding area. Preview the map before you leave to check which details you’ll have without a signal."
       items:
         - "**Watch** sends the route to your watch as well, for when the phone is in a dry bag"
 before:
   heading: "And the way back?"
-  lede: "A tailwind on the way out is often a headwind home. Press **Back to start** on the route’s card to see the wind for the whole trip. On a phone, it’s under **More**. Before you go, check **Alerts**, which also has the Finnish Meteorological Institute’s wind warnings, and tell someone your route and when you’ll be back."
+  lede: "Stopping for lunch on the island? Add the break to your route and check the wind and waves when you expect to make the return crossing. On a phone, **Back to start** is under **More**. Check **Alerts** before you leave and tell someone where you’re going and when you expect to be back."
 guides: ["/guides/route-weather", "/guides/offline-maps", "/guides/route-generator"]
 end: "Plan your next paddling trip"
 device:

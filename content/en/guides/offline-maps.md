@@ -6,14 +6,14 @@ layout: "guide"
 open: "/?v=1&r=gklvJoigpCix%40qpBnFm%7CB&m=aa&a=mtb"
 kind: "Guide"
 h1: "Offline maps and routes on your watch"
-short: "Take the map, the terrain and the routing where there’s no signal, and the route on your watch."
-lede: "The best trails are often where your phone has no signal. Save the map and the route before you leave, and you can see where you are and still change your plans on the way."
+short: "Download the map, check what works without a signal and send the route to your watch."
+lede: "The footbridge is out and you lost your signal an hour ago. If you downloaded the map and routing data before you left, you can plan a detour right there on your phone."
 hero:
   shot: "world-offline.webp"
   alt: "An offline map saved along a route in Polku."
 steps:
   heading: "How to take the map and the route with you"
-  lede: "Do this at home on a good connection. The map for a short route downloads in no time."
+  lede: "Saving a route keeps it on your device. To take the map and routing data with you as well, choose Offline on the finished route before you leave."
   items:
     - shot: "off-save.webp"
       phone: true
@@ -23,21 +23,21 @@ steps:
       items:
         - "You get the map, the route, its elevation profile and the forecast as it was when you saved it"
         - "**Terrain** adds contour lines, hillshade and the 3D map"
-        - "The routing data is saved too, so you can plan a new route on the way"
+        - "Polku saves routing data too, so you can change your route within the downloaded area"
     - name: "Or download a whole area"
-      line: "If you don’t know yet where you’re going, open **Settings** and then **Offline maps**. **Download an area** takes what you see on the map. You choose what to include and see the size of each part."
+      line: "For more room to explore, open **Settings**, then **Offline maps**. Choose **Download an area** to save the area you see on the map. You can choose what to include and check the size of each download."
       items:
-        - "The download goes on from where it stopped, even if you close the page in between"
-        - "You can take many countries’ official topographic maps along"
+        - "If you close the page during a download, you can pick up where you left off"
+        - "Official topographic maps are available offline in several countries"
     - name: "Try it before you leave"
-      line: "**Preview offline** shows the map exactly as it will be out there with no connection. If something’s missing, you’ll find out while you’re still at home."
+      line: "Tap **Preview offline** and check a possible detour as well as your route. If it falls outside the area you’ve saved, you can download more of the map before you go."
       items:
-        - "On an iPhone, add Polku to your home screen so the phone doesn’t clear the maps away"
+        - "On an iPhone, adding Polku to your home screen helps keep downloaded maps on your device"
     - shot: "send.webp"
       phone: true
       alt: "Sending a route to a watch in Polku on a phone: COROS, Garmin, Hammerhead, Polar, Strava, Suunto and Wahoo."
       name: "Send the route to your watch"
-      line: "Press **Watch** and pick your device. Polku makes the file it takes and tells you what’s left for you to do. It remembers your choice for next time."
+      line: "Tap **Watch** and choose your device. Polku prepares the right file and explains how to open it. It remembers your choice for next time."
       items:
         - "For Garmin, Suunto and Wahoo the turns go with the route"
         - "COROS, Hammerhead Karoo, Polar and Strava are there too"
@@ -46,18 +46,18 @@ steps:
       phone: true
       alt: "Following a route in Polku on a phone: the distance left and the next turn."
       name: "Follow the route on your phone"
-      line: "Press **Go** at the start. Big figures show how much distance and climbing is left and when you’ll arrive. The next turn, drinking water or ford shows up in good time."
+      line: "Tap **Go** at the start. You’ll see the distance and climbing left, your estimated arrival time and what’s coming up next, such as a turn, water point or ford."
       items:
         - "If you stray from the route, Polku says which way it is"
-        - "Following a route works without a signal in the area you’ve saved"
+        - "You can follow the route offline within the area you saved. Keep your phone screen on."
 guides: ["/guides/plan-a-route", "/guides/route-weather", "/guides/route-generator"]
 end: "Plan a route and take it with you"
 ---
 
 ## What can you do with an offline map?
-It works much as it does online: you can zoom, tap a trail and read about it, open the elevation profile and see your position. In Finland the National Land Survey’s terrain is saved too, with its bogs, rock and cliffs. Routing works as well, because your own device does the work. If a trail is under water, you can plan a way round it on the spot.
+You can check your position, open the elevation profile and see contour lines if you downloaded the terrain. You can also change your route on land or water wherever you’ve saved routing data.
 
-You still need a connection for a new forecast, the rain radar, traffic and aerial photos.
+You’ll need a connection for place searches, fresh forecasts, the weather map, traffic and aerial photos. The saved forecast shows when it was last updated.
 
 ## How much space does a map take?
 That depends on the width of the corridor and on the terrain. Polku shows the size before it saves anything, and **Offline maps** says how much space is in use. You can delete an old area in the same place. Your routes, settings and maps stay on your own device, and none of them need an account.
