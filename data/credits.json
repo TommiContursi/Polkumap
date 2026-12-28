@@ -14,7 +14,7 @@
   "Custom Open Data Licence": "https://www.met.ie/about-us/specialised-services/open-data",
   "ECCC Data Servers End-use Licence": "https://eccc-msc.github.io/open-data/en/licence/",
   "CC BY-SA 2.0": "https://creativecommons.org/licenses/by-sa/2.0/",
-  "Hydrographic Data Licence": "https://julkinen.traficom.fi/inspirepalvelu/rajoitettu/wms?service=WMS&request=GetCapabilities"
+  "Hydrographic Data Licence": "https://www.traficom.fi/en/transport-system/geoinformationsmaterial/use-and-licences-data"
  },
  "rows": [
   {
@@ -654,11 +654,11 @@
      }
     },
     {
-     "name": "Contains information received from the Finnish Transport and Communications Agency’s nautical chart data base",
-     "fi": "Sisältää Liikenne- ja viestintävirasto Traficomin merikartta-aineistoa",
+     "name": "Contains nautical chart data from the Finnish Transport and Communications Agency Traficom, downloaded on 28 December 2026",
+     "fi": "Sisältää Liikenne- ja viestintävirasto Traficomin merikartta-aineistoa, joka on ladattu 28.12.2026",
      "note": {
-      "en": "Depths at sea and on charted lakes in Finland, which Polku reads live from Traficom’s service. The data isn’t for navigational purposes and isn’t an official nautical chart.",
-      "fi": "Syvyydet Suomen merialueilla ja kartoitetuilla järvillä. Polku hakee ne suoraan Traficomin palvelusta. Aineistoa ei ole tarkoitettu navigointiin, eikä se ole virallinen merikartta."
+      "en": "Traficom has granted Polku permission to use its depth data for water route planning. Polku uses the data to account for shallow water when calculating routes. Polku is not a substitute for an official nautical chart.",
+      "fi": "Traficom on antanut Polulle luvan hyödyntää syvyysaineistoaan vesireittien suunnittelussa. Polku hyödyntää aineistoa matalien kohtien huomioimiseen reitityksessä. Polku ei korvaa virallista merikarttaa."
      },
      "url": "https://www.traficom.fi/en/hydrography",
      "licence": "Hydrographic Data Licence"
