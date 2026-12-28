@@ -227,7 +227,14 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .trip-day .open-tag{position:static;display:flex;width:fit-content;margin:.7rem 0 0 auto} /* under the picture, whose corners all say something */
 .trip-words{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:.8rem 2.5rem;margin-top:1.4rem}.trip-words p{margin:0;color:var(--muted);font-size:1.06rem}
 /* Polku's map in places and for sports: a picture that opens it, its name and its words */
-.head.why{margin-bottom:0;align-items:start}.why>.story-words{margin:0}.why p+p{margin-top:.9rem}.why .byline{font-weight:700;color:var(--kuusi);font-size:1.2rem;margin:.75rem 0 0}.why .lede{max-width:34ch;margin:1.5rem 0 0}.trip>.head{align-items:start}
+.why .byline{display:flex;align-items:center;gap:.7rem;font-weight:700;color:var(--kuusi);font-size:1.2rem;margin:.75rem 0 0}
+.why .byline::before{content:"";width:2rem;height:.22rem;background:var(--lakka)}
+.why .story-words{margin-top:1.8rem;columns:2 26rem;column-gap:clamp(2rem,5vw,4rem)}
+.why .story-words p{max-width:none;break-inside:avoid}
+.why .story-words p+p{margin-top:1rem}
+.why .actions{margin-top:1.5rem;font-weight:700}
+@media(max-width:900px){.why{max-width:40rem}.why .story-words{columns:1}}
+.trip>.head{align-items:start}
 .map-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.8rem,3.2vw,2.8rem) clamp(1.2rem,2.4vw,2rem);margin:0;padding:0;list-style:none}
 .map-cards .shot{margin-bottom:1rem}.map-cards p{margin:.5rem 0 0;color:var(--muted)}.band-green .map-cards h3{color:var(--lakka)}.band-green .map-cards p{color:var(--on-green)}.band-green .shot{border-color:var(--green-edge)}
 .place{position:absolute;left:.5rem;bottom:.5rem;padding:.25rem .6rem;border-radius:.5rem;background:#01322ae6;color:var(--tuohi);font-weight:700;font-size:.85rem;pointer-events:none}
