@@ -271,7 +271,7 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .finger{fill:#ffffff8c;stroke:var(--kuusi);stroke-width:3}
 .bench-run:not([hidden]){display:flex;align-items:center;gap:.9rem;margin-top:.8rem}
 .bench-run .button{min-width:7.5rem;justify-content:center;background:transparent;color:var(--tuohi);cursor:pointer}.bench-run .button:hover{background:var(--kuusi-3)}
-.bench-run input{flex:1;min-height:2.75rem;accent-color:var(--lakka)}
+.bench-run input{flex:1;min-width:0;min-height:2.75rem;accent-color:var(--lakka)}
 .legend:not([hidden]){display:grid;gap:.35rem;margin:.4rem 0 0;padding:0;list-style:none}
 .legend-h{display:flex;justify-content:space-between;gap:1rem;margin:.9rem 0 0;color:var(--on-green-2);font-size:.85rem}
 .leg{display:grid;grid-template-columns:2.5rem 1fr auto;align-items:center;gap:.6rem;font-weight:700}.leg b{white-space:nowrap}

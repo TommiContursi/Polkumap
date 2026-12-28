@@ -75,9 +75,9 @@ examples:
       - "Jokaisesta ehdotuksesta näet, kuinka suuri osa reitistä on sinulle uutta. Liikuntahistoriasi pysyy omalla laitteellasi."
     guide: {page: "/oppaat/uusia-polkuja", label: "Tuo omat lenkkisi Polkuun"}
   - id: "reach"
-    heading: "Saavutettavuuskartta juoksuun ja pyöräilyyn"
+    heading: "Juoksu- ja pyöräilyreitit ajan mukaan"
     text:
-      - "Polun saavutettavuuskartalta näet, mille teille ja poluille ehdit omalla vauhdillasi. Valitse **Kuinka pitkälle pääsen?** ja aseta pyörälenkin kestoksi esimerkiksi tunti. Voit laskea ajan pelkälle menomatkalle tai meno- ja paluumatkalle yhteensä. Voit myös kertoa, mihin kellonaikaan sinun pitää olla takaisin."
+      - "Polun saavutettavuuskartta näyttää, mille teille ja poluille ehdit omalla vauhdillasi. Valitse **Kuinka pitkälle pääsen?** ja aseta pyörälenkin kestoksi esimerkiksi tunti. Voit laskea ajan pelkälle menomatkalle tai meno- ja paluumatkalle yhteensä. Voit myös kertoa, mihin kellonaikaan sinun pitää olla takaisin."
       - "Polku laskee omalla laitteellasi, kuinka kauan matka kestäisi alueen teitä ja polkuja pitkin. Laji, reittityyli, korkeuserot ja alusta vaikuttavat siihen, mitkä reitit kartalla korostuvat. Napauta kiinnostavaa polkua, niin saat reitin sinne."
     label: "Polkujuoksu, meno ja paluu yhteensä"
     note: "Vihreä merkki on lähtöpaikka Laajavuoressa Jyväskylässä. Keltaisella näkyvät tiet ja polut, joille ehdit juosta ja joilta ehdit takaisin valitussa ajassa. Arvio ei huomioi taukoja eikä tuulta. Lauttayhteydet jäävät pois reiteiltä."
