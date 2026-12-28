@@ -189,13 +189,18 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .pull.is-ready .pull-pic{cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .pull-run:not([hidden]){display:grid;grid-template-columns:1fr auto;gap:0 1rem;align-items:baseline;margin-top:.9rem;font-weight:700}
 .pull-run output{font:800 var(--step-1)/1 var(--face-display);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.pull-run input{grid-column:1/-1;width:100%;height:2.75rem;margin:0;background:none;appearance:none;-webkit-appearance:none;cursor:pointer}
-.pull-run input::-webkit-slider-runnable-track{height:.45rem;border-radius:1rem;background:var(--track,#c3cfc6)}
-.pull-run input::-moz-range-track{height:.45rem;border-radius:1rem;background:var(--track,#c3cfc6)}
+.pull-run input{grid-column:1/-1;width:100%;height:2.75rem;margin:0;cursor:pointer}
+/* Leave the native range control intact when the OS supplies the colours. */
+@media(forced-colors:none){
+.pull-run{--track:var(--kuusi-3)}
+.band-green .pull-run{--track:var(--on-green-2)}
+.pull-run input{border:0;background:none;appearance:none;-webkit-appearance:none}
+.pull-run input::-webkit-slider-runnable-track{height:.45rem;border-radius:1rem;background:var(--track)}
+.pull-run input::-moz-range-track{height:.45rem;border-radius:1rem;background:var(--track)}
 .pull-run input::-webkit-slider-thumb{-webkit-appearance:none;width:1.9rem;height:1.9rem;margin-top:-.725rem;border:.22rem solid var(--kuusi);border-radius:50%;background:var(--lakka);box-shadow:0 .2rem .5rem rgba(0,0,0,.3)}
 .pull-run input::-moz-range-thumb{box-sizing:border-box;width:1.9rem;height:1.9rem;border:.22rem solid var(--kuusi);border-radius:50%;background:var(--lakka);box-shadow:0 .2rem .5rem rgba(0,0,0,.3)}
+}
 .pull-stars .pull-pic::after{content:"";position:absolute;top:50%;left:50%;width:4rem;height:4rem;margin:-2rem;border:.16rem solid var(--lakka);border-radius:50%;pointer-events:none}
-.band-green .pull-run{--track:var(--green-edge)}
 .pull-leave .pull-pic{background:#fff;box-shadow:0 1.6rem 3rem -1.2rem rgba(0,0,0,.55)}
 .story{display:grid;gap:clamp(1.4rem,3vw,2.2rem)}.story .head{margin:0;align-items:start}
 .story-words{margin-top:1rem}

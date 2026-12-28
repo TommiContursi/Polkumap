@@ -35,7 +35,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Poju | `.poju` (the sprite), `.poju-scene` (a scene beside a picture) | Poju |
 | Field guide | `.device` (with `data-step` on the guide's parts), `.pin` on a `.shot` | Poju in a guide's corner, saying what the part in view is about; a pin makes him look at it and explain it |
 | Bench | `.bench` (`.seg`, `.pad` with `.pad-map` and `.r-new`, `.r-old`, `.r-web` over their `.halo`, `.finger`; `.bench-run`, `.legend` with each engine described in a `small`, `.bench-say`, `.bench-try` (the place's route in Polku), `.bench-note`) | a measured drag replayed over Polku's map, one line for each engine |
-| Pull | `.pull` (`.pull-pic`, `.pull-run` with its label, value and slider), `partials/pull.html` | frames of Polku's own map or of one of its views, moved by the slider or by a finger on the picture |
+| Pull | `.pull` (`.pull-pic`, `.pull-run` with its label, value and slider), `partials/pull.html` | frames of Polku's own map or of one of its views, moved by the slider or by a finger on the picture. The track uses `--kuusi-3` on light surfaces and `--on-green-2` on green. Forced colours keep the native slider. |
 | Strips | `.strips`, `.strip` with `.cells` | one recorded drag, a cell a move, lit where a line was drawn |
 | Stats | `.stats` | three measured figures, each with its range and a line on it |
 | Notes | `.lede`, `.note` | under a heading, sources |
