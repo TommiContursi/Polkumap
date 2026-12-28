@@ -74,6 +74,7 @@ before:
   heading: "And the way back?"
   lede: "A tailwind on the way out is often a headwind home. Press **Back to start** on the route’s card to see the wind for the whole trip. On a phone, it’s under **More**. Before you go, check **Alerts**, which also has the Finnish Meteorological Institute’s wind warnings, and tell someone your route and when you’ll be back."
 guides: ["/guides/route-weather", "/guides/offline-maps", "/guides/route-generator"]
+end: "Plan your next paddling trip"
 device:
   label: "Poju, your guide"
   name: "POJU · FIELD GUIDE"

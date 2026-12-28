@@ -74,6 +74,7 @@ before:
   heading: "Entä paluumatka?"
   lede: "Menomatkan myötätuuli on usein paluulla vastassa. Paina reitin kortista **Palaa lähtöön**, niin näet koko retken tuulen. Puhelimessa se on kohdassa **Lisää**. Katso ennen lähtöä vielä **Huomiot**, joissa näkyvät myös Ilmatieteen laitoksen tuulivaroitukset, ja kerro jollekulle reittisi ja paluuaikasi."
 guides: ["/oppaat/reitin-saa", "/oppaat/offline-kartta", "/oppaat/reittigeneraattori"]
+end: "Suunnittele seuraava melontaretkesi"
 device:
   label: "Poju, oppaasi"
   name: "POJU · KENTTÄOPAS"
