@@ -12,18 +12,22 @@ end: "Where will you ride today?"
 guides: ["/guides/route-generator", "/guides/plan-a-route", "/guides/offline-maps"]
 ---
 
-## What do the colours and arrows mean?
-Choose mountain biking as your sport and the trails take on the colour of their grade. Turquoise S0− is a very easy path, and the scale goes on to S6, the most technical there is. Zoom in and the grade is written beside the trail too. A white edge means nobody has graded that trail yet, so it could be anything.
+## What do the trail colours mean?
+Tap **Choose a sport** and select **MTB**. Zoom in until you can read the grade beside each coloured trail. Turquoise S0− is a very easy path, and the scale goes on to S6, the most technical there is. A white edge means nobody has graded that trail yet, so it could be anything.
 
 Tap a trail to see its whole elevation profile, its surface and width, how steep it is right where you tapped and how clearly it shows on the ground. The grades and other trail details come from OpenStreetMap. When something is missing, the same card takes you to where you can add it.
 
-## What’s it like to ride uphill?
+![Trail grades in Kauppi, Tampere, Finland.](trails.webp)
+
+## Which way is uphill?
 The S grade doesn’t tell you whether the same trail can be ridden uphill. Polku therefore estimates climbing difficulty as well, from ↑S0 to ↑S5. Under **Trail colours**, choose **Uphill** or **Both**, and arrows show which way the trail climbs.
 
 If someone has graded the climb in OpenStreetMap, Polku uses that grade. Otherwise it estimates the gradient along short sections of the trail. Loose ground and technical features can make two equally steep climbs quite different to ride.
 
-## How do I find flowing trails or a technical challenge?
-Pick two points and switch route styles. You’ll see the route change straight away, along with the distance and total ascent. Polku weighs up trail grades, surfaces and climbing as it picks a way between the points.
+![Arrows and climbing grades on Laajavuori in Jyväskylä, Finland.](uphill.webp)
+
+## Flowing singletrack or a rock garden?
+Tap **Draw route** and pick a start and finish on the map. Open **Route style** and switch between **Flowy trails** and **Technical** for the same two points. You’ll see the route change straight away, along with the distance and total ascent. Polku weighs up trail grades, surfaces and climbing as it picks a way between the points.
 
 - **Balanced** favours trails but avoids the most technical sections
 - **Flowy trails** adds more trails and still keeps most of them easy to ride
@@ -31,11 +35,13 @@ Pick two points and switch route styles. You’ll see the route change straight 
 - **Smooth & easy** avoids climbs, and main roads where it can
 - **Roads to the trail** gets you there on roads and cycle paths
 
+![Route styles and terrain preferences for mountain biking.](plan-style.webp "phone")
+
 You can set a style for the whole route or for a single stretch, so you can ride out on tarmac and switch to technical trails at the edge of the forest. **Fine-tune** lets you keep off faint trails and fallen trees, limit how technical the trails may be and decide whether the route may use a ferry.
 
 After heavy rain near the start in the past day, Polku tries to avoid trails prone to mud and slippery roots. It avoids roads marked private unless you allow them. Know exactly which trail you want? Choose **Trace** and draw along it with your finger.
 
-## Where can I find marked MTB trails?
+## Waymarked MTB routes and other layers
 Some of these are on from the start when mountain biking is your sport. The rest are in **Layers**. Each link opens the map with that layer already on.
 
 - **Trail details** shows narrow, faint, overgrown and wet trails, as well as fallen trees, fords, fences and gates. On from the start.
@@ -49,4 +55,10 @@ Some of these are on from the start when mountain biking is your sport. The rest
 You can change the base map to suit the terrain. Many countries have their own official topographic map in Polku, which often shows rock, bogs and cliffs in more detail. Clearings and bare rock stand out on the aerial photos, and the 3D map is the easiest way to see how the hillsides fall.
 
 ## Can I change my route offline?
-Save the area round your route for offline use before you leave, and the trails and the terrain are on your phone without a signal. The routing data is saved with them, so you can work out a new route in the forest if you decide to head home early. You can also send the route to your watch or bike computer. For Garmin, Suunto and Wahoo the turns go with it.
+A fallen tree can send you quite a way off your planned route. Open the finished ride and tap **Offline**. Choose how much of the map to save on either side of the route. Polku shows the download size before you start.
+
+![Choosing how much of the map to save on either side of a ride.](off-save.webp "phone")
+
+Tap **Preview offline** and check whether a possible detour fits inside the area. The download includes routing data, so you can plan a new way back anywhere inside it without a signal.
+
+To follow the ride on a watch or bike computer, tap **Watch** and choose your device. Turn directions are included for Garmin, Suunto and Wahoo.

@@ -443,16 +443,5 @@
         for (const panel of group.querySelectorAll('[data-panel]')) panel.hidden = panel.id !== choice.getAttribute('aria-controls');
       });
     }
-    for (const next of doc.querySelectorAll('[data-next]')) {
-      next.hidden = false;
-      next.addEventListener('click', () => {
-        const current = next.closest('details'), target = current.nextElementSibling;
-        current.open = false;
-        target.open = true;
-        target.querySelector('summary').focus({ preventScroll: true });
-        if (root.matchMedia('(max-width:47em)').matches) target.scrollIntoView({ block: 'start' });
-        else target.parentElement.scrollIntoView({ block: 'nearest' });
-      });
-    }
   }
 })(typeof globalThis !== 'undefined' ? globalThis : this);

@@ -16,20 +16,19 @@
   <div class="shell">
     <p class="eyeline">{{ if $fi }}Esimerkki · Maastopyöräily{{ else }}Example · Mountain biking{{ end }}</p>
     <h2 id="steps-h">{{ if $fi }}Tehdään lenkki Tampereella{{ else }}Plan a ride in Tampere{{ end }}</h2>
+    <a class="field-link" href="{{ partial "map-link.html" (dict "page" .) }}">{{ if $fi }}Avaa Tampere kartalla{{ else }}Open Tampere on the map{{ end }} ↗</a>
     <div class="walk">
       {{- range $i, $step := .Params.steps.items }}
-      <details class="fold" name="lesson" {{ if not $i }}open{{ end }}>
-        <summary><b>{{ add $i 1 }}</b>{{ $step.name }}</summary>
-        <div class="walk-text"><p>{{ $step.line | markdownify }}</p>
+      <section class="lesson" id="step-{{ add $i 1 }}">
+        <div class="walk-text">
+          <h3><b>{{ add $i 1 }}</b>{{ $step.name }}</h3>
+          <p>{{ $step.line | markdownify }}</p>
           {{ with $step.items }}<ul>{{ range . }}<li>{{ partial "facts.html" (dict "s" .) | markdownify }}</li>{{ end }}</ul>{{ end }}
-          {{ if eq $i 3 }}<a class="button button-lakka" href="{{ partial "map-link.html" (dict "page" $) }}">{{ if $fi }}Avaa Tampere kartalla{{ else }}Open Tampere on the map{{ end }} ↗</a>
-          {{ end }}
         </div>
         <div class="walk-photo">
           {{ partial "shot.html" (dict "page" $ "src" $step.shot "alt" $step.alt "sizes" "19rem" "widths" (slice 480 600)) }}
         </div>
-        {{ if lt $i 3 }}<button class="field-link" type="button" data-next hidden>{{ if $fi }}Seuraava vaihe{{ else }}Next step{{ end }} →</button>{{ end }}
-      </details>
+      </section>
       {{- end }}
     </div>
     <div class="field-credit">{{ partial "map-credit.html" . }}</div>
@@ -45,17 +44,26 @@
   </div>
   {{ partial "grades.html" . }}
 </section>
-<div class="band-paper ride-edit">
-  <div class="shell chapter pair">
-    <div><p class="eyeline">{{ if $fi }}Reitin muokkaaminen{{ else }}Editing the ride{{ end }}</p>
-    <h2>{{ if $fi }}Entä jos ajaisikin rantaa pitkin?{{ else }}What if you took the lakeside trail?{{ end }}</h2></div>
-    <div>{{ if $fi }}
-      <p>Tartu kartalla A-kirjaimeen ja vedä se rantapolulle. Näet jo vetäessäsi, mistä ajaisit ja paljonko matkaa kertyisi. Voit myös napauttaa polkua ja valita <strong>A tätä kautta</strong>. B ja C säilyvät ennallaan.</p>
-      <p>Kun olet tyytyväinen, valitse <strong>Käytä A</strong>. Nyt voit tarkistaa reitin sään, tallentaa kartan offline-käyttöön ja siirtää reitin kelloon.</p>
-    {{ else }}
-      <p>Drag the letter A onto the lakeside trail. The route and distance update as you drag. You can also tap the trail and choose <strong>A through here</strong>. B and C stay as they were.</p>
-      <p>Once you’re happy, tap <strong>Use A</strong>. You can now check the forecast, save an offline map and send the ride to your watch.</p>
-    {{ end }}</div>
+<section class="band-paper ride-edit" aria-labelledby="edit-h">
+  <div class="shell chapter">
+    <h2 id="edit-h">{{ if $fi }}Entä jos ajaisikin rantaa pitkin?{{ else }}What if you took the lakeside trail?{{ end }}</h2>
+    <div class="pair">
+      <div id="step-5">
+        <h3><b>5</b>{{ if $fi }}Vedä reitti rantaan{{ else }}Drag the route to the lake{{ end }}</h3>
+        {{ if $fi }}<p>Tartu kartalla A-kirjaimeen ja vedä se rantapolulle. Näet jo vetäessäsi, mistä ajaisit ja paljonko matkaa kertyisi. Voit myös napauttaa polkua ja valita <strong>A tätä kautta</strong>.</p>
+        <p>Jos alkuperäinen olikin parempi, <strong>Kumoa</strong> peruu muutoksen kerrallaan. B ja C säilyvät ennallaan.</p>
+        {{ else }}<p>Drag the letter A onto the lakeside trail. The route and distance update as you drag. You can also tap the trail and choose <strong>A through here</strong>.</p>
+        <p>Preferred the original? Tap <strong>Undo</strong> to go back one change at a time. B and C stay as they were.</p>{{ end }}
+      </div>
+      <div id="step-6">
+        <h3><b>6</b>{{ if $fi }}Ota lenkki talteen{{ else }}Save your ride{{ end }}</h3>
+        {{ if $fi }}<p>Napauta <strong>Käytä A</strong>. Tarkista reitin sää ja huomiot. Jos haluat vielä verrata lenkkejä, pääset takaisin kohdasta <strong>Ehdotukset</strong>.</p>
+        <p><strong>Tallenna</strong> jättää reitin omalle laitteellesi. Valitse <strong>Offline</strong>, jos haluat kartankin mukaan, tai <strong>Kelloon</strong>, jos seuraat reittiä kellolla tai pyörätietokoneella.</p>
+        {{ else }}<p>Tap <strong>Use A</strong> and check the forecast and alerts. Tap <strong>Suggestions</strong> to go back and compare the rides again.</p>
+        <p>Tap <strong>Save</strong> to keep the route on this device. Choose <strong>Offline</strong> to take the map with you or <strong>Watch</strong> to send the ride to a watch or bike computer.</p>{{ end }}
+      </div>
+    </div>
   </div>
-</div>
+</section>
 {{ partial "field-notes.html" . }}
+{{ partial "field-end.html" . }}

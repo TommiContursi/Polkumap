@@ -12,18 +12,22 @@ end: "Mistä tänään ajetaan?"
 guides: ["/oppaat/reittigeneraattori", "/oppaat/reitin-suunnittelu", "/oppaat/offline-kartta"]
 ---
 
-## Mitä polkujen värit ja nuolet tarkoittavat?
-Kun valitset lajiksi maastopyöräilyn, polut värittyvät vaikeusluokan mukaan. Turkoosi S0− on hyvin helppo polku, ja siitä asteikko jatkuu teknisimpiin S6-polkuihin asti. Lähempää katsottuna luokka lukee myös polun vieressä. Valkoinen reuna kertoo, ettei kukaan ole vielä luokitellut polkua, joten sen kohdalla ei kannata olettaa mitään.
+## Mitä polkujen värit tarkoittavat?
+Avaa **Valitse laji** ja valitse **MTB**. Lähennä karttaa, kunnes näet polkujen vieressä myös niiden vaikeusluokat. Turkoosi S0− on hyvin helppo polku, ja siitä asteikko jatkuu teknisimpiin S6-polkuihin asti. Valkoinen reuna kertoo, että vaikeusluokka puuttuu. Valkoreunainen polku voi siis olla ihan mitä tahansa.
 
 Napauta polkua, niin näet koko polun korkeusprofiilin, pinnan ja leveyden sekä sen, miten jyrkkä se on juuri siinä kohdassa ja kuinka hyvin polku erottuu maastosta. Vaikeusluokat ja muut polkujen tiedot tulevat OpenStreetMapista. Jos jokin tieto puuttuu, kortista pääsee myös lisäämään sen.
 
-## Entä jos ajat saman polun ylämäkeen?
+![Kaupin eritasoisia maastopyöräpolkuja Tampereella.](trails.webp)
+
+## Kumpaan suuntaan mäki nousee?
 S-luokasta ei vielä näe, onko samaa polkua mahdollista ajaa ylämäkeen. Siksi Polku arvioi poluille myös nousun vaikeuden asteikolla ↑S0–↑S5. Valitse **Polkujen värit** -kohdasta **Nousu** tai **Molemmat**, niin nuolet näyttävät, kumpaan suuntaan polku nousee.
 
 Jos nousun vaikeus on merkitty OpenStreetMapiin, Polku näyttää sen. Muuten se arvioi nousua lyhyissä pätkissä korkeusmallin perusteella. Samalla jyrkkyydellä irtosora tai tekninen polku voi nostaa vaikeusluokkaa.
 
-## Miten löydän sujuvat polut tai kunnon kivikot?
-Napauta kartalta kahta paikkaa ja vaihda reittityyliä. Näet heti, mitä kautta ajaisit ja paljonko matka ja nousumetrit muuttuisivat. Polku ottaa huomioon myös polkujen pinnan ja vaikeusluokan.
+![Nousun vaikeus ja ajosuunta Laajavuoren poluilla Jyväskylässä.](uphill.webp)
+
+## Sujuvaa polkua vai kunnon kivikkoa?
+Valitse **Piirrä reitti** ja napauta kartalta lähtöpaikkaa ja määränpäätä. Avaa **Reittityyli** ja kokeile vuorotellen, mitä **Sujuvat polut** ja **Tekninen** ehdottavat samalle välille. Näet heti, mitä kautta ajaisit ja paljonko matka ja nousumetrit muuttuisivat. Polku ottaa huomioon myös polkujen pinnan ja vaikeusluokan.
 
 - **Tasapainoinen** suosii polkuja ja välttää teknisimpiä osuuksia
 - **Sujuvat polut** lisää polkuja ja pitää ne edelleen helppoina ajaa
@@ -31,11 +35,13 @@ Napauta kartalta kahta paikkaa ja vaihda reittityyliä. Näet heti, mitä kautta
 - **Helppo** välttää nousuja ja mahdollisuuksien mukaan pääteitä
 - **Teitä polulle** ohjaa siirtymät teille ja pyöräteille
 
+![Reittityyli ja maaston valinnat maastopyöräilyssä.](plan-style.webp "phone")
+
 Tyylin voi valita koko reitille tai vain yhdelle osuudelle. Voit siis ajaa siirtymän asfalttia pitkin ja vaihtaa teknisille poluille vasta metsän reunassa. **Hienosäädä**-kohdassa voit vielä välttää huonosti erottuvia polkuja ja kartalle merkittyjä kaatuneita puita, rajata polkujen vaikeutta ja päättää, saako reitti käyttää lauttaa.
 
 Jos lähtöpaikalla on satanut reilusti viimeisen vuorokauden aikana, Polku pyrkii kiertämään helposti mutaantuvat polut ja liukkaat juurakot. Yksityisiksi merkityt tiet voit sallia erikseen. Jos tiedät jo tarkalleen, mitä polkuja haluat ajaa, valitse **Jäljitä** ja piirrä reitti sormella.
 
-## Mistä löydän merkityt maastopyöräreitit?
+## Merkityt MTB-reitit ja muut karttatasot
 Osa tasoista on valmiiksi päällä, kun lajina on maastopyöräily. Loput löytyvät kohdasta **Tasot**. Linkit avaavat kartan niin, että taso on jo päällä.
 
 - **Polkujen tiedot** näyttää kapeat, huonosti erottuvat, umpeen kasvaneet ja märät polut sekä kaatuneet puut, kahluupaikat, aidat ja portit. Päällä valmiiksi.
@@ -48,5 +54,11 @@ Osa tasoista on valmiiksi päällä, kun lajina on maastopyöräily. Loput löyt
 
 Pohjakartan voi vaihtaa maaston mukaan. Suomessa Maanmittauslaitoksen maastokartta näyttää suot, kalliot ja jyrkänteet, ja ilmakuvasta erottuvat hakkuuaukeat ja avokalliot. Kolmiulotteisella kartalla taas hahmottaa parhaiten, mihin suuntaan rinteet laskevat.
 
-## Voinko muuttaa reittiä ilman verkkoa?
-Tallenna reitin ympäristö offline-kartaksi ennen lähtöä, niin polut ja maasto näkyvät puhelimessa ilman verkkoakin. Samalla tallentuvat reititystiedot, joten voit laskea metsässä uuden reitin, jos päätät kääntyä aikaisemmin kotiin. Reitin saa myös kelloon tai pyörätietokoneeseen, ja Garminiin, Suuntoon ja Wahooseen lähtevät mukaan käännökset.
+## Miten saan kartan mukaan metsään?
+Jos polun poikki on kaatunut puu, kiertotie saattaa viedä yllättävän kauas alkuperäiseltä reitiltä. Avaa valmis reitti ja paina **Offline**. Valitse, kuinka leveältä alueelta haluat tallentaa kartan reitin molemmin puolin. Näet latauksen koon ennen kuin aloitat.
+
+![Reitin ympäriltä tallennettavan alueen leveyden valinta.](off-save.webp "phone")
+
+Valitse **Kokeile ilman verkkoa** ja katso, mahtuuko mahdollinen kiertotie mukaan. Reititystiedot tallentuvat kartan mukana, joten voit laskea ladatulla alueella uuden reitin myös metsässä ilman puhelinverkkoa.
+
+Jos seuraat reittiä mieluummin kellolla tai pyörätietokoneella, valitse **Kelloon** ja oma laitteesi. Garminiin, Suuntoon ja Wahooseen saat mukaan myös käännökset.
