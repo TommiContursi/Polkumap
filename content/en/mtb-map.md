@@ -4,7 +4,7 @@ description: "Plan a mountain bike ride for free. Check MTB trail grades and uph
 translationKey: "sport-mtb"
 layout: "sport"
 open: "/?sport=mtb"
-kind: "Mountain biking"
+kind: "Mountain bike trail map & route planner"
 field: true
 h1: "Could you ride up that hill?"
 lede: "It might be the best descent of the whole ride. Coming back, you could be pushing by the first bend. Polku’s mountain bike map shows trail difficulty and the grade of the climb separately."
@@ -19,8 +19,18 @@ Tap a trail to see its whole elevation profile, its surface and width, how steep
 
 ![Trail grades in Kauppi, Tampere, Finland.](trails.webp)
 
+## What do MTB trail grades S0, S1, S2 and S3 mean?
+Imagine following a flat trail along a lake. A few roots stick out at first. Round the bend there are rocks as far as you can see. The colour on the map can change several times while the elevation barely changes at all. The S grade tells you how much bike handling skill a section calls for.
+
+- **S0** usually means a firm surface, gentle bends and few obstacles.
+- **S1** might have small roots, stones or loose gravel.
+- **S2** can have rocks and roots big enough to make you pick a line through them.
+- **S3** can mean sustained rock gardens, high steps and tight, steep turns. S4 to S6 are more demanding still.
+
+A long S0 climb can empty your legs. A short S3 section might mean getting off for a few steps. Check how much of the ride is at that grade and where it comes up. [See how OpenStreetMap contributors grade trails](https://wiki.openstreetmap.org/wiki/Key:mtb:scale).
+
 ## Which way is uphill?
-The S grade doesn’t tell you whether the same trail can be ridden uphill. Polku therefore estimates climbing difficulty as well, from ↑S0 to ↑S5. Under **Trail colours**, choose **Uphill** or **Both**, and arrows show which way the trail climbs.
+The S grade doesn’t tell you whether the same trail can be ridden uphill. Uphill grades run from ↑S0 to ↑S5. The higher the number beside the arrow, the harder it is to ride up. Under **Trail colours**, choose **Uphill** or **Both**, and arrows show which way the trail climbs.
 
 If someone has graded the climb in OpenStreetMap, Polku uses that grade. Otherwise it estimates the gradient along short sections of the trail. Loose ground and technical features can make two equally steep climbs quite different to ride.
 

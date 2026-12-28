@@ -72,7 +72,7 @@ steps:
         - "**Watch** sends the route to your watch as well, for when the phone is in a dry bag"
 before:
   heading: "And the way back?"
-  lede: "Stopping for lunch on the island? Add the break to your route and check the wind and waves when you expect to make the return crossing. On a phone, **Back to start** is under **More**. Check **Alerts** before you leave and tell someone where you’re going and when you expect to be back."
+  lede: "On a phone, **Back to start** is under **More**. Check **Alerts** before you leave and tell someone where you’re going and when you expect to be back."
 guides: ["/guides/route-weather", "/guides/offline-maps", "/guides/route-generator"]
 end: "Plan your next paddling trip"
 device:
@@ -140,3 +140,18 @@ device:
         - ["Back by", "agree"]
         - ["Warnings", "check"]
 ---
+
+## Where does the route cross the fairway?
+The paddle from Kaivopuisto to Suomenlinna in Helsinki is just {paddle_km} km. Polku estimates {paddle_min} minutes on the water. Only {paddle_fairway_km} km from the start, the route crosses the Särkkä fairway. That’s quite a bit to check on such a short trip.
+
+Open **Alerts** and tap the crossing. Zoom in until you can see where the fairway comes from and where it goes. Ship symbols use AIS position reports broadcast by vessels. Some boats don’t transmit them and positions can be out of date. Check the traffic on the water.
+
+## How do I read the wind forecast for my paddle?
+The weather card shows wind of {paddle_wind_ms} m/s with gusts of {paddle_gusts_ms} m/s. A gust is a brief increase in wind speed. Look a little further down for the figure that puts the forecast in context. On the way out you’d be **paddling into the wind for {paddle_headwind_pct}% of the route**.
+
+Change the departure time and check the same crossing again. Look at the waves too. An island can shelter the launch site while the wind has a long stretch of open water to build waves on the far side. [How Polku estimates waves on lakes and at sea](/en/paddling-map/#manual).
+
+## What if I stop on the island?
+Tap the waypoint where you land and add a break. If you’re going for a walk, change sport on the same card. Switch back to paddling when you reach the kayak again. The forecast for the return crossing now accounts for the time you spent ashore.
+
+An [offline map](/en/guides/offline-maps/) lets you change your route if plans change. Updated forecasts and vessel positions need a connection.

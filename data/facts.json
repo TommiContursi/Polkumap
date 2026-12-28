@@ -1,5 +1,12 @@
 {
  "_note": "Every number a page shows comes from here, with where it was counted, so anyone can count it again. A page names a fact as {key}; tools/check.mjs fails a page that shows any other number.",
+ "road_a": {"value": 391, "counted": "2026-12-28", "source": "road-loops.webp in assets/_p/shots/ and fi/, A ascent in metres"},
+ "road_b": {"value": 346, "counted": "2026-12-28", "source": "road-loops.webp in assets/_p/shots/ and fi/, B ascent in metres"},
+ "road_c": {"value": 905, "counted": "2026-12-28", "source": "road-loops.webp in assets/_p/shots/ and fi/, C ascent in metres"},
+ "road_km": {"value": 60, "counted": "2026-12-28", "source": "road-loops.webp in assets/_p/shots/ and fi/, target distance in km"},
+ "gravel_km": {"value": 38, "counted": "2026-12-28", "source": "gravel-surface.webp in assets/_p/shots/ and fi/, total distance in km"},
+ "gravel_asphalt": {"value": 25.7, "counted": "2026-12-28", "source": "gravel-surface.webp in assets/_p/shots/ and fi/, asphalt in km"},
+ "gravel_compact": {"value": 1.17, "counted": "2026-12-28", "source": "gravel-surface.webp in assets/_p/shots/ and fi/, compacted in km"},
  "mtb_demo_km": {"value": 25, "counted": "2026-12-27", "source": "Tampere MTB example, requested distance in loops-choices.webp and loops-three.webp"},
  "mtb_s3_a": {"value": 23, "counted": "2026-12-27", "source": "Tampere MTB example, loops-compare.webp in both languages, Hardest trail, route A, metres graded S3"},
  "mtb_s3_b": {"value": 93, "counted": "2026-12-27", "source": "Tampere MTB example, loops-compare.webp in both languages, Hardest trail, route B, metres graded S3"},

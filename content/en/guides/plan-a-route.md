@@ -4,8 +4,8 @@ description: "Plan a route on the map, compare alternatives and drag one section
 translationKey: "guide-plan"
 layout: "guide"
 open: "/?sport=mtb#12.2/60.305/24.52"
-kind: "Guide"
-h1: "Plan a route on the map"
+kind: "Route planner"
+h1: "Plot a route and try a detour"
 short: "Choose a sport, compare routes and drag a section onto a trail you’d like to try."
 lede: "Pick the same start and finish for a mountain bike and a road bike. You might get two completely different rides. To change just one section, drag it onto another road or trail."
 hero:
@@ -80,13 +80,28 @@ guides: ["/guides/route-generator", "/guides/route-weather", "/guides/offline-ma
 end: "Plan your first route"
 ---
 
+## How do I read an elevation profile?
+Find the last climb before the finish. Slide your finger back from the right edge of the chart to the last big rise. A marker shows you the road on the map. Switch the colouring to surface to check whether you’d be climbing on tarmac or gravel.
+
+Drag the route around the hill and compare the times. You might cover more ground and still arrive earlier. Tap **Undo** if the detour isn’t worth it. [Compare three road rides of almost the same length](/en/road-cycling/#manual).
+
 ## Why does changing sports change my route?
 Say you could reach the far end of a lake by singletrack, a gravel road or a longer stretch of tarmac. The singletrack might be the highlight of a mountain bike ride. On a road bike you’d probably be happy to go a little further for the tarmac.
 
 Polku compares the options section by section. As well as your sport and route style, it considers the surface, width, gradient, trail difficulty and traffic. Even a change of route style can send you round the other side of the lake.
+
+## Can I cycle to the trailhead and carry on on foot?
+Yes. Plot the ride first and tap the point where you’ll leave your bike. Switch to walking on that point’s card and continue to your destination. The arrival time now accounts for the ride and the walk at their different speeds.
+
+On the same card you can add a lunch stop, an overnight stay or a note. If you note where to pick up a hut key, remember that the note travels with a GPX file. A shared route link leaves notes out.
 
 ## Why does the route follow your finger?
 When you plan somewhere, your device downloads that area’s routing data and works the route out itself. That’s why the line keeps up as you drag it, without asking a server about every change. Until the data has arrived, Polku’s own server works the route out. You can also save the routing data in advance and plan new routes without a signal. [Read how the routing got so fast](/en/routing/).
 
 ## How does Polku know how long it takes?
 The time is worked out stretch by stretch from the gradient, the surface, the difficulty and your own speed. Wind and snow count too. Once you’ve added your Strava or Garmin history, a finished route also has **Your own times**, which compares Polku’s estimate with how fast you’ve really been on the same trails.
+
+## Can I get the original route back?
+If you’re just trying a detour, tap **Undo**. If you’ve edited a saved route, you can go back to the original or choose from up to five earlier versions.
+
+Only know where you’re starting? [Ask the route generator for suggestions](/en/guides/route-generator/).

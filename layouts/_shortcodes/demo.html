@@ -1,0 +1,5 @@
+{{- $name := .Get 0 -}}
+{{- range where hugo.Data.features.firsts "pull" $name }}
+  {{- $text := index . site.Language.Lang -}}
+  {{ partial "pull.html" (dict "page" $.Page "name" $name "manual" true "label" $text.label "alt" $text.alt) }}
+{{- else }}{{ errorf "Unknown demo %s" $name }}{{ end -}}

@@ -4,8 +4,8 @@ description: "Katso sade, tuuli ja lämpötila jokaisessa reitin kohdassa silloi
 translationKey: "guide-weather"
 layout: "guide"
 open: "/?v=1&r=gklvJoigpCix%40qpBnFm%7CB&m=aa&a=mtb"
-kind: "Opas"
-h1: "Reitin sää ja paras lähtöaika"
+kind: "Reitin sää"
+h1: "Mihin aikaan kannattaa lähteä?"
 short: "Katso, ehditkö sateen alta pois, jos lähdet tuntia aikaisemmin."
 lede: "Mökille on luvattu iltapäiväksi sadetta. Entä jos olet siihen aikaan jo järven toisella puolella? Polku näyttää reitin sääennusteen sen mukaan, missä olet milloinkin. Kokeile siirtää lähtöä tai kiertää järvi toiseen suuntaan."
 hero:
@@ -54,13 +54,27 @@ guides: ["/oppaat/reitin-suunnittelu", "/oppaat/offline-kartta", "/oppaat/melont
 end: "Katso, milloin kannattaa lähteä"
 ---
 
+## Mitä tapahtuu, jos lähdenkin tuntia myöhemmin?
+Kokeile siirtää tämän Kolin maastopyörälenkin lähtöä. Seuraa yhtä mäkeä ja katso, mitä sen yläpuolella tapahtuu. Sade voi osua juuri nousuun, siirtyä alamäkeen tai ehtiä ohi ennen kuin saavut paikalle.
+
+{{< demo "leave" >}}
+
+Kolin esimerkin sää on kuvitteellinen. Kun avaat oman reittisi kartalla, näet senhetkisen ennusteen. Jos olet sopinut tapaamisen perillä, valitse **Perillä viimeistään** ja anna kellonaika. Jos taas lähtö joustaa, kokeile **Milloin lähteä** ja valitse **Poutaa**.
+
 ## Miksi saapumisaika muuttuu, kun siirrän lähtöä?
 Ajat samaa tietä samaan suuntaan, mutta aamun myötätuuli onkin iltapäivällä vastainen. Polku arvioi ensin, milloin olet missäkin kohdassa, ja hakee ennusteen juuri siihen paikkaan ja hetkeen.
 
 Kun tuulen suunta ja voimakkuus ovat tiedossa, Polku päivittää matka-arvion. Jos oletkin mäen päällä arvioitua myöhemmin, Polku tarkistaa myös ennusteen uudelle ajalle.
 
+Jos pidät yleensä matkalla kahvitauon, senkin vaikutuksen voi nähdä. Kun [tuot aiemmat lenkkisi](/fi/oppaat/uusia-polkuja/), Polku arvioi saapumisajan myös tavanomaisten taukojesi kanssa. Se tunnistaa, mihin aikaan yleensä lähdet ja ehdottaa muuta aikaa, jos keli olisi silloin selvästi parempi.
+
 ## Kuinka pitkälle eteenpäin ennuste näkyy?
 Ennuste ulottuu {forecast_days} päivän päähän. Lähipäivien ennuste on tietysti varmempi kuin viikon päähän ulottuva, joten pitkän reissun lähtöaika kannattaa tarkistaa vielä edellisenä iltana. Auringonlaskun ja pimeän Polku laskee mille tahansa päivälle.
 
-## Mistä Polku varoittaa?
-Avaa **Huomiot**, niin näet, mihin kohtaan reittiä osuu esimerkiksi ukkosta, kovia puuskia tai pimeää. Niissä maissa, joissa viralliset säävaroitukset ovat käytössä, Polku vertaa sekä varoitusaluetta että varoituksen voimassaoloaikaa reittiisi. Offline-kartalle tallentuu senhetkinen ennuste ja tieto siitä, milloin se haettiin.
+## Toimiiko reitin sää ulkomailla?
+Kyllä. Sääkartta toimii ympäri maailmaa. Suomessa, Ruotsissa, Norjassa, Tanskassa ja Baltiassa Polku käyttää Ilmatieteen laitoksen alueellista ennustetta. Muualla sekä alueellisen ennusteen puuttuessa tiedot tulevat Open-Meteosta.
+
+## Mitkä säävaroitukset näkyvät reitillä?
+Avaa **Huomiot**. Näet reitiltä esimerkiksi kohdat, joissa saatat osua ukkoseen, koviin puuskiin tai pimeään. Lisäksi Polku tarkistaa viralliset säävaroitukset {warning_countries} maassa. Mukana ovat Suomi, Ruotsi, Norja, Saksa, Itävalta, Ranska, Irlanti, Yhdysvallat ja Kanada.
+
+Jos varoitusalue alkaa järven toiselta rannalta, olennaista on, onko varoitus voimassa vielä silloin, kun pääset sinne. Polku vertaa sekä aluetta että voimassaoloaikaa reittiisi. [Offline-kartassa](/fi/oppaat/offline-kartta/) näkyy tallennushetken ennuste ja sen hakuaika. Uusi ennuste tarvitsee yhteyden.

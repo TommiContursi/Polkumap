@@ -51,6 +51,11 @@ Jos tiedät jo ennen lähtöä, että haluat käydä vaikkapa uimassa, valitse *
 
 Voit myös valita kompassista suunnan tai pyöräillessä **Ensin vastatuuleen**. Jos tarkoitus on ajaa vaikka seuraavalle juna-asemalle ja palata junalla, vaihda **Lenkki** valintaan **Yhteen suuntaan**.
 
+## Milloin valitsen ajan, milloin matkan?
+Jos tiedät, että ehdit ajaa ennen töitä tunnin, valitse **Aika**. Tunnissa pääset metsätietä paljon kauemmas kuin kivikkoista polkua. Kokeile vaihtaa pelkkää reittityyliä ja katso, miten ehdotusten pituudet muuttuvat.
+
+Jos tavoitteena on tietty kilometrimäärä, valitse **Matka**. Vertaa silloin myös ajoaikoja. Sama matka voi viedä yllättävän eri ajan sen mukaan, paljonko lenkillä on nousua ja millaisia polkuja pitkin ajat.
+
 ## Miten Polku valitsee kolme parasta lenkkiä?
 Kun pyydät lenkkiä maalla, Polku voi kokeilla laitteellasi satoja tai tuhansia tapoja yhdistää lähiseudun teitä ja polkuja. Ensin se karsii liian pitkät ja lyhyet lenkit sekä turhat käynnit umpikujissa.
 
@@ -61,7 +66,9 @@ Kaikki tapahtuu yleensä omassa laitteessasi. Jos se ei onnistu, laskennan hoita
 ## Mitä jos sopivaa lenkkiä ei löydy?
 Joskus lähtöpaikan ympärillä on liian vähän teitä tai välissä on järvi. Silloin Polku antaa sen lenkin, joka on lähimpänä pyyntöäsi, ja sanoo sen suoraan. Kokeile silloin siirtää lähtöä, vaihtaa suuntaa tai antaa vähän enemmän matkaa.
 
-## Entä jos tiedän vain, paljonko minulla on aikaa?
-Vaihda **Matka** valintaan **Aika** ja kerro, kauanko haluat olla lenkillä. Jos taas mietit, ehtisitkö käydä tietyllä järvellä ja takaisin, avaa **Kuinka pitkälle pääsen?**. Kartalle syttyvät ne tiet ja polut, joille ehdit arvion mukaan, kun paluumatkakin lasketaan mukaan. Napauta niistä yhtä, niin saat sinne reitin, tai pyydä lenkkiä sen paikan kautta.
+## Ehdinkö tiettyyn paikkaan ja takaisin?
+Avaa **Kuinka pitkälle pääsen?** ja anna käytettävissä oleva aika. Kartalle syttyvät ne tiet ja polut, joille ehdit arvion mukaan, kun paluumatkakin lasketaan mukaan. Napauta yhtä niistä ja pyydä lenkkiä sen kautta. Arvio koskee maalla liikkumista. Tuuli, lautat ja tauot jäävät siitä pois.
 
 ![Kahden tunnin polkujuoksulenkille sopivat polut, kun aikaa pitää jäädä paluuseenkin.](reach.webp)
+
+[Kokeile Laajavuoren polkuja eri juoksuajoilla](/fi/polkujuoksu/#manual) tai [etsi reittiä, jolla on mahdollisimman paljon sinulle uusia polkuja](/fi/oppaat/uusia-polkuja/).

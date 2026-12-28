@@ -72,7 +72,7 @@ steps:
         - "**Kelloon** vie reitin myös kelloon, jos puhelin on kuivapussissa"
 before:
   heading: "Miltä kotimatka näyttää?"
-  lede: "Jos jäät saareen syömään, lisää tauko reitille. Tarkista sen jälkeen, mihin aikaan ylität selän paluumatkalla ja millaista aallokkoa silloin on luvassa. Puhelimessa **Palaa lähtöön** löytyy valikosta **Lisää**. Tarkista **Huomiot** vielä ennen lähtöä ja kerro jollekulle reittisi ja paluuaikasi."
+  lede: "Puhelimessa **Palaa lähtöön** löytyy valikosta **Lisää**. Tarkista **Huomiot** vielä ennen lähtöä ja kerro jollekulle reittisi ja paluuaikasi."
 guides: ["/oppaat/reitin-saa", "/oppaat/offline-kartta", "/oppaat/reittigeneraattori"]
 end: "Suunnittele seuraava melontaretkesi"
 device:
@@ -140,3 +140,18 @@ device:
         - ["Paluuaika", "sovi"]
         - ["Varoitukset", "tarkista"]
 ---
+
+## Mihin kohtaan melontareittiä väylä osuu?
+Kuvien retki Helsingin Kaivopuistosta Suomenlinnaan on vain {paddle_km} km. Polku arvioi melonta-ajaksi {paddle_min} minuuttia. Jo {paddle_fairway_km} kilometrin kohdalla reitti ylittää Särkän väylän. Matkan pituudesta ei olisi arvannut, miten paljon näin lyhyeltä väliltä löytyy tarkistettavaa.
+
+Avaa **Huomiot** ja napauta ylitystä. Lähennä karttaa, kunnes näet, mistä väylä tulee ja mihin se jatkuu. Kartan laivasymbolit perustuvat alusten lähettämiin AIS-tietoihin. Kaikki veneet eivät lähetä niitä, ja viimeisin sijainti voi olla vanha. Tarkista liikenne paikan päällä.
+
+## Mitä tuulilukemat tarkoittavat melojalle?
+Kuvan sääkortissa tuulen nopeus on {paddle_wind_ms} m/s ja puuskissa {paddle_gusts_ms} m/s. Puuska on lyhyt hetki, jolloin tuuli voimistuu. Melontasuunnan kannalta oleellisin luku löytyy vähän alempaa. Menomatkasta peräti **{paddle_headwind_pct} % on vastatuulta**.
+
+Vaihda lähtöaikaa ja katso sama kohta uudelleen. Tarkista tuulen lisäksi aallokko. Saari voi suojata lähtörantaa, vaikka heti sen takana tuuli on päässyt puhaltamaan pitkän matkan avovettä pitkin. [Näin Polku arvioi aallokkoa järvellä ja merellä](/fi/melontakartta/#manual).
+
+## Entä jos rantaudun matkalla?
+Napauta reittipistettä rantautumispaikalla ja lisää tauko. Jos jatkat kävellen, vaihda samasta kortista lajia. Kun palaat kajakille, vaihda taas melontaan. Nyt paluumatkan säässä on mukana myös se aika, jonka vietit maissa.
+
+Jos suunnitelma vaihtuu kesken retken, [offline-kartasta](/fi/oppaat/offline-kartta/) on apua reitin muuttamisessa. Sää ja laivojen sijainnit tarvitsevat verkkoyhteyden päivittyäkseen.

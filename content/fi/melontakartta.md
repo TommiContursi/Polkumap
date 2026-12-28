@@ -4,20 +4,52 @@ description: "Ilmainen melontakartta: syvyydet, väylät ja merimerkit, vesireit
 translationKey: "sport-paddle"
 layout: "sport"
 open: "/?sport=paddle"
-kind: "Melonta ja SUP"
-h1: "Melontakartta kajakille, kanootille ja SUP-laudalle"
+kind: "Melontakartta kajakille, kanootille ja SUP-laudalle"
+h1: "Kummalta puolelta saarta?"
 lede: "Rannassa on tyyntä, mutta miltä selällä näyttää iltapäivällä, kun olet tulossa takaisin? Piirrä melontareitti kartalle. Polku näyttää, missä ylität väylät ja millaista tuulta ja aallokkoa ylityspaikoille on silloin luvassa."
-end: "Suunnittele seuraava reittisi"
+end: "Mistä lähdet vesille?"
 hero:
+  place: "Suomenlinna"
   shot: "way-paddling.webp"
   alt: "Helsingin ja Suomenlinnan edusta Polun 3D-kartalla, jossa näkyvät syvyydet, väylät ja poijut."
 guides: ["/oppaat/melontareitti", "/oppaat/reitin-saa", "/oppaat/offline-kartta"]
 ---
 
 ## Syvyyskäyrät, väylät ja laivat samalla kartalla
-Kun valitset lajiksi melonnan, kartalle vaihtuvat vesillä tarvittavat tiedot: syvyydet, väylät, merimerkit, kivet ja rantautumispaikat. Helsingin edustalla näet samalla kertaa, missä laivaväylä kulkee, missä on matalaa ja missä laivat juuri nyt liikkuvat. [Katso Helsingin väylät, syvyyskäyrät ja laivat](https://polkumap.com/?sport=paddle&layers=nautical,depthContours,fairways,sfShips&lang=fi#12/60.145/24.977).
+Kun valitset lajiksi melonnan, kartalle vaihtuvat vesillä tarvittavat tiedot: syvyydet, väylät, merimerkit, kivet ja rantautumispaikat. Helsingin edustalla näet samalla kertaa, missä laivaväylä kulkee, missä on matalaa ja missä laivat ovat viimeksi ilmoittaneet olevansa. [Katso Helsingin väylät, syvyyskäyrät ja laivat](https://polkumap.com/?sport=paddle&layers=nautical,depthContours,fairways,sfShips&lang=fi#12/60.145/24.977).
 
 Napauta vettä, niin näet arvion tuulesta ja aallokosta juuri siinä kohdassa. Suomessa näet myös syvyyden, jos se on tiedossa. Samasta kortista voit aloittaa reitin.
+
+## Miten luen syvyysmerkintöjä?
+Lähennä jonkin saaren rantaan. **Syvyysalue** on värillä merkitty alue, jolla syvyys on tietyllä välillä. **Syvyyskäyrä** yhdistää saman syvyiset kohdat. **Luotauspiste** kertoo yhdessä paikassa mitatun syvyyden. Kahden pisteen välissä voi olla kivi, jota kumpikaan lukema ei paljasta.
+
+Kokeile samaa Norjan rannikolla tai Kanadassa Ontarion järvillä. Norjassa Polku käyttää Kartverketin meriaineistoa. Muualla maailmassa syvyystietoja tulee muun muassa Open Watersin Seascapesta ja Euroopassa EMODnetistä. Tarkkuus vaihtelee alueittain.
+
+## Miten Polku löytää reitin vettä pitkin?
+Napauta lähtörantaa ja määränpäätä. Polku etsii reitin saarten lomitse ja ottaa huomioon kartoitetut kivet, matalikot ja tuulelle avoimet selät. Jos laivaväylä on ylitettävä, Polku pyrkii linjaamaan ylityksen mahdollisimman suoraan.
+
+Kokeile vaihtaa merikajakista SUP-lautaan. Samalle saarelle saatat saada eri reitin, sillä Polku suosii kanootilla ja SUP-laudalla suojaisempia vesiä. Valitse itsellesi sopiva reittityyli.
+
+- **Tasapainoinen** suosii suojaisia vesiä ja lyhyitä kantomatkoja
+- **Lähellä rantaa** pysyy rannan tuntumassa
+- **Ei kantomatkoja** pysyy vedessä koko matkan
+- **Suora** kulkee lyhintä tietä
+
+**Hienosäädä**-kohdassa päätät erikseen tuulesta, väylistä, kivistä, koskista ja kantomatkoista. Patojen ja koskien ohi Polku etsii kantotaipaleen ja kertoo, montako metriä kannettavaa on.
+
+Kantotaival tarkoittaa osuutta, jolla kajakki tai kanootti kuljetetaan maitse. Jos reitti kulkee padon ohi, katso kartalta erikseen, mistä pääset rantaan ja mistä takaisin veteen.
+
+![Melontareitti Polun kartalla: reitti kulkee vettä pitkin ja ylittää laivaväylän suoraan.](water.webp)
+
+## Sama tuuli, aivan erilainen aallokko
+Saaren suojassa voi olla mukava meloa samaan aikaan, kun selällä on melkoinen aallokko. Järvillä Polku arvioi aallonkorkeutta sen perusteella, kuinka pitkän matkan tuuli pääsee puhaltamaan avovettä pitkin ja miten kovaa tuulee, kun saavut paikalle. Euroopan avomerillä Polku käyttää meriennusteita, joissa on mukana myös maininki.
+
+Polku varoittaa reitin kohdista, joissa aallokko voi olla liian kova valitsemallesi kulkuvälineelle. Jos lähtöaika joustaa, kokeile valintaa **Paras lähtöaika**.
+
+Kokeile lisätä saareen lounastauko ja valitse **Palaa lähtöön**. Silloin näet, miltä sama ylitys näyttää paluumatkalla. [Melontaoppaassa](/fi/oppaat/melontareitti/) kokeillaan tätä Helsingin edustalla.
+
+## Minkä saaren kiertäisit tänään?
+Valitse lähtöranta, matka tai aika ja halutessasi suunta. Reittigeneraattori ehdottaa melontalenkkejä, jotka palaavat samaan rantaan. Jos olet tuonut Polkuun aiemmat melontaretkesi, voit pyytää reittiä vesille, joilla et ole vielä melonut.
 
 ## Karttatasot, joista on apua melonnassa
 Linkit avaavat kartan niin, että taso on jo päällä. Kaikki löytyvät myös kohdasta **Tasot**, ryhmästä **Vesi ja merenkulku**.
@@ -32,29 +64,7 @@ Linkit avaavat kartan niin, että taso on jo päällä. Kaikki löytyvät myös 
 
 Yhdysvalloissa **Jokien virtaama (USA)** näyttää joen virtaaman ja korkeuden mittausasemilla.
 
-## Miten Polku löytää reitin vettä pitkin?
-Napauta lähtörantaa ja määränpäätä. Polku etsii reitin saarten lomitse ja ottaa huomioon kartoitetut kivet, matalikot ja tuulelle avoimet selät. Jos laivaväylä on ylitettävä, Polku pyrkii linjaamaan ylityksen mahdollisimman suoraan.
-
-Kokeile vaihtaa merikajakista SUP-lautaan. Samalle saarelle saatat saada eri reitin, sillä Polku suosii kanootilla ja SUP-laudalla suojaisempia vesiä. Valitse itsellesi sopiva reittityyli.
-
-- **Tasapainoinen** suosii suojaisia vesiä ja lyhyitä kantomatkoja
-- **Lähellä rantaa** pysyy rannan tuntumassa
-- **Ei kantomatkoja** pysyy vedessä koko matkan
-- **Suora** kulkee lyhintä tietä
-
-**Hienosäädä**-kohdassa päätät erikseen tuulesta, väylistä, kivistä, koskista ja kantomatkoista. Patojen ja koskien ohi Polku etsii kantotaipaleen ja kertoo, montako metriä kannettavaa on.
-
-![Melontareitti Polun kartalla: reitti kulkee vettä pitkin ja ylittää laivaväylän suoraan.](water.webp)
-
-## Sama tuuli, aivan erilainen aallokko
-Saaren suojassa voi olla mukava meloa samaan aikaan, kun selällä on melkoinen aallokko. Järvillä Polku arvioi aallonkorkeutta sen perusteella, kuinka pitkän matkan tuuli pääsee puhaltamaan avovettä pitkin ja miten kovaa tuulee, kun saavut paikalle. Euroopan avomerillä Polku käyttää meriennusteita, joissa on mukana myös maininki.
-
-Polku varoittaa reitin kohdista, joissa aallokko voi olla liian kova valitsemallesi kulkuvälineelle. Jos lähtöaika joustaa, kokeile valintaa **Paras lähtöaika**.
-
-## Minkä saaren kiertäisit tänään?
-Valitse lähtöranta, matka tai aika ja halutessasi suunta. Reittigeneraattori ehdottaa melontalenkkejä, jotka palaavat samaan rantaan. Jos olet tuonut Polkuun aiemmat melontaretkesi, voit pyytää reittiä vesille, joilla et ole vielä melonut.
-
 ## Ennen kuin lähdet vesille
 Tallenna reitin ympäristö offline-kartaksi ja tarkista esikatselusta, mitä kartalla näkyy ilman verkkoa. Kaikkia kiviä ja matalikoita ei ole kartoitettu.
 
-[Näin nopea reititys toimii](/fi/reititys/) · [Tutustu kaikkiin Polun ominaisuuksiin](/fi/ominaisuudet/)
+AIS on järjestelmä, jolla alukset ilmoittavat muun muassa sijaintinsa. Kartalla näkyvät vain ne alukset, joista Polku saa tiedon, ja sijainti voi olla vanhentunut. Tyhjä kartta ei siis tarkoita, että väylä olisi vapaa.

@@ -4,8 +4,8 @@ description: "Tuo Strava- tai Garmin-historiasi Polkuun, katso missä olet jo ku
 translationKey: "guide-been"
 layout: "guide"
 open: "/?sport=trailrun"
-kind: "Opas"
-h1: "Löydä polut, joilla et ole vielä käynyt"
+kind: "Strava- ja Garmin-historia"
+h1: "Missä en ole vielä käynyt?"
 short: "Näe omat lenkkisi kartalla ja etsi tuttujen polkujen välistä uutta kuljettavaa."
 lede: "Montakohan kertaa olet juossut tuon saman rantapolun? Tuo Strava- tai Garmin-historiasi Polkuun, niin voit tarkistaa asian. Samalla näet, mitkä lähimetsän polut ovat vielä kokeilematta."
 hero:
@@ -15,13 +15,13 @@ steps:
   heading: "Näin teet lenkin uusille poluille"
   lede: "Tarvitset tiedoston aiemmista lenkeistäsi. Voit kokeilla ensin vaikka muutamalla tutulla lenkillä."
   items:
-    - name: "Pyydä oma historiasi"
-      line: "Pyydä Stravasta tai Garminista kopio omista tiedoistasi. Saat latauslinkin sähköpostiin. Stravassa löydät latauspyynnön tilisi asetuksista."
+    - name: "Valitse yksi lenkki tai koko historia"
+      line: "Jos sinulla on jo kellosta tallennettu lenkki tiedostona, voit siirtyä suoraan seuraavaan vaiheeseen. Jos haluat kaikki lenkkisi kerralla, pyydä Stravasta tai Garminista kopio omista tiedoistasi. Saat latauslinkin sähköpostiin. Stravassa löydät latauspyynnön tilisi asetuksista."
       items:
         - "Polku neuvoo Garminin, Suunnon, Polarin ja COROSin vaiheet samassa näkymässä"
         - "Yksittäiset GPX-, FIT- ja TCX-tiedostot käyvät myös"
     - name: "Tuo tiedosto Polkuun"
-      line: "Avaa **Missä olen käynyt**, paina **Lisää tiedostoja** ja valitse zip sellaisenaan. Tietokoneella sen voi myös pudottaa kartan päälle."
+      line: "Avaa **Missä olen käynyt**, paina **Lisää tiedostoja** ja valitse lenkkitiedosto tai koko zip-paketti purkamatta sitä. Tietokoneella sen voi myös pudottaa kartan päälle."
       items:
         - "Tiedosto luetaan omassa laitteessasi. Sitä ei lähetetä mihinkään."
         - "Kun tuot myöhemmin uudemman zipin, mukaan otetaan vain uudet lenkit"
@@ -40,8 +40,20 @@ guides: ["/oppaat/reittigeneraattori", "/oppaat/reitin-suunnittelu", "/oppaat/of
 end: "Lähde uusille poluille"
 ---
 
+## Mitä kartalta kannattaa etsiä?
+Kokeile alla Kolin esimerkkiä. Aluksi näet aiemmat lenkit. Kun vedät säädintä oikealle, näet, mistä Polku ehdottaa seuraavaa lenkkiä. Kiinnostavin kohta voi olla kahden tutun polun välissä. Vierestä on tullut juostua kymmeniä kertoja, mutta tuosta ei vielä kertaakaan.
+
+{{< demo "been" >}}
+
+Omalla kartallasi voit napauttaa tuttua risteystä. Näet käyntikertojen lisäksi kaksi reittiä, joita olet kulkenut siitä useimmin. Saat kumman tahansa suoraan uuden suunnitelman pohjaksi. [Vedä vain yksi osuus eri polulle](/fi/oppaat/reitin-suunnittelu/), niin loppumatka voi pysyä ennallaan.
+
 ## Mistä Polku tietää, mikä polku on minulle uusi?
 Polku vertaa tuomiasi lenkkejä kartan teihin ja polkuihin. Reittigeneraattori suosii osuuksia, joilta sillä ei ole vielä yhtään merkintää. Jos olet juossut jonkin polun ilman kelloa tai lenkki puuttuu tiedostosta, sekin voi näkyä uutena.
+
+## Pitääkö zip-paketti purkaa?
+Ei. Zip on pakattu tiedosto, jonka sisällä voi olla vuosien lenkit. Voit valita sen sellaisenaan. GPX, FIT ja TCX ovat tiedostomuotoja, joihin esimerkiksi urheilukello tallentaa yksittäisen lenkin tietoja. Jos haluat nähdä reitin kartalla, valitse ulkolenkki, jossa on mukana sijaintitiedot.
+
+Jos tuttu polku näkyy uutena, tarkista ensin, onko kyseinen lenkki mukana ja oletko rajannut näkyviin esimerkiksi vain viime kesän juoksut. Samalla polulla pyöräillyt lenkit löytyvät silloin muiden lajien puolelta.
 
 ## Näkeekö joku muu, missä olen käynyt?
 Ei näe. Historia tallentuu vain siihen laitteeseen, jolla tuot sen, eikä Polussa ole tiliä, johon se liitettäisiin. Voit poistaa yksittäisen lenkin tai kaikki kerralla. Jos haluat saman historian toiselle laitteelle, tuo tiedosto siellä uudelleen.

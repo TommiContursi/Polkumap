@@ -4,8 +4,8 @@ description: "How to save a map and a route on your phone for use without a sign
 translationKey: "guide-offline"
 layout: "guide"
 open: "/?v=1&r=gklvJoigpCix%40qpBnFm%7CB&m=aa&a=mtb"
-kind: "Guide"
-h1: "Offline maps and routes on your watch"
+kind: "Offline maps and GPX"
+h1: "Map on your phone, route on your watch"
 short: "Download the map, check what works without a signal and send the route to your watch."
 lede: "The footbridge is out and you lost your signal an hour ago. If you downloaded the map and routing data before you left, you can plan a detour right there on your phone."
 hero:
@@ -54,10 +54,29 @@ guides: ["/guides/plan-a-route", "/guides/route-weather", "/guides/route-generat
 end: "Plan a route and take it with you"
 ---
 
+## What’s the difference between a route, a GPX file and an offline map?
+**Save** keeps a plan in your routes in Polku on this device. Use it if you want to carry on planning tomorrow.
+
+**GPX** is a file format for moving a route between apps and devices. Think of it as a line to draw on a map. The map underneath depends on where you open the file.
+
+**Offline** downloads the map to your phone. If a bridge is closed and you want Polku to find another crossing, you’ll also need routing data for the area. That tells Polku which roads and trails connect and which ones your sport can use.
+
+## I planned the route on my computer. How do I get it onto my phone?
+On your computer choose **Share**, then **To your phone**. Send yourself the copied link and open it on your phone. Tap **Save**, then **Offline**. Check the preview on the phone you’re taking with you.
+
 ## What can you do with an offline map?
 You can check your position, open the elevation profile and see contour lines if you downloaded the terrain. You can also change your route on land or water wherever you’ve saved routing data.
 
 You’ll need a connection for place searches, fresh forecasts, the weather map, traffic and aerial photos. The saved forecast shows when it was last updated.
 
+Try this before you leave. Open **Preview offline** and find the furthest point of the trip. Zoom in until you can see the next path and try dragging your route onto it. If the valley you might come back through is outside the saved map, download that area too.
+
+## Which national maps can I download?
+In Norway you can save the Norgeskart topographic map and the Sjøkart nautical chart. There’s Plan IGN in France, basemap.at in Austria and USGS Topo in the US. You can also download official maps of Finland, Germany, Spain, Queensland and Tasmania.
+
+Go to **Settings**, open **Offline maps** and choose **Download an area**. Check the maps offered for the area you’ve selected. If you’re hiking across a border, preview the other side too.
+
 ## How much space does a map take?
 That depends on the width of the corridor and on the terrain. Polku shows the size before it saves anything, and **Offline maps** says how much space is in use. You can delete an old area in the same place. Your routes, settings and maps stay on your own device, and none of them need an account.
+
+For scale, the routing data for the whole of Finland takes about {fi_routing_mb} MB. Map images, terrain and other layers take up additional space. A strip around the route may be plenty for an evening ride. If you won’t decide where to go until you reach the cabin, download the surrounding area.

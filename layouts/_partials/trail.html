@@ -15,7 +15,7 @@
   <div class="terrain-window">
     {{- range $i, $file := slice "uphill.webp" "trails.webp" "way-mtb.webp" }}
       <div class="terrain-view" data-panel id="place-{{ $i }}" {{ if $i }}hidden{{ end }}>
-        {{ partial "shot.html" (dict "page" $ "src" $file "alt" (index $alts $i) "first" (eq $i 0) "crop" (cond (lt $i 2) "1090x688 Center" "") "quality" "q50" "sizes" "(max-width: 752px) 100vw, 70vw" "widths" (slice 520 728 1090 1200) "words" (printf "%s · %s" (index $places $i) (T "openMap"))) }}
+        {{ partial "shot.html" (dict "page" $ "src" $file "alt" (index $alts $i) "first" (eq $i 0) "crop" (cond (lt $i 2) "1090x688 Center" "") "quality" "q44" "sizes" "(max-width: 752px) 100vw, 70vw" "widths" (slice 520 728 1090 1200) "words" (printf "%s · %s" (index $places $i) (T "openMap"))) }}
       </div>
     {{- end }}
     <div class="switcher" role="group" aria-label="{{ if $fi }}Vaihda paikkaa{{ else }}Change location{{ end }}" hidden>

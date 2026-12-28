@@ -4,7 +4,7 @@ description: "Ilmainen maastopyöräilykartta: polut väritettynä S-luokan ja y
 translationKey: "sport-mtb"
 layout: "sport"
 open: "/?sport=mtb"
-kind: "Maastopyöräily"
+kind: "Maastopyöräilykartta ja MTB-reitit"
 field: true
 h1: "Pääseekö tuon mäen ylös ajamalla?"
 lede: "Alamäkeen se voi olla koko lenkin paras pätkä. Toiseen suuntaan talutat pyörää jo ensimmäisessä mutkassa. Polun maastopyöräilykartalta näet erikseen polun teknisen vaikeuden ja sen, kuinka hankala mäki on ajaa ylös."
@@ -19,8 +19,18 @@ Napauta polkua, niin näet koko polun korkeusprofiilin, pinnan ja leveyden sekä
 
 ![Kaupin eritasoisia maastopyöräpolkuja Tampereella.](trails.webp)
 
+## Mitä S0, S1, S2 ja S3 tarkoittavat maastopyöräilyssä?
+Oletetaan, että ajat tasaista rantapolkua. Ensin vastaan tulee muutama juuri, vähän myöhemmin kokonainen kivikko. Kartalla polun väri voi vaihtua monta kertaa, vaikka korkeuseroa ei olisi juuri lainkaan. S-kirjaimen perässä oleva luku kuvaa sitä, kuinka paljon ajotaitoa kyseinen pätkä vaatii.
+
+- **S0** on yleensä kovapohjaista polkua, jolla on loivia mutkia ja vähän esteitä.
+- **S1** voi tarkoittaa esimerkiksi pieniä juuria, kiviä tai irtosoraa.
+- **S2**-polulla vastaan voi tulla jo sen verran isoja kiviä ja juurakoita, että ajolinjaa pitää miettiä.
+- **S3** voi olla yhtä kivikkoa, korkeita portaita ja jyrkkiä mutkia. S4–S6 ovat vielä vaativampia.
+
+Pitkä S0-nousu voi viedä jaloista kaiken puhdin ja lyhyt S3-pätkä mennä mukavasti taluttaen. Katso siis myös, kuinka pitkä matka vaikeaa polkua on ja mihin kohtaan lenkkiä se osuu. [Katso, miten polut luokitellaan OpenStreetMapissa](https://wiki.openstreetmap.org/wiki/Key:mtb:scale).
+
 ## Kumpaan suuntaan mäki nousee?
-S-luokasta ei vielä näe, onko samaa polkua mahdollista ajaa ylämäkeen. Siksi Polku arvioi poluille myös nousun vaikeuden asteikolla ↑S0–↑S5. Valitse **Polkujen värit** -kohdasta **Nousu** tai **Molemmat**, niin nuolet näyttävät, kumpaan suuntaan polku nousee.
+S-luokasta ei vielä näe, onko samaa polkua mahdollista ajaa ylämäkeen. Siksi ylämäelle on oma asteikkonsa ↑S0–↑S5. Mitä suurempi luku nuolen vieressä on, sitä hankalampi polkua on ajaa ylös. Valitse **Polkujen värit** -kohdasta **Nousu** tai **Molemmat**, niin nuolet näyttävät, kumpaan suuntaan polku nousee.
 
 Jos nousun vaikeus on merkitty OpenStreetMapiin, Polku näyttää sen. Muuten se arvioi nousua lyhyissä pätkissä korkeusmallin perusteella. Samalla jyrkkyydellä irtosora tai tekninen polku voi nostaa vaikeusluokkaa.
 

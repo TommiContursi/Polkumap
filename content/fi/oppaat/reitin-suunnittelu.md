@@ -4,8 +4,8 @@ description: "Suunnittele reitti kartalla, vertaa vaihtoehtoja ja muokkaa yksitt
 translationKey: "guide-plan"
 layout: "guide"
 open: "/?sport=mtb#12.2/60.305/24.52"
-kind: "Opas"
-h1: "Suunnittele reitti kartalla"
+kind: "Reitin suunnittelu"
+h1: "Piirrä reitti ja kokeile toista tietä"
 short: "Valitse laji, vedä reitti haluamallesi polulle ja vertaa vaihtoehtoja."
 lede: "Kokeile valita samat lähtö- ja päätepisteet ensin maastopyörälle ja sitten maantiepyörälle. Reitti voi vaihtua melkein kokonaan. Jos haluat muuttaa vain yhtä kohtaa, voit vetää sen sormella toiselle tielle."
 hero:
@@ -80,13 +80,28 @@ guides: ["/oppaat/reittigeneraattori", "/oppaat/reitin-saa", "/oppaat/offline-ka
 end: "Suunnittele ensimmäinen reittisi"
 ---
 
+## Miten luen reitin korkeusprofiilia?
+Katso ensin, mikä mäki tulee juuri ennen määränpäätä. Liu’uta sormea kuvaajan oikeasta reunasta vasemmalle ensimmäisen ison nousun kohdalle. Merkki kartalla paljastaa, millä tiellä mäki on. Jos vaihdat väritykseksi pinnan, näet samalla, onko nousu asfalttia vai esimerkiksi soratietä.
+
+Kokeile vetää reitti kulkemaan mäen vierestä. Matkaa voi tulla lisää ja aikaa kulua silti vähemmän. Jos muutos ei kannata, paina **Kumoa**. [Katso esimerkki kolmesta lähes samanpituisesta maantielenkistä](/fi/maantiepyoraily/#manual).
+
 ## Miksi reitti vaihtuu, kun vaihdan lajia?
 Kuvittele, että järven toiselle puolelle pääsee rantapolkua, soratietä ja asfalttitietä. Maastopyörällä rantapolku voi olla koko lenkin paras osuus. Maantiepyörällä haluat todennäköisesti pysyä asfaltilla, vaikka matkaa tulisi vähän enemmän.
 
 Polku vertaa teitä ja polkuja osuus kerrallaan. Lajin ja reittityylin lisäksi se ottaa huomioon muun muassa pinnan, leveyden, jyrkkyyden, vaikeuden ja liikenteen. Siksi myös pelkkä reittityylin vaihto voi viedä sinut aivan eri puolelle järveä.
+
+## Voinko pyöräillä reitin alkuun ja jatkaa kävellen?
+Voit. Piirrä pyöräosuus ensin ja napauta pistettä, johon jätät pyörän. Vaihda sen kortista lajiksi kävely ja jatka reittiä seuraavaan kohteeseen. Nyt näet myös, mihin aikaan olet perillä, kun ajat osan matkasta ja kävelet loput.
+
+Samasta kortista voit lisätä evästauon, yöpymisen tai oman muistiinpanon. Jos kirjoitat pisteeseen esimerkiksi tuvan avaimen noutopaikan, huomaa, että teksti tulee mukaan GPX-tiedostoon. Jaettuun reittilinkkiin muistiinpanoja ei lisätä.
 
 ## Miksi reitti muuttuu heti, kun vedät sitä?
 Kun suunnittelet jollain alueella, laitteesi lataa sen reititystiedot muistiin ja laskee reitin itse. Siksi viiva seuraa sormeasi, eikä jokaista muutosta tarvitse kysyä palvelimelta. Ennen kuin tiedot ovat ladattuina, reitin laskee Polun oma palvelin. Reititystiedot voi myös tallentaa etukäteen, jolloin uuden reitin voi suunnitella ilman verkkoa. [Lue, miten reitityksestä tehtiin nopea](/fi/reititys/).
 
 ## Miten Polku tietää, kuinka kauan matka kestää?
 Aika lasketaan pätkä kerrallaan jyrkkyydestä, pinnasta, vaikeudesta ja omasta nopeudestasi. Myös tuuli ja lumi vaikuttavat siihen. Kun olet tuonut Polkuun Strava- tai Garmin-historiasi, valmiilta reitiltä löytyy kohta **Omat aikasi**, joka vertaa Polun arviota siihen, kuinka nopeasti olet oikeasti kulkenut samoja polkuja.
+
+## Saanko alkuperäisen reitin takaisin?
+Jos olet vasta kokeilemassa kiertotietä, **Kumoa** riittää. Jos muokkasit aiemmin tallentamaasi reittiä, voit palata alkuperäiseen tai johonkin enintään viidestä aiemmasta versiosta.
+
+Jos taas tiedät vain lähtöpaikan, jätä määränpää avoimeksi ja kokeile [reittigeneraattoria](/fi/oppaat/reittigeneraattori/).

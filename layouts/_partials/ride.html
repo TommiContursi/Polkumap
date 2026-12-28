@@ -17,6 +17,11 @@
     <p class="eyeline">{{ if $fi }}Esimerkki · Maastopyöräily{{ else }}Example · Mountain biking{{ end }}</p>
     <h2 id="steps-h">{{ if $fi }}Tehdään lenkki Tampereella{{ else }}Plan a ride in Tampere{{ end }}</h2>
     <a class="field-link" href="{{ partial "map-link.html" (dict "page" .) }}">{{ if $fi }}Avaa Tampere kartalla{{ else }}Open Tampere on the map{{ end }} ↗</a>
+    <nav aria-labelledby="steps-h"><ol class="step-index">
+      {{ range $i, $s := .Params.steps.items }}<li><a href="#step-{{ add $i 1 }}">{{ .name }}</a></li>{{ end }}
+      <li><a href="#step-5">{{ if $fi }}Vedä reitti rantaan{{ else }}Drag the route to the lake{{ end }}</a></li>
+      <li><a href="#step-6">{{ if $fi }}Ota lenkki talteen{{ else }}Save your ride{{ end }}</a></li>
+    </ol></nav>
     <div class="walk">
       {{- range $i, $step := .Params.steps.items }}
       <section class="lesson" id="step-{{ add $i 1 }}">
@@ -39,6 +44,7 @@
     <p class="eyeline">{{ if $fi }}Reittien vertailu{{ else }}Comparing the rides{{ end }}</p>
     <h2>{{ if $fi }}Miksi valitsisin reitin A?{{ else }}Why would I pick A?{{ end }}</h2>
     <p class="lede">{{ if $fi }}Jos lähtisin ajamaan näistä kolmesta, katsoisin ensimmäiseksi, paljonko lenkillä on kaikkein vaikeinta polkua. Tässä esimerkissä A:lla sitä on vähiten ja polkuja kaikkiaan eniten.{{ else }}I’d start by checking how much of each ride is on the toughest trails. Here, A has the shortest stretch at the highest grade and the most trail overall.{{ end }}</p>
+    <p>{{ if $fi }}S3 tarkoittaa teknisesti erittäin vaikeaa polkua, esimerkiksi isoa kivikkoa tai korkeita juurakoita. A:lla sitä on {{ hugo.Data.facts.mtb_s3_a.value }} metriä, B:llä {{ hugo.Data.facts.mtb_s3_b.value }} metriä. Jos taluttaisin nuo kohdat, valitsisin A:n.{{ else }}S3 means very difficult terrain such as a rock garden or high root steps. There are {{ hugo.Data.facts.mtb_s3_a.value }} metres of it on A and {{ hugo.Data.facts.mtb_s3_b.value }} on B. If I were planning to walk those sections, I’d take A.{{ end }}</p>
     <p>{{ if $fi }}Vertailussa näkyy myös, että B:n ja C:n varrella on kohtia, joissa pyöräily on kielletty. Tarkista siis huomiot ennen lähtöä ja kierrä kielletyt osuudet.{{ else }}The comparison also flags sections of B and C where cycling isn’t allowed. Check the alerts and reroute around those sections before setting off.{{ end }}</p>
     <a class="field-link" href="{{ if $fi }}/fi/maastopyoraily/{{ else }}/en/mtb-map/{{ end }}">{{ if $fi }}Tutustu maastopyöräilykarttaan{{ else }}Explore the mountain bike map{{ end }} →</a>
   </div>

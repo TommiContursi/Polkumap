@@ -4,8 +4,8 @@ description: "Näin tallennat kartan ja reitin puhelimeen ilman verkkoa käytett
 translationKey: "guide-offline"
 layout: "guide"
 open: "/?v=1&r=gklvJoigpCix%40qpBnFm%7CB&m=aa&a=mtb"
-kind: "Opas"
-h1: "Offline-kartta ja reitti kelloon"
+kind: "Offline-kartat ja GPX"
+h1: "Kartta puhelimeen, reitti kelloon"
 short: "Lataa kartta puhelimeen, kokeile reititystä ilman verkkoa ja siirrä reitti kelloon."
 lede: "Entä jos silta onkin poikki ja puhelin on ollut ilman kenttää jo tunnin? Kun olet ladannut offline-kartan reititystietoineen, voit suunnitella kiertotien paikan päällä."
 hero:
@@ -54,10 +54,29 @@ guides: ["/oppaat/reitin-suunnittelu", "/oppaat/reitin-saa", "/oppaat/reittigene
 end: "Suunnittele reitti ja ota se mukaan"
 ---
 
+## Mitä eroa on reitillä, GPX-tiedostolla ja offline-kartalla?
+**Tallenna** säilyttää suunnitelman Polun omissa reiteissä tällä laitteella. Siitä on hyötyä esimerkiksi silloin, kun haluat jatkaa suunnittelua huomenna.
+
+**GPX** on tiedostomuoto, jolla reitin saa siirrettyä toiseen sovellukseen tai laitteeseen. Ajattele sitä kartalle piirrettävänä viivana. Se, minkä kartan näet viivan alla, riippuu siitä, missä avaat tiedoston.
+
+**Offline** lataa kartan puhelimeen. Jos silta on poikki ja haluat Polun etsivän seuraavan ylityspaikan, tarvitset myös alueen reititystiedot. Ne kertovat, mitkä tiet ja polut liittyvät toisiinsa ja mitä pitkin voit kulkea valitsemallasi lajilla.
+
+## Suunnittelin reitin tietokoneella. Miten saan sen puhelimeen?
+Paina tietokoneella **Jaa** ja sitten **Puhelimeen**. Lähetä kopioitu linkki itsellesi ja avaa se puhelimella. Paina siellä **Tallenna** ja sen jälkeen **Offline**. Tee myös esikatselu samalla puhelimella, jonka otat mukaan.
+
 ## Mitä offline-kartalla voi tehdä?
 Voit tarkistaa sijaintisi, tutkia korkeuskäyriä, jos latasit maaston, ja avata reitin korkeusprofiilin. Myös reititys toimii vesillä ja maalla siellä, minne latasit reititystiedot.
 
 Paikkahaku, uusi sääennuste, sääkartta, liikennetiedot ja ilmakuvat tarvitsevat verkkoyhteyden. Tallennetusta ennusteesta näet, milloin se on haettu.
 
+Kokeile tätä ennen lähtöä. Avaa **Kokeile ilman verkkoa** ja etsi retken kaukaisin kohta. Lähennä niin pitkälle, että näet viereisen polun. Kokeile vetää reittiä sen kautta. Jos paluureitiksi ajateltu laakso jää kartan ulkopuolelle, lataa sekin alue.
+
+## Mitkä maastokartat saa ladattua ulkomailla?
+Norjassa voit tallentaa Norgeskartin maastokartan ja Sjøkartin merikartan. Ranskassa saat mukaan Plan IGN:n, Itävallassa basemap.atin ja Yhdysvalloissa USGS Topon. Myös Saksan ja Espanjan sekä Australian Queenslandin ja Tasmanian virallisia karttoja voi ladata.
+
+Avaa **Asetukset**, valitse **Offline-kartat** ja paina **Lataa alue**. Tarkista valitun alueen kartat ennen lataamista. Jos olet lähdössä rajalle, katso esikatselussa myös rajan toinen puoli.
+
 ## Kuinka paljon tilaa kartta vie?
 Se riippuu kaistan leveydestä ja maastosta. Polku näyttää koon ennen tallennusta, ja **Offline-kartat** kertoo, paljonko tilaa on käytössä. Vanhan alueen voi poistaa samasta paikasta. Reittisi, asetuksesi ja karttasi pysyvät omassa laitteessasi, eikä niihin tarvita tiliä.
+
+Vertailun vuoksi koko Suomen reititystiedot vievät noin {fi_routing_mb} Mt. Karttakuvat, maasto ja muut valitsemasi aineistot vievät tilaa erikseen. Yhden illan lenkille riittää usein kaista reitin ympäriltä. Jos vasta mökillä päätät, minne lähdet, lataa mieluummin koko lähiseutu.

@@ -4,8 +4,8 @@ description: "Check the forecast along your route. Compare start times, see wher
 translationKey: "guide-weather"
 layout: "guide"
 open: "/?v=1&r=gklvJoigpCix%40qpBnFm%7CB&m=aa&a=mtb"
-kind: "Guide"
-h1: "Weather along your route"
+kind: "Route weather"
+h1: "When should I set off?"
 short: "See where you’d meet the rain if you left an hour earlier."
 lede: "There’s rain in the forecast at home this afternoon. By then you’ll be on the far side of the lake. Polku checks the forecast for when you’ll reach each part of your route. Try leaving an hour earlier or going the other way round."
 hero:
@@ -54,13 +54,27 @@ guides: ["/guides/plan-a-route", "/guides/offline-maps", "/guides/paddling-route
 end: "See when it’s worth leaving"
 ---
 
+## What if I set off an hour later?
+Move the start time of this mountain bike ride in Koli, Finland. Keep an eye on one hill and watch the sky above it. The shower might catch you on the climb, on the descent or be long gone by the time you get there.
+
+{{< demo "leave" >}}
+
+The Koli example uses simulated weather. Your own route on the map uses the current forecast. If you’re meeting someone at the finish, set an arrival deadline. If you can be flexible, open **When to leave** and try **Dry**.
+
 ## Why does leaving later change how long the trip takes?
 The same stretch of road might have a tailwind in the morning and a headwind by the afternoon. Polku first estimates when you’ll reach each point, then checks the forecast for that place and time.
 
 Once it knows the wind speed and direction, Polku updates your travel time. If you’re now due at the top of the hill a little later, it checks the forecast again for the new arrival time.
 
+If you usually stop for coffee, you can see what that does to your arrival time too. [Import your activities](/en/guides/new-trails/) and Polku can estimate your finish time with your usual stops. It learns when you tend to set off and suggests a different time if conditions look much better then.
+
 ## How far ahead does the forecast go?
 You can see the forecast up to {forecast_days} days ahead. For a longer trip, check again the evening before you go. You can check daylight and sunset for any date.
 
-## What does Polku warn about?
-Open **Alerts** to see where you might encounter thunderstorms, strong gusts, cold or darkness. Where official weather warnings are available, Polku checks both the area covered and whether the warning will still be in force when you get there. An offline map includes the forecast as it was when you saved it, with the time it was last updated.
+## Does route weather work abroad?
+Yes. The weather map covers the world. In Finland, Sweden, Norway, Denmark and the Baltic states, Polku uses the Finnish Meteorological Institute’s regional forecast. Elsewhere, and when that forecast is unavailable, the data comes from Open-Meteo.
+
+## Which weather warnings appear on my route?
+Open **Alerts** to see where you could run into thunderstorms, strong gusts or darkness. Polku also checks official warnings in {warning_countries} countries. These are the US, Canada, Finland, Sweden, Norway, Germany, Austria, France and Ireland.
+
+If a warning covers the far side of the lake, will it still be in force when you get there? Polku checks both the area and the timing against your route. An [offline map](/en/guides/offline-maps/) keeps the forecast you saved and shows when it was fetched. You’ll need a connection for an update.

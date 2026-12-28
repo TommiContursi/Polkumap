@@ -1,34 +1,25 @@
-{{- /* A sport page: its hero from the front matter, its words from the Markdown with numbers as {key}, then the guides its
-  front matter names (guides). */ -}}
 {{ define "main" }}
 {{- if .Params.field }}{{ partial "trail.html" . }}{{ else }}
-{{- $p := .Params }}
-    <section class="band band-green" aria-labelledby="h1">
-      <div class="shell hero">
-        <div>
-          <p class="crumbs">{{ $p.kind }}</p>
-          {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" (partial "facts.html" (dict "s" $p.lede) | htmlEscape)) }}
-          <div class="actions">{{ partial "open-map.html" . }}{{ with $p.example }}<a class="button button-line" href="{{ . }}">{{ $p.exampleTitle }}</a>{{ end }}</div>
-        </div>
-        <figure class="hero-shot">
-          <figcaption class="map-credit">{{ partial "map-credit.html" . }}</figcaption>
-          <div class="screen">{{ partial "shot.html" (dict "page" . "src" $p.hero.shot "alt" $p.hero.alt "first" true "sizes" "(max-width: 900px) calc(100vw - 3.6rem), 43rem") }}</div>
-          {{- with $p.scene }}{{ partial "poju-scene.html" (dict "kind" . "placement" "hero") }}{{ end -}}
-        </figure>
+{{- $fi := eq site.Language.Lang "fi" }}
+<section class="band-green terrain" aria-labelledby="h1">
+  <div class="shell">
+    <div class="terrain-copy">
+      <p class="eyeline">{{ .Params.kind }}</p>
+      <h1 id="h1">{{ .Params.h1 }}</h1>
+      <p class="lede">{{ .Params.lede }}</p>
+      <div class="actions">{{ partial "open-map.html" . }}
+        <a class="jump" href="#manual">{{ if $fi }}Kartan käyttöohje{{ else }}How to use the map{{ end }} ↓</a>
       </div>
-    </section>
-
-    <section class="band" aria-label="{{ $p.kind }}">
-      <div class="shell prose">
-{{ partial "facts.html" (dict "s" .Content) | safeHTML }}
-      </div>
-    </section>
-{{ partial "guides.html" (dict "page" .) }}
-    <section class="band" aria-labelledby="end-h">
-      <div class="shell teaser">
-        <h2 id="end-h">{{ $p.end }}</h2>
-        {{ partial "open-map.html" . }}
-      </div>
-    </section>
+    </div>
+  </div>
+  <div class="terrain-window">
+    <div class="terrain-view">
+      {{ partial "shot.html" (dict "page" . "src" .Params.hero.shot "alt" .Params.hero.alt "first" true "quality" "q46" "sizes" "(max-width: 752px) 100vw, 65vw" "widths" (slice 520 728 1090 1440) "words" (printf "%s · %s" .Params.hero.place (T "openMap"))) }}
+    </div>
+  </div>
+</section>
+<div class="shell field-credit">{{ partial "map-credit.html" . }}</div>
+{{ partial "field-notes.html" . }}
+{{ partial "field-end.html" . }}
 {{ end }}
 {{ end }}

@@ -51,6 +51,11 @@ Fancy a swim halfway round? Choose **Through a place** and tap the beach on the 
 
 You can also pick a direction on the compass. On a bike, try **Into the wind first**. If you’re riding to the next station and taking the train home, switch from **Round trip** to **One way**.
 
+## Should I choose time or distance?
+If you have an hour before work, choose **Time**. An hour on forest roads takes you a lot further than an hour on rocky trails. Try changing just the route style and see what happens to the distances.
+
+Choose **Distance** if you have a mileage target in mind. Then compare the estimated riding times. The climbing and the type of trail can make two rides of the same length take quite different amounts of time.
+
 ## How does Polku pick the best three routes?
 On land, Polku can try hundreds or thousands of ways to connect the paths and roads around your starting point. It rules out trips that are too long or too short and cuts unnecessary detours into dead ends.
 
@@ -61,7 +66,9 @@ Your device usually does the work. If it can’t, Polku’s server can suggest r
 ## What if there aren’t three good options?
 A lake or a sparse road network can limit your choices. If Polku can only find a rough match, it tells you. Try moving your start, picking another direction or adding a little distance.
 
-## What if I only know how much time I have?
-Choose **Time** and enter how long you have. You can also open **How far can I go?** to see the paths and roads you could reach and still get back in time. Tap a path to plan a route there or ask for a round trip that includes it.
+## Can I get to a particular spot and back?
+Open **How far can I go?** and enter the time you have. The highlighted paths are the ones you could reach and still get back in time. Tap one and ask for a round trip through that spot. The estimate covers travel over land and leaves out wind, ferries and stops.
 
 ![Trails within reach on a two-hour run, allowing time to get back.](reach.webp)
+
+[Try different running times at Laajavuori](/en/trail-running/#manual) or [find a route that takes in unfamiliar trails](/en/guides/new-trails/).

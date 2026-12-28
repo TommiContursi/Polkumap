@@ -26,7 +26,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{{ (resources.Get "_p/img/icon.svg" | fingerprint).RelPermalink }}" type="image/svg+xml">
 <link rel="preload" href="{{ (resources.Get "_p/fonts/bricolage-grotesque-700.woff2" | fingerprint).RelPermalink }}" as="font" type="font/woff2" crossorigin>
-{{- $css := cond (eq .Params.field true) "_p/css/field.css" "_p/css/pages.css" }}
+{{- $css := cond (or (eq .Layout "guide") (eq .Layout "sport")) "_p/css/field.css" "_p/css/pages.css" }}
 {{- with resources.Get "_p/css/pages.css" | resources.ExecuteAsTemplate $css . | minify }}
 <style>{{ .Content | safeCSS }}</style>
 {{- end }}

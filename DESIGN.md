@@ -43,7 +43,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 
 ## Field pages
 
-A sport or guide with `field: true` uses the shared terrain spread (`.terrain`), map switcher (`.switcher`), ride example (`.sample`), measured trail comparison (`.grades`) and expandable notes (`.fold`). The guide pairs each step with its own phone screenshot, inline on small screens. Its distance slider uses existing Polku recordings and waits for interaction to load frames. The styles are part of the shared sheet and compiled only for these pages.
+Sport pages open with the terrain spread, guides with an example and numbered steps. Keep the whole manual readable in normal document order. The contents list links to headings. Any sliders, pins or map switches are optional. The mountain biking page and the route generator use custom examples (field: true) with the same notes and onward links.
 
 ## Structure
 

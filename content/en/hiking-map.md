@@ -4,20 +4,53 @@ description: "Plan a day hike or a multi-day trek with free topographic maps. Fi
 translationKey: "sport-hike"
 layout: "sport"
 open: "/?sport=hike"
-kind: "Hiking"
-h1: "Hiking maps and multi-day route planning"
+kind: "Hiking maps and multi-day route planning"
+h1: "Where would you stop for the night?"
 lede: "The next hut looks close on the map. Then you spot the ridge in between. Plan your overnight stops in Polku to see how much climbing you’ll do each day, when you’re likely to arrive and where you’ll be at sunset."
-end: "Plan your next route"
+end: "Choose a trail to explore"
 hero:
+  place: "Tre Cime"
   shot: "way-hiking.webp"
   alt: "The marked trails round the Tre Cime di Lavaredo in the Dolomites on Polku’s 3D map."
 guides: ["/guides/plan-a-route", "/guides/offline-maps", "/guides/route-weather"]
 ---
 
 ## Topographic maps and marked trails together
-Polku’s own map covers the world. You can also follow waymarked trails over official topographic maps in countries including Switzerland, France, Germany, Austria, Norway, Finland, Japan, Canada and the United States.
+Polku’s own map covers the world. Under **Layers**, choose **National map** and zoom in on the border between France and Switzerland. You’ll see the two countries’ topographic maps side by side. You can also follow waymarked trails over official topographic maps in countries including Switzerland, France, Germany, Austria, Norway, Finland, Japan, Canada and the United States.
 
-In the mountains, the grades T1 to T6 show how demanding a trail is. T1 is an easy walk, and on the higher grades you’ll need your hands. Tap a trail and you’ll also see how steep it is and how clearly it shows on the ground.
+Open **Layers** and change the base map. That’s the map underneath your route and the other information you’ve switched on. Compare a topographic map with an aerial photo of the same hillside. A contour line joins places at the same height. Close lines mean a steep slope.
+
+## What do T1, T2 and T3 mean on a hiking map?
+Tap a trail to see how easy it is to follow on the ground and whether it has a difficulty grade. In the Alps in particular you’ll come across the Swiss Alpine Club (SAC) hiking scale.
+
+- **T1** is an easy walk, usually on a clear path.
+- **T2** is a mountain hike. The path can be steep with a drop to one side.
+- **T3** can involve using your hands for balance. The trail may disappear in places.
+- **T4 to T6** cover alpine terrain where you may have to scramble or find your own way without a path.
+
+A missing grade can simply mean nobody has recorded one. [Read the full SAC scale as used on OpenStreetMap](https://wiki.openstreetmap.org/wiki/Key:sac_scale).
+
+## How does Polku choose the trails?
+Polku favours footpaths and gives waymarked trails a slight preference. It also considers the climbs, the difficulty of each trail and how easy it is to follow on the ground. Choose a route style to suit your hike.
+
+- **Balanced** keeps to footpaths and prefers marked trails slightly
+- **Nature paths** heads for forests, water and quieter places
+- **Easy paths** avoids anything you’d have to scramble up
+- **Mountain** also allows trails where you may need your hands
+
+**Fine-tune** lets you keep off faint and overgrown paths, decide about ferries and say whether to avoid wet ground after rain. In Finland you can also set off on a ready-made trail: choose a marked route on the map and press **Follow this route**.
+
+## Can you reach the next hut before dark?
+Plot the whole hike first. Polku suggests huts, shelters and campsites along the way. Pick your overnight stops to see each day’s distance, ascent, departure and arrival times and weather.
+
+Tap the waypoint at the hut and add an overnight stop on its card. If nearly all the climbing falls on day one, try stopping at the previous hut instead. Check the next morning’s start time and whether you’ll still make the bus home.
+
+**Along the way** lists drinking water, shops, shelters and toilets in the order you’ll come to them, and shows the longest stretch without water or a shop. You can write notes on your own points too, such as where the key to the hut is kept.
+
+## What does the climb look like on the ground?
+Follow the route up Saana in Finnish Lapland, from the lake towards the summit. For the same view of your own walk, choose **Fly** on the finished route.
+
+{{< demo "fly" >}}
 
 ## Map layers that help on a hike
 Some of these are on from the start when hiking is your sport. Each link opens the map with that layer showing.
@@ -33,22 +66,8 @@ Some of these are on from the start when hiking is your sport. Each link opens t
 
 Contour lines and hillshade can be turned on separately, and the 3D map shows clearly which ridge a route goes over.
 
-## How does Polku choose the trails?
-Polku favours footpaths and gives waymarked trails a slight preference. It also considers the climbs, the difficulty of each trail and how easy it is to follow on the ground. Choose a route style to suit your hike.
-
-- **Balanced** keeps to footpaths and prefers marked trails slightly
-- **Nature paths** heads for forests, water and quieter places
-- **Easy paths** avoids anything you’d have to scramble up
-- **Mountain** also allows trails where you may need your hands
-
-**Fine-tune** lets you keep off faint and overgrown paths, decide about ferries and say whether to avoid wet ground after rain. In Finland you can also set off on a ready-made trail: choose a marked route on the map and press **Follow this route**.
-
-## Can you reach the next hut before dark?
-Plot the whole hike first. Polku suggests huts, shelters and campsites along the way. Pick your overnight stops to see each day’s distance, ascent, departure and arrival times and weather.
-
-![A hike of several days in Polku: the route on the map with each day’s distance and profile.](trip-day.webp)
-
-**Along the way** lists drinking water, shops, shelters and toilets in the order you’ll come to them, and shows the longest stretch without water or a shop. You can write notes on your own points too, such as where the key to the hut is kept.
+## How do I find hiking trails in the US?
+Choose USGS Topo as your base map and look for US Forest Service trails. Check the season of use and whether bikes are allowed on a trail you’re planning to walk. You can also see trailheads and campsites, plus the surface and typical gradient where those details are available.
 
 ## What’s the forecast up on the ridge?
 It can be warm enough for a T-shirt in the valley and cold up on the pass. Polku checks the wind, rain and temperature at the elevation you’ll be walking at and the time you expect to get there, up to {forecast_days} days ahead.
@@ -58,4 +77,4 @@ It can be warm enough for a T-shirt in the valley and cold up on the pass. Polku
 ## Maps and routing without a signal
 Press **Offline** on the finished route’s card, and the map, the terrain and the routing data are saved on your phone. If you decide halfway round a lake to take a different path back, you can work out a new route right there on the shore. Larger areas can be downloaded from the settings. [Check what will work without a signal](/en/features/#offline).
 
-[How the routing got so fast](/en/routing/) · [Explore all Polku features](/en/features/)
+Still deciding between two huts? Check the preview includes both and the path between them. [Save a whole area on your phone](/en/guides/offline-maps/).
