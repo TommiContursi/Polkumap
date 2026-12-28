@@ -1,9 +1,11 @@
-<a href="https://polkumap.com/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/_p/img/share-en.jpg">
-    <img src=".github/images/polku-en.gif" width="100%" alt="Polku. One map for everything outdoors. The same route through the Swiss Alps on aerial imagery, terrain, slope and night maps.">
-  </picture>
-</a>
+[![Polku. One map for everything outdoors. A route through the Swiss Alps on four different maps.](assets/_p/img/share-en.jpg)](https://polkumap.com/)
+
+<details>
+<summary>Watch the 12-second map tour of the Swiss Alps</summary>
+
+[![A route through the Swiss Alps on aerial imagery, terrain, slope and night maps.](.github/images/polku-en.gif)](https://polkumap.com/)
+
+</details>
 
 [**Open the map**](https://polkumap.com/) · [Explore Polku in English](https://polkumap.com/en/) · [Tutustu Polkuun suomeksi](https://polkumap.com/fi/)
 
@@ -58,7 +60,7 @@ The code is under the [MIT licence](LICENSE), the words and pictures under
 
 ### Route generator for cycling, running and hiking
 
-Choose a starting point, an activity and a distance or duration. For a mountain bike ride, you can ask for as much time on trails as possible. Polku can calculate thousands of rides on your phone, comparing ride time, the proportion on trails and how much ground you'd cover twice. It picks the three distinct routes that best match your preferences. Compare their elevation profiles side by side or drag any of the routes onto a trail you want to ride.
+Choose a starting point, a sport and a distance or duration. For a mountain bike ride, you can ask for as much time on trails as possible. Polku can calculate thousands of rides on your phone, comparing ride time, the proportion on trails and how much ground you'd cover twice. It picks the three distinct routes that best match your preferences. Compare their elevation profiles side by side or drag any of the routes onto a trail you want to ride.
 
 ### Find new trails with your Strava or Garmin history
 
@@ -74,7 +76,7 @@ Polku estimates wave heights along your route, even on lakes with no published w
 
 ### Travel time map for running and cycling
 
-See which roads and trails you can reach at your own pace. Set a time limit for a one-way trip or a round trip, or enter the time you need to be back. Polku estimates travel times along the local roads and trails, taking your activity, the surface and the gradient into account. Tap a highlighted trail to plan a route there.
+See which roads and trails you can reach at your own pace. Set a time limit for a one-way trip or a round trip, or enter the time you need to be back. Polku estimates travel times along the local roads and trails, taking your sport, the surface and the gradient into account. Tap a highlighted trail to plan a route there.
 
 ### 3D route flyover and elevation profile
 
@@ -88,9 +90,9 @@ Polku uses satellite measurements of light pollution to estimate how many stars 
 
 A technically easy trail can still be an exhausting climb. Polku samples elevation data every few metres and estimates gradients in short sections, combining that with surface and technical difficulty to estimate how hard a trail is to ride uphill, even if nobody has graded it. You can colour the map, your planned route and its elevation profile by climbing difficulty, technical difficulty and many other characteristics. To see the colours in the picture, open Layers and choose Uphill under Trail colours.
 
-### Multi-day trips with several activities on one route
+### Combining sports on a multi-day trip
 
-Combine cycling, paddling and running in one trip. Polku uses your pace for each activity and allows time for breaks, overnight stops and changes of activity. It can suggest overnight stops on long routes over land and warn you if your plan would leave your bike or kayak behind.
+Combine cycling, paddling and running in one trip. Polku uses your pace for each sport and allows time for breaks, overnight stops and changes of sport. It can suggest overnight stops on long routes over land and warn you if your plan would leave your bike or kayak behind.
 
 ### Route alerts, access restrictions and places to stop
 
@@ -127,7 +129,7 @@ Colour trails by technical difficulty or uphill grade. Arrows point uphill. Swit
 
 ### Route planning, elevation profiles and multi-sport routes
 
-Mark waypoints on the map and Polku finds a route between them for your activity. Drag the line onto a different trail or draw a section by hand. The distance, duration and estimated arrival time update as you edit.
+Mark waypoints on the map and Polku finds a route between them for your chosen sport. Drag the line onto a different trail or draw a section by hand. The distance, duration and estimated arrival time update as you edit.
 
 - **Multi-sport routes.** Cycle to the water, paddle to an island and continue on foot. Each leg can have its own sport, routing preferences and pace; estimated times include changeovers.
 - **Sport-specific routing profiles.** Each sport has its own route styles, such as flowing trails, technical riding or nature paths. You can also choose the terrain and surface you’d like, and whether to avoid climbs and big roads.
@@ -175,7 +177,7 @@ Explore worldwide weather forecasts on an animated 48-hour map, with wind, rain,
 - **Road weather cameras and history.** In Finland, the road weather cameras show what it looks like out there right now, and you can play back the last 24 hours.
 - **Hourly route weather forecast.** The weather card goes through your trip hour by hour: how warm it feels, how hard the gusts are, when it rains and how high the waves may be where you’ll be then.
 - **Best departure and arrival time.** There’s a bar for each hour of the day, with the best time to leave marked, and one press takes you to it. You can say what matters to you, such as staying dry, daylight, a tailwind or cool air, and the best time changes with it. Polku doesn’t suggest an hour when thunder is forecast on your way or a severe official warning is in force there.
-- **Your usual breaks and start times.** Few trips go without a single stop. Once your earlier trips are in Polku, it also tells you when you’d arrive with your usual stops, and knows the hours you tend to go. If the weather’s much better at some other time, it suggests that instead. This is worked out on your own device too.
+- **Your usual breaks and departure times.** Few trips go without a single stop. Once your earlier trips are in Polku, it also tells you when you’d arrive with your usual stops, and knows the hours you tend to go. If the weather’s much better at some other time, it suggests that instead. This is worked out on your own device too.
 - **Headwind and tailwind in both directions.** A headwind can turn into a tailwind if you go round the other way. Press Reverse under the day, and you see the same day with the route turned round, and whether there’s less headwind. Your own route stays as it is until you choose to use the new one.
 - **Local weather forecasts on the map.** Towns and villages on the map can show their sky and temperature, and a tap opens the place’s own forecast.
 - **Sunrise, sunset and twilight.** Sunrise, sunset and twilight are worked out for the place and the day, also in the polar night and under the midnight sun.
@@ -198,7 +200,7 @@ Explore nautical charts, depth contours and soundings along your paddling route.
 
 ### Route generator and personalised routes
 
-Choose a duration or distance, direction and activity. You can ask for more gravel roads or trails you haven't used before. Compare three routes, pin your favourite and generate alternatives alongside it.
+Choose your sport and direction, then set a distance or duration. You can ask for more gravel roads or trails you haven't used before. Compare three routes, pin your favourite and generate alternatives alongside it.
 
 - **Automatic round-trip generator.** Tell Polku how far or how long you want to go, in which direction and on what kind of terrain. On land it evaluates hundreds or thousands of possible routes, ranks them by your preferences and selects the three strongest distinct candidates. Compare them, change a suggestion or request more. Where local calculation is not practical, the routing server suggests alternatives.
 - **Time-based reachability map.** Set a one-way travel time, a round-trip duration or a time to be back. Tap a highlighted road or trail to plan a route there. Travel times exclude wind and stops. Routes avoid ferries.

@@ -7,7 +7,7 @@
    "open": "/?sport=mtb#12.4/44.193/8.345",
    "en": {
     "sell": "Route generator for cycling, running and hiking",
-    "exact": "Choose a starting point, an activity and a distance or duration. For a mountain bike ride, you can ask for as much time on trails as possible. Polku can calculate thousands of rides on your phone, comparing ride time, the proportion on trails and how much ground you'd cover twice. It picks the three distinct routes that best match your preferences. Compare their elevation profiles side by side or drag any of the routes onto a trail you want to ride.",
+    "exact": "Choose a starting point, a sport and a distance or duration. For a mountain bike ride, you can ask for as much time on trails as possible. Polku can calculate thousands of rides on your phone, comparing ride time, the proportion on trails and how much ground you'd cover twice. It picks the three distinct routes that best match your preferences. Compare their elevation profiles side by side or drag any of the routes onto a trail you want to ride.",
     "button": "Open the map at Finale Ligure",
     "alt": "Three suggested mountain bike round trips from Finale Ligure on Polku's map in 3D, each in a colour of its own.",
     "anchor": "three-good-loops-wherever-you-start",
@@ -66,7 +66,7 @@
     "alt": "The profile of a mountain bike ride at Koli with the day's weather over it: clouds, rain, wind and finally the evening sun as the departure time moves.",
     "anchor": "the-weather-where-youll-be-by-then",
     "label": "Departure time",
-    "note": "A mountain bike ride in Koli, Finland. Change the start time to see where rain and nightfall would catch up with you. The weather is simulated."
+    "note": "A mountain bike ride in Koli, Finland. Change the departure time to see where rain and nightfall would catch up with you. The weather is simulated."
    },
    "fi": {
     "sell": "Reitin sääennuste ja paras lähtöaika",
@@ -112,7 +112,7 @@
    "open": "/?sport=trailrun#11.7/62.2585/25.69",
    "en": {
     "sell": "Travel time map for running and cycling",
-    "exact": "See which roads and trails you can reach at your own pace. Set a time limit for a one-way trip or a round trip, or enter the time you need to be back. Polku estimates travel times along the local roads and trails, taking your activity, the surface and the gradient into account. Tap a highlighted trail to plan a route there.",
+    "exact": "See which roads and trails you can reach at your own pace. Set a time limit for a one-way trip or a round trip, or enter the time you need to be back. Polku estimates travel times along the local roads and trails, taking your sport, the surface and the gradient into account. Tap a highlighted trail to plan a route there.",
     "button": "Open the map at Laajavuori",
     "alt": "Polku's night map of Jyväskylä. The trails within reach of Laajavuori on a trail run are lit.",
     "anchor": "two-hours-to-spare-and-no-plan",
@@ -211,8 +211,8 @@
    "shot": "multisport.webp",
    "kind": "phone",
    "en": {
-    "sell": "Multi-day trips with several activities on one route",
-    "exact": "Combine cycling, paddling and running in one trip. Polku uses your pace for each activity and allows time for breaks, overnight stops and changes of activity. It can suggest overnight stops on long routes over land and warn you if your plan would leave your bike or kayak behind.",
+    "sell": "Combining sports on a multi-day trip",
+    "exact": "Combine cycling, paddling and running in one trip. Polku uses your pace for each sport and allows time for breaks, overnight stops and changes of sport. It can suggest overnight stops on long routes over land and warn you if your plan would leave your bike or kayak behind.",
     "button": "Open a ride, a paddle and a run",
     "alt": "A ride, a paddle and a run as one route on a phone, with the change from the bike to the kayak in the list.",
     "anchor": "by-bike-to-the-shore-by-kayak-to-the-island"
@@ -636,7 +636,7 @@
    },
    "en": {
     "name": "Route planning, elevation profiles and multi-sport routes",
-    "line": "Mark waypoints on the map and Polku finds a route between them for your activity. Drag the line onto a different trail or draw a section by hand. The distance, duration and estimated arrival time update as you edit.",
+    "line": "Mark waypoints on the map and Polku finds a route between them for your chosen sport. Drag the line onto a different trail or draw a section by hand. The distance, duration and estimated arrival time update as you edit.",
     "link": {
      "page": "/routing",
      "text": "See how fast it is"
@@ -1215,7 +1215,7 @@
     },
     {
      "en": {
-      "sell": "Your usual breaks and start times",
+      "sell": "Your usual breaks and departure times",
       "exact": "Few trips go without a single stop. Once your earlier trips are in Polku, it also tells you when you’d arrive with your usual stops, and knows the hours you tend to go. If the weather’s much better at some other time, it suggests that instead. This is worked out on your own device too."
      },
      "fi": {
@@ -1472,7 +1472,7 @@
    },
    "en": {
     "name": "Route generator and personalised routes",
-    "line": "Choose a duration or distance, direction and activity. You can ask for more gravel roads or trails you haven't used before. Compare three routes, pin your favourite and generate alternatives alongside it."
+    "line": "Choose your sport and direction, then set a distance or duration. You can ask for more gravel roads or trails you haven't used before. Compare three routes, pin your favourite and generate alternatives alongside it."
    },
    "fi": {
     "name": "Reittigeneraattori ja yksilölliset reittiehdotukset",
@@ -2520,7 +2520,7 @@
     "readme": "Offline and sharing",
     "anchor": "stores the map and terrain along a route"
    },
-   "en": "Open the example in Polku and change the start time or reverse the route. The map will show the forecast for your chosen date when available.",
+   "en": "Open the example in Polku and change the departure time or reverse the route. The map will show the forecast for your chosen date when available.",
    "fi": "Avaa esimerkkireitti Polussa ja kokeile vaihtaa lähtöaikaa tai kulkusuuntaa. Kartalla näet oman ajankohtasi ennusteen, kun se on saatavilla."
   }
  },

@@ -17,7 +17,7 @@ end: "Plan your first route"
 
 ## Route generator for cycling, running and hiking {#three-good-loops-wherever-you-start}
 
-Choose **Suggest routes**, mark a starting point and select an activity and a target distance or duration. You can include a place you want to visit or choose which direction to head in. On a bike you can even ask to ride into the wind on the way out.
+Choose **Suggest routes**, mark a starting point and select a sport and a target distance or duration. You can include a place you want to visit or choose which direction to head in. On a bike you can even ask to ride into the wind on the way out.
 
 Polku can calculate hundreds or thousands of routes on your device using roads and trails from OpenStreetMap. It favours trails for mountain biking and trail running, unpaved roads for gravel rides and paved roads for road cycling. It checks how close each route comes to your target and how much ground you'd cover twice, then picks the three distinct routes that best match your preferences.
 
@@ -29,7 +29,7 @@ Tap **Compare** to see all three elevation profiles on the same scale. On a moun
 
 Polku estimates when you'll reach each part of your route and checks the forecast for that place and time. If a headwind slows you down, Polku updates your arrival times and checks the forecast again.
 
-Tap **Leave now** on the route card to see rain, wind and nightfall above the elevation profile. Drag the timeline to compare start times or reverse the route to see how many kilometres you'd ride into the wind in each direction.
+Tap **Leave now** on the route card to see rain, wind and nightfall above the elevation profile. Drag the timeline to compare departure times or reverse the route to see how many kilometres you'd ride into the wind in each direction.
 
 Polku recommends a departure time for the day, ruling out times that would put you in a forecast thunderstorm or an area under a severe weather warning. The forecast extends up to {forecast_days} days ahead, with greater uncertainty beyond the first three days. [Compare departure times in the route weather guide.](/en/guides/route-weather/)
 
@@ -41,7 +41,7 @@ Import your activity history from Strava or Garmin as a single ZIP file. Roads a
 
 Select **New to me** in the route generator to favour roads and trails you haven't tried. You can decide how far you're willing to go out of your way, and each suggestion shows the percentage of the route that would be new to you.
 
-Polku recognises familiar climbs even on a new route. If you've ridden the same climb before, the elevation profile shows your best and typical times for that activity. You can also use your pace from a previous outing to estimate how long a new route will take.
+Polku recognises familiar climbs even on a new route. If you've ridden the same climb before, the elevation profile shows your best and typical times for that sport. You can also use your pace from a previous outing to estimate how long a new route will take.
 
 Polku stores and processes your history on your device. Import tests so far have used sample files with up to {history_test} activities. [Import your Strava or Garmin history.](/en/guides/new-trails/)
 
@@ -57,7 +57,7 @@ The routing engine takes mapped rocks and shoals into account. In Finland it can
 
 Open **How far can I go?** and set a one-way travel time, a round-trip duration or a specific time to be back. The travel time map highlights the roads and trails within reach. Tap a trail to plan a route that takes you there.
 
-Polku calculates travel times on your device using your pace, activity and route style, the gradient and surface, and in winter the snow conditions at the start. The estimate excludes wind and stops. Routes avoid ferries. [Compare the trails within reach on runs of different lengths.](/en/#reach-h)
+Polku calculates travel times on your device using your pace, sport and route style, the gradient and surface, and in winter the snow conditions at the start. The estimate excludes wind and stops. Routes avoid ferries. [Compare the trails within reach on runs of different lengths.](/en/#reach-h)
 
 ## Mountain bike trail grades and uphill difficulty {#could-i-ride-up-that}
 
@@ -81,7 +81,7 @@ Select a climb on the elevation profile to jump straight to that stretch. Pause 
 
 ## Multi-sport routes, daily distances and overnight stops {#by-bike-to-the-shore-by-kayak-to-the-island}
 
-Combine cycling, paddling and running in one route. Polku uses a different pace for each activity and allows time to switch between them. If you leave your bike or kayak along the way, Polku flags a route that would leave it behind.
+Combine cycling, paddling and running in one route. Polku uses a different pace for each sport and allows time to switch between them. If you leave your bike or kayak along the way, Polku flags a route that would leave it behind.
 
 When a day on land exceeds twelve hours, Polku can suggest overnight stops. It splits the route into days of up to about eight hours and looks for shelters, huts or campsites at suitable intervals. You can check the distance, ascent and forecast separately for each day. [Explore a multi-sport route in the Swiss Alps.](/en/#trip-h)
 
@@ -95,7 +95,7 @@ In Finland you also get bus and tram timetables with your offline maps. The nati
 
 ## Route alerts, seasonal closures and turn directions {#what-might-i-run-into-on-the-way}
 
-Polku checks for more than {alert_kinds} types of alerts and notices. It compares the affected areas and times with your route, activity and estimated arrival times. Road closures, seasonal restrictions during nesting season and thunderstorm warnings appear on the map. In winter Polku checks whether your route crosses or passes below slopes identified in an avalanche bulletin. If a source is unavailable, you can see which checks could not be completed.
+Polku checks for more than {alert_kinds} types of alerts and notices. It compares the affected areas and times with your route, sport and estimated arrival times. Road closures, seasonal restrictions during nesting season and thunderstorm warnings appear on the map. In winter Polku checks whether your route crosses or passes below slopes identified in an avalanche bulletin. If a source is unavailable, you can see which checks could not be completed.
 
 Tap **Go** to see your next turn and an arrival time that updates as you travel. Keep your screen on so the browser can access your location. **Where you are · 112** shows your coordinates even offline and the nearest road Polku knows a car can reach.
 

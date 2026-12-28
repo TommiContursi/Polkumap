@@ -4,7 +4,7 @@ description: "Plan cycling, running, hiking and paddling routes worldwide. Compa
 translationKey: "front"
 layout: "front"
 h1: "One map for everything outdoors"
-lede: "Polku is a free outdoor map and route planner for cycling, walking, hiking, running and paddling. Combine activities in one route, check the forecast along the way and download maps for offline use. Polku works worldwide in your browser, with no account required."
+lede: "Polku is a free outdoor map and route planner for cycling, walking, hiking, running and paddling. Combine several sports in one route, check the forecast along the way and download maps for offline use. Polku works worldwide in your browser, with no account required."
 whyLink: "Why is Polku free?"
 faq:
   heading: "Frequently asked questions"
@@ -65,7 +65,7 @@ film:
       at: 17.5
 trip:
   heading: "A multi-sport route through the Swiss Alps"
-  lede: "This example route planned in Polku starts with a paddle from Iseltwald on Lake Brienz. A gravel ride and a mountain bike ride follow, with the final stretch to Grindelwald on foot. The route covers {trip_km} km with {trip_up} metres of climbing. Polku calculates travel time for each activity and shows where you'd be throughout the day with an eight o'clock start."
+  lede: "This example route planned in Polku starts with a paddle from Iseltwald on Lake Brienz. A gravel ride and a mountain bike ride follow, with the final stretch to Grindelwald on foot. The route covers {trip_km} km with {trip_up} metres of climbing. Polku calculates travel time for each sport and shows where you'd be throughout the day with an eight o'clock start."
   openWords: "Try the route in Polku"
   up: "up"
   note: "The weather in this example is fictional. Polku calculated the distances, ascent and travel times, including the estimated effect of the weather. The example doesn't include official Swiss weather warnings."
@@ -76,8 +76,8 @@ world:
   note: "These images are from Polku. Open a location on the map to explore the layers available there."
   credit: "Kartverket · GSI · © swisstopo, Suisse Rando · © FEDRO, SwitzerlandMobility · © FOEN · USGS The National Map · USGS PAD-US · U.S. Geological Survey · NOAA National Weather Service · National Interagency Fire Center · Government of Ontario · Entur · EAWS · Open-Meteo"
 ways:
-  heading: "Maps and route planning by activity"
-  lede: "Your choice of activity and route style determines which roads and trails Polku favours. Look for technical singletrack on a mountain bike, long stretches of unpaved road on a gravel bike or a sheltered shoreline in a kayak."
+  heading: "Maps and route planning by sport"
+  lede: "Your choice of sport and route style determines which roads and trails Polku favours. Look for technical singletrack on a mountain bike, long stretches of unpaved road on a gravel bike or a sheltered shoreline in a kayak."
   more: "You can also use Polku to plan bike rides, walks, runs and swims."
 why:
   page: "/about"
@@ -93,5 +93,5 @@ rest:
   heading: "Explore all of Polku's features"
 privacy:
   heading: "Plan your own route"
-  lede: "Choose a starting point, an activity and a duration. You can edit the suggested routes, download the map to your phone and export the route to your watch for free, without an account."
+  lede: "Choose a starting point, a sport and a duration. You can edit the suggested routes, download the map to your phone and export the route to your watch for free, without an account."
 ---
