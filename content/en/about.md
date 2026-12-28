@@ -76,7 +76,9 @@ Displaying a worldwide map is relatively easy, but getting to know each country'
 
 One of the biggest design challenges is making all this work while keeping the service easy to use. I'd like Polku to be as useful to someone planning their first outdoor trip as to an experienced adventurer planning a week-long hike or a multi-sport expedition. A versatile application shouldn't mean that everyone has to learn dozens of features and settings. This is where I get to draw on a lot of my previous experience in graphic design, user interfaces and digital product development.
 
-I've spent a fairly ridiculous amount of time on what happens when I move my finger a few millimetres across my phone screen. If the route follows my finger, I doubt anyone gives a second thought to how often the phone is working out a new route. If it lags behind, you notice immediately. I can quite happily spend weeks on details like that long after I've ticked the feature off my list.
+I've spent a fairly ridiculous amount of time on what happens when I move my finger a few millimetres across my phone screen. If the route follows my finger, I doubt anyone gives a second thought to how often the phone is working out a new route. If it lags behind, you notice immediately. It turns out that timing a single route calculation tells you surprisingly little about what it's like to drag a route across a map.
+
+So I tried moving the same waypoint {drag_spots} times at a rate of {drag_per_second} moves a second. How often did a new route actually make it onto the screen? In [the Helsinki example](/en/routing/#speed-h), running BRouter on the device gave me {drag_hki_lines_old} updates. When Polku prepared the local network in advance and used it to preview the route as I dragged, I got {drag_hki_lines_new} updates in the same time. It's worth watching the two maps side by side. If I'd been working my way down a list of features, I could have ticked off dragging a route on the map long before I did any of this.
 
 ## Why is Polku free?
 
