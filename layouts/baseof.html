@@ -50,9 +50,7 @@
       <ul class="footer-links">{{ range . }}<li><a href="{{ .URL }}"{{ if $.IsMenuCurrent "footer" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>{{ end }}</ul>
     </nav>
     {{- end }}
-    <p class="footer-credits"><a href="https://polkumap.com/">Polku (polkumap.com)</a> · © 2026 Tommi Contursi · <a href="{{ partial "credits-link.html" . }}">{{ T "dataLicences" }}</a>
-      {{- /* the film's maps, on the page that has it */ -}}
-      {{ with .Params.film }}<br>{{ T "mapCredit" }} <a href="https://www.openstreetmap.org/copyright">{{ T "osmCredit" }}</a> · {{ .credit }}{{ end }}</p>
+    <p class="footer-credits"><a href="https://polkumap.com/">Polku (polkumap.com)</a> · © 2026 Tommi Contursi · <a href="{{ partial "credits-link.html" . }}">{{ T "dataLicences" }}</a></p>
   </footer>
 </body>
 </html>

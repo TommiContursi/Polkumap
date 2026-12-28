@@ -16,7 +16,6 @@ film:
   pause: "Pysäytä lento"
   open: "/?v=1&r=scb%7CGgjro%40fgCbkLnoQsoAju%40kmIksFgvM&m=waaa&a=hike&s=pgmh"
   openWords: "Avaa esimerkkireitti Polussa"
-  credit: "Esri, Vantor, Earthstar Geographics · Mapterhorn"
   maps:
     - name: "Ilmakuva"
       at: 3.9
