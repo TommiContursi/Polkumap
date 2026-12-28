@@ -27,9 +27,44 @@ weight = 1
 params.tiles = true
 [[languages.en.menus.main]]
 parent = "maps"
-name = "MTB and gravel"
+name = "Mountain biking"
 pageRef = "/mtb-map"
 weight = 1
+[[languages.en.menus.main]]
+parent = "maps"
+name = "Gravel riding"
+pageRef = "/gravel-map"
+weight = 2
+[[languages.en.menus.main]]
+parent = "maps"
+name = "Road cycling"
+pageRef = "/road-cycling"
+weight = 3
+[[languages.en.menus.main]]
+parent = "maps"
+name = "Hiking"
+pageRef = "/hiking-map"
+weight = 4
+[[languages.en.menus.main]]
+parent = "maps"
+name = "Trail running"
+pageRef = "/trail-running"
+weight = 5
+[[languages.en.menus.main]]
+parent = "maps"
+name = "Paddling"
+pageRef = "/paddling-map"
+weight = 6
+[[languages.en.menus.main]]
+parent = "maps"
+name = "Walking ↗"
+params.open = "/?sport=hike"
+weight = 7
+[[languages.en.menus.main]]
+parent = "maps"
+name = "Everyday cycling ↗"
+params.open = "/?sport=citybike"
+weight = 8
 [[languages.en.menus.main]]
 identifier = "guides"
 name = "Guides"
@@ -123,6 +158,41 @@ name = "Maastopyöräily"
 pageRef = "/maastopyoraily"
 weight = 1
 [[languages.fi.menus.main]]
+parent = "maps"
+name = "Gravel"
+pageRef = "/gravel"
+weight = 2
+[[languages.fi.menus.main]]
+parent = "maps"
+name = "Maantiepyöräily"
+pageRef = "/maantiepyoraily"
+weight = 3
+[[languages.fi.menus.main]]
+parent = "maps"
+name = "Vaellus"
+pageRef = "/vaelluskartta"
+weight = 4
+[[languages.fi.menus.main]]
+parent = "maps"
+name = "Polkujuoksu"
+pageRef = "/polkujuoksu"
+weight = 5
+[[languages.fi.menus.main]]
+parent = "maps"
+name = "Melonta ja SUP"
+pageRef = "/melontakartta"
+weight = 6
+[[languages.fi.menus.main]]
+parent = "maps"
+name = "Kävely ↗"
+params.open = "/?sport=hike"
+weight = 7
+[[languages.fi.menus.main]]
+parent = "maps"
+name = "Arkipyöräily ↗"
+params.open = "/?sport=citybike"
+weight = 8
+[[languages.fi.menus.main]]
 identifier = "guides"
 name = "Oppaat"
 weight = 2
@@ -161,9 +231,14 @@ pageRef = "/tietosuoja"
 weight = 4
 [[languages.fi.menus.main]]
 parent = "polku"
+name = "Muutosloki"
+pageRef = "/muutosloki"
+weight = 5
+[[languages.fi.menus.main]]
+parent = "polku"
 name = "Palaute"
 pageRef = "/palaute"
-weight = 5
+weight = 6
 # The footer's links, on every page.
 [[languages.fi.menus.footer]]
 name = "Ominaisuudet"
@@ -174,8 +249,8 @@ name = "Tietoa Polusta"
 pageRef = "/tietoa"
 weight = 2
 [[languages.fi.menus.footer]]
-name = "Muutosloki (EN)"
-url = "/en/changelog/"
+name = "Muutosloki"
+pageRef = "/muutosloki"
 weight = 3
 [[languages.fi.menus.footer]]
 name = "Aineistot ja lisenssit"

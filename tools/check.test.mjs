@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
-import { check, pick, readmeSection } from './check.mjs';
+import { check, pick, readmeSection, figures } from './check.mjs';
 
 const B = 'https://polkumap.com';
 const facts = { _note: '', lakes: { value: 1900 }, days: { value: 10 } };
@@ -30,6 +30,7 @@ const pages = {
   '/about/index.html': { lang: 'en', url: '/about/', other: '/fi/', otherLang: 'fi' },
   '/fi/index.html': { lang: 'fi', url: '/fi/', other: '/about/', otherLang: 'en' },
   '/en/changelog/index.html': { lang: 'en', url: '/en/changelog/', body: '<div class="prose" data-slot="whats-new"></div>' },
+  '/fi/muutosloki/index.html': { lang: 'fi', url: '/fi/muutosloki/', body: '<div data-slot="whats-new"></div>' },
 };
 const sitemap = (entries) => `<urlset>${entries.map(([loc, alts]) => `<url><loc>${B}${loc}</loc>${alts.map(([l, h]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${B}${h}"/>`).join('')}</url>`).join('')}</urlset>`;
 
@@ -129,6 +130,10 @@ test('a credits page that leaves a source, its link or its licence out, or whose
   assert.ok(rules(site({ '/fi/index.html': { list: '' }, '/about/index.html': { list: '' } })).includes('credits'));
 });
 
+test('the Canadian weather data licence is the one github.io page a page may link to', () => {
+  assert.ok(!rules(site({ '/about/index.html': { body: '<a href="https://eccc-msc.github.io/open-data/en/licence/">licence</a>' } })).includes('private'));
+});
+
 test('an empty link fails open-link', () => {
   assert.ok(rules(site({ '/about/index.html': { body: '<a href="">MTB</a>' } })).includes('open-link'));
 });
@@ -164,6 +169,10 @@ test('an unknown sport or layer, a key twice or a view that isn\'t #zoom/lat/lon
   assert.deepEqual(rules(site({ '/about/index.html': { body: '<a href="/?sport=mtb#15/62.258/25.69/-30/60">x</a>' } })), []);
 });
 
+test('a link meant for the map that opens a front page instead (/fi/?…) fails entry', () => {
+  assert.ok(rules(site({ '/fi/index.html': { body: '<a href="/fi/?sport=mtb&amp;lang=fi">x</a>' } })).includes('entry'));
+});
+
 test('a sport page or a guide whose link into the map opens no sport (nor a shared route) fails entry', () => {
   assert.ok(rules(site({ '/about/index.html': { layout: 'sport' } })).includes('entry'));
   assert.ok(rules(site({ '/fi/index.html': { layout: 'guide' } })).includes('entry'));
@@ -172,7 +181,16 @@ test('a sport page or a guide whose link into the map opens no sport (nor a shar
 
 test('a screenshot (in a .screen or .shot) that isn\'t a link into the map fails entry', () => {
   const img = '<img src="/_p/shot.webp" width="10" height="10" alt="A map">';
-  assert.ok(rules(site({ '/about/index.html': { body: `<div class="shot shot-crop">${img}</div>` } })).includes('entry'));
+  assert.ok(rules(site({ '/about/index.html': { body: `<div class="shot">${img}</div>` } })).includes('entry'));
   assert.ok(rules(site({ '/about/index.html': { body: `<figure class="shot">${img}</figure>` } })).includes('entry'));
   assert.deepEqual(rules(site({ '/about/index.html': { body: `<div class="screen"><a class="shot-open" href="/">${img}</a></div>` } })), []);
+});
+
+test('a phone’s name isn’t a figure, a number beside it is', () => {
+  assert.deepEqual(figures('<section data-figures><p>9–17 ms, Galaxy S26, 2026-12-09, 1,1 Mt</p></section>', 'fi'), [1.1, 9, 17]);
+});
+
+test('a number\'s key left on the page instead of its number fails numbers', () => {
+  assert.deepEqual(rules(site({ '/about/index.html': { body: '<h3>Warnings from {warning_countries} countries</h3>' } })), ['numbers']);
+  assert.deepEqual(rules(site({ '/about/index.html': { body: '<h3>Warnings from 9 countries</h3>' } })), []);
 });

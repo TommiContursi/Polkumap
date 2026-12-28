@@ -1,16 +1,25 @@
-{{- /* What's new (/en/changelog/): its heading on the green, then one empty slot that the map's build fills with Polku's
-       release notes on every deploy of the map, so they never wait for a release here. tools/check.mjs's slot rule
-       keeps it the only one. */ -}}
+{{- /* What's new: the map's build fills the empty slot with the newest highlights, a <article class="release-day"> a day,
+  and writes the number of changes to date over the one here */ -}}
 {{ define "main" }}
-{{- $p := .Params }}
+{{- $p := .Params }}{{ $lang := .Language.Lang }}{{ $u := hugo.Data.public_updates }}{{ $feature := (cond (eq $lang "fi") "/fi/ominaisuudet/" "/en/features/") }}
     <section class="band band-green" aria-labelledby="h1">
       <div class="shell">
-        <p class="crumbs">{{ $p.kind }}</p>
         {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
       </div>
     </section>
-
-    <section class="band">
-      <div class="shell prose dated" data-slot="whats-new"></div>
+    <section class="band" aria-label="{{ $p.kind }}">
+      <div class="shell release-feed">
+        <div data-slot="whats-new"></div>
+        <div class="release-archive">
+          <div data-slot="changes"><strong>{{ $u.archive.count }}</strong>
+          <p class="archive-interval">{{ if eq $lang "fi" }}muutosmerkintää 12.10.–24.12.2026{{ else }}change notes, 12 October – 24 December 2026{{ end }}</p></div>
+          <p>{{ if eq $lang "fi" }}Polun ensimmäisten kuukausien aikana kartat, reititys, sää ja offline-käyttö kehittyivät valtavasti. Aiemman kehityksen tulokset löydät nykyisestä <a href="{{ $feature }}">ominaisuusluettelosta</a>.{{ else }}During Polku's first months, its maps, routing, weather and offline support grew substantially. Explore the results of that work in the <a href="{{ $feature }}">current feature list</a>.{{ end }}</p>
+        </div>
+        {{ $first := index $u.first $lang }}
+        <article class="release-day">
+          <time datetime="{{ $u.first.date }}">{{ $first.date }}</time>
+          <div><h2>{{ $first.title }}</h2><p>{{ $first.text }}</p><p><a href="{{ if eq $lang "fi" }}/fi/tietoa/{{ else }}/en/about/{{ end }}">{{ if eq $lang "fi" }}Miksi tein Polun{{ else }}Why I built Polku{{ end }}</a></p></div>
+        </article>
+      </div>
     </section>
 {{ end }}

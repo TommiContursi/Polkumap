@@ -7,7 +7,7 @@
         <div>
           <p class="crumbs">{{ $p.kind }}</p>
           {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" (partial "facts.html" (dict "s" $p.lede) | htmlEscape)) }}
-          <div class="actions">{{ partial "open-map.html" . }}</div>
+          <div class="actions">{{ partial "open-map.html" . }}{{ with $p.example }}<a class="button button-line" href="{{ . }}">{{ $p.exampleTitle }}</a>{{ end }}</div>
         </div>
         <figure class="hero-shot">
           <figcaption class="map-credit">{{ partial "map-credit.html" . }}</figcaption>

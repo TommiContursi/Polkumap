@@ -1,0 +1,19 @@
+{{- /* One trip and what Polku knows about it (data/features.json's trip): its picture, its legs in the order of the day, what's
+  along the way, and the day under the route. Takes the page. */ -}}
+{{- $p := .Params.trip }}{{ $lang := .Language.Lang }}{{ $t := hugo.Data.features.trip }}{{ $leave := index $t.leave $lang }}
+<div class="head"><h2 id="trip-h">{{ $p.heading }}</h2><div><p class="lede">{{ partial "facts.html" (dict "s" $p.lede) }}</p><p class="note">{{ $p.note }}</p></div></div>
+<div class="shot only-wide">{{ partial "shot.html" (dict "page" . "src" "trip.webp" "alt" $p.alt "widths" (slice 960 1440 2000) "sizes" "min(74rem, 92vw)") }}</div>
+<div class="shot only-phone">{{ partial "shot.html" (dict "page" . "src" "trip-tall.webp" "alt" $p.alt "widths" (slice 480 780) "sizes" "calc(100vw - 2.5rem)") }}</div>
+<ol class="legs">
+  {{- range $t.legs }}{{ $w := index . $lang }}
+  <li class="leg-{{ .sport }}"><time datetime="{{ .at }}">{{ .at }}</time><div><h3>{{ $w.name }}</h3><b>{{ partial "number.html" (index hugo.Data.facts .km).value }} km{{ with .up }} · {{ if eq $lang "fi" }}{{ $p.up }} {{ partial "number.html" (index hugo.Data.facts .).value }} m{{ else }}{{ partial "number.html" (index hugo.Data.facts .).value }} m {{ $p.up }}{{ end }}{{ end }}</b><p>{{ partial "facts.html" (dict "s" $w.line) }}</p></div></li>
+  {{- end }}
+</ol>
+{{ partial "tally.html" (dict "page" . "items" $t.along.items) }}
+<div class="trip-day">
+  <div class="shot only-wide">{{ partial "shot.html" (dict "page" . "src" "trip-day.webp" "alt" $leave.alt "widths" (slice 1200 1800 2376) "sizes" "min(74rem, 92vw)") }}</div>
+  <div class="shot only-phone">{{ partial "shot.html" (dict "page" . "src" "trip-day-phone.webp" "alt" $leave.alt "widths" (slice 480 676) "sizes" "calc(100vw - 2.5rem)") }}</div>
+  <div class="trip-words"><h3>{{ $leave.name }}</h3><p>{{ partial "facts.html" (dict "s" $leave.line) }}</p><p>{{ index $t.take $lang }}</p></div>
+</div>
+<div class="actions"><a class="button button-lakka" href="{{ partial "map-link.html" (dict "page" . "open" .Params.film.open) }}">{{ $p.openWords }}</a></div>
+{{- /**/ -}}

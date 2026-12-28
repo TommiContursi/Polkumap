@@ -1,3 +1,4 @@
 {{- /* A page's heading and lede. Editorial links belong in the page content, not an automatic first-mention rule. */ -}}
 <h1 id="h1">{{ .h1 }}<span aria-hidden="true">.</span></h1>
-          <p class="lede">{{ .lede | safeHTML }}</p>
+          {{- with .lede }}
+          <p class="lede">{{ . | safeHTML }}</p>{{ end }}

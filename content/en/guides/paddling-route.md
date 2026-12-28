@@ -1,64 +1,60 @@
 ---
-title: "Planning a paddling route – Poju’s guide | Polku"
-description: "How to plan a paddling route with Polku: a route over the water, shipping lanes, the wind for the whole trip and the way back. Free, no account."
+title: "Planning a paddling route with Poju | Polku"
+description: "How to plan a paddle with Polku, step by step: a route over the water, the shipping lanes it crosses, the best time to leave and the wind on the way back."
 translationKey: "guide-paddle"
 layout: "guide"
 open: "/?sport=paddle#13/60.155/24.97"
 kind: "Paddling"
 h1: "Plan a paddling route"
-lede: "Polku draws the route over the water, crosses fairways straight and tells you the wind waiting for you just when you’re out on the water."
+lede: "Plan a kayak, canoe or SUP trip on the map. Explore fairway crossings, wind, wave estimates and how changing your departure time affects the conditions along the route."
 hero:
-  shot: "vesi-hero.webp"
-  alt: "A paddling route from Kaivopuisto to Suomenlinna on Polku’s map."
+  shot: "water.webp"
+  alt: "A paddling route from Kaivopuisto to Suomenlinna on Polku’s map, straight across the fairway between the islands."
 steps:
   heading: "Four steps"
-  lede: "The route, what it crosses, the wind and the weather. A plan for the way back to finish."
+  lede: "Open the map beside this page and do them as you read. It takes a couple of minutes."
   items:
     - shot: "vesi-kartta.webp"
-      name: "Start from the shore, and the route goes over the water"
-      line: "Choose Paddle and put the first point on the shore. The route goes round reeds, stones and shallows, and carries round dams and rapids."
+      name: "Draw the route from the shore"
+      line: "Choose your craft in the sport’s menu, **Sea kayak**, **Canoe** or **SUP**, and press **Draw route**. Tap the water by the shore you leave from, then the place you’re going to. The route follows the water and finds portages around dams and rapids. It also takes mapped rocks and shallows into account where data is available."
       items:
-        - "Depths are a help, not an official chart"
-        - "The Finnish Transport Infrastructure Agency’s seamarks, tap for more"
-        - "Kayak, canoe and SUP, each with its own choices"
+        - "If you hit a place’s icon, its card opens: press **Start a route here** or **Add to my route** on it"
+        - "Drag the line anywhere, and it finds a new way"
+        - "When the route is the way you want it, press the yellow **Done** button"
       pins:
-        - [30.8, 44.7, "The route starts here. Before you go, make sure you can get on the water from the shore."]
-        - [45.5, 94, "Depth figures and contours help, but they aren’t an official chart."]
-        - [55.3, 47, "The seamarks are the Finnish Transport Infrastructure Agency’s. Tap one on the map to see what it is."]
+        - [6.9, 16.7, "The route starts here. Before you go, make sure you can get on the water from the shore."]
+        - [66.7, 37.8, "The sea marks are from the Finnish Transport Infrastructure Agency. Tap one on the map to see what it is."]
     - shot: "vesi-heads-up.webp"
-      name: "See what the route crosses"
-      line: "When the route has to cross a shipping lane, Polku takes it straight across and says where the crossing is. The map cannot tell you when to cross: check traffic and the applicable rules."
+      card: true
+      name: "See what you’ll cross"
+      line: "Open the **alerts** on the route’s card. When the route has to cross a shipping lane, Polku takes it straight over and tells you where. When to go is up to you: watch the traffic and give way."
       items:
-        - "Distance, time and the length of carries"
-        - "A leg along paths, freehand or over the water"
-        - "Check names the crossing and how to make it"
+        - "Every alert is marked on the route too"
+        - "Tap one to see where it is and what to do about it"
+        - "**What Polku looked at** lists everything that was checked"
       pins:
-        - [75, 49, "{paddle_km} km and {paddle_min} min on the water, and {paddle_carry_m} m of carrying."]
-        - [73.5, 12.3, "Check gathers what the route meets. Open it to see how to make the crossing."]
-        - [81.5, 76.7, "The route crosses the Särkkä fairway at {paddle_fairway_km} km. Cross quickly and straight."]
+        - [79.5, 88, "The route crosses the Särkkä fairway at {paddle_fairway_km} km. Cross quickly and straight."]
     - shot: "vesi-saa.webp"
-      name: "See the wind for the whole trip, the way back too"
-      line: "The weather is for the time you reach each part of the route. A tailwind on the way out often means a headwind back."
+      card: true
+      name: "Choose when to leave"
+      line: "Press **Leave now** on the route’s card, and the day opens under your route. Drag the day sideways, and the rain and the wind move along your route. Each bar below is an hour, and the taller it is, the better the time to leave."
       items:
-        - "When you leave, or when you want to arrive"
-        - "The wind along the whole route"
-        - "How much of the trip is into the wind"
-        - "Best time to leave finds the hours you cross open water in small waves"
+        - "Press a day to go to its best time to leave"
+        - "You can also set when you want to be there, and Polku works out when to leave"
+        - "A red bar is an hour Polku advises against, for example because of thunder or waves that are too high"
       pins:
-        - [40.5, 3.5, "When you leave. Change it and the weather is worked out again for the whole route."]
-        - [53.6, 62.5, "The wind along the route, for the time you reach each part of it."]
-        - [86.5, 92.6, "A headwind for {paddle_headwind_pct}% of the way. The way back can be another story."]
+        - [84, 80, "At eight in the evening the wind has dropped and the waves are small, so the bar is at its tallest."]
     - shot: "saa-kartta.webp"
-      name: "See the rain and wind on the map"
-      line: "The map’s timeline shows moving wind, rain and temperature {timeline_h} hours ahead."
+      name: "Watch the wind and the rain move"
+      line: "Press **Weather** and drag the timeline up to {timeline_h} hours ahead. **Your trip** shows where you’ll be at each hour."
       items:
-        - "The Finnish Meteorological Institute’s rain radar in Finland"
-        - "With a time to leave, the timeline jumps to your trip’s day"
-        - "Waves are an estimate from the wind, not a wave forecast"
+        - "The rain radar comes from the Finnish Meteorological Institute"
+        - "Waves and currents move on the water as forecast"
+        - "Zoom out, turn on **Places** and tap a town for its own forecast"
       pins:
 before:
-  heading: "Is the way back clear?"
-  lede: "Check the Finnish Meteorological Institute’s wind warnings, and tell someone your route and when you expect to be back."
+  heading: "And the way back?"
+  lede: "A tailwind on the way out is often a headwind home. Press **Back to start** on the route’s card to see the wind for the whole trip. On a phone, it’s under **More**. Before you go, check **Alerts**, which also has the Finnish Meteorological Institute’s wind warnings, and tell someone your route and when you’ll be back."
 device:
   label: "Poju, your guide"
   name: "POJU · FIELD GUIDE"
@@ -67,42 +63,42 @@ device:
   steps:
     - step: "alku"
       state: "waving"
-      say: "Hi, I’m Poju! Let’s go through how to plan a paddling route in Polku."
+      say: "Hi, I’m Poju! Let’s plan a paddle together, from the shore to the wind on the way home."
       read:
         - ["Sport", "Paddle"]
         - ["Place", "Helsinki"]
         - ["Route", "{paddle_km} km"]
     - step: "askel-1"
       state: "review"
-      say: "Let’s start from the shore. A route drawn over the water goes round the reeds, stones and shallows Polku knows."
+      say: "Start from the shore. The route goes round the reeds, rocks and shallows Polku knows."
       read:
-        - ["Mode", "Over water"]
-        - ["Deepest", "{paddle_deepest_m} m"]
-        - ["Marks", "FTIA"]
+        - ["Next leg", "Over water"]
+        - ["Length", "{paddle_km} km"]
+        - ["Carry", "{paddle_carry_m} m"]
     - step: "askel-2"
       state: "waiting"
-      say: "Fairway ahead. Check traffic before deciding whether to cross."
+      say: "Shipping lane ahead. Look both ways before you cross."
       read:
-        - ["Check", "{paddle_checks}"]
+        - ["Alerts", "{paddle_checks}"]
         - ["Fairway", "km {paddle_fairway_km}"]
-        - ["Carry", "{paddle_carry_m} m"]
+        - ["Time", "{paddle_min} min"]
     - step: "askel-3"
       state: "failed"
-      say: "Phew, wind {paddle_wind_ms} m/s and gusts of {paddle_gusts_ms}. A headwind for {paddle_headwind_pct}% of the way: this one is for the experienced."
+      say: "Oof, the wind’s {paddle_wind_ms} m/s with gusts of {paddle_gusts_ms}, and it’s a headwind for {paddle_headwind_pct}% of the way. Let’s find a better hour."
       read:
         - ["Wind", "{paddle_wind_ms} m/s S"]
         - ["Gusts", "{paddle_gusts_ms} m/s"]
         - ["Headwind", "{paddle_headwind_pct}%"]
     - step: "askel-4"
       state: "review"
-      say: "The rain radar and the wind move on the map hour by hour. Leave when the weather is on your side."
+      say: "The rain and the wind move on the map as you drag the timeline. Go when they’re on your side."
       read:
         - ["Timeline", "{timeline_h} h"]
         - ["Radar", "FMI"]
         - ["Step", "{timeline_step_h} h"]
     - step: "lahto"
       state: "jumping"
-      say: "Tell someone your route and when you’ll be back. Check the wind warnings once more. Have a good trip!"
+      say: "Tell someone your route and when you’ll be back. Then off you go. Have a good trip!"
       read:
         - ["Route", "tell someone"]
         - ["Back by", "agree"]

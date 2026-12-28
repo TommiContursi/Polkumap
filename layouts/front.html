@@ -7,75 +7,94 @@
 {{ end }}
 
 {{ define "main" }}
-{{- $p := .Params }}{{ $lang := .Language.Lang }}
-    <section class="band band-green" aria-labelledby="h1">
-      <div class="shell hero">
-        <div>
-          {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
-          <div class="actions">
-            {{ partial "open-map.html" . }}
-            <a class="button button-line" href="{{ (site.GetPage $p.catalogPage).RelPermalink }}">{{ $p.seeFeatures }}</a>
-          </div>
-          <ul class="ticks">{{ range hugo.Data.features.firsts }}<li><a href="{{ partial "map-link.html" (dict "page" $ "open" (index hugo.Data.shots .shot).open) }}">{{ (index . $lang).sell }}</a></li>{{ end }}</ul>
+{{- $p := .Params }}{{ $lang := .Language.Lang }}{{ $catalog := site.GetPage $p.catalogPage }}
+    <section class="band-green film-hero" aria-labelledby="h1">
+      <div class="film-words">
+        {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
+        <div class="actions">
+          {{ partial "open-map.html" . }}
+          <a class="button button-line" href="{{ $catalog.RelPermalink }}">{{ $p.seeFeatures }}</a>
         </div>
-        <figure class="hero-shot">
-          <figcaption class="map-credit">{{ partial "map-credit.html" . }}</figcaption>
-          <div class="screen">{{ partial "shot.html" (dict "page" . "src" $p.hero.shot "alt" $p.hero.alt "first" true "sizes" "(max-width: 900px) calc(100vw - 3.6rem), 43rem") }}</div>
-          {{ partial "shot.html" (dict "page" . "decor" true "src" $p.hero.phone "alt" "" "class" "phone" "widths" (slice 180 360) "sizes" "(max-width: 900px) 24vw, 10rem") }}
-          {{ partial "poju.html" (dict "class" "poju") }}
-        </figure>
+        <a class="why-link" href="#why-h">{{ $p.whyLink }}</a>
       </div>
+      {{ partial "film.html" (dict "page" . "film" $p.film) }}
     </section>
+    {{- $green := slice "stars" }}{{ $n := 0 }}
+    {{- range $i, $f := hugo.Data.features.firsts }}{{ if or $f.pull (eq $f.topic "water") }}{{ $id := $f.pull | default "waves" }}
+    {{- $w := index $f $lang }}
 
-    <section class="band band-paper" aria-labelledby="firsts-h">
-      <div class="shell">
-        <div class="head"><h2 id="firsts-h">{{ $p.firsts.heading }}<span aria-hidden="true">.</span></h2><p class="lede">{{ $p.firsts.lede }}</p></div>
-        {{- range hugo.Data.features.firsts }}
-        {{- $w := index . $lang }}{{ $phone := eq .kind "phone" }}
-        <div class="feature{{ if $phone }} feature-phone{{ end }}">
-          <div class="shot{{ if $phone }} shot-phone{{ end }}">
-            {{- partial "shot.html" (dict "page" $ "src" .shot "alt" $w.alt "widths" (cond $phone (slice 300 480 600) (slice 480 640 960 1440)) "sizes" (cond $phone "17rem" "(max-width: 900px) calc(100vw - 3rem), 42rem")) -}}
-          </div>
-          <div><h3>{{ $w.sell }}</h3><p>{{ partial "facts.html" (dict "s" $w.exact) }}</p>
-            <p><a class="button button-lakka button-small" href="{{ partial "map-link.html" (dict "page" $ "open" (index hugo.Data.shots .shot).open) }}">{{ $w.button }} <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></a></p></div>
-        </div>
+    <section class="band {{ if in $green $id }}band-green{{ else if modBool $n 2 }}band-paper{{ end }}" aria-labelledby="{{ $id }}-h">
+      <div class="shell story{{ if modBool $n 2 }} story-left{{ end }}">
+        <div class="head"><h2 id="{{ $id }}-h">{{ $w.sell }}</h2><div class="story-words"><p>{{ partial "facts.html" (dict "s" $w.exact) }}</p>{{ partial "story-links.html" (dict "page" $ "open" $f.open "w" $w "catalog" $catalog) }}</div></div>
+        {{ if $f.pull }}{{ partial "pull.html" (dict "name" $id "label" $w.label "alt" $w.alt) }}
+        {{ else }}<div class="shot">{{ partial "shot.html" (dict "page" $ "src" $f.shot "alt" $w.alt "sizes" "(max-width: 900px) 92vw, 45rem") }}</div>{{ end }}
+        {{- with $w.note }}
+        <p class="note">{{ . }}</p>
         {{- end }}
       </div>
     </section>
+    {{- $n = add $n 1 }}{{ if eq $id "waves" }}
 
-    <section class="band" aria-labelledby="counts-h" data-figures>
+    <section class="band band-green" aria-labelledby="world-h">
       <div class="shell">
-        <div class="head"><h2 id="counts-h">{{ $p.counts.heading }}<span aria-hidden="true">.</span></h2><p class="lede">{{ $p.counts.lede }}</p></div>
-        <ul class="tally">
-          {{- range $p.counts.items }}
-          {{- $f := index hugo.Data.facts .fact }}{{ if not $f }}{{ errorf "%s: no fact %q in data/facts.json" $.File.Path .fact }}{{ end }}
-          <li{{ with .size }} class="t-{{ . }}"{{ end }}><b>{{ partial "number.html" $f.value }}{{ with .endFact }}{{ $last := index hugo.Data.facts . }}{{ if not $last }}{{ errorf "%s: no fact %q in data/facts.json" $.File.Path . }}{{ end }}–{{ partial "number.html" $last.value }}{{ end }}{{ with .unit }}<small> {{ . }}</small>{{ end }}</b><span>{{ partial "facts.html" (dict "s" .text) }}</span></li>
-          {{- end }}
-        </ul>
-        <p class="note">{{ $p.counts.note }} <a href="{{ (site.GetPage $p.counts.routingPage).RelPermalink }}">{{ $p.counts.routingLink }}</a>.</p>
+        <div class="head"><h2 id="world-h">{{ $p.world.heading }}</h2><p class="lede">{{ $p.world.lede }}</p></div>
+        {{ partial "map-cards.html" (dict "page" $ "items" hugo.Data.features.world) }}
+        {{ partial "tally.html" (dict "page" $ "items" hugo.Data.features.worldwide.items) }}
+        <p class="note">{{ $p.world.note }}</p>
+        <p class="map-credit">{{ partial "map-credit.html" $ }} · {{ $p.world.credit }}</p>
       </div>
     </section>
 
-    <section class="band band-paper" id="features" aria-labelledby="feat-h">
+    <section class="band" aria-labelledby="ways-h">
       <div class="shell">
-        <div class="head"><h2 id="feat-h">{{ $p.features.heading }}</h2><div><p class="lede">{{ $p.features.lede }}</p><p><a class="button button-line" href="{{ (site.GetPage $p.catalogPage).RelPermalink }}">{{ $p.seeFeatures }}</a></p></div></div>
-        {{- range hugo.Data.features.sections }}
-        {{- $w := index . $lang }}{{ $phone := eq .kind "phone" }}
-        <div class="feature{{ if $phone }} feature-phone{{ end }}">
-          <div class="shot{{ if eq .kind "crop" }} shot-crop{{ end }}{{ if $phone }} shot-phone{{ end }}">
-            {{- partial "shot.html" (dict "page" $ "src" .shot "alt" $w.name "widths" (cond $phone (slice 300 480 600) (slice 480 640 960 1440)) "sizes" (cond $phone "17rem" "(max-width: 900px) calc(100vw - 3rem), 42rem")) }}
-            {{- with .scene }}{{ partial "poju-scene.html" (dict "kind" . "placement" .) }}{{ end -}}
-          </div>
-          <div><h3>{{ $w.name }}</h3><p>{{ partial "facts.html" (dict "s" $w.line) }}{{ with $w.link }} <a href="{{ (site.GetPage .page).RelPermalink }}">{{ .text }}</a>{{ end }}</p>
-            <ul class="ticks">{{ range .items }}{{ if not .detailOnly }}<li>{{ partial "facts.html" (dict "s" (index . $lang).exact) }}</li>{{ end }}{{ end }}</ul></div>
+        <div class="head"><h2 id="ways-h">{{ $p.ways.heading }}</h2><p class="lede">{{ $p.ways.lede }}</p></div>
+        {{ partial "map-cards.html" (dict "page" $ "items" hugo.Data.features.ways) }}
+        <p class="note">{{ $p.ways.more }}</p>
+      </div>
+    </section>
+    {{- end }}{{ end }}{{ end }}
+
+    <section class="band" aria-labelledby="trip-h">
+      <div class="shell trip">
+        {{ partial "trip.html" $ }}
+      </div>
+    </section>
+
+    <section class="band band-paper" aria-labelledby="why-h">
+      <div class="shell head why">
+        <div><h2 id="why-h">{{ $p.why.heading }}</h2><p class="byline">Tommi Contursi</p><p class="lede">{{ index $p.why.text 0 }}</p>
+          <div class="story-words"><p>{{ index $p.why.text 1 }}</p></div>
         </div>
-        {{- end }}
-        <div class="cards">
-          {{- range hugo.Data.features.cards }}{{ $w := index . $lang }}
-          <div class="card"><h3>{{ $w.name }}</h3><ul class="ticks">{{ range .items }}{{ if not .detailOnly }}<li>{{ partial "facts.html" (dict "s" (index . $lang).exact) }}</li>{{ end }}{{ end }}</ul></div>
+        <div class="story-words">{{ range after 2 $p.why.text }}<p>{{ . }}</p>{{ end }}<div class="actions"><a href="{{ (site.GetPage $p.why.page).RelPermalink }}">{{ $p.why.link }}</a></div></div>
+      </div>
+    </section>
+
+    <section class="band outings" aria-labelledby="outings-h">
+      <div class="shell">
+        <h2 id="outings-h">{{ $p.questions }}</h2>
+        <div class="answers">
+          {{- range hugo.Data.outings }}
+          {{- $w := index . $lang }}
+          {{- $to := .href }}
+          {{- if hasPrefix $to "/" }}{{ $to = partial "map-link.html" (dict "page" $ "open" $to) }}
+          {{- else if eq $to "#offline" }}{{ $to = printf "%s%s" $catalog.RelPermalink $to }}{{ end }}
+          <div>
+            <h3 id="out-{{ .id }}">{{ $w.question }}</h3>
+            <p>{{ partial "facts.html" (dict "s" $w.answer) }}</p>
+            <div class="answer-links"><a href="{{ $to }}">{{ $w.link }}</a>
+              {{- if eq .id "mtb" }} <a href="{{ $catalog.RelPermalink }}#{{ if eq $lang "fi" }}pääseekö-tuon-mäen-ylös-polkemalla{{ else }}could-i-ride-up-that{{ end }}">{{ if eq $lang "fi" }}Nousujen vaikeus{{ else }}Uphill grades{{ end }}</a>{{ end }}
+              {{- if eq .id "water" }} <a href="#waves-h">{{ if eq $lang "fi" }}Aallokkoarvio{{ else }}Wave estimates{{ end }}</a>{{ end }}
+            </div>
+          </div>
           {{- end }}
         </div>
-        <p><a class="button button-line" href="{{ (site.GetPage $p.catalogPage).RelPermalink }}">{{ $p.seeFeatures }}</a></p>
+      </div>
+    </section>
+
+    <section class="band band-paper" aria-labelledby="rest-h">
+      <div class="shell prose">
+        <h2 id="rest-h">{{ $p.rest.heading }}<span aria-hidden="true">.</span></h2>
+        {{ partial "topics.html" (dict "page" $catalog "to" $catalog.RelPermalink) }}
       </div>
     </section>
 
@@ -85,6 +104,7 @@
         <div>
           <p class="lede">{{ $p.privacy.lede }}</p>
           <div class="actions">{{ partial "open-map.html" . }}</div>
+          <p class="map-credit">{{ partial "map-credit.html" . }}</p>
         </div>
       </div>
     </section>

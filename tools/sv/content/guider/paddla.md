@@ -9,7 +9,7 @@ kind: "Paddling"
 h1: "Planera en paddlingsrutt"
 lede: "Polku draws the route over the water, crosses fairways straight and tells you the wind waiting for you just when you’re out on the water."
 hero:
-  shot: "vesi-hero.webp"
+  shot: "water.webp"
   alt: "A paddling route from Kaivopuisto to Suomenlinna on Polku’s map."
 steps:
   heading: "Four steps"

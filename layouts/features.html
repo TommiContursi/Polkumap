@@ -1,0 +1,72 @@
+{{- /* The features page: what Polku is with a picture, the page's own text, then each topic with data/features.json's items: the
+  ones people ask for first, then the finer ones, all in sight. The front matter's topics give the order. */ -}}
+{{ define "main" }}
+{{- $p := .Params }}{{ $lang := .Language.Lang }}{{ $f := hugo.Data.features }}{{ $groups := $f.sections | append $f.cards }}
+    <section class="band band-green" aria-labelledby="h1">
+      <div class="shell hero">
+        <div>
+          {{ partial "hero-text.html" (dict "h1" $p.h1 "lede" ($p.lede | htmlEscape)) }}
+          <div class="actions"><a class="button button-line" href="#topics">{{ if eq $lang "fi" }}Selaa aiheittain{{ else }}Browse by topic{{ end }}</a>{{ partial "open-map.html" . }}</div>
+        </div>
+        <figure class="hero-shot">
+          <figcaption class="map-credit">{{ partial "map-credit.html" . }}</figcaption>
+          <div class="screen">{{ partial "shot.html" (dict "page" . "src" $p.hero.shot "alt" $p.hero.alt "first" true "sizes" "(max-width: 900px) calc(100vw - 3.6rem), 43rem") }}</div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="band" aria-label="{{ $p.kind }}">
+      <div class="shell prose feature-reference" data-feature-reference>
+        {{ if eq $lang "fi" }}
+        <h2 id="kaikki-ominaisuudet-aiheittain">Kaikki ominaisuudet aiheittain</h2>
+        <p>Polku kehittyy vauhdilla. Luettelo on päivitetty 2026-12-27. Viimeisimmät uudistukset löydät <a href="/fi/muutosloki/">muutoslokista</a>. Alempana on myös <a href="#examples">esimerkkejä siitä, miten ominaisuudet toimivat yhdessä</a>.</p>
+        {{ else }}
+        <h2 id="all-features-by-topic">All features by topic</h2>
+        <p>Polku is developing rapidly. This list was updated on 2026-12-27. Find the latest additions in <a href="/en/changelog/">What's new</a>, or read <a href="#examples">examples of the features working together</a> further down the page.</p>
+        {{ end }}
+        <div id="topics">{{ partial "topics.html" (dict "page" . "to" "") }}</div>
+        {{- range $id := $p.topics }}{{ range where $groups "id" $id }}
+        {{- $w := index . $lang }}
+        <h3 class="feature-group-title" id="{{ $id }}">{{ $w.name }}</h3>
+        {{ if eq $id "maps" }}
+        <p><a href="#{{ if eq $lang "fi" }}pääseekö-tuon-mäen-ylös-polkemalla{{ else }}could-i-ride-up-that{{ end }}">{{ if eq $lang "fi" }}Katso, miten Polku arvioi maastopyöräpolun vaikeuden ylämäkeen{{ else }}See how Polku grades a mountain bike trail uphill{{ end }}</a></p>
+        {{ else if eq $id "offline" }}
+        {{ if eq $lang "fi" }}
+        <p>Jos lähdet vaikkapa Nuuksioon, etsi lähtöpaikka jo kotona. Avaa <strong>Asetukset → Offline-kartat → Lataa alue</strong>. Rajaa kartalle myös ne polut, joita pitkin voisit palata, jos muutat suunnitelmaa. Valitse kartan lisäksi reititysaineisto, jotta voit laskea uuden reitin ilman kenttää.</p>
+        <p>Jos reitti on jo valmis, paina sen kortista <strong>Offline</strong>. Polku tallentaa reitin ympäriltä myös reititysaineiston. Tarkista offline-esikatselussa, mihin asti tallennettu kartta ulottuu. Paikkahaku ja tuore sääennuste tarvitsevat verkkoyhteyden.</p>
+        {{ else }}
+        <p>Heading to Nuuksio? Look up your starting point while you still have a signal. Go to <strong>Settings → Offline maps → Download an area</strong>. Include the paths you might take back if you change your mind. Select the routing data as well as the map so you can plan a new route offline.</p>
+        <p>Already planned your walk? Choose <strong>Offline</strong> on the route card. Polku saves the routing data along the route too. Use <strong>Preview offline</strong> to check where your saved map ends. Searching for places and getting a fresh forecast still require a connection.</p>
+        {{ end }}
+        {{ else if eq $id "suggestions" }}
+        <p><a href="{{ site.Home.RelPermalink }}#loops-h">{{ if eq $lang "fi" }}Vaihda lenkin pituutta ja katso, miten kaikki kolme reittiä muuttuvat{{ else }}Try changing the distance and watch all three routes change{{ end }}</a></p>
+        {{ end }}
+        {{- with $w.line }}
+        <p>{{ partial "facts.html" (dict "s" .) }}</p>
+        {{- end }}
+        <ul class="points">
+        {{- range .items }}{{ $i := index . $lang }}
+          <li data-feature-item><h4>{{ $i.sell }}</h4>{{ partial "facts.html" (dict "s" $i.exact) }}</li>
+          {{- end }}
+        </ul>
+        {{- with $w.link }}
+        <p><a href="{{ (site.GetPage .page).RelPermalink }}">{{ .text }}</a></p>
+        {{- end }}
+        {{- end }}{{ end }}
+      </div>
+    </section>
+
+    <section class="band feature-stories" aria-labelledby="examples">
+      <div class="shell prose">
+        <h2 id="examples">{{ if eq $lang "fi" }}Ominaisuudet käytännössä{{ else }}Polku in practice{{ end }}</h2>
+        {{ partial "facts.html" (dict "s" .Content) | safeHTML }}
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="end-h">
+      <div class="shell teaser">
+        <h2 id="end-h">{{ $p.end }}</h2>
+        {{ partial "open-map.html" . }}
+      </div>
+    </section>
+{{ end }}

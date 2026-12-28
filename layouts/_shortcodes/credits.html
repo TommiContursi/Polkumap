@@ -3,11 +3,16 @@
 <div class="credits" data-credits>
 {{- range hugo.Data.credits.rows }}
 <h3>{{ index . $lang }}</h3>
+{{- with .line }}
+<p>{{ index . $lang | markdownify }}</p>
+{{- end }}
 <ul>
 {{- range .sources }}
-<li>{{ $name := or (index . $lang) .name }}{{ with .url }}<a href="{{ . }}">{{ $name }}</a>{{ else }}{{ $name }}{{ end }}
-  {{- with .licence }}, {{ $l := . }}{{ with index $licences . }}<a href="{{ . }}">{{ $l }}</a>{{ else }}{{ $l }}{{ end }}{{ end }}
-  {{- with .note }}: {{ index . $lang }}{{ end }}</li>
+{{- $name := or (index . $lang) .name }}{{ $l := .licence }}
+<li>{{ with .where }}<strong>{{ index . $lang }}.</strong> {{ end }}
+  {{- with .lang }}<span lang="{{ . }}">{{ end }}{{ with .url }}<a href="{{ . }}">{{ $name }}</a>{{ else }}{{ $name }}{{ end }}{{ if .lang }}</span>{{ end }}
+  {{- with $l }}, {{ with index $licences . }}<a href="{{ . }}">{{ $l }}</a>{{ else }}{{ $l }}{{ end }}{{ end }}
+  {{- with .note }}. {{ index . $lang | markdownify }}{{ end }}</li>
 {{- end }}
 </ul>
 {{- end }}

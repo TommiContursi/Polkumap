@@ -1,8 +1,9 @@
 ---
-title: "What's new in Polku | Polku"
-description: "What has changed in Polku, the free outdoor map and route planner: new maps, route planning, weather and fixes, newest first."
+title: "What's new in Polku | Recent map, routing and outdoor planning updates"
+description: "The latest highlights from Polku: new maps, route planning features, weather forecasts, offline maps and more. Selected updates from recent releases."
+translationKey: "changelog"
 layout: "whats-new"
-kind: "Polku"
-h1: "What's new"
-lede: "What has changed in Polku, newest first."
+kind: "Development history"
+h1: "What's new in Polku"
+lede: "Polku is developing at a rather incredible pace. Here are some of the most interesting recent changes. You can find a much more comprehensive description of everything Polku can do on the features page."
 ---

@@ -1,24 +1,24 @@
 ---
 title: "Polku Data, Credits and Licences"
-description: "The map data, open-source technologies, attributions and licences behind Polku, including the Polku application licence."
+description: "See where Polku’s maps, weather and routes come from and under which licences, and what the Polku application licence allows."
 translationKey: "credits"
 layout: "plain"
 kind: "Polku"
 h1: "Data, credits and licences"
-lede: "The map data, public services and open-source technologies that make Polku possible, and the licences that apply to the map and these pages."
+lede: "Polku is built on open data, public services and open-source software. Here you can see where everything comes from, and under which licence."
 ---
 
 Read more about [Polku and its development](/en/about/) or explore [all the features](/en/features/).
 
 ## The data Polku uses
 
-Polku brings together open data and free public services. Each source keeps its own terms and attribution requirements. The map data in the pictures on these pages comes from the same sources.
+There would be no Polku without open data and the people who make it. Each source has its own terms, and some of the names stand exactly as their licence asks, in its own language. The map data in the pictures on these pages comes from the same sources.
 
 {{< credits >}}
 
 ## These pages
 
-The words and pictures on these pages are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and their code under the MIT licence; Poju and the Polku name and logo are outside both. [The pages’ source](https://github.com/TommiContursi/Polkumap) is public.
+The words and pictures on these pages are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and their code is under the MIT licence. Poju and the Polku name and logo are outside both. The typefaces, Atkinson Hyperlegible Next and Bricolage Grotesque, are under the [SIL Open Font License 1.1](https://openfontlicense.org). [The pages’ source](https://github.com/TommiContursi/Polkumap) is public.
 
 ## Polku application licence
 

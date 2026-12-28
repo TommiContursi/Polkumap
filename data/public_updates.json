@@ -1,0 +1,21 @@
+{
+  "archive": {
+    "count": 624,
+    "from": "2026-10-12",
+    "to": "2026-12-24",
+    "note": "Change notes, fixes and data updates included, not only new features."
+  },
+  "first": {
+    "date": "2026-10-12",
+    "fi": {
+      "date": "12.10.2026",
+      "title": "Polun ensimmäinen julkaisu",
+      "text": "Polku sai alkunsa suomalaisena maastokarttana maastopyöräilyyn, gravel-pyöräilyyn, retkeilyyn ja melontaan. Jo ensimmäisessä versiossa yhdistyivät polkujen vaikeusluokitus, korkeus- ja maastotiedot, 3D-kartta, sää sekä kartalla muokattavat reitit."
+    },
+    "en": {
+      "date": "12 October 2026",
+      "title": "The first release of Polku",
+      "text": "Polku started as an outdoor map for Finland, for mountain biking, gravel riding, hiking and paddling. The first release already combined trail difficulty, elevation, 3D terrain, weather and routes that could be edited directly on the map."
+    }
+  }
+}

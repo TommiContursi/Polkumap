@@ -8,7 +8,7 @@
 //   sitemap    /_p/sitemap.xml lists every page with the same pairs as the page
 //   private    no link to the private repository or github.io, and every file a page loads comes from the pages' prefix
 //   inline     no inline script or event handler, no javascript: link (a JSON or JSON-LD data block is fine): the map's CSP allows none
-//   numbers    every number in a section marked data-figures is in data/facts.json, the same in every language
+//   numbers    every number in a section marked data-figures is in data/facts.json, the same in every language, and no page shows a {key} instead of its number
 //   credits    a page marked data-credits names every source in data/credits.json, in its language, with its link and licence, and so
 //              does each of its translations; some page is one
 //   json-ld    every JSON or JSON-LD block parses, Poju's device has its steps, and the front page (its tally) has a featureList
@@ -26,12 +26,12 @@
 //              built page nor a path the map uses
 //   paths      nothing is built outside the pages' prefix, the pages' own folders or the map's reserved paths
 //   image      no picture a page loads is over 250 kB (a picture's sharpness comes first, up to there)
-//   weight     what a page loads on a phone before Poju plays stays under 110 kB, compressed as it's served
-//   slot       What's new (/en/changelog/) is built with one empty slot for the map's build to fill, and no other page has one
-//   claims     every claim in data/features.json (one of the firsts, a section, an item) has its proof: a section of Polku's README and a phrase
+//   weight     what a page loads on a phone before Poju plays stays under 110 kB, compressed as it's served (260 kB on the front page, whose film comes after)
+//   slot       What's new (/en/changelog/, /fi/muutosloki/) is built with one empty slot for the map's build to fill, and no other page has one
+//   claims     every claim in data/features.json (one of the firsts, a section, an item, a leg of the front page's trip, a place, a sport) has its proof: a section of Polku's README and a phrase
 //              from it, never a path or a link (Polku's tests check the phrase stands in that section); and each item a
 //              selling line and an exact line in every language
-//   catalog    both feature reference pages render every homepage and detail-only item as HTML
+//   catalog    both feature reference pages render every item, the detail-only ones too, as HTML (the firsts are the front page's)
 //   readme     README.md's feature section is data/features.json's, as `node tools/check.mjs --readme` writes it
 import { readFileSync, readdirSync, statSync, existsSync, realpathSync, writeFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
@@ -41,10 +41,10 @@ import { gzipSync } from 'node:zlib';
 const PREFIX = '/_p/';
 const RESERVED = ['js', 'css', 'img', 'data', 'fonts', 'profiles', 'sw.js', 'index.html', 'sitemap.xml', 'robots.txt',
   'llms.txt', 'tdmrep.json', 'manifest.webmanifest', 'LICENSE', '_headers', '_redirects'];
-const PRIVATE = /github(?:usercontent)?\.com\/TommiContursi\/Polku(?![\w-])|\.github\.io/i; // the private repository, and pages outside polkumap.com
+const PRIVATE = /github(?:usercontent)?\.com\/TommiContursi\/Polku(?![\w-])|(?<!\/eccc-msc)\.github\.io/i; // the private repository, and pages outside polkumap.com (Canada's weather service keeps its data licence on github.io)
 const IMAGE_MAX = 250 * 1024;
-const BUDGET = 110 * 1024;
-const SLOT = /<div\b[^>]*\sdata-slot="whats-new"[^>]*>/g, WHATS_NEW = '/en/changelog/index.html'; // filled by the map's build
+const BUDGET = 110 * 1024, FRONT = 260 * 1024; // the front page's first picture is its film's still, as sharp as a picture may be
+const SLOT = /<div\b[^>]*\sdata-slot="whats-new"[^>]*>/g, WHATS_NEW = ['/en/changelog/index.html', '/fi/muutosloki/index.html']; // filled by the map's build
 const NAME = /Pol(?:ku|u)[a-zäö]*/; // Polku, and Finnish forms such as Polusta
 const linked = (s) => { const i = s.search(NAME); return i < 0 || /<a [^>]*href="https:\/\/polkumap\.com\/"[^>]*>[^<]*$/.test(s.slice(0, i)); };
 const VIEW = /^#\d+(\.\d+)?\/-?\d+(\.\d+)?\/-?\d+(\.\d+)?(\/-?\d+(\.\d+)?\/\d+(\.\d+)?)?$/; // the map's view: #zoom/lat/lon[/bearing/pitch]
@@ -91,6 +91,7 @@ export function check(site, { data = 'data', base = 'https://polkumap.com', read
     const { file, html } = p;
     const h1 = (html.match(/<h1[\s>]/g) || []).length;
     if (h1 !== 1) fail('one-h1', file, `${h1} <h1> elements`);
+    for (const [key] of html.replace(/<(script|style)\b[\s\S]*?<\/\1>|\sdata-[\w-]+=("[^"]*"|'[^']*')/gi, '').matchAll(/\{[a-z]\w*\}/g)) fail('numbers', file, `${key} is on the page instead of its number`);
     const part = (re) => (html.match(re) || [])[1];
     const foot = part(/<footer[^>]*>([\s\S]*?)<\/footer>/);
     if (foot && !linked(foot)) fail('name', file, "the footer's Polku isn't a link to https://polkumap.com/");
@@ -132,6 +133,8 @@ export function check(site, { data = 'data', base = 'https://polkumap.com', read
       }
       else if (!pages.has(base + path) && !files.includes(path)) fail('open-link', file, `${href} isn't built`);
     }
+    // (Markdown's [words](/?…) is written as /fi/?…, which opens the front page, so there it's https://polkumap.com/?…)
+    for (const [, to] of html.matchAll(/<a\b[^>]*\shref="?(\/(?:[a-z]{2}\/)\?[^"\s>]*)/g)) fail('entry', file, `${to}: opens a front page, not the map`);
     for (const m of html.matchAll(/<(?:div|figure) class="(?:screen|shot)\b[^"]*">(?!\s*<a class="shot-open")/g)) fail('entry', file, `a screenshot that isn't a link into the map: ${m[0]}`);
     for (const lang of p.alts.keys()) if (lang !== 'x-default' && lang !== p.lang && !switched.has(lang)) fail('switch', file, `no link to this page in ${lang}`);
     for (const u of loads(html)) {
@@ -167,7 +170,7 @@ export function check(site, { data = 'data', base = 'https://polkumap.com', read
     }
     if (html.includes('data-device') && !/<script type="application\/json" id="opas">/.test(html)) fail('json-ld', file, 'Poju\'s device has no steps (#opas)');
     if (['/en/features/index.html', '/fi/ominaisuudet/index.html'].includes(file)) {
-      const expected = features.firsts.length + [...features.sections, ...features.cards].reduce((n, group) => n + group.items.length, 0);
+      const expected = [...features.sections, ...features.cards].reduce((n, group) => n + group.items.length, 0);
       const rendered = (html.match(/<li\b[^>]*\sdata-feature-item(?:\s|=|>)/g) || []).length;
       if (!html.includes('data-feature-reference') || rendered !== expected) fail('catalog', file, `${rendered} features rendered, expected ${expected}`);
     }
@@ -183,8 +186,8 @@ export function check(site, { data = 'data', base = 'https://polkumap.com', read
     }
 
     const slots = [...html.matchAll(SLOT)];
-    if (file === WHATS_NEW ? slots.length !== 1 || !html.slice(slots[0].index + slots[0][0].length).startsWith('</div>') : slots.length)
-      fail('slot', file, file === WHATS_NEW ? `${slots.length} slots, or one that isn't empty: the map's build fills exactly one empty <div data-slot="whats-new">` : 'a What\'s new slot outside /en/changelog/');
+    if (WHATS_NEW.includes(file) ? slots.length !== 1 || !html.slice(slots[0].index + slots[0][0].length).startsWith('</div>') : slots.length)
+      fail('slot', file, WHATS_NEW.includes(file) ? `${slots.length} slots, or one that isn't empty: the map's build fills exactly one empty <div data-slot="whats-new">` : 'a What\'s new slot outside its own pages');
 
     let bytes = gzipSync(html).length;
     for (const u of eager(html)) {
@@ -196,11 +199,12 @@ export function check(site, { data = 'data', base = 'https://polkumap.com', read
     }
     for (const font of html.matchAll(/url\(["']?([^"')]+\.woff2)/g)) if (files.includes(font[1]) && !html.includes(`href="${font[1]}"`)) bytes += statSync(join(site, font[1])).size;
     found.weights.set(file, bytes);
-    if (bytes > BUDGET) fail('weight', file, `${Math.round(bytes / 1024)} kB before Poju plays, over ${BUDGET / 1024} kB`);
+    const most = html.includes('data-film=') ? FRONT : BUDGET;
+    if (bytes > most) fail('weight', file, `${Math.round(bytes / 1024)} kB before Poju plays, over ${most / 1024} kB`);
     for (const u of images(html)) if (files.includes(u) && statSync(join(site, u)).size > IMAGE_MAX) fail('image', file, `${u} is ${Math.round(statSync(join(site, u)).size / 1024)} kB, over ${IMAGE_MAX / 1024} kB`);
   }
 
-  if (!files.includes(WHATS_NEW)) fail('slot', WHATS_NEW, 'not built: the map\'s build fills it with the release notes');
+  for (const page of WHATS_NEW) if (!files.includes(page)) fail('slot', page, 'not built: the map\'s build fills it with the newest highlights');
   if (credits && ![...pages.values()].some((p) => p.html.includes('data-credits'))) fail('credits', '/', 'no page lists the credits');
 
   const map = existsSync(join(site, '_p/sitemap.xml')) ? readFileSync(join(site, '_p/sitemap.xml'), 'utf8') : '';
@@ -228,6 +232,7 @@ function expectedFeatures(features, lang) {
 /** Every claim in data/features.json as [where, object, is it an item]: each of the firsts, each section and each item, the sport pages' too. */
 const claims = (features) => [...(features.firsts || []).map((f, i) => [`firsts[${i}]`, f, true]), ...features.sections.flatMap((s, i) => [[`sections[${i}]`, s, false], ...s.items.map((it, j) => [`sections[${i}].items[${j}]`, it, true])]),
   ...features.cards.flatMap((c, i) => c.items.map((it, j) => [`cards[${i}].items[${j}]`, it, true])),
+  ...['world', 'ways'].flatMap((k) => (features[k] || []).map((f, i) => [`${k}[${i}]`, f, false])), ...(features.worldwide ? [['worldwide', features.worldwide, false]] : []), ...(features.trip ? [...features.trip.legs.map((f, i) => [`trip.legs[${i}]`, f, false]), ...['along', 'leave', 'take'].map((k) => [`trip.${k}`, features.trip[k], false])] : []),
   ...Object.entries(features.sports || {}).flatMap(([k, ss]) => ss.flatMap((s, i) => [[`sports.${k}[${i}]`, s, false], ...s.items.map((it, j) => [`sports.${k}[${i}].items[${j}]`, it, true])]))];
 
 const README_START = '<!-- features: made from data/features.json by node tools/check.mjs --readme; change that file, not this list -->', README_END = '<!-- /features -->';
@@ -243,6 +248,7 @@ export function readmeSection(features, facts) {
 const numbersOut = (s) => s.replace(/\{\w+\}/g, '#').replace(/\d(?:[\d   .,]*\d)?/g, '#');
 
 /** The numbers people read in the sections marked data-figures, made comparable ("1 900" and "1,900" → 1900). */
+// (a digit straight after a letter is a name's: Galaxy S26)
 export function figures(html, lang) {
   const secs = [...html.matchAll(/<section[^>]*data-figures[^>]*>([\s\S]*?)<\/section>/g)].map((m) => m[1]).join(' ');
   let text = secs.replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/\b\d{4}-\d{2}-\d{2}\b/g, ' ');
@@ -250,7 +256,7 @@ export function figures(html, lang) {
   const parts = new Intl.NumberFormat(lang).formatToParts(12345.6), sep = (t) => parts.find((p) => p.type === t).value;
   const group = sep('group').trim() ? sep('group') : '\\s\\u00a0\\u202f', dec = sep('decimal');
   text = text.replace(new RegExp(`(\\d)[${group}](\\d{3})(?!\\d)`, 'g'), '$1$2');
-  return [...text.matchAll(new RegExp(`\\d+(?:\\${dec}\\d+)?`, 'g'))].map((m) => Number(m[0].replace(dec, '.'))).sort((a, b) => a - b);
+  return [...text.matchAll(new RegExp(`(?<![A-Za-z]\\d*)\\d+(?:\\${dec}\\d+)?`, 'g'))].map((m) => Number(m[0].replace(dec, '.'))).sort((a, b) => a - b);
 }
 
 function walk(dir) {

@@ -90,12 +90,13 @@ _Avoid_: weather window
 
 ### Reading the trip
 
-**Check**:
-Polku's look over the trip: its warnings and what's good to know.
+**Alerts** (Finnish: huomiot):
+What Polku found along the trip: the warnings, what couldn't be checked and what's good to know. One of them is an alert.
+_Avoid_: Check (its old name), notifications
 
 **Warning**:
 Something on the trip to act on before you go or on the way.
-_Avoid_: heads-up, alert
+_Avoid_: heads-up
 
 **Good to know**:
 Something on the trip to keep in mind.
