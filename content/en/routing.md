@@ -5,7 +5,7 @@ translationKey: "routing"
 layout: "routing"
 kind: "Routing"
 h1: "Route planning on land and water"
-lede: "Choose an activity and mark your start and destination on the map. You can favour technical trails on a mountain bike, paved roads on a road bike or sheltered stretches of shoreline in a kayak. If you only have a starting point in mind, Polku can suggest routes based on time or distance."
+lede: "Choose a sport and mark your start and destination on the map. You can favour technical trails on a mountain bike, paved roads on a road bike or sheltered stretches of shoreline in a kayak. If you only have a starting point in mind, Polku can suggest routes based on time or distance."
 contents: "On this page"
 links:
   - {id: "loops-h", name: "Route generator"}
@@ -78,7 +78,7 @@ examples:
     heading: "Travel time map for running and cycling"
     text:
       - "Polku shows which roads and trails you can reach at your own pace. Open **How far can I go?** and set a time limit for a one-way trip or a round trip. You can also set a specific time to be back at your starting point."
-      - "Polku calculates travel times on your device using the local road and trail network. Your activity, route style, the gradient and the surface all affect which roads and trails appear highlighted. Tap any highlighted trail to plan a route there."
+      - "Polku calculates travel times on your device using the local road and trail network. Your sport, route style, the gradient and the surface all affect which roads and trails appear highlighted. Tap any highlighted trail to plan a route there."
     label: "Trail running, total time out and back"
     note: "The green marker shows the start in Laajavuori, Jyväskylä. Yellow lines show where you could run and still get back within the time shown. The estimate excludes wind and stops. Routes avoid ferries."
   - id: "water"
