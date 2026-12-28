@@ -33,7 +33,7 @@ Linkit avaavat kartan niin, että taso on jo päällä. Myöhemmin samat löytyv
 Vilkkaat tiet näkyvät Suomessa ja Norjassa. Tietyöt, häiriöt, ajokeli, nopeusrajoitukset ja päällystettyjen teiden taso ovat Suomen aineistoja. Muualla päällysteet, pyöräreitit ja kaupat tulevat OpenStreetMapista.
 
 ## Miten Polku valitsee tiet?
-Maantiepyörällä päällystämätön tie on reititykselle kallis ja hyvä asfaltti halpa. Lisäksi hintaa nostavat liikenne ja nousut, joten reitti kulkee mieluummin rinnakkaistietä kuin vilkasta kantatietä, jos kierros pysyy kohtuullisena. Reittityylejä on kolme:
+Maantiepyörällä päällystämätön tie on reititykselle kallis ja hyvä asfaltti halpa. Myös liikenne ja nousut nostavat hintaa, joten reitti kulkee mieluummin rinnakkaistietä kuin vilkasta kantatietä, jos kierros pysyy kohtuullisena. Reittityylejä on kolme:
 
 - **Päällystetyt tiet** pysyy asfaltilla ja kiertää vilkkaita teitä, kun voi
 - **Vähemmän mäkiä** valitsee loivemman tien
@@ -56,7 +56,7 @@ Tasaisella tuuli ratkaisee enemmän kuin mäet. Polku laskee vasta-, sivu- ja my
 ## Lenkkiehdotuksia maantielle
 Kerro lähtöpaikka ja se, montako kilometriä tai tuntia haluat ajaa. Polku kokeilee satoja tai tuhansia lenkkejä ja valitsee kolme erilaista, joilla on paljon hyvää asfalttia ja vähän samaa tietä kahteen kertaan. Vertailussa näet nousumetrit, rauhalliset tiet ja tasaisimman vaihtoehdon. Uudella paikkakunnalla tämä on nopein tapa löytää paikallisten lenkkiteitä.
 
-![Kolme maantielenkkiä samasta lähtöpaikasta Gironassa Polun kartalla, vieressä niiden pituudet ja nousut.](road-loops.webp)
+![Kolme maantielenkkiä samasta lähtöpaikasta Mallorcalla Polun kartalla, vieressä niiden pituudet ja nousut.](road-loops.webp)
 
 Valmiin reitin saa käännöksineen Garminiin, Wahooseen ja Suuntoon, ja myös Hammerhead Karoo, Polar, COROS ja Strava ovat valikossa.
 

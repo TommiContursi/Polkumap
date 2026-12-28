@@ -36,7 +36,7 @@ steps:
     - shot: "vesi-heads-up.webp"
       card: true
       name: "See what you’ll cross"
-      line: "Open the **alerts** on the route’s card. When the route has to cross a shipping lane, Polku takes it straight over and tells you where. When to go is up to you: watch the traffic and give way."
+      line: "Open **Alerts** on the route’s card. When the route has to cross a shipping lane, Polku takes it straight over and tells you where. When to go is up to you: watch the traffic and give way."
       items:
         - "Every alert is marked on the route too"
         - "Tap one to see where it is and what to do about it"

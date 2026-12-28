@@ -51,6 +51,6 @@ It can be pleasant behind an island while the open water has quite a sea running
 The route generator works on the water too. Give it a shore, a distance or a time and, if you like, a direction, and it suggests loops that go round islands and come back to where you started. They keep out of rapids and don’t go upstream. Once you’ve added your own paddling history, you can also ask for water you haven’t been on yet.
 
 ## Before you push off
-Save the route and the area round it for offline use, and the rocks, the route and your own position are there without a signal. Not every rock has been mapped, so keep an eye on the water and use an official chart at sea.
+Save the route and the area round it for offline use, and the rocks, the route and your own position are there without a signal. Not every rock has been mapped, so keep an eye on the water too.
 
 [How the routing got so fast](/en/routing/) · [Explore all Polku features](/en/features/)

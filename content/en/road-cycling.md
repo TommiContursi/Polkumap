@@ -52,7 +52,7 @@ On flat roads the wind matters more than the hills. Polku works out the headwind
 ## Loops for the road bike
 Give Polku a start and how many kilometres or hours you’d like to ride. It tries hundreds or thousands of loops and picks three different ones with plenty of good tarmac and little of the same road twice. When you compare them, you see the climbing, the quiet roads and which one is flattest. In a new town it’s a quick way to find roads worth riding.
 
-![Three road loops from the same start in Girona on Polku’s map, with their lengths and climbs beside them.](road-loops.webp)
+![Three road loops from the same start in Mallorca on Polku’s map, with their lengths and climbs beside them.](road-loops.webp)
 
 You can send the finished route to Garmin, Wahoo and Suunto with its turns. Hammerhead Karoo, Polar, COROS and Strava are on the menu too.
 

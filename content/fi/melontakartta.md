@@ -53,6 +53,6 @@ Saaren suojassa voi olla mukava meloa samaan aikaan, kun selällä on melkoinen 
 Reittigeneraattori toimii myös vesillä. Kerro lähtöranta, matka tai aika ja halutessasi ilmansuunta, niin Polku ehdottaa lenkkejä, jotka kiertävät saaria ja palaavat lähtörantaan. Ehdotukset eivät mene koskiin eivätkä ylävirtaan. Kun olet tuonut melontahistoriasi Polkuun, voit pyytää myös vesiä, joilla et ole vielä melonut.
 
 ## Ennen kuin työnnät veneen veteen
-Tallenna reitti ja sen ympäristö offline-kartaksi, niin syvyydet, kivet ja oma sijaintisi näkyvät ilman verkkoa. Kaikkia kiviä ei ole kartoitettu, joten pidä silmät vedessä ja katso merellä myös virallista merikarttaa.
+Tallenna reitti ja sen ympäristö offline-kartaksi, niin syvyydet, kivet ja oma sijaintisi näkyvät ilman verkkoa. Kaikkia kiviä ei ole kartoitettu, joten pidä silmät myös vedessä.
 
 [Näin nopea reititys toimii](/fi/reititys/) · [Tutustu kaikkiin Polun ominaisuuksiin](/fi/ominaisuudet/)

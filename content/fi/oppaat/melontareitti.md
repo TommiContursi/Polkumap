@@ -36,7 +36,7 @@ steps:
     - shot: "vesi-heads-up.webp"
       card: true
       name: "Katso, mitä reitti ylittää"
-      line: "Avaa reitin kortista **huomiot**. Kun laivaväylä on pakko ylittää, Polku vie reitin suoraan yli ja kertoo, missä kohdassa. Milloin ylität, sen päätät itse: seuraa liikennettä ja väistä."
+      line: "Avaa reitin kortista **Huomiot**. Kun laivaväylä on pakko ylittää, Polku vie reitin suoraan yli ja kertoo, missä kohdassa. Milloin ylität, sen päätät itse: seuraa liikennettä ja väistä."
       items:
         - "Jokainen huomio on merkitty myös reitille"
         - "Napauta huomiota, niin näet paikan ja ohjeen"
