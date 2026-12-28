@@ -118,16 +118,11 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .phone{position:absolute;left:-7%;bottom:-3rem;width:24%;border:.4rem solid #122420;border-radius:1.4rem;box-shadow:0 1.2rem 2rem -.8rem rgba(0,0,0,.6)}
 
 .why-link{align-self:flex-start;display:inline-block;padding:.8rem 0;color:var(--on-green);font-weight:700}
-.outings{padding-block:clamp(2rem,4.8vw,4.3rem)}
-.outings h2{font-size:clamp(2rem,3.55vw,3.25rem)}
-.answers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.55rem 2.4rem;margin-top:clamp(1.5rem,3vw,2.4rem)}
-.answers>div{border-top:1px solid var(--edge);padding-top:1.4rem;display:flex;flex-direction:column}
-.answers h3{font-size:clamp(1.45rem,2.05vw,1.8rem);line-height:1.06}
-.answers p{margin:.75rem 0 .45rem;color:var(--muted);font-size:1.075rem}
-.answer-links{display:flex;align-items:center;gap:0 1.1rem;flex-wrap:wrap;margin-top:auto}
-.answer-links a{display:inline-block;font-weight:700;padding:.65rem 0;color:var(--kuusi)}
-@media(max-width:980px){.answers{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:660px){.answers{grid-template-columns:minmax(0,1fr);gap:.8rem}}
+.faq{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:1.4rem clamp(2.5rem,5vw,4.5rem);align-items:start}.faq h2{font-size:clamp(2rem,3.1vw,2.7rem)}
+.faq details{border-top:1px solid var(--edge)}.faq details:last-child{border-bottom:1px solid var(--edge)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.5rem;padding:.75rem 0;color:var(--kuusi);font-size:1.15rem;font-weight:700;line-height:1.3}.faq .chevron{flex:none;width:1rem;height:1rem}
+.faq p{margin:0;padding-bottom:1.3rem;max-width:62ch;color:var(--muted);line-height:1.6}.faq p a{color:var(--kuusi);font-weight:700}
+@media(max-width:900px){.faq{grid-template-columns:minmax(0,1fr)}}
 /* The front page's first view: the film fills it, and the words stand on a band of their own that leans as the film's bands do */
 .film-hero{display:grid;min-height:min(100svh - 4.25rem,60rem)}
 .film-words{position:relative;z-index:1;align-self:stretch;display:flex;flex-direction:column;justify-content:center;width:46%;padding:3rem 7rem 3rem max(3.5vw,50vw - 37rem)}
