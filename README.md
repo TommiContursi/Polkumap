@@ -1,10 +1,46 @@
+[![Polku. One map for everything outdoors. A route through the Swiss Alps on four different maps.](assets/_p/img/share-en.jpg)](https://polkumap.com/)
+
+[**Open the map**](https://polkumap.com/) · [Explore Polku in English](https://polkumap.com/en/) · [Tutustu Polkuun suomeksi](https://polkumap.com/fi/)
+
 # Polkumap
 
-The public pages of [Polku](https://polkumap.com), a free outdoor map and
-route planner for cycling, running, hiking, paddling and swimming: the front
-page, the sport pages and the guides, in English and Finnish. The map itself
-is at [polkumap.com](https://polkumap.com). Found a problem on a page, or
-have an idea? [Open an issue](https://github.com/TommiContursi/Polkumap/issues/new/choose).
+Polku is a free outdoor map and route planner. It works worldwide in your browser, without an account. This repository contains the website, sport pages and guides in English and Finnish.
+
+## Try the route planner
+
+| [Mountain biking in Finale Ligure, Italy][ride] | [Trail running in Jyväskylä, Finland][run] |
+| --- | --- |
+| [![Three mountain bike routes in the hills above the coast][rides]][ride] | [![Reachable trails light up around Laajavuori on the night map][trails]][run] |
+| Change the distance and compare the three rides Polku picks from hundreds of possible routes. | How far can you run and still get home in time? Change the time and watch the trails light up. |
+
+## Four places to explore
+
+Select a picture to open the map there.
+
+| [Grindelwald, Switzerland][grindelwald] | [Whistler Blackcomb, Canada][whistler] |
+| --- | --- |
+| [![Marked hiking trails in the Bernese Alps][swiss]][grindelwald] | [![Ski runs and lifts on both sides of the valley][canada]][whistler] |
+| Follow the marked hiking trails and check for closures. | Compare ski runs by difficulty and find the lifts. |
+
+| [Svolvær, Norway][sv] | [Canoe Lake, Canada][lake] |
+| --- | --- |
+| [![Depth contours and navigation marks among the islands of Lofoten][norway]][sv] | [![Depth contours on Canoe Lake in Algonquin Provincial Park][ontario]][lake] |
+| Find the channel between the islands of Lofoten. | See where the lake bed drops away from the shore. |
+
+[ride]: https://polkumap.com/en/#loops-h
+[run]: https://polkumap.com/en/#reach-h
+[rides]: assets/_p/pull/loops-wide.webp
+[trails]: assets/_p/pull/reach-wide.webp
+[grindelwald]: https://polkumap.com/?sport=hike&layers=lipasRoutes#12.1/46.655/8.04/170/52
+[whistler]: https://polkumap.com/?sport=hike&layers=pistes,huts#12.5/50.085/-122.92/150/58
+[sv]: https://polkumap.com/?sport=paddle&layers=depthAreas,depthContours,nautical#12.1/68.226/14.585/-35/58
+[lake]: https://polkumap.com/?sport=paddle&layers=depthContours#12.5/45.55/-78.715/20/52
+[swiss]: assets/_p/shots/world-trails.webp
+[canada]: assets/_p/shots/world-pistes.webp
+[norway]: assets/_p/shots/world-lofoten.webp
+[ontario]: assets/_p/shots/world-ontario.webp
+
+[Map sources and credits](https://polkumap.com/en/credits/) · [Report a problem or suggest an idea](https://github.com/TommiContursi/Polkumap/issues/new/choose)
 
 The code is under the [MIT licence](LICENSE), the words and pictures under
 [CC BY 4.0](LICENSE-CONTENT.md); Poju and the Polku logo are outside both.
