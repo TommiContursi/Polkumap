@@ -2823,13 +2823,13 @@
    "en": {
     "place": "Mount Fuji, Japan",
     "name": "Official topographic maps of {national_maps} countries",
-    "line": "Cross the border from France into Switzerland and you'll see the two national maps side by side. Select National map to explore the official maps of Norway, Japan and Canada, among others, as well as Queensland and Tasmania in Australia.",
+    "line": "Cross the border from France into Switzerland and you'll see the two national maps side by side. Select National map to explore the official maps of Finland, Norway, Japan and Canada, among others, as well as Queensland and Tasmania in Australia.",
     "alt": "Mount Fuji raised in 3D on Japan’s official topographic map in Polku, with the zigzags of the trails up its side."
    },
    "fi": {
     "place": "Fuji, Japani",
     "name": "{national_maps} maan viralliset maastokartat",
-    "line": "Kun ylität vaikkapa Ranskan ja Sveitsin rajan, maiden omat maastokartat näkyvät vierekkäin. Maan oma kartta -valinnalla saat käyttöösi myös esimerkiksi Norjan, Japanin ja Kanadan kartat sekä Australiasta Queenslandin ja Tasmanian kartat.",
+    "line": "Kun ylität vaikkapa Ranskan ja Sveitsin rajan, maiden omat maastokartat näkyvät vierekkäin. Maan oma kartta -valinnalla saat käyttöösi myös esimerkiksi Suomen, Norjan, Japanin ja Kanadan kartat sekä Australiasta Queenslandin ja Tasmanian kartat.",
     "alt": "Fuji kohollaan Japanin virallisella maastokartalla Polussa, ja sen rinteellä mutkittelevat polut huipulle."
    }
   },

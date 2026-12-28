@@ -194,3 +194,9 @@ test('a number\'s key left on the page instead of its number fails numbers', () 
   assert.deepEqual(rules(site({ '/about/index.html': { body: '<h3>Warnings from {warning_countries} countries</h3>' } })), ['numbers']);
   assert.deepEqual(rules(site({ '/about/index.html': { body: '<h3>Warnings from 9 countries</h3>' } })), []);
 });
+
+test('a heading\'s word too long for a phone fails long-word, unless it can break at a soft hyphen', () => {
+  const h1 = (s) => ({ '/about/index.html': { h1: `<h1>${s}<span>.</span></h1>` } });
+  assert.deepEqual(rules(site(h1('Maastopyöräilykartta ja reitit'))), ['long-word']);
+  for (const s of ['Maastopyöräily\u00adkartta ja reitit', 'Maastopyöräily&shy;kartta', 'Polkujuoksukartta ja lenkkigeneraattori']) assert.deepEqual(rules(site(h1(s))), []);
+});

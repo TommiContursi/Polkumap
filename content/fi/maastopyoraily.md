@@ -5,7 +5,7 @@ translationKey: "sport-mtb"
 layout: "sport"
 open: "/?sport=mtb"
 kind: "Maastopyöräily"
-h1: "Maastopyöräilykartta ja MTB-reittisuunnittelu"
+h1: "Maastopyöräily\u00adkartta ja MTB-reittisuunnittelu"
 lede: "Polku näyttää, missä polut kulkevat, kuinka teknisiä ne ovat ja kuinka vaikeita ne ovat nousta polkemalla. Lenkkigeneraattori etsii sinulle sopivia polkuja satojen tai tuhansien vaihtoehtojen joukosta, ja korkeusprofiilista näet nousut, pinnat ja vaikeusasteet. Reittisää kertoo vielä, millaisiin olosuhteisiin olet lähdössä."
 hero:
   shot: "trails.webp"
