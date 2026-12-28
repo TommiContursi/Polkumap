@@ -4,7 +4,9 @@
 
 # Polkumap
 
-Polku is a free outdoor map and route planner. It works worldwide in your browser, without an account. This repository contains the website, sport pages and guides in English and Finnish.
+[Polku](https://polkumap.com/) is a free outdoor map and route planner that works worldwide in your browser without an account. I started building it because I wanted to plan my mountain bike rides, road rides, paddling trips and trail runs on the same map. This repository contains the [website](https://polkumap.com/en/), sport pages and guides in English and Finnish.
+
+I'd love someone to use Polku for years because it's the best mountain bike route planner they've found. I'd be just as pleased if a paddler said the same thing about it and had no idea it could plan a bike ride. Getting Polku to suggest three rides of roughly the right length was fairly straightforward. Getting it to suggest three rides I'd have a hard time choosing between, and to do it [quickly enough on a phone](https://polkumap.com/en/routing/), has kept me busy for considerably longer.
 
 ## Try the route planner
 
