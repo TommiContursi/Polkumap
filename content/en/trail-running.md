@@ -65,3 +65,7 @@ Open **Where you’ve been** and look for the orange paths when you show new roa
 Polku works out where you’ll be when the sun sets and how much of the dark stretch is lit. In summer you can look for the coolest hour of the day with **Cool**, and move your start to miss the rain. You can send the finished route to Garmin, Suunto, COROS and Polar, and a saved map works on your phone without a signal.
 
 Open **When to leave** and choose **Daylight**. If the run finishes after dark, check whether you’d still be on the last woodland trail or already under the streetlights near home. [Compare start times for a run](/en/guides/route-weather/).
+
+## Print a trail running route with aid stations
+
+Mark the aid stations on your route and note what each one offers. [Print the route with its elevation profile](/en/guides/print-a-map/) to see the climbs between stops. You can also print a separate, more detailed map of a confusing set of junctions.

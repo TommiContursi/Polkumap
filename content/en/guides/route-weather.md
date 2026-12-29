@@ -78,3 +78,11 @@ Yes. The weather map covers the world. In Finland, Sweden, Norway, Denmark and t
 Open **Alerts** to see where you could run into thunderstorms, strong gusts or darkness. Polku also checks official warnings in {warning_countries} countries. These are the US, Canada, Finland, Sweden, Norway, Germany, Austria, France and Ireland.
 
 If a warning covers the far side of the lake, will it still be in force when you get there? Polku checks both the area and the timing against your route. An [offline map](/en/guides/offline-maps/) keeps the forecast you saved and shows when it was fetched. You’ll need a connection for an update.
+
+## Move a stop to spend less time in the rain
+
+If moving a stop on the first day would save you at least fifteen minutes of travelling in the rain, the weather card can suggest a different spot. It also tells you if you might need shelter during the stop. Tap the suggestion to move your stop or **Undo** to move it back. Stops at named places and stops with notes stay where you put them.
+
+## Cover unlit sections in daylight
+
+If only part of the route has lighting, **When to leave** shows the range of departure times that would let you cover the unlit stretches in daylight. Polku treats roads and paths with no lighting information as unlit.

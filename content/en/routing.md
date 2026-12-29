@@ -79,6 +79,7 @@ examples:
     text:
       - "Polku shows which roads and trails you can reach at your own pace. Open **How far can I go?** and set a time limit for a one-way trip or a round trip. You can also set a specific time to be back at your starting point."
       - "Polku calculates travel times on your device using the local road and trail network. Your sport, route style, the gradient and the surface all affect which roads and trails appear highlighted. Tap any highlighted trail to plan a route there."
+      - "To shorten a ride you have already planned, tap the arrival time and set an earlier return. **Fit to your time** shows where to turn off and how much distance you would save."
     label: "Trail running, total time out and back"
     note: "The green marker shows the start in Laajavuori, Jyväskylä. Yellow lines show where you could run and still get back within the time shown. The estimate excludes wind and stops. Routes avoid ferries."
   - id: "water"

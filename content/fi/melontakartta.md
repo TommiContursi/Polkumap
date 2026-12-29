@@ -68,3 +68,7 @@ Yhdysvalloissa **Jokien virtaama (USA)** näyttää joen virtaaman ja korkeuden 
 Tallenna reitin ympäristö offline-kartaksi ja tarkista esikatselusta, mitä kartalla näkyy ilman verkkoa. Kaikkia kiviä ja matalikoita ei ole kartoitettu.
 
 AIS on järjestelmä, jolla alukset ilmoittavat muun muassa sijaintinsa. Kartalla näkyvät vain ne alukset, joista Polku saa tiedon, ja sijainti voi olla vanhentunut. Tyhjä kartta ei siis tarkoita, että väylä olisi vapaa.
+
+## Melontakartta ja rantautumispaikat paperille
+
+Rajaa kartalle myös ne saaret ja rannat, joihin voisit rantautua tuulen yltyessä. [Tulosta alueen kartta](/fi/oppaat/kartan-tulostus/) tai lisää melontareitille muistiinpanot rantautumispaikoista ja kantotaipaleista ja tallenna reitti PDF-tiedostoksi. Tarkista tuuli ja aallokko lähtöpäivänä. Polun tuloste ei korvaa virallista merikarttaa.

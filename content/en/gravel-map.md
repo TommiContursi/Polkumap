@@ -69,3 +69,7 @@ Check the wind, rain and temperature along the elevation profile. Polku uses the
 
 ## The route on your handlebar, the map on your phone
 You can send a route to Garmin, Wahoo, Hammerhead Karoo, Suunto, Polar, COROS and Strava, or save it as a GPX file for anything else. For Garmin, Suunto and Wahoo the turns go with it. Save the area along the route for offline use as well, and you can plan a way round even where your phone has no signal.
+
+## Print a gravel map with alternative ways back
+
+If you plan to decide mid-ride whether to carry on along a forest road or head back to the village, [print an area map](/en/guides/print-a-map/) that includes both roads. To print the whole ride, open **Share** on the finished route. Add notes about water stops or shop opening hours to your waypoints before you print.

@@ -106,3 +106,11 @@ Valitse **Matkaan**, niin näet seuraavan käännöksen ja todellisen etenemisva
 Kun vedät reittiviivaa kartalla, Polku laskee uutta reittiä jo vedon aikana. Samsung Galaxy S26 Ultralla maastopyöräreitin päivitys kesti Jyväskylässä tyypillisesti {phone_drag_jkl_lo}–{phone_drag_jkl_hi} millisekuntia ja Helsingissä {phone_drag_hki} millisekuntia, kun alueen reititysaineisto oli valmiina. Samalla puhelimella Polun maareitityksen pohjana oleva BRouter käytti vastaavasti {phone_brouter_jkl_lo}–{phone_brouter_jkl_hi} ja {phone_brouter_hki_lo}–{phone_brouter_hki_hi} millisekuntia.
 
 Sama nopeus auttaa reittigeneraattoria vertailemaan satoja tai tuhansia vaihtoehtoja puhelimellasi. Kun lataat kartan ja reititysaineiston etukäteen, voit suunnitella uuden reitin myös ilman nettiä. [Katso reitityksen nopeusvertailu.](/fi/reititys/)
+
+## Maastokartan ja reitin tulostus PDF-tiedostoksi
+
+Valitse kartalta alue, pohjakartta ja karttatasot. Voit [tulostaa kartan](/fi/oppaat/kartan-tulostus/) yhdelle arkille tai jakaa saman alueen neljälle tai yhdeksälle arkille. Jos tulostat reitin, Polku jakaa sen karttalehdille valitsemasi mittakaavan mukaan. Saat mukaan omat muistiinpanot, käännösohjeet ja korkeusprofiilin.
+
+## Reitin lyhentäminen paluuajan mukaan
+
+Paina reitin saapumisaikaa ja siirrä paluuaikaa aikaisemmaksi. **Sovita aikaan** näyttää, mistä kannattaa oikaista ja mitkä reittipisteet jäävät väliin. Voit [lyhentää reittiä myös kesken lenkin](/fi/oppaat/reitin-suunnittelu/). Toiminto on käytössä päiväretkillä.

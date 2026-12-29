@@ -70,3 +70,7 @@ Reitin sää lasketaan sen mukaan, missä olet milloinkin. Profiilista näet vas
 
 ## Reitti ohjaustankoon ja kartta puhelimeen
 Reitin saa Garminiin, Wahooseen, Hammerhead Karoohon, Suuntoon, Polariin, COROSiin ja Stravaan, tai GPX-tiedostona mihin tahansa muuhun. Garminiin, Suuntoon ja Wahooseen lähtevät mukaan käännökset. Tallenna lisäksi reitin ympäristö offline-kartaksi, niin voit suunnitella kiertotien sielläkin, missä puhelin ei saa verkkoa.
+
+## Soratiekartta ja vaihtoehtoiset paluureitit paperille
+
+Jos päätät vasta matkalla, jatkatko metsäautotietä vai palaatko kylälle, [tulosta alueen kartta](/fi/oppaat/kartan-tulostus/) niin, että molemmat tiet näkyvät. Koko lenkin saat paperille valmiin reitin **Jaa**-valikosta. Lisää ennen tulostusta reittipisteisiin muistiinpanot esimerkiksi vesipaikoista ja kauppojen aukioloajoista.

@@ -155,3 +155,7 @@ Change the departure time and check the same crossing again. Look at the waves t
 Tap the waypoint where you land and add a break. If you’re going for a walk, change sport on the same card. Switch back to paddling when you reach the kayak again. The forecast for the return crossing now accounts for the time you spent ashore.
 
 An [offline map](/en/guides/offline-maps/) lets you change your route if plans change. Updated forecasts and vessel positions need a connection.
+
+## Print your paddling route
+
+Mark both ends of a portage and note which bank to land on. [Print your paddling route](/en/guides/print-a-map/) and check the preview for alternative landing spots. Live ship positions and weather stay off the printed map.

@@ -105,3 +105,9 @@ The time is worked out stretch by stretch from the gradient, the surface, the di
 If you’re just trying a detour, tap **Undo**. If you’ve edited a saved route, you can go back to the original or choose from up to five earlier versions.
 
 Only know where you’re starting? [Ask the route generator for suggestions](/en/guides/route-generator/).
+
+## Shorten a route to get back by a certain time
+
+Tap the arrival time on the finished route and use **Fit to your time** to set when you want to be back. Polku shows where to turn off and which waypoints you would skip. A dashed line marks the part you would miss. Try different return times or choose **Undo** to restore the original route.
+
+Once you have chosen your route, [print the map and turn directions](/en/guides/print-a-map/) or save them as a PDF.

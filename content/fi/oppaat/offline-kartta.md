@@ -81,3 +81,9 @@ Avaa **Asetukset**, valitse **Offline-kartat** ja paina **Lataa alue**. Tarkista
 Se riippuu kaistan leveydestä ja maastosta. Polku näyttää koon ennen tallennusta, ja **Offline-kartat** kertoo, paljonko tilaa on käytössä. Vanhan alueen voi poistaa samasta paikasta. Reittisi, asetuksesi ja karttasi pysyvät omassa laitteessasi, eikä niihin tarvita tiliä.
 
 Vertailun vuoksi koko Suomen reititystiedot vievät noin {fi_routing_mb} Mt. Karttakuvat, maasto ja muut valitsemasi aineistot vievät tilaa erikseen. Yhden illan lenkille riittää usein kaista reitin ympäriltä. Jos vasta mökillä päätät, minne lähdet, lataa mieluummin koko lähiseutu.
+
+## Offline-karttojen päivitys ja tallennetun alueen rajat
+
+Tallennettu alue avautuu laitteen muistista myös silloin, kun verkkoyhteys toimii. Polku päivittää alueen polut ja paikat verkossa kerran viikossa, ellei **Säästä mobiilidataa** tai selaimen datansäästö ole käytössä. Vanha versio säilyy, kunnes uusi on latautunut kokonaan.
+
+Kun yhteys katkeaa, napauta kartan ilmoitusta. Näet, miltä päivältä tiedot ovat, mitä alueelta mahdollisesti puuttuu ja missä lähin tallennettu alue sijaitsee. Jos haluat mukaan myös paperikartan, [tulosta alue tai reitti](/fi/oppaat/kartan-tulostus/) ennen lähtöä.

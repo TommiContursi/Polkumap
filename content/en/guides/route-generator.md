@@ -72,3 +72,9 @@ Open **How far can I go?** and enter the time you have. The highlighted paths ar
 ![Trails within reach on a two-hour run, allowing time to get back.](reach.webp)
 
 [Try different running times at Laajavuori](/en/trail-running/#manual) or [find a route that takes in unfamiliar trails](/en/guides/new-trails/).
+
+## Compare trail percentages and check the forecast before choosing a route
+
+For mountain biking, hiking and trail running, each suggestion shows the percentage of the route on trails. Polku tells you if even the best match has few trails.
+
+Open **Look at A** and tap the current colour setting below the elevation profile. Choose **Wind**, **Rain** or **Temperature** to see where you would face the strongest headwind or run into rain. Comparison times assume calm conditions. Once you choose a route, wind and snow can change your arrival time.

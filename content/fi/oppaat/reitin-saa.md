@@ -78,3 +78,11 @@ Kyllä. Sääkartta toimii ympäri maailmaa. Suomessa, Ruotsissa, Norjassa, Tans
 Avaa **Huomiot**. Näet reitiltä esimerkiksi kohdat, joissa saatat osua ukkoseen, koviin puuskiin tai pimeään. Lisäksi Polku tarkistaa viralliset säävaroitukset {warning_countries} maassa. Mukana ovat Suomi, Ruotsi, Norja, Saksa, Itävalta, Ranska, Irlanti, Yhdysvallat ja Kanada.
 
 Jos varoitusalue alkaa järven toiselta rannalta, olennaista on, onko varoitus voimassa vielä silloin, kun pääset sinne. Polku vertaa sekä aluetta että voimassaoloaikaa reittiisi. [Offline-kartassa](/fi/oppaat/offline-kartta/) näkyy tallennushetken ennuste ja sen hakuaika. Uusi ennuste tarvitsee yhteyden.
+
+## Tauon siirtäminen sateen mukaan
+
+Jos taukoa siirtämällä säästyisit ensimmäisenä päivänä vähintään vartin sateessa kulkemiselta, Polku voi ehdottaa sääkortissa tauolle uutta paikkaa. Näet myös, sataisiko itse tauon aikana. Kun napautat ehdotusta, tauko siirtyy uuteen paikkaan. **Kumoa** palauttaa sen alkuperäiseen paikkaan. Nimettyyn paikkaan merkitty tauko tai tauko, johon olet kirjoittanut muistiinpanon, pysyy paikallaan.
+
+## Valaisemattomat osuudet ennen pimeää
+
+Jos vain osa reitistä on valaistu, **Milloin lähteä** näyttää, mihin aikaan lähtemällä ehtisit kulkea valaisemattomat osuudet päivänvalossa. Polku laskee mukaan myös ne tiet ja polut, joiden valaistuksesta ei ole tietoa.

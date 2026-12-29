@@ -72,3 +72,7 @@ A fallen tree can send you quite a way off your planned route. Open the finished
 Tap **Preview offline** and drag the route onto a nearby trail. If the detour takes you off the saved map, [download a larger area with routing data](/en/guides/offline-maps/).
 
 To follow the ride on a watch or bike computer, tap **Watch** and choose your device. Turn directions are included for Garmin, Suunto and Wahoo.
+
+## Print a mountain bike trail map
+
+For a hillside with a web of intersecting trails, zoom in on the junctions and choose **Print the map**. You can print them in more detail than the rest of the ride. On the route sheets, turn off **Profile and list** to give the map more room. [Print a trail map or save a PDF](/en/guides/print-a-map/).

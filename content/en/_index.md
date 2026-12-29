@@ -23,6 +23,10 @@ faq:
       a: "Yes, as long as you download the area beforehand. You can then see the map and follow your route without a connection. If you download the routing data as well, you can even plan a new route in the middle of the forest."
       link: "What to download before a hike"
       to: "/en/features/#offline"
+    - q: "Can I print a topographic map without planning a route?"
+      a: "Yes. Choose Print the map on the right of the map to print the area in view. If you have a route, Polku can spread it across several sheets with an elevation profile, turn directions and your notes."
+      link: "Print a map or save a PDF"
+      to: "/en/guides/print-a-map/"
     - q: "Can I follow a route on my phone?"
       a: "Yes. Polku shows where you are on the route, your next turn and things like the next place to fill your bottle. The screen has to stay on, though, and Polku doesn't read directions aloud. For a long ride or run, you may prefer to have the route on your watch or bike computer."
     - q: "Can I send a route to my watch or bike computer?"
@@ -73,7 +77,7 @@ trip:
 world:
   heading: "Topographic maps, nautical charts and local data"
   lede: "Polku combines roads and trails from OpenStreetMap with national maps and local data. Check hiking trail closures and diversions in Switzerland, seasonal access rules on US Forest Service trails or the next train you can catch at the end of a hike in Norway."
-  note: "These images are from Polku. Open a location on the map to explore the layers available there."
+  note: "Open any example and choose your map layers. You can [print a topographic map or save a PDF](/en/guides/print-a-map/) without planning a route."
   credit: "Kartverket · GSI · © swisstopo, Suisse Rando · © FEDRO, SwitzerlandMobility · © FOEN · USGS The National Map · USGS PAD-US · U.S. Geological Survey · NOAA National Weather Service · National Interagency Fire Center · Government of Ontario · Entur · EAWS · Open-Meteo"
 ways:
   heading: "Maps and route planning by sport"

@@ -151,6 +151,7 @@ Mark waypoints on the map and Polku finds a route between them for your chosen s
 - **3D route flyover.** Fly takes you along the finished route in 3D over an aerial photo, in a minute at most. If part of the trip is after dark, you can also see it in the light there’ll be then.
 - **On-device route calculation.** If you choose On this device in the settings, your routes on land are worked out on your own phone or computer, and their points aren’t sent to any routing server.
 - **Route notes.** You can write a note of your own on any waypoint. It goes along in the GPX file, but never into a link you share.
+- **Shorten a route to get back in time.** On a day trip, set an earlier return time. Fit to your time shows where to turn off and which waypoints you would skip. You can undo the change.
 
 ### Route navigation and turn directions
 
@@ -181,6 +182,8 @@ Explore worldwide weather forecasts on an animated 48-hour map, with wind, rain,
 - **Headwind and tailwind in both directions.** A headwind can turn into a tailwind if you go round the other way. Press Reverse under the day, and you see the same day with the route turned round, and whether there’s less headwind. Your own route stays as it is until you choose to use the new one.
 - **Local weather forecasts on the map.** Towns and villages on the map can show their sky and temperature, and a tap opens the place’s own forecast.
 - **Sunrise, sunset and twilight.** Sunrise, sunset and twilight are worked out for the place and the day, also in the polar night and under the midnight sun.
+- **Move a stop to spend less time in the rain.** The weather card can suggest a different place for a break. It tells you how much less time you would spend travelling in the rain and whether it might rain during the break.
+- **Daylight on unlit paths.** On partly lit routes, check when to start to cover the unlit stretches in daylight. Paths with no lighting data count as unlit.
 
 ### Paddling, water routes and nautical maps
 
@@ -213,6 +216,7 @@ Choose your sport and direction, then set a distance or duration. You can ask fo
 - **Side-by-side route and profile comparison.** Press Compare to see side by side how the routes differ, for example in how hard the trails are, how much forest and shore there is, street lights and traffic. The map shows where. If none of them feels right, press More routes.
 - **Interactive route suggestion editing.** If a suggestion is almost right, pull it on the map by its letter. The route then goes through the place where you let go, and its distance, time and profile are worked out again.
 - **Frequently visited places and routes.** With your activities on the map, press a spot where you’ve been, and you see how often and when. The card that opens also shows the two trips you do most often there, and one press turns either of them into your route.
+- **Trail percentage and weather for each suggestion.** When you ask for trails, compare the share on each route. Open a suggestion to check wind, rain or temperature along it before making your choice.
 
 ### Route warnings and safety information
 
@@ -226,6 +230,7 @@ Choose your sport and direction, then set a distance or duration. You can ask fo
 - **Steep slopes and technical trail alerts.** You’ll know in advance about steep climbs and descents, steps, technical trails and paths where bikes aren’t allowed.
 - **Mapped and estimated surface information.** Nobody has mapped the surface of every path. You see how much of your route’s surface is on the map, how much Polku has estimated and how much nobody knows.
 - **Unrouted leg warnings.** If Polku can’t find a way for some part of the route, it draws a dashed straight line there, and Alerts tells you why.
+- **Coordinates for an emergency call.** Tap the blue location dot to see coordinates, accuracy, the age of the fix and the nearest mapped road accessible by car. Offline, the road is the last one Polku found. Polku makes no automatic call.
 
 ### Marked routes and places to stop
 
@@ -260,6 +265,7 @@ Choose your sport and direction, then set a distance or duration. You can ask fo
 - **Check offline coverage before leaving.** Before you leave, you can check at home what will still work when there’s no signal.
 - **Official national maps offline.** You can also keep the official maps of Norway, France, Austria, Germany, Spain, the United States, Queensland and Tasmania on your device.
 - **Pause and resume offline downloads.** You can pause a big download and go on with it later, even if you’ve reloaded the page in between.
+- **Automatic updates for saved trails and places.** Saved areas open from your device. Polku updates trails and places weekly when online unless data saving is on. Tap the offline notice to check the date and coverage.
 
 ### GPX, activity files and route sharing
 
@@ -273,6 +279,8 @@ Choose your sport and direction, then set a distance or duration. You can ask fo
 - **GPX with complete route plan.** Save a route as a GPX file, and when you open it in Polku later everything is still there: the stops, the sports, the areas to avoid and the departure time. You can also move all your routes and settings to another device in one file.
 - **Example routes.** If you’d like to see what a finished route looks like, open one of the four examples, such as the hike in Koli or the paddle in Helsinki.
 - **Install Polku as a web app.** Polku works in the browser, but you can also install it with an icon of its own. On Android you can then open a route in it straight from another app.
+- **Print a topographic map or save a PDF.** Print an area on one, four or nine sheets. Add a coordinate grid, magnetic declination, a map key and your own heading.
+- **Route maps with turn directions.** Choose a scale to see how many sheets the route needs. Include the elevation profile, your notes and turn directions or leave them off for a larger map.
 
 ### Map display and accessibility
 

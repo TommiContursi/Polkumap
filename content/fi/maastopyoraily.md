@@ -72,3 +72,7 @@ Jos polun poikki on kaatunut puu, kiertotie saattaa viedä yllättävän kauas a
 Valitse **Kokeile ilman verkkoa** ja vedä reitti viereiselle polulle. Jos kiertotie jää kartan ulkopuolelle, [lataa laajempi alue reititystietoineen](/fi/oppaat/offline-kartta/).
 
 Jos seuraat reittiä mieluummin kellolla tai pyörätietokoneella, valitse **Kelloon** ja oma laitteesi. Garminiin, Suuntoon ja Wahooseen saat mukaan myös käännökset.
+
+## Polkukartta mukaan maastopyörälenkille
+
+Jos samalla rinteellä risteilee paljon polkuja, rajaa kartta ensin siihen kohtaan ja valitse **Tulosta kartta**. Voit tulostaa risteykset tarkemmassa mittakaavassa kuin koko lenkin. Kun jätät korkeusprofiilin ja käännöslistan pois reitin tulosteesta, itse kartalle jää enemmän tilaa. [Tulosta polkukartta tai tallenna se PDF-tiedostoksi](/fi/oppaat/kartan-tulostus/).

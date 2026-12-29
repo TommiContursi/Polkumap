@@ -65,3 +65,7 @@ Avaa **Missä olen käynyt** ja valitse **Uudet tiet ja polut**. Jos tutusta ris
 Polku laskee, missä kohdassa olet auringon laskiessa, ja kertoo, kuinka iso osa pimeästä osuudesta on valaistu. Kesällä voit etsiä päivän viileimmän tunnin valinnalla **Viileää**, ja sadetta voi väistää siirtämällä lähtöä. Valmiin reitin saa Garminiin, Suuntoon, COROSiin ja Polariin, ja tallennettu kartta toimii puhelimessa ilman verkkoa.
 
 Avaa **Milloin lähteä** ja valitse **Valoisaa**. Jos lenkki päättyisi pimeässä, katso kartalta, osuisiko pimeä viimeiselle metsäpolulle vai valaistulle kotikadulle. [Katso, miten lähtöaikoja verrataan](/fi/oppaat/reitin-saa/).
+
+## Polkujuoksureitin kartta ja huoltopisteet paperille
+
+Merkitse huoltopisteet reitille ja lisää muistiinpanoihin, mitä saat kustakin paikasta. [Tulosta reitti korkeusprofiileineen](/fi/oppaat/kartan-tulostus/), niin näet, millaisia nousuja huoltopisteiden välillä on. Voit tulostaa vaikeasti hahmotettavan risteysalueen erikseen suuremmassa mittakaavassa.
