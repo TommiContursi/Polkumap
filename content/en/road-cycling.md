@@ -5,7 +5,7 @@ translationKey: "sport-road"
 layout: "sport"
 open: "/?sport=road"
 kind: "Road cycling map and route planner"
-h1: "Flat roads or a mountain pass?"
+h1: "Flat or hilly routes for road cycling?"
 lede: "Would you rather ride a little further on the flat or head straight for the hills? Ask Polku for three rides and you can see how much climbing each one involves and where the hardest climb starts."
 end: "Where would you start?"
 hero:
@@ -69,3 +69,7 @@ On this ride from Savonlinna to Punkaharju in Finland, you start with a crosswin
 You can send the finished route to Garmin, Wahoo and Suunto with its turns. Hammerhead Karoo, Polar, COROS and Strava are on the menu too.
 
 Tap **Watch** and choose your device. To change the ride on your phone without a connection, [save the map offline before you go](/en/guides/offline-maps/).
+
+## Print a cycling cue sheet with an elevation profile
+
+For a group ride, mark the stops on your route and add any instructions to the waypoints. Choose **Share**, then **Paper map**. [Save the ride as a PDF](/en/guides/print-a-map/) so everyone has the same map, climb profile and turn directions before you set off.

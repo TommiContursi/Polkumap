@@ -5,7 +5,7 @@ translationKey: "sport-gravel"
 layout: "sport"
 open: "/?sport=gravel"
 kind: "Gravel map and route planner"
-h1: "How much of it is gravel?"
+h1: "How much of your gravel ride is actually on gravel?"
 lede: "That gravel road outside your door looks promising. Where does it go, and can you get back a different way? Pick a start and say how long you’d like to ride. Polku finds routes along local gravel roads and shows you how much tarmac each one involves."
 end: "Where does that gravel road go?"
 hero:
@@ -69,3 +69,7 @@ Check the wind, rain and temperature along the elevation profile. Polku uses the
 
 ## The route on your handlebar, the map on your phone
 You can send a route to Garmin, Wahoo, Hammerhead Karoo, Suunto, Polar, COROS and Strava, or save it as a GPX file for anything else. For Garmin, Suunto and Wahoo the turns go with it. Save the area along the route for offline use as well, and you can plan a way round even where your phone has no signal.
+
+## Print a gravel map with alternative ways back
+
+If you plan to decide mid-ride whether to carry on along a forest road or head back to the village, [print an area map](/en/guides/print-a-map/) that includes both roads. To print the whole ride, open **Share** on the finished route. Add notes about water stops or shop opening hours to your waypoints before you print.

@@ -5,7 +5,7 @@ translationKey: "sport-gravel"
 layout: "sport"
 open: "/?sport=gravel"
 kind: "Gravel-kartta ja reittisuunnittelu"
-h1: "Paljonko lenkillä on soraa?"
+h1: "Paljonko gravel-lenkillä on oikeasti soraa?"
 lede: "Mökin ohi kulkee hieno hiekkatie. Mihin se vie ja pääsisikö toista kautta takaisin? Valitse lähtöpaikaksi mökin piha ja kerro, kauanko haluat ajaa. Polku etsii lähiseudun sorateistä sinulle lenkin ja näyttää, paljonko matkalla on asfalttia."
 end: "Mihin tuo hiekkatie vie?"
 hero:
@@ -70,3 +70,7 @@ Reitin sää lasketaan sen mukaan, missä olet milloinkin. Profiilista näet vas
 
 ## Reitti ohjaustankoon ja kartta puhelimeen
 Reitin saa Garminiin, Wahooseen, Hammerhead Karoohon, Suuntoon, Polariin, COROSiin ja Stravaan, tai GPX-tiedostona mihin tahansa muuhun. Garminiin, Suuntoon ja Wahooseen lähtevät mukaan käännökset. Tallenna lisäksi reitin ympäristö offline-kartaksi, niin voit suunnitella kiertotien sielläkin, missä puhelin ei saa verkkoa.
+
+## Soratiekartta ja vaihtoehtoiset paluureitit paperille
+
+Jos päätät vasta matkalla, jatkatko metsäautotietä vai palaatko kylälle, [tulosta alueen kartta](/fi/oppaat/kartan-tulostus/) niin, että molemmat tiet näkyvät. Koko lenkin saat paperille valmiin reitin **Jaa**-valikosta. Lisää ennen tulostusta reittipisteisiin muistiinpanot esimerkiksi vesipaikoista ja kauppojen aukioloajoista.

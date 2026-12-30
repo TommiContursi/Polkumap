@@ -5,7 +5,7 @@ translationKey: "sport-hike"
 layout: "sport"
 open: "/?sport=hike"
 kind: "Vaelluskartta ja retken suunnittelu"
-h1: "Missä yöpyisit?"
+h1: "Mihin vaellusreitin varrella jäisit yöksi?"
 lede: "Kartalla seuraava tupa näyttää olevan ihan lähellä. Väliin mahtuu silti melkoinen nousu. Polussa näet, paljonko kullekin vaelluspäivälle kertyy nousua, mihin aikaan olet perillä ja missä kohtaa matkaa aurinko laskee."
 end: "Mille polulle lähdet?"
 hero:
@@ -78,3 +78,7 @@ Laaksossa voi hyvin tarjeta t-paidassa, vaikka ylhäällä olisi jo kylmä. Polk
 Paina valmiin reitin kortista **Offline**. Jos haluat päättää vasta rannalla, kummalta puolelta kierrät järven, lataa kartta molemmilta rannoilta. Valitse asetuksista **Offline-kartat**, sitten **Lataa alue** ja tarkista, että **Reititystiedot** on valittu. [Tarkista ennen lähtöä, mitä voit käyttää ilman nettiä](/fi/ominaisuudet/#offline).
 
 Jos reitille jää kaksi mahdollista yöpaikkaa, tarkista esikatselusta, että kartta kattaa molemmat ja myös niiden välisen polun. [Näin tallennat kokonaisen alueen puhelimeen](/fi/oppaat/offline-kartta/).
+
+## Vaelluskartan tulostus usealle karttalehdelle
+
+Valitse **Tulosta kartta**, jos haluat mukaan koko retkeilyalueen polkuineen ja tupineen. Pitkällä vaelluksella voit tulostaa pelkän reitin ympäristöineen. Valitse silloin valmiin reitin **Jaa**-valikosta **Paperikartta**. Näet jo mittakaavaa valitessasi, kuinka monta karttalehteä tarvitset. [Näin lisäät kartalle koordinaattiruudukon ja erannon](/fi/oppaat/kartan-tulostus/).

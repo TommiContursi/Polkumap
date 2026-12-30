@@ -945,6 +945,20 @@
       "anchor": "a note of your own (300 characters, kept with the route and in its GPX file, never in a share link)"
      },
      "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "Shorten a route to get back in time",
+      "exact": "On a day trip, set an earlier return time. Fit to your time shows where to turn off and which waypoints you would skip. You can undo the change."
+     },
+     "fi": {
+      "sell": "Reitin lyhentäminen paluuajan mukaan",
+      "exact": "Valitse päiväretkelle aikaisempi paluuaika. Sovita aikaan näyttää, missä kohtaa kannattaa oikaista ja mitkä reittipisteet jäävät väliin. Voit perua muutoksen."
+     },
+     "proof": {
+      "readme": "Route planning",
+      "anchor": "makes the route you have shorter"
+     }
     }
    ]
   },
@@ -1272,6 +1286,34 @@
       "anchor": "polar day and night included"
      },
      "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "Move a stop to spend less time in the rain",
+      "exact": "The weather card can suggest a different place for a break. It tells you how much less time you would spend travelling in the rain and whether it might rain during the break."
+     },
+     "fi": {
+      "sell": "Tauon siirtäminen sateen mukaan",
+      "exact": "Sääkortti voi ehdottaa tauolle uutta paikkaa. Näet, kuinka paljon vähemmän aikaa liikkuisit sateessa ja sataisiko tauon aikana."
+     },
+     "proof": {
+      "readme": "Weather and conditions",
+      "anchor": "moving a flexible stop"
+     }
+    },
+    {
+     "en": {
+      "sell": "Daylight on unlit paths",
+      "exact": "On partly lit routes, check when to start to cover the unlit stretches in daylight. Paths with no lighting data count as unlit."
+     },
+     "fi": {
+      "sell": "Valaisemattomat osuudet päivänvalossa",
+      "exact": "Jos osa reitistä on valaistu, näet, milloin kannattaa lähteä ehtiäksesi kulkea valaisemattomat osuudet valoisaan aikaan. Polku laskee mukaan myös osuudet, joiden valaistuksesta ei ole tietoa."
+     },
+     "proof": {
+      "readme": "Weather and conditions",
+      "anchor": "cover the unlit stretches in daylight"
+     }
     }
    ]
   },
@@ -1638,6 +1680,20 @@
       "anchor": "its card says how often and when you've been there, with the trips you do there the most"
      },
      "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "Trail percentage and weather for each suggestion",
+      "exact": "When you ask for trails, compare the share on each route. Open a suggestion to check wind, rain or temperature along it before making your choice."
+     },
+     "fi": {
+      "sell": "Polkujen osuus ja sää reittiehdotuksissa",
+      "exact": "Kun etsit polkuja, näet jo ehdotusten luettelosta polkujen osuuden kullakin reitillä. Avaa ehdotus ja tarkista tuuli, sade tai lämpötila ennen reitin valintaa."
+     },
+     "proof": {
+      "readme": "Route planning",
+      "anchor": "each suggestion shows the share of the route on paths"
+     }
     }
    ]
   }
@@ -1796,6 +1852,20 @@
       "anchor": "A leg neither can route is drawn as a dashed straight line"
      },
      "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "Coordinates for an emergency call",
+      "exact": "Tap the blue location dot to see coordinates, accuracy, the age of the fix and the nearest mapped road accessible by car. Offline, the road is the last one Polku found. Polku makes no automatic call."
+     },
+     "fi": {
+      "sell": "Koordinaatit hätäpuhelua varten",
+      "exact": "Paina sinistä sijaintipistettä. Näet koordinaatit, sijainnin tarkkuuden ja iän sekä lähimmän karttaan merkityn autotien. Ilman verkkoa näet viimeksi haetun tien. Polku ei soita automaattisesti."
+     },
+     "proof": {
+      "readme": "Weather and conditions",
+      "anchor": "the nearest road a car can drive"
+     }
     }
    ]
   },
@@ -2154,6 +2224,20 @@
       "anchor": "A download can be paused and resumed, after a reload too"
      },
      "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "Automatic updates for saved trails and places",
+      "exact": "Saved areas open from your device. Polku updates trails and places weekly when online unless data saving is on. Tap the offline notice to check the date and coverage."
+     },
+     "fi": {
+      "sell": "Tallennettujen polkujen ja paikkojen päivitys",
+      "exact": "Tallennettu alue avautuu laitteen muistista. Polku päivittää polut ja paikat verkossa viikoittain, ellei datansäästö ole käytössä. Ilman verkkoa voit tarkistaa kartan ilmoituksesta tietojen iän ja kattavuuden."
+     },
+     "proof": {
+      "readme": "Offline and sharing",
+      "anchor": "Saved areas open from your device"
+     }
     }
    ]
   },
@@ -2310,6 +2394,34 @@
       "anchor": "Polku can be installed from the browser on a phone or a computer"
      },
      "detailOnly": true
+    },
+    {
+     "en": {
+      "sell": "Print a topographic map or save a PDF",
+      "exact": "Print an area on one, four or nine sheets. Add a coordinate grid, magnetic declination, a map key and your own heading."
+     },
+     "fi": {
+      "sell": "Maastokartan tulostus ja tallennus PDF-tiedostoksi",
+      "exact": "Tulosta alue yhdelle, neljälle tai yhdeksälle arkille. Voit lisätä otsikon, koordinaattiruudukon, erannon ja karttamerkkien selitykset."
+     },
+     "proof": {
+      "readme": "Maps and trails",
+      "anchor": "Print on one, four or nine sheets"
+     }
+    },
+    {
+     "en": {
+      "sell": "Route maps with turn directions",
+      "exact": "Choose a scale to see how many sheets the route needs. Include the elevation profile, your notes and turn directions or leave them off for a larger map."
+     },
+     "fi": {
+      "sell": "Reittikartta ja käännösohjeet paperille",
+      "exact": "Näet kunkin mittakaavan kohdalla, kuinka monta karttalehteä tarvitset. Saat mukaan korkeusprofiilin, muistiinpanot ja käännösohjeet. Jos jätät ne pois, kartalle jää enemmän tilaa."
+     },
+     "proof": {
+      "readme": "Maps and trails",
+      "anchor": "the elevation profile, your notes, the turns"
+     }
     }
    ]
   },

@@ -6,7 +6,7 @@ layout: "sport"
 open: "/?sport=mtb"
 kind: "Mountain bike trail map & route planner"
 field: true
-h1: "Could you ride up that hill?"
+h1: "How difficult is that mountain bike trail?"
 lede: "It might be the best descent of the whole ride. Coming back, you could be pushing by the first bend. Polku’s mountain bike map shows trail difficulty and the grade of the climb separately."
 end: "Where will you ride today?"
 guides: ["/guides/route-generator", "/guides/plan-a-route", "/guides/offline-maps"]
@@ -72,3 +72,7 @@ A fallen tree can send you quite a way off your planned route. Open the finished
 Tap **Preview offline** and drag the route onto a nearby trail. If the detour takes you off the saved map, [download a larger area with routing data](/en/guides/offline-maps/).
 
 To follow the ride on a watch or bike computer, tap **Watch** and choose your device. Turn directions are included for Garmin, Suunto and Wahoo.
+
+## Print a mountain bike trail map
+
+For a hillside with a web of intersecting trails, zoom in on the junctions and choose **Print the map**. You can print them in more detail than the rest of the ride. On the route sheets, turn off **Profile and list** to give the map more room. [Print a trail map or save a PDF](/en/guides/print-a-map/).

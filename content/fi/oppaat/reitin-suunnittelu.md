@@ -105,3 +105,9 @@ Aika lasketaan pätkä kerrallaan jyrkkyydestä, pinnasta, vaikeudesta ja omasta
 Jos olet vasta kokeilemassa kiertotietä, **Kumoa** riittää. Jos muokkasit aiemmin tallentamaasi reittiä, voit palata alkuperäiseen tai johonkin enintään viidestä aiemmasta versiosta.
 
 Jos taas tiedät vain lähtöpaikan, jätä määränpää avoimeksi ja kokeile [reittigeneraattoria](/fi/oppaat/reittigeneraattori/).
+
+## Reitin lyhentäminen paluuajan mukaan
+
+Paina valmiin reitin kortista saapumisaikaa ja valitse **Sovita aikaan** -näkymässä, milloin haluat olla takaisin. Polku etsii reitiltäsi kohdan, josta voit oikaista. Katkoviiva näyttää kartalla, mikä osuus jää pois. Näet myös, mitkä reittipisteet jäisivät väliin. Voit kokeilla eri paluuaikoja ja palauttaa alkuperäisen reitin painamalla **Kumoa**.
+
+Kun reitti on valmis, [tulosta kartta ja käännösohjeet](/fi/oppaat/kartan-tulostus/) tai tallenna ne PDF-tiedostoksi.

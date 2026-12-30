@@ -5,7 +5,7 @@ translationKey: "sport-road"
 layout: "sport"
 open: "/?sport=road"
 kind: "Maantiepyöräilykartta ja reittisuunnittelu"
-h1: "Tasamaata vai vuorille?"
+h1: "Tasainen vai mäkinen maantielenkki?"
 lede: "Ajaisitko mieluummin pitkän lenkin tasamaalla vai vähän lyhyemmän vuorilla? Kun pyydät Polulta kolmea reittiehdotusta, näet yhdellä silmäyksellä, miten paljon nousua kullakin lenkillä on ja missä kohtaa alkaa päivän kovin mäki."
 end: "Mistä lähtisit ajamaan?"
 hero:
@@ -73,3 +73,7 @@ Kuvan reitti on Savonlinnasta Punkaharjulle. Alussa tuulee sivulta. Reitin kää
 Valmiin reitin saa käännöksineen Garminiin, Wahooseen ja Suuntoon, ja myös Hammerhead Karoo, Polar, COROS ja Strava ovat valikossa.
 
 Valitse **Kelloon** ja oma laitteesi. Jos haluat laskea uuden reitin myös puhelimella ilman verkkoa, [lataa offline-kartta ennen lähtöä](/fi/oppaat/offline-kartta/).
+
+## Pyörälenkin käännösohjeet ja korkeusprofiili PDF-tiedostona
+
+Kun sovitte porukkalenkin taukopaikoista, lisää ne reitille ja kirjoita tarvittavat ohjeet reittipisteisiin. Valitse **Jaa** ja **Paperikartta**. [Tallenna reitti PDF-tiedostoksi](/fi/oppaat/kartan-tulostus/), niin voit lähettää kaikille saman kartan, nousut ja käännösohjeet ennen lenkkiä.

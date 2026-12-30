@@ -5,7 +5,7 @@ translationKey: "sport-paddle"
 layout: "sport"
 open: "/?sport=paddle"
 kind: "Kayak, canoe and paddleboard route planner"
-h1: "Which side of the island?"
+h1: "Which paddling route offers the most shelter?"
 lede: "The water’s calm at the beach. What will the crossing be like on the way back this afternoon? Plot your trip and Polku shows where you’ll cross shipping lanes and what wind and waves to expect when you get there."
 end: "Where will you launch?"
 hero:
@@ -66,3 +66,7 @@ Each link opens the map with that layer already on. They’re all in **Layers** 
 Save an offline map along your route, then preview it to see which details will be available without a signal. Some rocks and shallows have never been mapped.
 
 AIS is the system ships use to broadcast their position and other information. Polku can only show vessels it receives reports from, and the last position may be out of date. An empty map doesn’t mean the fairway is clear.
+
+## Print a paddling map with alternative landing spots
+
+Include islands and shores where you could land if the wind picks up. [Print the area map](/en/guides/print-a-map/) or add notes about landings and portages to your route and save it as a PDF. Check the wind and waves on the day. A Polku printout is no substitute for an official nautical chart.

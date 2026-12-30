@@ -81,3 +81,9 @@ Go to **Settings**, open **Offline maps** and choose **Download an area**. Check
 That depends on the width of the corridor and on the terrain. Polku shows the size before it saves anything, and **Offline maps** says how much space is in use. You can delete an old area in the same place. Your routes, settings and maps stay on your own device, and none of them need an account.
 
 For scale, the routing data for the whole of Finland takes about {fi_routing_mb} MB. Map images, terrain and other layers take up additional space. A strip around the route may be plenty for an evening ride. If you won’t decide where to go until you reach the cabin, download the surrounding area.
+
+## Offline map updates and saved coverage
+
+Polku opens a saved area from your device even when you have a connection. It updates trails and places once a week when online unless **Less mobile data** or your browser’s data saver is on. The previous copy stays available until the update finishes.
+
+When you lose your connection, tap the offline notice to check the date of the saved data, see what is missing and locate the nearest saved area. For a paper copy, [print the area or your route](/en/guides/print-a-map/) before you leave.

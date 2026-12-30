@@ -72,3 +72,9 @@ Avaa **Kuinka pitkälle pääsen?** ja anna käytettävissä oleva aika. Kartall
 ![Kahden tunnin polkujuoksulenkille sopivat polut, kun aikaa pitää jäädä paluuseenkin.](reach.webp)
 
 [Kokeile Laajavuoren polkuja eri juoksuajoilla](/fi/polkujuoksu/#manual) tai [etsi reittiä, jolla on mahdollisimman paljon sinulle uusia polkuja](/fi/oppaat/uusia-polkuja/).
+
+## Polkujen osuus ja sää eri reittivaihtoehdoilla
+
+Maastopyöräilyssä, vaelluksella ja polkujuoksussa näet jo ehdotusten luettelosta, kuinka suuri osa kustakin lenkistä kulkee polkuja pitkin. Jos polkuja on vähän parhaassakin ehdotuksessa, Polku kertoo siitä.
+
+Avaa **Katso A** ja paina korkeusprofiilin alta nykyistä väritystä. Valitse **Tuuli**, **Sade** tai **Lämpötila**. Voit tarkistaa esimerkiksi sen, missä kohdassa vastatuuli olisi kovimmillaan, ennen kuin valitset reitin. Vertailun ajat olettavat tyyntä säätä. Kun otat reitin käyttöön, tuuli ja lumi voivat muuttaa saapumisaikaa.

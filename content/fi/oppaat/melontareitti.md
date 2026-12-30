@@ -155,3 +155,7 @@ Vaihda lähtöaikaa ja katso sama kohta uudelleen. Tarkista tuulen lisäksi aall
 Napauta reittipistettä rantautumispaikalla ja lisää tauko. Jos jatkat kävellen, vaihda samasta kortista lajia. Kun palaat kajakille, vaihda taas melontaan. Nyt paluumatkan säässä on mukana myös se aika, jonka vietit maissa.
 
 Jos suunnitelma vaihtuu kesken retken, [offline-kartasta](/fi/oppaat/offline-kartta/) on apua reitin muuttamisessa. Sää ja laivojen sijainnit tarvitsevat verkkoyhteyden päivittyäkseen.
+
+## Melontareitin tulostus
+
+Merkitse kantotaipaleen alku ja loppu reittipisteisiin. Lisää muistiinpanoihin, kummalle rannalle kannattaa nousta. [Tulosta melontareitti](/fi/oppaat/kartan-tulostus/) ja tarkista esikatselusta, että myös vaihtoehtoiset rantautumispaikat näkyvät. Liikkuvien alusten sijainnit ja sää jäävät pois paperilta.

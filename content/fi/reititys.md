@@ -79,6 +79,7 @@ examples:
     text:
       - "Polun saavutettavuuskartta näyttää, mille teille ja poluille ehdit omalla vauhdillasi. Valitse **Kuinka pitkälle pääsen?** ja aseta pyörälenkin kestoksi esimerkiksi tunti. Voit laskea ajan pelkälle menomatkalle tai meno- ja paluumatkalle yhteensä. Voit myös kertoa, mihin kellonaikaan sinun pitää olla takaisin."
       - "Polku laskee omalla laitteellasi, kuinka kauan matka kestäisi alueen teitä ja polkuja pitkin. Laji, reittityyli, korkeuserot ja alusta vaikuttavat siihen, mitkä reitit kartalla korostuvat. Napauta kiinnostavaa polkua, niin saat reitin sinne."
+      - "Jos haluat lyhentää jo suunnittelemaasi lenkkiä, paina saapumisaikaa ja valitse uusi paluuaika. **Sovita aikaan** näyttää, mistä voit oikaista ja kuinka paljon matka lyhenee."
     label: "Polkujuoksu, meno ja paluu yhteensä"
     note: "Vihreä merkki on lähtöpaikka Laajavuoressa Jyväskylässä. Keltaisella näkyvät tiet ja polut, joille ehdit juosta ja joilta ehdit takaisin valitussa ajassa. Arvio ei huomioi taukoja eikä tuulta. Lauttayhteydet jäävät pois reiteiltä."
   - id: "water"

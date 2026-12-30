@@ -23,6 +23,10 @@ faq:
       a: "Toimii, kun lataat alueen etukäteen. Silloin näet kartan ja voit seurata reittiäsi ilman yhteyttä. Jos lataat myös reititysaineiston, voit suunnitella uuden reitin vaikka keskellä metsää."
       link: "Näin otat kartat mukaan"
       to: "/fi/ominaisuudet/#offline"
+    - q: "Miten tulostan maastokartan tai reitin?"
+      a: "Valitse kartan oikeasta reunasta Tulosta kartta. Voit tulostaa haluamasi alueen myös ilman reittiä. Pitkän reitin Polku jakaa mittakaavan mukaan usealle sivulle. Saat mukaan korkeusprofiilin, käännösohjeet ja omat muistiinpanosi."
+      link: "Kartan tulostus ja tallennus PDF-tiedostoksi"
+      to: "/fi/oppaat/kartan-tulostus/"
     - q: "Voinko seurata reittiä puhelimella?"
       a: "Voit. Polku näyttää sijaintisi reitillä, seuraavan käännöksen ja vaikkapa seuraavan vesipaikan. Näytön täytyy kuitenkin pysyä päällä, eikä Polku lue ohjeita ääneen. Pitkälle lenkille reitti kannattaa siksi ottaa mukaan kelloon tai pyörätietokoneeseen."
     - q: "Saanko reitin kelloon tai pyörätietokoneeseen?"
@@ -73,7 +77,7 @@ trip:
 world:
   heading: "Maastokartat, merikartat ja paikalliset kartta-aineistot"
   lede: "Polku yhdistää OpenStreetMapin teihin ja polkuihin eri maiden virallisia karttoja ja ajantasaisia tietoja. Sveitsissä näet vaellusreittien sulut ja kiertotiet, Yhdysvalloissa metsäpolkujen käyttörajoitukset ja Norjassa junan, johon ehdit vaelluksen päätteeksi."
-  note: "Kuvat ovat Polusta. Avaa esimerkkialue kartalla ja tutki, mitä tietoja saat näkyviin karttatasoista."
+  note: "Avaa kuvasta haluamasi alue ja valitse karttatasot. Voit myös [tulostaa maastokartan tai tallentaa sen PDF-tiedostoksi](/fi/oppaat/kartan-tulostus/) ilman reittiä."
   credit: "Kartverket · GSI · © swisstopo, Suisse Rando · © FEDRO, SwitzerlandMobility · © FOEN · USGS The National Map · USGS PAD-US · U.S. Geological Survey · NOAA National Weather Service · National Interagency Fire Center · Government of Ontario · Entur · EAWS · Open-Meteo"
 ways:
   heading: "Kartat ja reittisuunnittelu eri lajeihin"

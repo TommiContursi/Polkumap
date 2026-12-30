@@ -6,7 +6,7 @@ layout: "sport"
 open: "/?sport=mtb"
 kind: "Maastopyöräilykartta ja MTB-reitit"
 field: true
-h1: "Pääseekö tuon mäen ylös ajamalla?"
+h1: "Kuinka vaikea tuo maastopyöräpolku on?"
 lede: "Alamäkeen se voi olla koko lenkin paras pätkä. Toiseen suuntaan talutat pyörää jo ensimmäisessä mutkassa. Polun maastopyöräilykartalta näet erikseen polun teknisen vaikeuden ja sen, kuinka hankala mäki on ajaa ylös."
 end: "Mistä tänään ajetaan?"
 guides: ["/oppaat/reittigeneraattori", "/oppaat/reitin-suunnittelu", "/oppaat/offline-kartta"]
@@ -72,3 +72,7 @@ Jos polun poikki on kaatunut puu, kiertotie saattaa viedä yllättävän kauas a
 Valitse **Kokeile ilman verkkoa** ja vedä reitti viereiselle polulle. Jos kiertotie jää kartan ulkopuolelle, [lataa laajempi alue reititystietoineen](/fi/oppaat/offline-kartta/).
 
 Jos seuraat reittiä mieluummin kellolla tai pyörätietokoneella, valitse **Kelloon** ja oma laitteesi. Garminiin, Suuntoon ja Wahooseen saat mukaan myös käännökset.
+
+## Polkukartta mukaan maastopyörälenkille
+
+Jos samalla rinteellä risteilee paljon polkuja, rajaa kartta ensin siihen kohtaan ja valitse **Tulosta kartta**. Voit tulostaa risteykset tarkemmassa mittakaavassa kuin koko lenkin. Kun jätät korkeusprofiilin ja käännöslistan pois reitin tulosteesta, itse kartalle jää enemmän tilaa. [Tulosta polkukartta tai tallenna se PDF-tiedostoksi](/fi/oppaat/kartan-tulostus/).

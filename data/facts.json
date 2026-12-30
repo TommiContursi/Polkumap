@@ -1,5 +1,8 @@
 {
  "_note": "Every number a page shows comes from here, with where it was counted, so anyone can count it again. A page names a fact as {key}; tools/check.mjs fails a page that shows any other number.",
+ "print_area_scale": {"value": 10000, "counted": "2026-12-30", "source": "Scale denominator in the Repovesi one-sheet preview, assets/_p/shots/print-area.webp."},
+ "print_four_scale": {"value": 5000, "counted": "2026-12-30", "source": "Scale denominator for the same extent on four sheets, assets/_p/shots/print-four.webp."},
+ "print_size": {"value": 100, "counted": "2026-12-29", "source": "Print at actual size, as shown in the Paper map preview, in percent."},
  "road_a": {"value": 391, "counted": "2026-12-28", "source": "road-loops.webp in assets/_p/shots/ and fi/, A ascent in metres"},
  "road_b": {"value": 346, "counted": "2026-12-28", "source": "road-loops.webp in assets/_p/shots/ and fi/, B ascent in metres"},
  "road_c": {"value": 905, "counted": "2026-12-28", "source": "road-loops.webp in assets/_p/shots/ and fi/, C ascent in metres"},

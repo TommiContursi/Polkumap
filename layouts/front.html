@@ -41,7 +41,7 @@
         <div class="head"><h2 id="world-h">{{ $p.world.heading }}</h2><p class="lede">{{ $p.world.lede }}</p></div>
         {{ partial "map-cards.html" (dict "page" $ "items" hugo.Data.features.world) }}
         {{ partial "tally.html" (dict "page" $ "items" hugo.Data.features.worldwide.items) }}
-        <p class="note">{{ $p.world.note }}</p>
+        <p class="note">{{ $p.world.note | markdownify }}</p>
         <p class="map-credit">{{ partial "map-credit.html" $ }} · {{ $p.world.credit }}</p>
       </div>
     </section>

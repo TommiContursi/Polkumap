@@ -310,5 +310,28 @@
    "livingWater": false
   },
   "step": "loops60"
+ },
+ "print-repovesi.webp": {
+  "open": "/?sport=hike#13.65/61.185/26.87",
+  "step": "print-key"
+ },
+ "print-area.webp": {
+  "open": "/?sport=hike#13.65/61.185/26.87",
+  "frame": "phone",
+  "step": "print"
+ },
+ "print-four.webp": {
+  "open": "/?sport=hike#13.65/61.185/26.87",
+  "frame": "phone",
+  "step": "print-four"
+ },
+ "print-route.webp": {
+  "open": "/?v=1&r=gklvJoigpCix%40qpBnFm%7CB&m=aa&a=mtb",
+  "frame": "phone",
+  "step": "print-route"
+ },
+ "print-sheet.webp": {
+  "open": "/?sport=hike#13.65/61.185/26.87",
+  "step": "print-sheet"
  }
 }

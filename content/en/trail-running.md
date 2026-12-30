@@ -5,7 +5,7 @@ translationKey: "sport-trailrun"
 layout: "sport"
 open: "/?sport=trailrun"
 kind: "Trail running map and route generator"
-h1: "Can I get to the lake and back?"
+h1: "How far can you go on a one-hour trail run?"
 lede: "An hour to spare after work. Could you make it round the lake before dark? Polku shows which trails you can reach at your pace and still get back in time, taking the climbs into account."
 end: "How far could you go today?"
 hero:
@@ -65,3 +65,7 @@ Open **Where you’ve been** and look for the orange paths when you show new roa
 Polku works out where you’ll be when the sun sets and how much of the dark stretch is lit. In summer you can look for the coolest hour of the day with **Cool**, and move your start to miss the rain. You can send the finished route to Garmin, Suunto, COROS and Polar, and a saved map works on your phone without a signal.
 
 Open **When to leave** and choose **Daylight**. If the run finishes after dark, check whether you’d still be on the last woodland trail or already under the streetlights near home. [Compare start times for a run](/en/guides/route-weather/).
+
+## Print a trail running route with aid stations
+
+Mark the aid stations on your route and note what each one offers. [Print the route with its elevation profile](/en/guides/print-a-map/) to see the climbs between stops. You can also print a separate, more detailed map of a confusing set of junctions.

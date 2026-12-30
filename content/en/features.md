@@ -106,3 +106,11 @@ Tap **Go** to see your next turn and an arrival time that updates as you travel.
 Polku recalculates the route while you drag it. On a Samsung Galaxy S26 Ultra, a mountain bike route typically updated in {phone_drag_jkl_lo}–{phone_drag_jkl_hi} milliseconds in Jyväskylä and {phone_drag_hki} milliseconds in Helsinki once the local routing data was ready. BRouter, the open source engine behind land routing in Polku, took {phone_brouter_jkl_lo}–{phone_brouter_jkl_hi} and {phone_brouter_hki_lo}–{phone_brouter_hki_hi} milliseconds respectively on the same phone.
 
 The route generator uses that speed to compare hundreds or thousands of routes on your phone. Download the map and routing data in advance to plan a new route without a signal. [See how routing speed was measured.](/en/routing/)
+
+## Print a topographic map or save your route as a PDF
+
+Choose an area, a base map and the layers you need. [Print the map](/en/guides/print-a-map/) on one sheet or spread the same area across four or nine sheets. For a route, Polku works out the number of sheets at your chosen scale. Include your notes, turn directions and the elevation profile.
+
+## Shorten a route to fit your return time
+
+Tap your arrival time and set an earlier return. **Fit to your time** shows where to turn off and which waypoints you would skip. On day trips you can also [shorten your route while following it](/en/guides/plan-a-route/).

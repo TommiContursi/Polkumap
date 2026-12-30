@@ -5,7 +5,7 @@ translationKey: "sport-hike"
 layout: "sport"
 open: "/?sport=hike"
 kind: "Hiking maps and multi-day route planning"
-h1: "Where would you stop for the night?"
+h1: "Where would you spend the night on your hike?"
 lede: "The next hut looks close on the map. Then you spot the ridge in between. Plan your overnight stops in Polku to see how much climbing you’ll do each day, when you’re likely to arrive and where you’ll be at sunset."
 end: "Choose a trail to explore"
 hero:
@@ -78,3 +78,7 @@ It can be warm enough for a T-shirt in the valley and cold up on the pass. Polku
 Tap **Offline** on the finished route to save the map along the way. Want to decide which side of the lake to walk along when you get there? Download both shores. In **Settings**, open **Offline maps**, choose **Download an area** and make sure **Routing data** is selected. [Check what will work without a signal](/en/features/#offline).
 
 Still deciding between two huts? Check the preview includes both and the path between them. [Save a whole area on your phone](/en/guides/offline-maps/).
+
+## Print a hiking map across several sheets
+
+Choose **Print the map** for an overview of the trails and huts in an area. On a longer trek, open **Share** on your finished route and choose **Paper map**. Polku shows how many sheets you need at each scale to cover the trail and its surroundings. [Add a coordinate grid and magnetic declination to your map](/en/guides/print-a-map/).
