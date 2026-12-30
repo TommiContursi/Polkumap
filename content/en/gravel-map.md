@@ -5,7 +5,7 @@ translationKey: "sport-gravel"
 layout: "sport"
 open: "/?sport=gravel"
 kind: "Gravel map and route planner"
-h1: "How much of it is gravel?"
+h1: "How much of your gravel ride is actually on gravel?"
 lede: "That gravel road outside your door looks promising. Where does it go, and can you get back a different way? Pick a start and say how long you’d like to ride. Polku finds routes along local gravel roads and shows you how much tarmac each one involves."
 end: "Where does that gravel road go?"
 hero:

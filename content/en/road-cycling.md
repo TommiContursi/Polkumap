@@ -5,7 +5,7 @@ translationKey: "sport-road"
 layout: "sport"
 open: "/?sport=road"
 kind: "Road cycling map and route planner"
-h1: "Flat roads or a mountain pass?"
+h1: "Flat or hilly routes for road cycling?"
 lede: "Would you rather ride a little further on the flat or head straight for the hills? Ask Polku for three rides and you can see how much climbing each one involves and where the hardest climb starts."
 end: "Where would you start?"
 hero:

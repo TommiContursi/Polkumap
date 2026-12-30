@@ -5,7 +5,7 @@ translationKey: "sport-hike"
 layout: "sport"
 open: "/?sport=hike"
 kind: "Hiking maps and multi-day route planning"
-h1: "Where would you stop for the night?"
+h1: "Where would you spend the night on your hike?"
 lede: "The next hut looks close on the map. Then you spot the ridge in between. Plan your overnight stops in Polku to see how much climbing you’ll do each day, when you’re likely to arrive and where you’ll be at sunset."
 end: "Choose a trail to explore"
 hero:

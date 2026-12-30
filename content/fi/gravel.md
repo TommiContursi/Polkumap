@@ -5,7 +5,7 @@ translationKey: "sport-gravel"
 layout: "sport"
 open: "/?sport=gravel"
 kind: "Gravel-kartta ja reittisuunnittelu"
-h1: "Paljonko lenkillä on soraa?"
+h1: "Paljonko gravel-lenkillä on oikeasti soraa?"
 lede: "Mökin ohi kulkee hieno hiekkatie. Mihin se vie ja pääsisikö toista kautta takaisin? Valitse lähtöpaikaksi mökin piha ja kerro, kauanko haluat ajaa. Polku etsii lähiseudun sorateistä sinulle lenkin ja näyttää, paljonko matkalla on asfalttia."
 end: "Mihin tuo hiekkatie vie?"
 hero:

@@ -5,7 +5,7 @@ translationKey: "sport-trailrun"
 layout: "sport"
 open: "/?sport=trailrun"
 kind: "Trail running map and route generator"
-h1: "Can I get to the lake and back?"
+h1: "How far can you go on a one-hour trail run?"
 lede: "An hour to spare after work. Could you make it round the lake before dark? Polku shows which trails you can reach at your pace and still get back in time, taking the climbs into account."
 end: "How far could you go today?"
 hero:

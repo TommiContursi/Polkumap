@@ -6,7 +6,7 @@ layout: "sport"
 open: "/?sport=mtb"
 kind: "Maastopyöräilykartta ja MTB-reitit"
 field: true
-h1: "Pääseekö tuon mäen ylös ajamalla?"
+h1: "Kuinka vaikea tuo maastopyöräpolku on?"
 lede: "Alamäkeen se voi olla koko lenkin paras pätkä. Toiseen suuntaan talutat pyörää jo ensimmäisessä mutkassa. Polun maastopyöräilykartalta näet erikseen polun teknisen vaikeuden ja sen, kuinka hankala mäki on ajaa ylös."
 end: "Mistä tänään ajetaan?"
 guides: ["/oppaat/reittigeneraattori", "/oppaat/reitin-suunnittelu", "/oppaat/offline-kartta"]

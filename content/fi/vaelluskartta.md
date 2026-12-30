@@ -5,7 +5,7 @@ translationKey: "sport-hike"
 layout: "sport"
 open: "/?sport=hike"
 kind: "Vaelluskartta ja retken suunnittelu"
-h1: "Missä yöpyisit?"
+h1: "Mihin vaellusreitin varrella jäisit yöksi?"
 lede: "Kartalla seuraava tupa näyttää olevan ihan lähellä. Väliin mahtuu silti melkoinen nousu. Polussa näet, paljonko kullekin vaelluspäivälle kertyy nousua, mihin aikaan olet perillä ja missä kohtaa matkaa aurinko laskee."
 end: "Mille polulle lähdet?"
 hero:

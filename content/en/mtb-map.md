@@ -6,7 +6,7 @@ layout: "sport"
 open: "/?sport=mtb"
 kind: "Mountain bike trail map & route planner"
 field: true
-h1: "Could you ride up that hill?"
+h1: "How difficult is that mountain bike trail?"
 lede: "It might be the best descent of the whole ride. Coming back, you could be pushing by the first bend. Polku’s mountain bike map shows trail difficulty and the grade of the climb separately."
 end: "Where will you ride today?"
 guides: ["/guides/route-generator", "/guides/plan-a-route", "/guides/offline-maps"]

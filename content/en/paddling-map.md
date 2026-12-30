@@ -5,7 +5,7 @@ translationKey: "sport-paddle"
 layout: "sport"
 open: "/?sport=paddle"
 kind: "Kayak, canoe and paddleboard route planner"
-h1: "Which side of the island?"
+h1: "Which paddling route offers the most shelter?"
 lede: "The water’s calm at the beach. What will the crossing be like on the way back this afternoon? Plot your trip and Polku shows where you’ll cross shipping lanes and what wind and waves to expect when you get there."
 end: "Where will you launch?"
 hero:

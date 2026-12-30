@@ -5,7 +5,7 @@ translationKey: "sport-trailrun"
 layout: "sport"
 open: "/?sport=trailrun"
 kind: "Polkujuoksukartta ja lenkkigeneraattori"
-h1: "Ehdinkö järvelle ja takaisin?"
+h1: "Kuinka pitkän polkujuoksulenkin ehdit juosta?"
 lede: "Töiden jälkeen olisi tunti aikaa juosta. Ehtisikö järven kiertää vai menisikö viimeinen mäki jo pimeässä? Polku näyttää, mille poluille ehdit omalla vauhdillasi ja mistä ehdit vielä takaisin."
 end: "Minne ehdit tänään?"
 hero:

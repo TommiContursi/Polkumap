@@ -262,7 +262,7 @@
     const quiet = win.matchMedia('(prefers-reduced-motion: reduce)').matches || win.navigator.connection?.saveData;
     let mine = false;
     v.muted = v.loop = v.playsInline = true; v.tabIndex = -1; v.setAttribute('aria-hidden', 'true');
-    const load = () => { if (!v.src) { const [av1, h264] = win.matchMedia('(max-width: 900px)').matches ? src.small : src.big; v.src = v.canPlayType('video/mp4; codecs="av01.0.08M.10"') === 'probably' ? av1 : h264; box.querySelector('img').after(v); } };
+    const load = () => { if (!v.src) { const [av1, h264] = win.matchMedia('(max-width: 900px)').matches ? src.small : src.big; v.src = v.canPlayType('video/mp4; codecs="av01.0.08M.10"') === 'probably' ? av1 : h264; box.querySelector('picture').after(v); } };
     const go = () => { load(); v.play().catch(() => {}); };
     const says = () => { // the map that has the picture to itself, or none while the bands are all in sight
       const now = maps.findLast((b) => v.currentTime > b.dataset.at - 1), last = maps.at(-1), of = v.currentTime > +last.dataset.at + 2 ? null : now;

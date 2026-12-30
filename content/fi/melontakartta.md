@@ -5,7 +5,7 @@ translationKey: "sport-paddle"
 layout: "sport"
 open: "/?sport=paddle"
 kind: "Melontakartta kajakille, kanootille ja SUP-laudalle"
-h1: "Kummalta puolelta saarta?"
+h1: "Mistä kulkee suojaisin melontareitti?"
 lede: "Rannassa on tyyntä, mutta miltä selällä näyttää iltapäivällä, kun olet tulossa takaisin? Piirrä melontareitti kartalle. Polku näyttää, missä ylität väylät ja millaista tuulta ja aallokkoa ylityspaikoille on silloin luvassa."
 end: "Mistä lähdet vesille?"
 hero:
