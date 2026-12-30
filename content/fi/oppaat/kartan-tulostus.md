@@ -17,7 +17,7 @@ steps:
   items:
     - name: "Valitse alue tai reitti"
       shot: "print-area.webp"
-      alt: "Repoveden kartan rajaus ja yhden sivun esikatselu puhelimessa mittakaavassa 1:10 000."
+      alt: "Repoveden kartan rajaus ja yhden sivun esikatselu puhelimessa."
       phone: true
       line: "Siirrä kartta haluamaasi paikkaan. Valitse pohjakartta ja karttatasot, jotka haluat paperille. Paina kartan oikeassa reunassa olevaa **Tulosta kartta** -kuvaketta. Jos kuvake ei mahdu puhelimen näytölle, kirjoita hakuun **tulosta**. Tietokoneella voit tulostaa näkymän suoraan painamalla **Ctrl+P** tai Macilla **⌘P**."
       items:
@@ -25,9 +25,9 @@ steps:
         - "Valitse **Kartan näkymä**, jos haluat tulostaa vain osan matkasta, tai **Reitti**, jos haluat koko matkan."
     - name: "Valitse mittakaava ja sivujen määrä"
       shot: "print-four.webp"
-      alt: "Sama alue neljällä arkilla mittakaavassa 1:5 000. Päällekkäiset reunat helpottavat arkkien kohdistamista."
+      alt: "Sama alue neljällä arkilla. Päällekkäiset reunat helpottavat arkkien kohdistamista."
       phone: true
-      line: "Jos kartta näyttää yhdellä arkilla turhan pieneltä, kokeile neljää tai yhdeksää arkkia. Repoveden esimerkissä sama alue mahtuu yhdelle arkille mittakaavassa 1:10 000 ja neljälle arkille mittakaavassa 1:5 000. Sata metriä on ensimmäisellä kartalla yksi sentti ja toisella kaksi. Voit myös kääntää arkin vaaka- tai pystysuuntaan."
+      line: "Jos kartta näyttää yhdellä arkilla turhan pieneltä, kokeile neljää tai yhdeksää arkkia. Repoveden esimerkissä sama alue mahtuu yhdelle arkille mittakaavassa 1:{print_area_scale} ja neljälle arkille mittakaavassa 1:{print_four_scale}. Sata metriä on ensimmäisellä kartalla yksi sentti ja toisella kaksi. Voit myös kääntää arkin vaaka- tai pystysuuntaan."
       items:
         - "Reittiä tulostaessasi näet kunkin mittakaavan vieressä, montako arkkia koko matkalle tarvitaan."
         - "Avaa esikatselukuva suureksi ja tarkista, että myös mahdolliset kiertotiet mahtuvat kartalle."
@@ -41,7 +41,7 @@ steps:
         - "Jos osa kartasta jäi latautumatta, näet sen viivoitettuna. Tarkista jokainen sivu ennen tulostusta."
     - name: "Tulosta oikeassa koossa"
       shot: "print-sheet.webp"
-      alt: "Repoveden ensimmäinen karttalehti. Alareunassa näkyvät mittakaava, eranto ja karttamerkit. Sivuille 2 ja 3 on viitteet kartan reunoilla."
+      alt: "Repoveden ensimmäinen karttalehti. Alareunassa näkyvät mittakaava, eranto ja karttamerkit. Reunojen viitteet kertovat, millä karttalehdellä reitti jatkuu."
       line: "Valitse **Tulosta** tai **Tallenna PDF**. Polku tekee PDF-tiedoston omalla laitteellasi. Voit siis tallentaa sen puhelimella ja tulostaa myöhemmin tietokoneella."
       items:
         - "Valitse paperikooksi A4 tai US Letter ja tulostuskooksi {print_size} %. Poista sovitus sivulle, jotta mittakaava säilyy."

@@ -17,7 +17,7 @@ steps:
   items:
     - name: "Choose an area or a route"
       shot: "print-area.webp"
-      alt: "A white outline shows the area of Repovesi that fits on one sheet at 1:10,000."
+      alt: "A white outline shows the area of Repovesi that fits on one sheet."
       phone: true
       line: "Centre the map on the area you want to print. Choose a base map and turn on the layers you need. Select **Print the map** using the printer icon on the right. On a small screen, search for **print** if the icon is missing. To print the current view directly on a computer, press **Ctrl+P** or **⌘P** on a Mac."
       items:
@@ -25,9 +25,9 @@ steps:
         - "Choose **The map in view** for a particular stretch or **The route** for the whole trip."
     - name: "Choose the scale and number of sheets"
       shot: "print-four.webp"
-      alt: "The same area at 1:5,000 on four sheets with overlapping edges."
+      alt: "The same area on four sheets with overlapping edges."
       phone: true
-      line: "If the trails are hard to read on a single sheet, try four or nine sheets. The Repovesi map fits on one sheet at 1:10,000 or four at 1:5,000. A hundred metres on the ground measures one centimetre on the first map and two on the second. You can also switch between portrait and landscape."
+      line: "If the trails are hard to read on a single sheet, try four or nine sheets. The Repovesi map fits on one sheet at 1:{print_area_scale} or four at 1:{print_four_scale}. A hundred metres on the ground measures one centimetre on the first map and two on the second. You can also switch between portrait and landscape."
       items:
         - "For a route, Polku shows the number of sheets needed at each scale."
         - "Open the full-size preview and check that any detours you might need are on the map."
@@ -41,7 +41,7 @@ steps:
         - "Hatching marks any part of the map that failed to load. Check each sheet before printing."
     - name: "Print at actual size"
       shot: "print-sheet.webp"
-      alt: "The first sheet of the Repovesi map with a scale bar, declination and key. Labels on the edges point to sheets 2 and 3."
+      alt: "The first sheet of the Repovesi map with a scale bar, declination and key. Labels on the edges point to the neighbouring sheets."
       line: "Choose **Print** or **Save the PDF**. Polku creates the PDF on your device. You can save it on your phone and print it later from a computer."
       items:
         - "Use A4 or US Letter paper. Set the print scale to {print_size}% and turn off fit to page to keep the map at the scale you chose."
