@@ -3,38 +3,49 @@ title: "Print a topographic map or save a route as a PDF | Polku"
 description: "Print a free topographic map at your chosen scale. Spread an area across several sheets or save a route with turn directions and an elevation profile as a PDF."
 translationKey: "guide-print"
 layout: "guide"
-open: "/?sport=hike&layers=lipasRoutes,lipasPoints,depthAreas#12.7/61.185/26.87/20/54"
+open: "/?sport=hike#13.65/61.185/26.87"
 kind: "Paper map"
 h1: "How to print a map or save a route as a PDF"
 short: "Print an area at your chosen scale or take a route with turn directions."
 lede: "You can print a map of an entire hiking area and a more detailed sheet for a tricky stretch of trail. If you already have a route, choose a scale and Polku works out how many sheets you need to cover the whole trip."
 hero:
-  shot: "world-repovesi.webp"
-  alt: "Marked trails, shelters and lake depths in Repovesi National Park on the Polku map."
+  shot: "print-repovesi.webp"
+  alt: "Four numbered sheets cover the Repovesi map. The preview on the left shows the first sheet with its map key."
 steps:
   heading: "Print a map at the right scale"
-  lede: "Open the map of Repovesi from the picture. The white outline in the print preview shows what fits on paper. You can preview every sheet and save a PDF without a printer or an account."
+  lede: "Try the example map of Repovesi National Park or search for your own destination. The white outline in the print preview shows what fits on paper. Move the map or change the scale to see which trails and shelters will appear on the sheet."
   items:
     - name: "Choose an area or a route"
+      shot: "print-area.webp"
+      alt: "A white outline shows the area of Repovesi that fits on one sheet at 1:10,000."
+      phone: true
       line: "Centre the map on the area you want to print. Choose a base map and turn on the layers you need. Select **Print the map** using the printer icon on the right. On a small screen, search for **print** if the icon is missing. To print the current view directly on a computer, press **Ctrl+P** or **⌘P** on a Mac."
       items:
         - "On a finished route, open **Share** and choose **Paper map**."
         - "Choose **The map in view** for a particular stretch or **The route** for the whole trip."
     - name: "Choose the scale and number of sheets"
-      line: "For an area, choose portrait or landscape and print on one, four or nine sheets. Splitting a large area across several sheets gives you room to show smaller trails."
+      shot: "print-four.webp"
+      alt: "The same area at 1:5,000 on four sheets with overlapping edges."
+      phone: true
+      line: "If the trails are hard to read on a single sheet, try four or nine sheets. The Repovesi map fits on one sheet at 1:10,000 or four at 1:5,000. A hundred metres on the ground measures one centimetre on the first map and two on the second. You can also switch between portrait and landscape."
       items:
         - "For a route, Polku shows the number of sheets needed at each scale."
         - "Open the full-size preview and check that any detours you might need are on the map."
     - name: "Choose what goes on the map"
-      line: "Add your own heading, a coordinate grid, magnetic declination and a map key. Route sheets can include an elevation profile, turn directions, your notes and warnings that apply regardless of the day you travel."
+      shot: "print-route.webp"
+      alt: "The mountain bike route in Tampere with the elevation profile, list, coordinate grid and declination selected."
+      phone: true
+      line: "Choose **As on your screen** to keep your base map and the layers you selected. Choose **Polku Topo** to print without those layers. You can add a title, a coordinate grid, magnetic declination and a map key."
       items:
-        - "Turn off **Profile and list** to give the map more room."
+        - "Route sheets include an elevation profile, directions and your notes. Turn off **Profile and list** to give the map more room."
         - "Hatching marks any part of the map that failed to load. Check each sheet before printing."
     - name: "Print at actual size"
+      shot: "print-sheet.webp"
+      alt: "The first sheet of the Repovesi map with a scale bar, declination and key. Labels on the edges point to sheets 2 and 3."
       line: "Choose **Print** or **Save the PDF**. Polku creates the PDF on your device. You can save it on your phone and print it later from a computer."
       items:
         - "Use A4 or US Letter paper. Set the print scale to {print_size}% and turn off fit to page to keep the map at the scale you chose."
-        - "In the saved PDF, the polkumap.com link at the foot of each sheet opens Polku in your browser."
+        - "In the Android app, save the PDF first and print it from your PDF reader."
 guides: ["/guides/plan-a-route", "/guides/offline-maps", "/guides/paddling-route"]
 end: "Try printing the map of Repovesi"
 ---
@@ -47,8 +58,8 @@ For a long hike or bike ride, choose **The route**. Polku divides the trip into 
 
 ## Using a compass with your printed map
 
-Select **Declination** if you're taking a compass. The needle points to magnetic north, which can differ from the direction of the grid lines. Polku shows how to align the needle with the grid or the edge of the sheet. The **Map key** explains Polku's symbols. National base maps have their own symbols.
+Select **Coordinate grid** to print grid lines with coordinates in kilometres along the edges of the sheet. The spacing depends on the map scale. Polku uses ETRS-TM35FIN in Finland and UTM elsewhere. Select **Declination** to see how many degrees the compass needle points to the left or right of the grid lines. If you leave the grid off, Polku gives the angle relative to the edge of the sheet. The **Map key** explains Polku's symbols. National base maps have their own symbols.
 
 ## What to check on your phone
 
-Weather, live ship and train positions and the day's avalanche danger change too quickly to include on paper. Check the [forecast along your route](/en/guides/route-weather/) before you leave, even if you printed the map earlier. To plan a detour without a signal, [download the offline map and routing data](/en/guides/offline-maps/) to your phone.
+Weather, live ship and train positions and the day's avalanche danger change too quickly to include on paper. Polku also leaves out gates and barriers. Check the [forecast along your route](/en/guides/route-weather/) before you leave, even if you printed the map earlier. To plan a detour without a signal, [download the offline map and routing data](/en/guides/offline-maps/) to your phone.
