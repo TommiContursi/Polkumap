@@ -664,6 +664,16 @@
      "licence": "Hydrographic Data Licence"
     },
     {
+     "name": "Contains nautical chart data from the Finnish Transport and Communications Agency Traficom, downloaded on 31 December 2026",
+     "fi": "Sisältää Liikenne- ja viestintävirasto Traficomin merikartta-aineistoa, joka on ladattu 31.12.2026",
+     "note": {
+      "en": "Depth contours in Finnish coastal waters and on charted lakes. Depth areas and soundings come directly from Traficom. Not for navigational purposes. This is not an official nautical chart.",
+      "fi": "Suomen merialueiden ja kartoitettujen järvien syvyyskäyrät. Polku hakee syvyysalueet ja syvyyspisteet suoraan Traficomilta. Aineistoa ei ole tarkoitettu navigointiin, eikä se ole virallinen merikartta."
+     },
+     "url": "https://www.traficom.fi/en/hydrography",
+     "licence": "Hydrographic Data Licence"
+    },
+    {
      "name": "© Kartverket, Sjøkart – Dybdedata",
      "url": "https://www.kartverket.no",
      "licence": "CC BY 4.0",
@@ -673,20 +683,28 @@
      }
     },
     {
-     "name": "© Open Waters, Seascape",
-     "url": "https://openwaters.io/charts/seascape",
+     "name": "© Open Waters: Seascape © OpenStreetMap contributors",
+     "url": "https://openwaters.io/charts/seascape/#license",
      "licence": "ODbL",
      "note": {
-      "en": "Depths elsewhere in the world, from the many surveys listed on Seascape’s page. They aren’t meant for navigation.",
-      "fi": "Syvyydet muualla maailmassa. Ne on koottu monesta mittauksesta, jotka on lueteltu Seascapen sivulla, eikä niitä ole tarkoitettu navigointiin."
+      "en": "Marine depth areas, contours and soundings. Seascape lists the surveys used. [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Not for navigation.",
+      "fi": "Merien syvyysalueet, syvyyskäyrät ja syvyyspisteet. Seascape luettelee alkuperäiset mittausaineistot. [OpenStreetMapin tekijät](https://www.openstreetmap.org/copyright). Ei navigointiin."
+     }
+    },
+    {
+     "name": "GEBCO 2026 Grid",
+     "url": "https://www.gebco.net/",
+     "note": {
+      "en": "Ocean depth bands and contours on the world map, clipped to the coastline by [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).",
+      "fi": "Valtamerten syvyysalueet ja syvyyskäyrät maailmankartalla. Rantaviiva on [OpenStreetMapin tekijöiltä](https://www.openstreetmap.org/copyright)."
      }
     },
     {
      "name": "© EMODnet Bathymetry",
      "url": "https://emodnet.ec.europa.eu/en/bathymetry",
      "note": {
-      "en": "Depths in Europe’s seas when Seascape doesn’t answer. They aren’t meant for navigation either.",
-      "fi": "Euroopan merten syvyydet silloin, kun Seascape ei vastaa. Niitäkään ei ole tarkoitettu navigointiin."
+      "en": "Ocean depths at small scales together with GEBCO. In European seas Polku also uses EMODnet depth areas when Seascape is unavailable.",
+      "fi": "Merten syvyydet yleiskartalla yhdessä GEBCOn kanssa. Euroopan merillä Polku käyttää EMODnetin syvyysalueita myös silloin, kun Seascape ei vastaa."
      },
      "licence": "CC BY 4.0"
     },
@@ -695,8 +713,8 @@
      "lang": "en",
      "url": "https://www.ontario.ca/page/open-government-licence-ontario",
      "note": {
-      "en": "Depth contours of Ontario’s lakes, from the province’s [Bathymetry Line](https://data.ontario.ca/dataset/bathymetry-lines) data.",
-      "fi": "Ontarion järvien syvyyskäyrät provinssin [Bathymetry Line](https://data.ontario.ca/dataset/bathymetry-lines) -aineistosta."
+      "en": "Depth areas and contours of Ontario’s lakes, from the province’s [Bathymetry Line](https://data.ontario.ca/dataset/bathymetry-lines) data.",
+      "fi": "Ontarion järvien syvyysalueet ja syvyyskäyrät provinssin [Bathymetry Line](https://data.ontario.ca/dataset/bathymetry-lines) -aineistosta."
      }
     }
    ]
@@ -1025,6 +1043,14 @@
      "lang": "en",
      "url": "https://weather.gc.ca/?layers=alert",
      "licence": "ECCC Data Servers End-use Licence"
+    },
+    {
+     "name": "NOAA Space Weather Prediction Center",
+     "url": "https://www.swpc.noaa.gov/",
+     "note": {
+      "en": "Aurora forecasts.",
+      "fi": "Revontuliennusteet."
+     }
     },
     {
      "where": {

@@ -66,8 +66,8 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .nav-drop>summary.is-here,.nav-top[aria-current]{color:var(--tuohi)}
 .nav-drop>summary.is-here::after,.nav-top[aria-current]::after{content:"";position:absolute;left:.75rem;right:.75rem;bottom:.3rem;height:3px;border-radius:2px;background:var(--lakka)}
 .chevron{width:.7rem;height:.7rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s var(--ease)}[open]>summary .chevron{transform:rotate(180deg)}
-.nav-pop{position:absolute;top:calc(100% + .45rem);left:0;min-width:16rem;margin:0;padding:.4rem;list-style:none;background:var(--paper);color:var(--ink);border:1px solid var(--edge);border-radius:.9rem;box-shadow:0 1.2rem 2.4rem -1rem rgba(0,0,0,.35);transform-origin:top left;transition:opacity .16s var(--ease),transform .16s var(--ease)}
-.nav-pop::before{content:"";position:absolute;inset:-.6rem 0 auto;height:.6rem} /* a bridge over the gap, so a mouse on its way down stays in */
+.nav-pop{position:absolute;top:calc(100% + .45rem);left:0;min-width:16rem;max-height:calc(100dvh - 5rem);overflow-y:auto;margin:0;padding:.4rem;list-style:none;background:var(--paper);color:var(--ink);border:1px solid var(--edge);border-radius:.9rem;box-shadow:0 1.2rem 2.4rem -1rem rgba(0,0,0,.35);transform-origin:top left;transition:opacity .16s var(--ease),transform .16s var(--ease)}
+.nav-drop[open]::before{content:"";position:absolute;inset:100% 0 auto;min-width:16rem;height:.5rem} /* a bridge over the gap, so a mouse on its way down stays in */
 @starting-style{.nav-drop[open] .nav-pop{opacity:0;transform:scale(.97) translateY(-.25rem)}}
 .nav-pop a{display:block;padding:.6rem .8rem;border-radius:.55rem;text-decoration:none;font-weight:700}
 .nav-pop a:hover{background:var(--tuohi)}

@@ -5,14 +5,16 @@ translationKey: "credits"
 layout: "plain"
 kind: "Polku"
 h1: "Aineistot, lähteet ja lisenssit"
-lede: "Polku on rakennettu avoimen datan, julkisten palvelujen ja avoimen lähdekoodin varaan. Täältä näet, mistä mikäkin on peräisin ja millä lisenssillä."
+lede: "Polku on Tommi Contursin suunnittelema ja toteuttama kartta- ja reittisuunnittelupalvelu. Hän kehittää ja ylläpitää palvelua yksityishenkilönä ja vastaa sen kustannuksista."
 ---
 
-Lue lisää [Polusta ja sen kehittämisestä](/fi/tietoa/) tai tutustu [Polun kaikkiin ominaisuuksiin](/fi/ominaisuudet/).
+Polun omaa sovelluskoodia koskee [Polun sovelluksen lisenssi](https://polkumap.com/LICENSE). Kolmansien osapuolten aineistoilla ja ohjelmistoilla on omat lisenssinsä.
 
-## Data, jota Polku käyttää
+[Tietoa Polusta ja sen tekijästä](/fi/tietoa/) · [Polun ominaisuudet](/fi/ominaisuudet/)
 
-Polkua ei olisi ilman avointa dataa ja ihmisiä, jotka sitä tekevät. Jokaisella lähteellä on omat käyttöehtonsa, ja osa nimistä on kirjoitettu juuri niin kuin lisenssi pyytää, sen omalla kielellä. Näiden sivujen kuvien karttadata on samoista lähteistä.
+## Polun käyttämät aineistot
+
+Polku käyttää vapaaehtoisten kartoittajien, viranomaisten ja muiden tiedontuottajien julkaisemia aineistoja. Samoista lähteistä ovat peräisin myös tämän sivuston kuvissa näkyvät kartta-aineistot. Osa lähdeviitteistä on alkuperäiskielellä lisenssiehtojen mukaisesti.
 
 {{< credits >}}
 

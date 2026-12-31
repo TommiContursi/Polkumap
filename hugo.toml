@@ -66,6 +66,26 @@ name = "Everyday cycling ↗"
 params.open = "/?sport=citybike"
 weight = 8
 [[languages.en.menus.main]]
+parent = "maps"
+name = "Living Earth and 3D"
+pageRef = "/guides/living-earth"
+weight = 9
+[[languages.en.menus.main]]
+parent = "maps"
+name = "Sea chart"
+pageRef = "/guides/nautical-charts"
+weight = 10
+[[languages.en.menus.main]]
+parent = "maps"
+name = "Weather map"
+pageRef = "/guides/weather-map"
+weight = 11
+[[languages.en.menus.main]]
+parent = "maps"
+name = "Topo maps"
+pageRef = "/guides/topographic-maps"
+weight = 12
+[[languages.en.menus.main]]
 identifier = "guides"
 name = "Guides"
 weight = 3
@@ -221,6 +241,26 @@ parent = "maps"
 name = "Arkipyöräily ↗"
 params.open = "/?sport=citybike"
 weight = 8
+[[languages.fi.menus.main]]
+parent = "maps"
+name = "Elävä maa ja 3D"
+pageRef = "/oppaat/elava-maa"
+weight = 9
+[[languages.fi.menus.main]]
+parent = "maps"
+name = "Merikartta"
+pageRef = "/oppaat/merikartta"
+weight = 10
+[[languages.fi.menus.main]]
+parent = "maps"
+name = "Sääkartta"
+pageRef = "/oppaat/saakartta"
+weight = 11
+[[languages.fi.menus.main]]
+parent = "maps"
+name = "Maastokartat"
+pageRef = "/oppaat/maastokartat"
+weight = 12
 [[languages.fi.menus.main]]
 identifier = "guides"
 name = "Oppaat"

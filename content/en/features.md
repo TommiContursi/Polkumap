@@ -9,7 +9,7 @@ lede: "Plan a ride, hike or paddle on the same map. Compare routes, check the we
 hero:
   shot: "weather.webp"
   alt: "A gravel ride from Savonlinna to Punkaharju on Polku’s map. The weather card has the day as one picture over the route’s hills, with the clouds, the wind and a shower at the times you’d be there."
-guides: ["/guides/plan-a-route", "/guides/route-generator", "/guides/route-weather", "/guides/offline-maps", "/guides/new-trails", "/guides/paddling-route"]
+guides: ["/guides/plan-a-route", "/guides/route-generator", "/guides/route-weather", "/guides/offline-maps", "/guides/new-trails", "/guides/paddling-route", "/guides/living-earth", "/guides/nautical-charts", "/guides/weather-map"]
 topicsLabel: "Topics"
 topics: [maps, planning, suggestions, weather, water, alerts, offline, transport, following, places, winter, files, light]
 end: "Plan your first route"
@@ -67,9 +67,21 @@ In Finland your device compares trails on the National Land Survey map with Open
 
 {{< shot src="uphill.webp" alt="Trails on a forest hill in 3D on Polku's map, coloured by how hard they are to climb on a bike." >}}
 
+## National topographic maps
+
+Polku has {base_maps} base maps. Choose **National map** along the French and Swiss border to see both countries’ maps side by side. [Check coverage and offline availability.](/en/guides/topographic-maps/)
+
+## Living Earth and the globe
+
+Choose **Living Earth** in **Layers**. Zoom out to see where the sun is setting and where the clouds are clearing. Spin the globe and zoom straight in on a mountain. You can keep snow cover, clouds and rain visible even if you switch to a different base map. [Explore the globe and try a 3D flyover.](/en/guides/living-earth/)
+
+## Nautical charts and lake depths
+
+On Polku’s [sea chart](/en/guides/nautical-charts/) shallow water is blue and deep water is white. In Finland and Ontario, Canada, you can highlight lake shallows with stripes and dots. Zoom in along the Finnish coast to read depths directly on the contour lines.
+
 ## Worldwide weather map, terrain shadows and light pollution {#a-map-you-can-just-look-at}
 
-Open **Weather** to see how rain, wind and cloud cover change over the next {timeline_h} hours worldwide. Shadows cast by hills, trees and buildings move with the time of day, so you can check when a campsite will fall into the shade.
+Open the [weather map](/en/guides/weather-map/) to see how rain, wind and cloud cover change over the next {timeline_h} hours worldwide. Shadows cast by hills, trees and buildings move with the time of day, so you can check when a campsite will fall into the shade.
 
 Turn on **Dark sky** and press and hold a location on the map. Polku uses satellite measurements of light pollution to estimate how many stars you could see on a clear, moonless night. The estimate is about {stars_helsinki} in central Helsinki and nearly {stars_lapland} in the wilderness of eastern Lapland. Add the cloud forecast to find places where the sky should be dark and clear at the time you choose.
 

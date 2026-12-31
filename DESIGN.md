@@ -76,7 +76,7 @@ Sport pages open with the terrain spread, guides with an example and numbered st
 - **The masthead holds Open the map at every width** and stays at the top while the screen has room for it. Its menu's
   groups and pages are in `hugo.toml` (`menus.main`), only pages that are built; a group with `params.tiles` shows its pages
   as tiles in the phone's menu. On a big screen each group is a dropdown, even with one page in it, and standalone pages are direct links. Dropdowns open on hover with
-  a mouse; on a phone one Menu opens the sheet. The menus are `<details>`, so they work without JavaScript.
+  a mouse and scroll if the links exceed the height below the header. On a phone one Menu opens the sheet. The menus are `<details>`, so they work without JavaScript.
 - **The language link goes to the same page in the other language,** with the language's flag beside its name, never the flag
   alone; `tools/check.mjs` fails a language link that goes anywhere else. A language names its flag in its params (`flag`, a
   file in `assets/_p/img/`).

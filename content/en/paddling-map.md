@@ -12,7 +12,7 @@ hero:
   place: "Suomenlinna"
   shot: "way-paddling.webp"
   alt: "The sea off Helsinki and Suomenlinna on Polku’s 3D map, with its depths, fairways and buoys."
-guides: ["/guides/paddling-route", "/guides/route-weather", "/guides/offline-maps"]
+guides: ["/guides/paddling-route", "/guides/route-weather", "/guides/offline-maps", "/guides/nautical-charts", "/guides/weather-map", "/guides/print-a-map"]
 ---
 
 ## See depths, shipping lanes and ships on one map
@@ -20,10 +20,12 @@ Choose paddling as your sport and the map switches to what you need on the water
 
 Tap the water to check the wind and estimated wave height at that spot. In Finland, you’ll also see the depth where it’s been mapped. You can start a route from the same card.
 
+The [guide to nautical charts](/en/guides/nautical-charts/) shows shipping lanes off Helsinki, depth contours in the archipelago and shallows in Ontario. When you’re looking for a place to land, keep the depths on and switch to a topographic map to see the shore.
+
 ## How do I read the depth markings?
 Zoom in on an island. A **depth area** uses colour to show a range of depths. A **depth contour** joins places of equal depth. A **sounding** is a measurement at one spot. Two deep soundings can still have a rock between them.
 
-Try this on the Norwegian coast or on a lake in Ontario, Canada. Polku uses marine data from Kartverket in Norway. Other sources include Open Waters’ Seascape around the world and EMODnet in Europe. The detail varies from place to place.
+On lakes in Ontario, Canada, the shading shows the minimum depth you can infer from the contours. Polku uses marine data from Kartverket in Norway. Other sources include Open Waters’ Seascape around the world and EMODnet in Europe. The detail varies from place to place.
 
 ## How does Polku find a way over the water?
 Pick your launch point and destination. Polku looks for a way between the islands, taking account of mapped rocks, shallows and stretches exposed to the wind. Where the route crosses a shipping lane, Polku aims for a direct crossing.

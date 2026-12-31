@@ -12,7 +12,7 @@ hero:
   place: "Suomenlinna"
   shot: "way-paddling.webp"
   alt: "Helsingin ja Suomenlinnan edusta Polun 3D-kartalla, jossa näkyvät syvyydet, väylät ja poijut."
-guides: ["/oppaat/melontareitti", "/oppaat/reitin-saa", "/oppaat/offline-kartta"]
+guides: ["/oppaat/melontareitti", "/oppaat/reitin-saa", "/oppaat/offline-kartta", "/oppaat/merikartta", "/oppaat/saakartta", "/oppaat/kartan-tulostus"]
 ---
 
 ## Syvyyskäyrät, väylät ja laivat samalla kartalla
@@ -20,10 +20,12 @@ Kun valitset lajiksi melonnan, kartalle vaihtuvat vesillä tarvittavat tiedot: s
 
 Napauta vettä, niin näet arvion tuulesta ja aallokosta juuri siinä kohdassa. Suomessa näet myös syvyyden, jos se on tiedossa. Samasta kortista voit aloittaa reitin.
 
+[Merikarttaoppaassa](/fi/oppaat/merikartta/) voit verrata Suomenlinnan laivaväyliä, Nauvon syvyyskäyriä ja Ontarion järvien matalikoita. Jos etsit saaresta rantautumispaikkaa, pidä syvyystiedot näkyvissä ja vaihda taustalle maastokartta.
+
 ## Miten luen syvyysmerkintöjä?
 Lähennä jonkin saaren rantaan. **Syvyysalue** on värillä merkitty alue, jolla syvyys on tietyllä välillä. **Syvyyskäyrä** yhdistää saman syvyiset kohdat. **Luotauspiste** kertoo yhdessä paikassa mitatun syvyyden. Kahden pisteen välissä voi olla kivi, jota kumpikaan lukema ei paljasta.
 
-Kokeile samaa Norjan rannikolla tai Kanadassa Ontarion järvillä. Norjassa Polku käyttää Kartverketin meriaineistoa. Muualla maailmassa syvyystietoja tulee muun muassa Open Watersin Seascapesta ja Euroopassa EMODnetistä. Tarkkuus vaihtelee alueittain.
+Ontarion järvillä väri kertoo syvyyskäyristä pääteltävän vähimmäissyvyyden. Norjassa Polku käyttää Kartverketin meriaineistoa. Muualla maailmassa syvyystietoja tulee muun muassa Open Watersin Seascapesta ja Euroopassa EMODnetistä. Tarkkuus vaihtelee alueittain.
 
 ## Miten Polku löytää reitin vettä pitkin?
 Napauta lähtörantaa ja määränpäätä. Polku etsii reitin saarten lomitse ja ottaa huomioon kartoitetut kivet, matalikot ja tuulelle avoimet selät. Jos laivaväylä on ylitettävä, Polku pyrkii linjaamaan ylityksen mahdollisimman suoraan.
