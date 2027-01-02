@@ -64,7 +64,7 @@ Ilmakuvasta voi vielä tarkistaa, miltä tie näyttää, ja Suomessa Maanmittaus
 ## Kumpaan suuntaan lenkki kannattaa ajaa?
 Reitin sää lasketaan sen mukaan, missä olet milloinkin. Profiilista näet vasta- ja myötätuulen, sateen ja lämpötilan, ja **Käännä reitti** kertoo, mitä lenkin ajaminen toisin päin muuttaisi. **Paras lähtöaika** vertaa päivän tunteja puolestasi.
 
-**Reitin varrella** luettelee juomaveden, kaupat, laavut ja vessat siinä järjestyksessä, jossa ajat niiden ohi. Siitä näkee myös, mikä on pisin väli ilman vettä tai kauppaa. **Huomiot** kertoo suljetuista porteista, tietöistä, kahluupaikoista ja vilkkaista tieosuuksista ennen kuin seisot niiden edessä.
+**Reitin varrella** luettelee juomaveden, kaupat, kahvilat, laavut ja vessat siinä järjestyksessä, jossa ajat niiden ohi. Siitä näkee myös, mikä on pisin väli ilman vettä tai kauppaa. **Huomiot** kertoo suljetuista porteista, tietöistä, kahluupaikoista ja vilkkaista tieosuuksista ennen kuin seisot niiden edessä.
 
 [Katso, miten reitin sää muuttuu, kun siirrät lähtöä](/fi/oppaat/reitin-saa/).
 

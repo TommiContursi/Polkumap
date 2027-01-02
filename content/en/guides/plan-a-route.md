@@ -85,6 +85,9 @@ Find the last climb before the finish. Slide your finger back from the right edg
 
 Drag the route around the hill and compare the times. You might cover more ground and still arrive earlier. Tap **Undo** if the detour isn’t worth it. [Compare three road rides of almost the same length](/en/road-cycling/#manual).
 
+## How much climbing is there between two places?
+Maybe you’d like to know what’s still ahead after the coffee stop. Tap **Select a range** below the elevation profile and drag the handles to the two places. You’ll see the distance, the climb and the hardest part in between, how long you’ll be moving and when you’ll reach the end of it. To change just that part of the route, choose **Edit this range**.
+
 ## Why does changing sports change my route?
 Say you could reach the far end of a lake by singletrack, a gravel road or a longer stretch of tarmac. The singletrack might be the highlight of a mountain bike ride. On a road bike you’d probably be happy to go a little further for the tarmac.
 
@@ -109,5 +112,9 @@ Only know where you’re starting? [Ask the route generator for suggestions](/en
 ## Shorten a route to get back by a certain time
 
 Tap the arrival time on the finished route and use **Fit to your time** to set when you want to be back. Polku shows where to turn off and which waypoints you would skip. A dashed line marks the part you would miss. Try different return times or choose **Undo** to restore the original route.
+
+![A walk at Koli in Finland under Fit to your time: the new return time, and a dashed line for the part left out.](fit-time.webp)
+
+It works on the way too. If lunch took longer than you planned, tap the arrival time on the card you’re following and choose a new time to be back.
 
 Once you have chosen your route, [print the map and turn directions](/en/guides/print-a-map/) or save them as a PDF.

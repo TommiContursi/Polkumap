@@ -232,6 +232,7 @@ Choose your sport and direction, then set a distance or duration. You can ask fo
 - **Traffic disruptions and busy roads.** Alerts tells you about the busy roads on your route, and in Finland also about road works, accidents, closed roads and slippery surfaces.
 - **Seasonal wildlife closures.** In Switzerland, Norway and Sweden you see if an area is closed for nesting birds or other wildlife on the day you’re there.
 - **Darkness and street-lighting warnings.** If part of the trip is after dark, you see how long that part is and how much of it is lit.
+- **Cafés and restaurants along a route.** Cafés, restaurants and pubs near your route are listed in the order you come to them, with the time you’ll be there. Where the opening hours are known, you see whether a place is open when you arrive.
 - **Shop opening hours at arrival.** If a shop’s opening hours are on the map, you see whether it’s open when you arrive, except on public holidays. This works in Finland and ten other countries in Europe.
 - **Steep slopes and technical trail alerts.** You’ll know in advance about steep climbs and descents, steps, technical trails and paths where bikes aren’t allowed.
 - **Mapped and estimated surface information.** Nobody has mapped the surface of every path. You see how much of your route’s surface is on the map, how much Polku has estimated and how much nobody knows.
@@ -240,7 +241,7 @@ Choose your sport and direction, then set a distance or duration. You can ask fo
 
 ### Marked routes and places to stop
 
-- **Nearby marked trails and route networks.** In Finland, browse nearby marked routes by sport, including official routes from the national LIPAS database.
+- **Nearby marked trails and route networks.** Browse marked routes by sport in Finland, Sweden, Norway and Estonia. You see each route’s sign where it’s mapped, its length, climb and elevation profile, how long it takes you and when you’d be back. In Finland the official routes from the national LIPAS database are included.
 - **Import a marked route into your plan.** You can take an official route just as it is, or make it part of your own.
 - **Lean-tos, shelters and wilderness huts.** The map also shows good places to stop, such as lean-tos, huts and campfire sites.
 - **Find nearby water, shelter, food and toilets.** Open Search, and the nearest drinking water, shelter, food or toilet is one press away, with nothing to type. While you’re adding the next place to your route, Polku looks near the end of the route.

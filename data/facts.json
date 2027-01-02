@@ -10,6 +10,8 @@
  "gravel_km": {"value": 38, "counted": "2026-12-28", "source": "gravel-surface.webp in assets/_p/shots/ and fi/, total distance in km"},
  "gravel_asphalt": {"value": 25.7, "counted": "2026-12-28", "source": "gravel-surface.webp in assets/_p/shots/ and fi/, asphalt in km"},
  "gravel_compact": {"value": 1.17, "counted": "2026-12-28", "source": "gravel-surface.webp in assets/_p/shots/ and fi/, compacted in km"},
+ "descent_km": {"value": 11, "counted": "2027-01-02", "source": "descent.webp in assets/_p/shots/ and fi/, total distance in km"},
+ "descent_m": {"value": 1436, "counted": "2027-01-02", "source": "descent.webp in assets/_p/shots/ and fi/, descent in metres"},
  "mtb_demo_km": {"value": 25, "counted": "2026-12-27", "source": "Tampere MTB example, requested distance in loops-choices.webp and loops-three.webp"},
  "mtb_s3_a": {"value": 23, "counted": "2026-12-27", "source": "Tampere MTB example, loops-compare.webp in both languages, Hardest trail, route A, metres graded S3"},
  "mtb_s3_b": {"value": 93, "counted": "2026-12-27", "source": "Tampere MTB example, loops-compare.webp in both languages, Hardest trail, route B, metres graded S3"},

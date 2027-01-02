@@ -1,6 +1,6 @@
 ---
 title: "Vaelluskartta ja monipäiväisten retkien suunnittelu | Polku"
-description: "Ilmainen vaelluskartta: maastokartat, merkityt reitit, tuvat ja laavut, rinteiden jyrkkyys, monipäiväisen vaelluksen suunnittelu ja offline-kartat."
+description: "Ilmainen vaelluskartta: merkityt vaellusreitit, maastokartat, tuvat ja laavut, rinteiden jyrkkyys, monipäiväisen vaelluksen suunnittelu ja offline-kartat."
 translationKey: "sport-hike"
 layout: "sport"
 open: "/?sport=hike"
@@ -22,6 +22,15 @@ Avaa **Tasot** ja vaihda pohjakarttaa. Pohjakartta on se, jonka päälle reitti 
 
 {{< shot src="hiking-maps.webp" alt="Alppien maastokartta, merkityt vaellusreitit, reitti Matterhornille ja tuvat vaihtuvat vuorotellen." >}}
 
+## Mitä merkittyjä vaellusreittejä lähistöllä on?
+Avaa **Merkityt reitit**, niin näet kartan alueen reitit luettelona. Nuuksion kansallispuistosta löytyvät esimerkiksi Punarinnankierros, Nahkiaispolku, Haukankierros ja Korpinkierros. Reitin nimen vieressä on sama merkki, jota seuraat maastossa, jos se on kartoitettu.
+
+![Nuuksion merkityt vaellusreitit luettelona Polussa: merkki, pituus, nousu, kesto ja korkeusprofiili.](marked-nuuksio.webp)
+
+Luettelosta näet reitin pituuden ja nousun sekä sen, kuinka kauan kierros veisi sinulta ja mihin aikaan olisit takaisin. Korkeusprofiilit on piirretty samaan mittakaavaan, joten pisin ja mäkisin reitti erottuu heti. Jos aurinko ehtisi laskea ennen paluuta, sekin näkyy.
+
+Napauta reittiä ja paina **Seuraa tätä reittiä**. Jos olet jo piirtänyt oman reitin, voit liittää merkityn reitin siihen. Luettelo toimii Suomessa, Ruotsissa, Norjassa ja Virossa. Suomen reiteissä on mukana myös valtakunnallinen LIPAS-rekisteri. Muualla maailmassa viitoitetut reitit näkyvät kartalla.
+
 ## Mitä vaellusreitin T1, T2 tai T3 tarkoittaa?
 Napauta polkua ja katso, miten hyvin se erottuu maastosta ja onko sille merkitty vaativuusluokka. Etenkin Alpeilla vastaan tulee Sveitsin alppikerhon eli SAC:n asteikko.
 
@@ -40,7 +49,7 @@ Kävelyreittiä suunnitellessa Polku suosii polkuja ja antaa hieman etusijaa mer
 - **Helpot polut** välttää kohdat, joissa pitäisi kiivetä
 - **Vuoristo** sallii myös polut, joilla tarvitaan käsiä
 
-**Hienosäädä**-kohdassa voit kiertää heikot ja umpeen kasvaneet polut, päättää lautoista ja kertoa, vältetäänkö sateen jälkeen märkää maata. Suomessa voit myös lähteä valmiille reitille: valitse merkitty reitti kartalta ja paina **Seuraa tätä reittiä**.
+**Hienosäädä**-kohdassa voit kiertää heikot ja umpeen kasvaneet polut, päättää lautoista ja kertoa, vältetäänkö sateen jälkeen märkää maata.
 
 ## Ehdinkö seuraavalle tuvalle ennen pimeää?
 Piirrä ensin koko vaellusreitti ja lisää sitten yöpymiset. Polku ehdottaa reitin varrelta tupia, laavuja ja leirintäalueita. Kun valitset yöpaikat, näet jokaiselle päivälle erikseen matkan, nousumetrit, lähtö- ja saapumisajan sekä sään.
@@ -55,6 +64,10 @@ Kokeile alla, miltä reitti Saanalle näyttää ilmasta. Seuraa viivaa Kilpisjä
 {{< demo "fly" >}}
 
 ## Karttatasot, joista on apua vaelluksella
+
+Videossa on koko ajan sama rinne Zermattin yläpuolella. Ensin näkyy rinteiden jyrkkyys, sitten vaellusreitit, talvikartta ja alueet, jotka on suljettu eläinten takia.
+
+{{< shot src="hiking-layers.webp" alt="Zermattin ympäristö samasta kulmasta: rinteiden jyrkkyys, merkityt vaellusreitit, talvikartta ja eläinten takia suljetut alueet vuorotellen." >}}
 Osa näistä on valmiiksi päällä, kun lajina on kävely. Linkit avaavat kartan niin, että taso näkyy heti.
 
 - [**Merkityt retkeilyreitit**](https://polkumap.com/?sport=hike&layers=wmtHiking&lang=fi) näyttää viitoitetut reitit ympäri maailmaa.
@@ -75,6 +88,13 @@ Valitse pohjakartaksi USGS Topo ja etsi lähistöltä Yhdysvaltain metsäpalvelu
 Laaksossa voi hyvin tarjeta t-paidassa, vaikka ylhäällä olisi jo kylmä. Polku ottaa ennusteessa huomioon sekä reitin korkeuden että arvioidun saapumisajan. Näet sateen, tuulen ja lämpötilan jopa {forecast_days} päivän päähän.
 
 **Huomiot** kertoo kahluupaikoista, jyrkistä osuuksista, suljetuista alueista, sotilasalueista ja virallisista säävaroituksista siinä kohdassa, jossa ne tulevat vastaan. Usein samassa kortissa on nappi, joka suunnittelee kiertotien.
+
+## Missä voi kävellä, kun maassa on lunta?
+Vaihda kartaksi **Talvikartta**. Siitä näet, mitkä väylät aurataan, mitkä polut aukeavat todennäköisesti ensimmäisinä ja missä kulkevat ladut, luistelureitit ja moottorikelkkareitit. Niin et suunnittele kävelyretkeä ladulle.
+
+{{< shot src="winter-map.webp" alt="Ylläksen ladut ja talvireitit Polun talvikartalla ja sen jälkeen lumen syvyys Euroopassa." >}}
+
+Ennen pidempää matkaa voit katsoa [sääkartalta, paljonko lunta eri puolilla Eurooppaa on](/fi/oppaat/saakartta/). Polku ottaa reitillä olevan lumen huomioon myös kävelyajassa.
 
 ## Kartat ja reititys mukaan ilman verkkoa
 Paina valmiin reitin kortista **Offline**. Jos haluat päättää vasta rannalla, kummalta puolelta kierrät järven, lataa kartta molemmilta rannoilta. Valitse asetuksista **Offline-kartat**, sitten **Lataa alue** ja tarkista, että **Reititystiedot** on valittu. [Tarkista ennen lähtöä, mitä voit käyttää ilman nettiä](/fi/ominaisuudet/#offline).

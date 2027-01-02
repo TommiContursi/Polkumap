@@ -22,6 +22,15 @@ Open **Layers** and change the base map. That’s the map underneath your route 
 
 {{< shot src="hiking-maps.webp" alt="The topographic map of the Alps, marked hiking trails, a route up towards the Matterhorn and mountain huts, one after another." >}}
 
+## Which marked trails are nearby?
+Open **Marked routes** for a list of the trails on the part of the map you’re looking at. In Jotunheimen, Norway, you’ll find the climb from Spiterstulen to Galdhøpiggen, the country’s highest mountain. Where the sign has been mapped, the list shows the same mark you’ll be following on the ground.
+
+![Marked hiking routes in Jotunheimen listed in Polku, with their signs, lengths, climbs, times and elevation profiles.](marked-jotunheimen.webp)
+
+Each trail has its length, its climb, how long it should take you and when you’d be there or back. The elevation profiles share one scale, so the longest and hilliest trails stand out straight away. If the sun would set before you’re back, you’ll see that too.
+
+Tap a trail and press **Follow this route**. If you’ve already drawn a route of your own, you can join the marked trail to it. The list covers Finland, Sweden, Norway and Estonia. Elsewhere, waymarked trails show on the map.
+
 ## What do T1, T2 and T3 mean on a hiking map?
 Tap a trail to see how easy it is to follow on the ground and whether it has a difficulty grade. In the Alps in particular you’ll come across the Swiss Alpine Club (SAC) hiking scale.
 
@@ -40,7 +49,7 @@ Polku favours footpaths and gives waymarked trails a slight preference. It also 
 - **Easy paths** avoids anything you’d have to scramble up
 - **Mountain** also allows trails where you may need your hands
 
-**Fine-tune** lets you keep off faint and overgrown paths, decide about ferries and say whether to avoid wet ground after rain. In Finland you can also set off on a ready-made trail: choose a marked route on the map and press **Follow this route**.
+**Fine-tune** lets you keep off faint and overgrown paths, decide about ferries and say whether to avoid wet ground after rain.
 
 ## Can you reach the next hut before dark?
 Plot the whole hike first. Polku suggests huts, shelters and campsites along the way. Pick your overnight stops to see each day’s distance, ascent, departure and arrival times and weather.
@@ -55,6 +64,10 @@ Follow the route up Saana in Finnish Lapland, from the lake towards the summit. 
 {{< demo "fly" >}}
 
 ## Map layers that help on a hike
+
+This is the same hillside above Zermatt all the way through. You’ll see how steep the slopes are, then the hiking trails, the winter map and the areas closed for wildlife.
+
+{{< shot src="hiking-layers.webp" alt="The mountains round Zermatt from one angle: slope steepness, marked hiking trails, the winter map and areas closed for wildlife in turn." >}}
 Some of these are on from the start when hiking is your sport. Each link opens the map with that layer showing.
 
 - [**Waymarked hiking routes**](https://polkumap.com/?sport=hike&layers=wmtHiking&lang=en) shows signposted trails around the world.
@@ -75,6 +88,13 @@ Choose USGS Topo as your base map and look for US Forest Service trails. Check t
 It can be warm enough for a T-shirt in the valley and cold up on the pass. Polku checks the wind, rain and temperature at the elevation you’ll be walking at and the time you expect to get there, up to {forecast_days} days ahead.
 
 **Alerts** tells you about fords, steep stretches, closed areas, military areas and official weather warnings, each at the point where you’d meet it. Many of them come with a button that plans a way round.
+
+## Where can you walk when there’s snow?
+Switch to the **Winter map**. It shows which ways are ploughed, which trails are likely to open first and where the ski tracks, skating routes and snowmobile routes run. That way you won’t plan a walk along a ski track.
+
+{{< shot src="winter-map.webp" alt="Ski tracks and winter routes round Ylläs in Finnish Lapland on Polku’s winter map, then snow depth across Europe." >}}
+
+Before a longer trip, check [how much snow there is in different parts of Europe](/en/guides/weather-map/). Polku allows for the snow on your route in your walking time as well.
 
 ## Maps and routing without a signal
 Tap **Offline** on the finished route to save the map along the way. Want to decide which side of the lake to walk along when you get there? Download both shores. In **Settings**, open **Offline maps**, choose **Download an area** and make sure **Routing data** is selected. [Check what will work without a signal](/en/features/#offline).

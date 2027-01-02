@@ -34,7 +34,20 @@ S-luokasta ei vielä näe, onko samaa polkua mahdollista ajaa ylämäkeen. Siksi
 
 Jos nousun vaikeus on merkitty OpenStreetMapiin, Polku näyttää sen. Muuten se arvioi nousua lyhyissä pätkissä korkeusmallin perusteella. Samalla jyrkkyydellä irtosora tai tekninen polku voi nostaa vaikeusluokkaa.
 
+Videossa Finale Liguren polut ovat ensin teknisen vaikeuden ja sitten nousun vaikeuden värein. Moni alamäkeen helppo polku on ylöspäin melkoista taluttamista.
+
+{{< shot src="mtb-colours.webp" alt="Finale Liguren maastopyöräpolut 3D-kartalla, ensin teknisen vaikeuden ja sitten nousun vaikeuden mukaan väritettyinä." >}}
+
+Laajavuoressa näkyvät myös nuolet, jotka osoittavat ylämäen suuntaan.
+
 ![Nousun vaikeus ja ajosuunta Laajavuoren poluilla Jyväskylässä.](uphill.webp)
+
+## Kuinka jyrkkä alamäki on?
+Avaa valmiin reitin korkeusprofiili, paina **Väritys** ja valitse **Jyrkkyys**. Alamäet näkyvät neljänä sinisen sävynä. Mitä tummempi sininen, sitä jyrkemmin polku laskee. Tummimmassa kohdassa jyrkkyyttä on vähintään 30 prosenttia.
+
+![Alamäki Kronplatzin huipulta Bruneckiin Polun korkeusprofiilissa, jyrkkyys sinisen sävyinä.](descent.webp)
+
+Kuvan reitti lähtee Kronplatzin huipulta Dolomiiteilla ja päättyy Bruneckiin. Matkaa on {descent_km} kilometriä ja korkeutta laskeudutaan {descent_m} metriä. Profiilin alta näet, montako kilometriä kutakin jyrkkyyttä on. Paina **Kartalla**, niin samat värit tulevat myös reittiviivaan.
 
 ## Sujuvaa polkua vai kunnon kivikkoa?
 Valitse **Piirrä reitti** ja napauta kartalta lähtöpaikkaa ja määränpäätä. Avaa **Reittityyli** ja kokeile vuorotellen, mitä **Sujuvat polut** ja **Tekninen** ehdottavat samalle välille. Näet heti, mitä kautta ajaisit ja paljonko matka ja nousumetrit muuttuisivat. Polku ottaa huomioon myös polkujen pinnan ja vaikeusluokan.

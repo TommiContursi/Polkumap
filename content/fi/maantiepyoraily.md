@@ -49,6 +49,13 @@ Jos reitille osuu sorapätkä, näet sen korkeusprofiilissa ja reitin huomioissa
 
 [Valitse tavallinen pyöräily](https://polkumap.com/?sport=citybike&lang=fi), jos haluat ajaa mieluummin pyöräteitä ja rauhallisia katuja pitkin, esimerkiksi töihin. Polku kiertää silloin vilkkaat tiet, kun kiertomatka on kohtuullinen, ja näyttää, paljonko niitä jäi reitille.
 
+## Missä pidetään kahvitauko?
+Avaa valmiista reitistä **Reitin varrella** ja valitse **Ruokapaikat**. Kahvilat ja ravintolat ovat siinä järjestyksessä, jossa ajat niiden ohi. Jokaisen kohdalla on kellonaika, jolloin olisit siellä.
+
+![Annecyjärven ympäri ajettavan maantielenkin kahvilat ja ravintolat luettelona ja kartalla Polussa.](along-eat.webp)
+
+Kuvan lenkki kiertää Annecyjärven Ranskassa. Jos paikan aukioloajat ovat tiedossa, näet saman tien, onko se auki, kun tulet. Kaupungin keskustan paikat on koottu yhteen, ja avoinna olevat ovat ensimmäisinä. Paina **Reitille**, niin kahvila tulee reitin välietapiksi.
+
 ## Karttatasot, joista on apua maantiellä
 Linkit avaavat kartan niin, että taso on jo päällä. Myöhemmin samat löytyvät kohdasta **Tasot**.
 

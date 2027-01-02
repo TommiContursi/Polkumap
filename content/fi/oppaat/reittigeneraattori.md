@@ -61,6 +61,10 @@ Kun pyydät lenkkiä maalla, Polku voi kokeilla laitteellasi satoja tai tuhansia
 
 Sen jälkeen Polku pisteyttää vaihtoehdot toiveidesi ja lajisi mukaan. Maastopyörällä ja polkujuoksussa polut painavat paljon, gravelilla soratiet ja maantiepyörällä hyvä asfaltti. Jos kaksi parasta lenkkiä kiertäisi saman järven lähes samaa reittiä, Polku etsii toisen tilalle erilaisen vaihtoehdon.
 
+{{< shot src="loops-garda.webp" alt="Kolme maastopyörälenkkiä Riva del Gardasta piirtyy 3D-kartalle, jokainen eri suuntaan." >}}
+
+Riva del Gardassa yksi lenkki kiipeää länteen Gardajärven yläpuolelle, toinen pohjoiseen ja kolmas kiertää idän kautta. Lähtöpaikka on kaikissa sama.
+
 Kaikki tapahtuu yleensä omassa laitteessasi. Jos se ei onnistu, laskennan hoitaa Polun palvelin. Lataa reititystiedot etukäteen, niin voit pyytää uusia lenkkejä myös ilman verkkoa.
 
 ## Mitä jos sopivaa lenkkiä ei löydy?
