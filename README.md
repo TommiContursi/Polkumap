@@ -102,6 +102,7 @@ Polku brings together more than 60 kinds of route alerts and information about s
 
 Colour trails by technical difficulty or uphill grade. Arrows point uphill. Switch to 3D to inspect the slope and see which hillsides are in the sun at the time you choose.
 
+- **Living Earth and the interactive globe.** Zoom out until you can spin the globe and see where the sun is rising. Choose Living Earth and move the timeline forward to watch clouds cross the landscape and city lights appear after dark. You can also see where there’s snow on the ground.
 - **MTB trail difficulty and uphill grades.** S0− is the easiest trail and S6 the hardest. Climbs have a scale of their own, from ↑S0 to ↑S5, so you can guess beforehand where you’ll be pushing the bike.
 - **Trail surfaces, widths and obstacles.** Tap a trail to see how wide and how easy to follow it is, and whether it’s wet, overgrown or blocked by a fallen tree, as long as somebody has mapped it.
 - **GPS location and follow mode.** Show my location finds you on the map and follows you as you go.
@@ -126,6 +127,7 @@ Colour trails by technical difficulty or uphill grade. Arrows point uphill. Swit
 - **Map corrections.** The trails come from OpenStreetMap, which anyone can add to. Polku can mark the paths that have no surface or MTB grade yet, and from any path or place you can go to OpenStreetMap to correct it or to see how it has changed over the years.
 - **Official Swiss trail networks.** In Switzerland and Liechtenstein you see the official signed hiking, cycling and mountain bike routes, with any closures that have been reported. They come from swisstopo and SwitzerlandMobility.
 - **US wildfire maps.** US wildfire perimeters are shown on the map. Route alerts check whether you cross or pass close to a mapped fire area.
+- **Weather on other maps.** You can show snow cover, clouds and rain on a topographic map too. Choose whether the map goes dark at sunset.
 
 ### Route planning, elevation profiles and multi-sport routes
 
@@ -148,7 +150,7 @@ Mark waypoints on the map and Polku finds a route between them for your chosen s
 - **Route inspection by road or trail.** Tap a road, a trail or a cycleway, and you get the whole of it at once: its length, climbing, elevation profile and surface.
 - **Route surface and road-type breakdown.** The finished route’s card tells you how much of it is trail, gravel or asphalt. Pick one of them, and those stretches light up on the map.
 - **Route highlights.** A finished route’s card has a picture of the whole trip, with up to four highlights such as the biggest climb, a lake on the way or the place where you’ll sleep. Press one and the map goes there.
-- **3D route flyover.** Fly takes you along the finished route in 3D over an aerial photo, in a minute at most. If part of the trip is after dark, you can also see it in the light there’ll be then.
+- **3D route flyover.** Choose Fly on the route card. If part of the trip falls after dark, compare the daylight view with the light at your planned times. Drag along the elevation profile to revisit any part of the route.
 - **On-device route calculation.** If you choose On this device in the settings, your routes on land are worked out on your own phone or computer, and their points aren’t sent to any routing server.
 - **Route notes.** You can write a note of your own on any waypoint. It goes along in the GPX file, but never into a link you share.
 - **Shorten a route to get back in time.** On a day trip, set an earlier return time. Fit to your time shows where to turn off and which waypoints you would skip. You can undo the change.
@@ -170,6 +172,7 @@ Tap Go to see how far you have to go, how much climbing remains and when you can
 Explore worldwide weather forecasts on an animated 48-hour map, with wind, rain, clouds, thunder, temperature and snow. The route forecast shows the weather at your estimated arrival times along every part of your route, up to 10 days ahead.
 
 - **Weather-aware travel time and departure planning.** Polku looks up weather at the estimated time you reach each part of the route, rather than just at the starting point. Wind affects the travel time and therefore the forecast farther along the route. Choose the departure time or work backwards from when you need to arrive.
+- **Weather map and rain radar.** Read the estimated arrival times on the lines ahead of the rain. Outside radar coverage the map shows a forecast. Switch to snow depth to see how much snow is on the ground.
 - **Worldwide weather forecasts.** Polku uses the Finnish Meteorological Institute’s regional forecast in Scandinavia, Finland and the Baltics, and Open-Meteo elsewhere and if the regional forecast is unavailable. The weather map covers the world. Official weather warnings are a separate service.
 - **Animated wave and river-flow maps.** Turn on Moving water, and you see it on the map too. At sea the waves and currents follow the forecast, on lakes Polku estimates the waves from the wind, and you see which way the rivers flow.
 - **Light pollution and dark-sky map.** You can see where town lights hide the stars and where they don’t. With the clouds on too, stars stay on the map only where the sky is both dark and clear.
@@ -190,10 +193,13 @@ Explore worldwide weather forecasts on an animated 48-hour map, with wind, rain,
 Explore nautical charts, depth contours and soundings along your paddling route. Polku combines Norwegian and Finnish nautical data, lake depth contours in Ontario and international marine data from Open Waters' Seascape and EMODnet.
 
 - **Nautical charts, depth contours and soundings.** Polku draws depth areas, depth contours and soundings where data is available. Sources include Finnish charted waters and lake depths, Kartverket's Norwegian marine data, Ontario's lake depth contours, and Open Waters' Seascape using EMODnet, GEBCO and national surveys. EMODnet supplies European marine depth areas when Seascape is unavailable.
+- **Lake depth maps and shallow water.** Depth shading covers about 1,900 lakes in Finland and 3,500 in Ontario, Canada. In Ontario, the colour shows the minimum depth you can infer from the contours.
+- **Highlight shallows.** Stripes mark depths under 1.5 metres and dots mark the next band down to 3 metres.
+- **Ocean depth map.** Zoom out to see where the continental shelf drops away into the deep ocean. Zoom in along the coast for depth contours and individual soundings where surveys are available.
 - **Lake wave estimates and ice conditions.** Tap a lake and you see how high the waves are there and which way it’s calmer. In the cold months it also tells you whether the lake may be frozen. Polku doesn’t know whether the ice will hold.
 - **Kayak, canoe and SUP routing profiles.** You can ask for a route that keeps near the shore, stays sheltered from the wind or goes straight across open water.
 - **Nautical marks and fairways.** Fairways, buoys and lights are on the map, and in Finland a tap tells you more about each of them.
-- **Live AIS vessel positions.** In the northern Baltic you see the ships where they are right now, and a tap tells you a ship’s name, speed and destination.
+- **Live AIS vessel positions.** You see ships where they are right now, and a tap tells you a ship’s name, speed and destination. Reception varies by area, so the map may not show every ship.
 - **Portage routing and locks.** The route takes you ashore to carry your boat round dams and rapids, along paths and quiet roads, keeping clear of houses. It goes through locks by water.
 - **Wave estimates along paddling routes.** On Europe’s open sea the waves come from a sea forecast, swell included. On lakes and among islands Polku estimates them from the wind and the length of open water. Alerts tells you where they may be too rough for your kayak, canoe or SUP.
 - **Shallow water and rock avoidance.** On Finland’s surveyed lakes and along the Norwegian coast, the route keeps off water less than half a metre deep when the way round is short. In Finland it goes round rocks under the surface in the same way. A swimming route doesn’t avoid shallow water or rocks under the surface.

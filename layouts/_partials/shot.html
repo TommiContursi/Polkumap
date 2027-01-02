@@ -2,7 +2,8 @@
   src (under assets/_p/shots/, the page's language's own under assets/_p/shots/<lang>/ where there is one), alt, sizes,
   widths (default 480, 640, 960, 1440), first, class; with page, it's a link into the map as the picture shows it
   (data/shots.json's, else the page's own: map-link.html), or with decor too, a picture beside one, which names its map
-  in data-map for the script that takes the pictures. words is what the link says instead of "Open the map". */ -}}
+  in data-map for the script that takes the pictures. words is what the link says instead of "Open the map".
+  A picture with a film of the same name in assets/_p/clips/ (DESIGN.md, Clips) is its still, and moves once it's in view. */ -}}
 {{- $img := resources.Get (printf "_p/shots/%s/%s" site.Language.Lang .src) | default (resources.Get (printf "_p/shots/%s" .src)) }}
 {{- if not $img }}{{ errorf "no picture assets/_p/shots/%s" .src }}{{ end }}
 {{- with .crop }}{{ $img = $img.Crop . }}{{ end }}
@@ -12,7 +13,10 @@
 {{- if not $last }}{{ $last = $img.Process "webp" }}{{ $set = slice (printf "%s %dw" $last.RelPermalink $img.Width) }}{{ end }}
 {{- $shot := index hugo.Data.shots .src | default dict }}
 {{- $map := "" }}{{ with .page }}{{ $map = partial "map-link.html" (dict "page" . "open" $shot.open) }}{{ end }}
+{{- $name := path.BaseName .src }}{{ $clip := resources.Get (printf "_p/clips/%s.mp4" $name) }}
+{{- with $clip }}<div class="clip" data-film="{{ jsonify (dict "big" (slice ((resources.Get (printf "_p/clips/%s-av1.mp4" $name) | fingerprint).RelPermalink) ((. | fingerprint).RelPermalink))) }}">{{ end -}}
 {{- if and $map (not .decor) }}<a class="shot-open" href="{{ $map }}">{{ end -}}
 <img{{ with .class }} class="{{ . }}"{{ end }}{{ if and $map .decor }} data-map="{{ $map }}"{{ end }} src="{{ $last.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="{{ .sizes | default "100vw" }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ .alt }}"{{ if .first }} fetchpriority="high"{{ else }} loading="lazy" decoding="async"{{ end }}>
 {{- if and $map (not .decor) }}<span class="open-tag">{{ with .words }}{{ . }}{{ else }}<span class="open-word">{{ T "openMap" }}</span>{{ end }} <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4m-6 0h6v6"/></svg></span></a>{{ end }}
+{{- with $clip }}<div class="film-bar" hidden>{{ partial "film-play.html" (dict "play" (T "playClip") "pause" (T "pauseClip")) }}</div></div>{{ end }}
 {{- /**/ -}}

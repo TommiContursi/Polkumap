@@ -273,6 +273,20 @@
    "items": [
     {
      "en": {
+      "sell": "Living Earth and the interactive globe",
+      "exact": "Zoom out until you can spin the globe and see where the sun is rising. Choose Living Earth and move the timeline forward to watch clouds cross the landscape and city lights appear after dark. You can also see where there’s snow on the ground."
+     },
+     "fi": {
+      "sell": "Elävä maa ja maapallo",
+      "exact": "Kun loitonnat karttaa, voit pyörittää maapalloa ja seurata, missä päin maailmaa aurinko parhaillaan nousee. Valitse Elävä maa ja siirrä aikaa eteenpäin, niin näet pilvien liikkeen, lumen maassa ja kaupunkien valot yön puolella."
+     },
+     "proof": {
+      "readme": "Maps and trails",
+      "anchor": "Zooming out turns the map you chose into a globe"
+     }
+    },
+    {
+     "en": {
       "sell": "MTB trail difficulty and uphill grades",
       "exact": "S0− is the easiest trail and S6 the hardest. Climbs have a scale of their own, from ↑S0 to ↑S5, so you can guess beforehand where you’ll be pushing the bike."
      },
@@ -622,6 +636,20 @@
       "readme": "Weather and conditions",
       "anchor": "Wildfires (US)"
      }
+    },
+    {
+     "en": {
+      "sell": "Weather on other maps",
+      "exact": "You can show snow cover, clouds and rain on a topographic map too. Choose whether the map goes dark at sunset."
+     },
+     "fi": {
+      "sell": "Sää ja vuorokaudenaika eri karttapohjilla",
+      "exact": "Voit näyttää lumipeitteen, pilvet ja sateen myös maastokartalla. Valitse itse, haluatko kartan pimenevän auringon laskiessa."
+     },
+     "proof": {
+      "readme": "Maps and trails",
+      "anchor": "The clouds and rain, the snow and the night can be turned on over the other maps too"
+     }
     }
    ]
   },
@@ -904,11 +932,11 @@
     {
      "en": {
       "sell": "3D route flyover",
-      "exact": "Fly takes you along the finished route in 3D over an aerial photo, in a minute at most. If part of the trip is after dark, you can also see it in the light there’ll be then."
+      "exact": "Choose Fly on the route card. If part of the trip falls after dark, compare the daylight view with the light at your planned times. Drag along the elevation profile to revisit any part of the route."
      },
      "fi": {
       "sell": "Reitin 3D-ylilento",
-      "exact": "Valmiin reitin yli voi lentää 3D:nä ilmakuvan päällä, ja lento kestää enintään minuutin. Jos osa retkestä osuu pimeään, voit katsoa sen myös siinä valossa, joka silloin on."
+      "exact": "Valitse valmiin reitin tiedoista Lennä. Voit katsoa reitin päivänvalossa ja verrata sitä oman retkesi valaistukseen, jos olet liikkeellä myös pimeässä. Korkeusprofiilista pääset suoraan valitsemaasi kohtaan."
      },
      "proof": {
       "readme": "Maps and trails",
@@ -1110,6 +1138,20 @@
      "proof": {
       "readme": "Weather and conditions",
       "anchor": "Arrive by"
+     }
+    },
+    {
+     "en": {
+      "sell": "Weather map and rain radar",
+      "exact": "Read the estimated arrival times on the lines ahead of the rain. Outside radar coverage the map shows a forecast. Switch to snow depth to see how much snow is on the ground."
+     },
+     "fi": {
+      "sell": "Sääkartta ja sadetutka",
+      "exact": "Seuraa sateen liikettä sadetutkasta. Viivoille merkityt kellonajat kertovat, milloin sadealueen arvioidaan saapuvan. Tutkan kantaman ulkopuolella näet ennusteen. Lumensyvyyskartta näyttää, missä lunta on jo maassa."
+     },
+     "proof": {
+      "readme": "Weather and conditions",
+      "anchor": "A 48-hour map timeline shows animated wind"
      }
     },
     {
@@ -1359,6 +1401,48 @@
     },
     {
      "en": {
+      "sell": "Lake depth maps and shallow water",
+      "exact": "Depth shading covers about {lakes} lakes in Finland and {ontario_lakes} in Ontario, Canada. In Ontario, the colour shows the minimum depth you can infer from the contours."
+     },
+     "fi": {
+      "sell": "Järvien syvyyskartat ja matalikoiden korostus",
+      "exact": "Suomessa näet syvyysalueet noin {lakes} järvellä ja Kanadan Ontariossa noin {ontario_lakes} järvellä. Ontariossa väri kertoo pienimmän syvyyden, jonka käyristä voi päätellä."
+     },
+     "proof": {
+      "readme": "Water routes",
+      "anchor": "Ontario's depth contours on about 3,500 of its lakes"
+     }
+    },
+    {
+     "en": {
+      "sell": "Highlight shallows",
+      "exact": "Stripes mark depths under {shallows_m} metres and dots mark the next band down to {shallow_limit_m} metres."
+     },
+     "fi": {
+      "sell": "Korosta matalikot",
+      "exact": "Viivat osoittavat alle {shallows_m} metrin syvyiset alueet ja pisteet seuraavan syvyysluokan {shallow_limit_m} metriin asti."
+     },
+     "proof": {
+      "readme": "Water routes",
+      "anchor": "marks those lakes' water under 1.5 m deep with lines"
+     }
+    },
+    {
+     "en": {
+      "sell": "Ocean depth map",
+      "exact": "Zoom out to see where the continental shelf drops away into the deep ocean. Zoom in along the coast for depth contours and individual soundings where surveys are available."
+     },
+     "fi": {
+      "sell": "Merten syvyyskartta",
+      "exact": "Loitonna karttaa, niin näet, missä mannerjalusta päättyy ja syvä meri alkaa. Lähempänä rannikkoa voit tarkastella syvyyskäyriä ja yksittäisiä syvyyspisteitä siellä, missä mittauksia on saatavilla."
+     },
+     "proof": {
+      "readme": "Water routes",
+      "anchor": "rough bands and lines for the whole world's sea"
+     }
+    },
+    {
+     "en": {
       "sell": "Lake wave estimates and ice conditions",
       "exact": "Tap a lake and you see how high the waves are there and which way it’s calmer. In the cold months it also tells you whether the lake may be frozen. Polku doesn’t know whether the ice will hold."
      },
@@ -1403,11 +1487,11 @@
     {
      "en": {
       "sell": "Live AIS vessel positions",
-      "exact": "In the northern Baltic you see the ships where they are right now, and a tap tells you a ship’s name, speed and destination."
+      "exact": "You see ships where they are right now, and a tap tells you a ship’s name, speed and destination. Reception varies by area, so the map may not show every ship."
      },
      "fi": {
       "sell": "Laivojen reaaliaikaiset AIS-sijainnit",
-      "exact": "Pohjoisella Itämerellä näet, missä laivat juuri nyt kulkevat, ja napauttamalla saat selville laivan nimen, nopeuden ja määränpään."
+      "exact": "Näet, missä laivat juuri nyt kulkevat, ja napauttamalla saat selville laivan nimen, nopeuden ja määränpään. Vastaanotto vaihtelee alueittain, joten kaikki laivat eivät välttämättä näy."
      },
      "proof": {
       "readme": "Water routes",
@@ -2647,13 +2731,19 @@
     "place": "Mount Fuji, Japan",
     "name": "Official topographic maps of {national_maps} countries",
     "line": "Cross the border from France into Switzerland and you'll see the two national maps side by side. Select National map to explore the official maps of Finland, Norway, Japan and Canada, among others, as well as Queensland and Tasmania in Australia.",
-    "alt": "Mount Fuji raised in 3D on Japan’s official topographic map in Polku, with the zigzags of the trails up its side."
+    "alt": "Mount Fuji raised in 3D on Japan’s official topographic map in Polku, with the zigzags of the trails up its side.",
+    "more": "Topographic maps by country"
    },
    "fi": {
     "place": "Fuji, Japani",
     "name": "{national_maps} maan viralliset maastokartat",
     "line": "Kun ylität vaikkapa Ranskan ja Sveitsin rajan, maiden omat maastokartat näkyvät vierekkäin. Maan oma kartta -valinnalla saat käyttöösi myös esimerkiksi Suomen, Norjan, Japanin ja Kanadan kartat sekä Australiasta Queenslandin ja Tasmanian kartat.",
-    "alt": "Fuji kohollaan Japanin virallisella maastokartalla Polussa, ja sen rinteellä mutkittelevat polut huipulle."
+    "alt": "Japanin virallinen maastokartta 3D-näkymässä. Polut mutkittelevat Fujin rinteellä.",
+    "more": "Maastokartat maittain"
+   },
+   "page": {
+    "fi": "/oppaat/maastokartat",
+    "en": "/guides/topographic-maps"
    }
   },
   {
@@ -2665,14 +2755,20 @@
    "en": {
     "place": "The British Isles",
     "name": "Worldwide weather map",
-    "line": "Explore wind, rain, thunderstorms, cloud cover, temperature and snow worldwide over the next two days. Forecasts along a planned route extend up to {forecast_days} days ahead.",
-    "alt": "The wind over the North Atlantic, the British Isles and the North Sea on Polku’s map, in colours by its speed and with streaks that show its direction."
+    "line": "Explore wind, rain, thunderstorms, cloud cover, temperature, snow and ocean waves worldwide over the next two days. Forecasts along a planned route extend up to {forecast_days} days ahead.",
+    "alt": "The wind over the North Atlantic, the British Isles and the North Sea on Polku’s map, in colours by its speed and with streaks that show its direction.",
+    "more": "Rain radar and wind map"
    },
    "fi": {
     "place": "Brittein saaret",
     "name": "Maailmanlaajuinen sääkartta",
-    "line": "Sääkartalla näet tuulen, sateen, ukkosen, pilvet, lämpötilan ja lumen eri puolilla maailmaa kahden vuorokauden ajalta. Reitille saat paikallisen ennusteen jopa {forecast_days} päivän päähän.",
-    "alt": "Pohjois-Atlantin, Brittein saarten ja Pohjanmeren tuuli Polun kartalla, väreinä nopeuden mukaan ja viivoina, jotka näyttävät tuulen suunnan."
+    "line": "Sääkartalla näet tuulen, sateen, ukkosen, pilvet, lämpötilan, lumen ja merten aallot eri puolilla maailmaa kahden vuorokauden ajalta. Reitille saat paikallisen ennusteen jopa {forecast_days} päivän päähän.",
+    "alt": "Pohjois-Atlantin, Brittein saarten ja Pohjanmeren tuuli Polun kartalla, väreinä nopeuden mukaan ja viivoina, jotka näyttävät tuulen suunnan.",
+    "more": "Sadetutka ja tuulikartta"
+   },
+   "page": {
+    "fi": "/oppaat/saakartta",
+    "en": "/guides/weather-map"
    }
   },
   {
@@ -2684,14 +2780,20 @@
    "en": {
     "place": "Canoe Lake, Ontario",
     "name": "Lake and sea depth charts and contours",
-    "line": "Explore depth data for about {lakes} lakes in Finland and {ontario_lakes} in Ontario, Canada. Polku uses national marine data in Finland and Norway, and international charts for depth contours, depth areas and soundings where available elsewhere.",
-    "alt": "Canoe Lake in Algonquin Park on Polku’s 3D map, with the depth contours of the lake and its neighbours."
+    "line": "See depth shading on about {lakes} lakes in Finland and {ontario_lakes} lakes in Ontario, Canada. Highlight the shallows with stripes and dots on a topographic map. At sea, zoom in for depth contours and soundings where surveys are available.",
+    "alt": "Canoe Lake in Algonquin Park on Polku’s 3D map, with the depth contours of the lake and its neighbours.",
+    "more": "How to highlight shallows"
    },
    "fi": {
     "place": "Canoe Lake, Ontario",
     "name": "Järvien ja merien syvyyskartat ja syvyyskäyrät",
-    "line": "Suomessa syvyystietoja on noin {lakes} järveltä ja Kanadan Ontariossa noin {ontario_lakes} järveltä. Suomen ja Norjan merialueilla Polku hyödyntää kansallisia aineistoja. Muualla syvyyskäyriä, syvyysalueita ja luotauspisteitä saa kartalle kansainvälisten aineistojen kattamilta alueilta.",
-    "alt": "Algonquinin puiston Canoe Lake Polun 3D-kartalla, ja siinä järven ja sen naapurien syvyyskäyrät."
+    "line": "Syvyysalueet näkyvät noin {lakes} järvellä Suomessa ja {ontario_lakes} järvellä Kanadan Ontariossa. Voit korostaa matalikot viivoilla ja pisteillä myös maastokartalla. Merellä näet syvyyskäyriä ja yksittäisiä syvyyspisteitä siellä, missä mittaustietoja on saatavilla.",
+    "alt": "Algonquinin puiston Canoe Lake Polun 3D-kartalla, ja siinä järven ja sen naapurien syvyyskäyrät.",
+    "more": "Näin korostat matalikot"
+   },
+   "page": {
+    "fi": "/oppaat/merikartta",
+    "en": "/guides/nautical-charts"
    }
   },
   {
@@ -2703,14 +2805,20 @@
    "en": {
     "place": "Svolvær, Lofoten",
     "name": "Nautical charts and live ship tracking",
-    "line": "The nautical chart shows fairways, buoys and light sectors. In the northern Baltic Sea you can also follow ships on the map. Tap one to see which ship it is, where it's heading and how fast it's travelling.",
-    "alt": "The islets and mountains of Svolvær in Lofoten on Polku’s 3D map, with the depth contours, the buoys and the sectors of the lights."
+    "line": "The nautical chart shows fairways, buoys and light sectors. You can also follow ships on the map. Tap one to see which ship it is, where it's heading and how fast it's travelling.",
+    "alt": "The islets and mountains of Svolvær in Lofoten on Polku’s 3D map, with the depth contours, the buoys and the sectors of the lights.",
+    "more": "How to read the chart"
    },
    "fi": {
     "place": "Svolvær, Lofootit",
     "name": "Merikartat ja laivaliikenne reaaliajassa",
-    "line": "Merikartalla näet väylät, poijut ja loistojen sektorit. Pohjoisella Itämerellä voit seurata myös laivaliikennettä. Kun napautat laivaa, näet, mikä alus on kyseessä, minne se on matkalla ja millä nopeudella se kulkee.",
-    "alt": "Svolværin luodot ja vuoret Lofooteilla Polun 3D-kartalla, ja vedessä syvyyskäyrät, poijut ja loistojen sektorit."
+    "line": "Merikartalla näet väylät, poijut ja loistojen sektorit. Voit seurata myös laivaliikennettä. Kun napautat laivaa, näet, mikä alus on kyseessä, minne se on matkalla ja millä nopeudella se kulkee.",
+    "alt": "Svolværin luodot ja vuoret Lofooteilla Polun 3D-kartalla, ja vedessä syvyyskäyrät, poijut ja loistojen sektorit.",
+    "more": "Merikartan käyttö"
+   },
+   "page": {
+    "fi": "/oppaat/merikartta",
+    "en": "/guides/nautical-charts"
    }
   },
   {
@@ -3088,13 +3196,13 @@
  "worldwide": {
   "proof": {
    "readme": "Maps and trails",
-   "anchor": "18 base maps"
+   "anchor": "Living Earth, one of the maps in Layers"
   },
   "items": [
    {
     "fact": "base_maps",
-    "en": "base maps, from detailed trail maps to aerial photos and a night map",
-    "fi": "karttapohjaa tarkasta polkukartasta ilmakuviin ja yökarttaan"
+    "en": "base maps including Living Earth, Weather map and Nautical chart",
+    "fi": "karttapohjaa, mukana Elävä maa, Sääkartta ja Merikartta"
    },
    {
     "fact": "sports",

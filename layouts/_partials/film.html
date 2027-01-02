@@ -11,6 +11,6 @@
   </picture>
   <figcaption class="film-bar" hidden>
     <span class="film-name" aria-hidden="true">{{ range $f.shows }}<span data-at="{{ .at }}">{{ .name }}</span>{{ end }}</span>
-    <button class="film-play" type="button" aria-label="{{ $f.play }}" data-pause="{{ $f.pause }}" data-play="{{ $f.play }}"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-play" d="M4.5 2.5v11l9-5.5z"/><path class="i-pause" d="M3.5 2.5h3v11h-3zm6 0h3v11h-3z"/></svg></button>
+    {{ partial "film-play.html" $f }}
   </figcaption>
 </figure>

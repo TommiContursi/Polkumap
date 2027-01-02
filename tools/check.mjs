@@ -137,7 +137,7 @@ export function check(site, { data = 'data', base = 'https://polkumap.com', read
     }
     // (Markdown's [words](/?…) is written as /fi/?…, which opens the front page, so there it's https://polkumap.com/?…)
     for (const [, to] of html.matchAll(/<a\b[^>]*\shref="?(\/(?:[a-z]{2}\/)\?[^"\s>]*)/g)) fail('entry', file, `${to}: opens a front page, not the map`);
-    for (const m of html.matchAll(/<(?:div|figure) class="(?:screen|shot)\b[^"]*">(?!\s*<a class="shot-open")/g)) fail('entry', file, `a screenshot that isn't a link into the map: ${m[0]}`);
+    for (const m of html.matchAll(/<(?:div|figure) class="(?:screen|shot)\b[^"]*">(?!\s*(?:<div class="clip"[^>]*>\s*)?<a class="shot-open")/g)) fail('entry', file, `a screenshot that isn't a link into the map: ${m[0]}`);
     for (const lang of p.alts.keys()) if (lang !== 'x-default' && lang !== p.lang && !switched.has(lang)) fail('switch', file, `no link to this page in ${lang}`);
     for (const u of loads(html)) {
       if (PRIVATE.test(u)) fail('private', file, `loads ${u}`);
@@ -201,7 +201,7 @@ export function check(site, { data = 'data', base = 'https://polkumap.com', read
     }
     for (const font of html.matchAll(/url\(["']?([^"')]+\.woff2)/g)) if (files.includes(font[1]) && !html.includes(`href="${font[1]}"`)) bytes += statSync(join(site, font[1])).size;
     found.weights.set(file, bytes);
-    const most = html.includes('data-film=') ? FRONT : BUDGET;
+    const most = html.includes('film-hero') ? FRONT : BUDGET;
     if (bytes > most) fail('weight', file, `${Math.round(bytes / 1024)} kB before Poju plays, over ${most / 1024} kB`);
     for (const u of images(html)) if (files.includes(u) && statSync(join(site, u)).size > IMAGE_MAX) fail('image', file, `${u} is ${Math.round(statSync(join(site, u)).size / 1024)} kB, over ${IMAGE_MAX / 1024} kB`);
   }

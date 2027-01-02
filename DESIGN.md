@@ -75,7 +75,7 @@ Sport pages open with the terrain spread, guides with an example and numbered st
 - **The masthead holds Open the map at every width** and stays at the top while the screen has room for it. Its menu's
   groups and pages are in `hugo.toml` (`menus.main`), only pages that are built; a group with `params.tiles` shows its pages
   as tiles in the phone's menu. On a big screen each group is a dropdown, even with one page in it, and standalone pages are direct links. Dropdowns open on hover with
-  a mouse; on a phone one Menu opens the sheet. The menus are `<details>`, so they work without JavaScript.
+  a mouse and scroll if the links exceed the height below the header. On a phone one Menu opens the sheet. The menus are `<details>`, so they work without JavaScript.
 - **The language link goes to the same page in the other language,** with the language's flag beside its name, never the flag
   alone; `tools/check.mjs` fails a language link that goes anywhere else. A language names its flag in its params (`flag`, a
   file in `assets/_p/img/`).
@@ -100,6 +100,9 @@ Sport pages open with the terrain spread, guides with an example and numbered st
 - **The film shows Polku itself too.** It's captured from the app a frame at a time, a view after another, and joined in
   bands (`assets/_p/film/`). Its still is there at once; the film is fetched when the page is up, a smaller one on a phone, plays without sound and has a
   Pause. With reduced motion or data saving on it's fetched only when someone asks for it. The words and names are HTML.
+- **Clips move a picture among the text.** A picture `assets/_p/shots/<name>.webp` with `assets/_p/clips/<name>.mp4` and `<name>-av1.mp4`
+  beside it is the clip's first frame, and `shot.html` plays the clip over it once it's in view, by the film's rules. One lasts under ten
+  seconds, loops without a jump, is 1280 × 800 and weighs about a megabyte or two. It still opens the map. Don't put two beside each other.
 - **A bench replays what was measured and says so.** Its data loads when someone reaches for it; Play and a time slider
   drive it by touch, mouse and keyboard; with reduced motion it shows the end, still; the result is said once, at the end.
   Its lines differ by pattern and width, never by colour alone, and each has a halo so it reads over the map.

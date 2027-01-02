@@ -34,6 +34,8 @@
         {{ partial "story-links.html" (dict "page" $ "open" $f.open "w" $w "catalog" $catalog) }}
       </div>
     </section>
+    {{- if eq $id "loops" }}{{ partial "guide-story.html" (dict "page" $ "id" "earth") }}{{ end }}
+    {{- if eq $id "waves" }}{{ partial "guide-story.html" (dict "page" $ "id" "depths") }}{{ end }}
     {{- $n = add $n 1 }}{{ if eq $id "waves" }}
 
     <section class="band band-green" aria-labelledby="world-h">
@@ -54,6 +56,9 @@
       </div>
     </section>
     {{- end }}{{ end }}{{ end }}
+
+    {{ partial "guide-story.html" (dict "page" . "id" "weather") }}
+    {{ partial "guide-story.html" (dict "page" . "id" "print") }}
 
     <section class="band" aria-labelledby="trip-h">
       <div class="shell trip">

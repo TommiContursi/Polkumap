@@ -9,7 +9,7 @@ lede: "Polussa voit suunnitella samalla kartalla pyörälenkin, vaelluksen tai m
 hero:
   shot: "weather.webp"
   alt: "Gravel-reitti Savonlinnasta Punkaharjulle Polun kartalla. Sääkortissa päivän sää näkyy yhtenä kuvana reitin mäkien päällä: pilvet, tuuli ja sadekuuro silloin, kun olet niiden kohdalla."
-guides: ["/oppaat/reitin-suunnittelu", "/oppaat/reittigeneraattori", "/oppaat/reitin-saa", "/oppaat/offline-kartta", "/oppaat/uusia-polkuja", "/oppaat/melontareitti"]
+guides: ["/oppaat/reitin-suunnittelu", "/oppaat/reittigeneraattori", "/oppaat/reitin-saa", "/oppaat/offline-kartta", "/oppaat/uusia-polkuja", "/oppaat/melontareitti", "/oppaat/elava-maa", "/oppaat/merikartta", "/oppaat/saakartta"]
 topicsLabel: "Aiheet"
 topics: [maps, planning, suggestions, weather, water, alerts, offline, transport, following, places, winter, files, light]
 end: "Suunnittele ensimmäinen reittisi"
@@ -67,9 +67,31 @@ Suomessa laitteesi vertaa Maanmittauslaitoksen polkuja OpenStreetMapiin. Kun lä
 
 {{< shot src="uphill.webp" alt="Metsäisen mäen polut 3D:nä Polun kartalla, värit kertovat ylämäen vaikeuden pyörällä." >}}
 
+## Maastokartat Suomessa ja ulkomailla
+
+Polussa on {base_maps} karttapohjaa. Valitse **Maan oma kartta**, niin näet esimerkiksi Ranskan ja Sveitsin maastokartat vierekkäin. [Katso maat ja offline-kartat.](/fi/oppaat/maastokartat/)
+
+{{< shot src="country-maps.webp" alt="Neljä virallista maastokarttaa 3D:nä peräkkäin: Ranska, Norja, Yhdysvallat ja Suomi." >}}
+
+## Elävä maa ja maapallo
+
+Valitse **Tasot** ja **Elävä maa**. Kun loitonnat karttaa, näet samalla kertaa, missä aurinko on laskemassa ja missä pilvipeite jo väistyy. Voit pyörittää maapalloa ja lähentää sen jälkeen suoraan haluamallesi tunturille. Myös muille karttapohjille voi lisätä lumipeitteen, pilvet ja sateen. [Kokeile maapalloa ja reitin ylilentoa.](/fi/oppaat/elava-maa/)
+
+{{< shot src="earth-layers.webp" alt="Sama maapallo neljästi. Ensin lähtee yö, sitten pilvet ja lopuksi lumi, kunnes jäljellä on pelkkä ilmakuva." >}}
+
+## Merikartta ja järvien syvyysalueet
+
+Polun [merikartalla](/fi/oppaat/merikartta/) matala vesi näkyy sinisenä ja syvä valkoisena. Suomessa ja Kanadan Ontariossa voit korostaa järvien matalikot myös viivoina ja pisteinä. Kun lähennät Suomen merialueille, näet syvyyslukemat suoraan syvyyskäyrillä. Jos haluat katsoa virallista karttaa, valitse **Traficomin merikartta**.
+
+{{< shot src="suomenlinna-maps.webp" alt="Helsingin edusta samasta suunnasta ensin Polkukartalla syvyyksineen ja sitten Traficomin merikartalla." >}}
+
 ## Sääkartta, auringon sijainti ja valosaaste {#kartta-jota-voi-jäädä-katselemaan}
 
-**Sää** näyttää sateen, tuulen ja pilvien liikkeet maailmanlaajuisesti seuraavien {timeline_h} tunnin ajalta. Kun siirrät aikaa, myös maaston, puiden ja rakennusten varjot siirtyvät. Voit tarkistaa esimerkiksi, mihin aikaan retkipaikka jää viereisen mäen varjoon.
+[Sääkartta](/fi/oppaat/saakartta/) näyttää sateen, tuulen ja pilvien liikkeet maailmanlaajuisesti seuraavien {timeline_h} tunnin ajalta. Kun siirrät aikaa, myös maaston, puiden ja rakennusten varjot siirtyvät. Voit tarkistaa esimerkiksi, mihin aikaan retkipaikka jää viereisen mäen varjoon.
+
+Merellä sama kartta näyttää myös aaltojen korkeuden, merivirrat ja veden lämpötilan.
+
+{{< shot src="weather-globe.webp" alt="Maapallo, jolla vaihtuvat vuorotellen sade, tuuli ja lämpötila Euroopan ja Atlantin yllä." >}}
 
 Valitse tasoista **Pimeä taivas** ja paina karttaa pitkään. Polku arvioi satelliittikuvista mitatun valosaasteen perusteella, kuinka monta tähteä paikasta voisi nähdä kirkkaana ja kuuttomana yönä. Helsingin keskustassa arvio on noin {stars_helsinki} ja Itä-Lapissa lähes {stars_lapland}. Kun lisäät pilviennusteen, näet, missä on valitsemaasi aikaan sekä pimeää että selkeää.
 

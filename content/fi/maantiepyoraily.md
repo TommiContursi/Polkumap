@@ -10,7 +10,7 @@ lede: "Ajaisitko mieluummin pitkän lenkin tasamaalla vai vähän lyhyemmän vuo
 end: "Mistä lähtisit ajamaan?"
 hero:
   place: "Passo dello Stelvio"
-  shot: "way-road.webp"
+  shot: "road-stelvio.webp"
   alt: "Stelvion solan serpentiinit Alpeilla Polun 3D-kartalla."
 guides: ["/oppaat/reitin-saa", "/oppaat/reittigeneraattori", "/oppaat/reitin-suunnittelu"]
 ---

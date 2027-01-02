@@ -10,7 +10,7 @@ lede: "Would you rather ride a little further on the flat or head straight for t
 end: "Where would you start?"
 hero:
   place: "Passo dello Stelvio"
-  shot: "way-road.webp"
+  shot: "road-stelvio.webp"
   alt: "The hairpins up to the Stelvio Pass in the Alps on Polku’s 3D map."
 guides: ["/guides/route-weather", "/guides/route-generator", "/guides/plan-a-route"]
 ---

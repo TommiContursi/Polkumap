@@ -5,14 +5,16 @@ translationKey: "credits"
 layout: "plain"
 kind: "Polku"
 h1: "Data, credits and licences"
-lede: "Polku is built on open data, public services and open-source software. Here you can see where everything comes from, and under which licence."
+lede: "Tommi Contursi designed and built Polku, an outdoor map and route planner. He develops and maintains the service as a private individual and covers its running costs."
 ---
 
-Read more about [Polku and its development](/en/about/) or explore [all the features](/en/features/).
+The [Polku application licence](https://polkumap.com/LICENSE) applies to Polku's own application code. Third-party data and software are subject to their respective licences.
+
+[About Polku and its creator](/en/about/) · [Polku features](/en/features/)
 
 ## The data Polku uses
 
-There would be no Polku without open data and the people who make it. Each source has its own terms, and some of the names stand exactly as their licence asks, in its own language. The map data in the pictures on these pages comes from the same sources.
+Polku uses data published by volunteer mappers, public authorities and other contributors. The maps shown on this website use the same sources. Some credits appear in their original language as required by the licence terms.
 
 {{< credits >}}
 

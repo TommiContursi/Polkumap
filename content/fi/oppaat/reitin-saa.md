@@ -54,6 +54,10 @@ guides: ["/oppaat/reitin-suunnittelu", "/oppaat/offline-kartta", "/oppaat/melont
 end: "Katso, milloin kannattaa lähteä"
 ---
 
+## Sadetutka ja saderintaman saapuminen
+
+[Sääkartasta](/fi/oppaat/saakartta/) näet, mihin suuntaan sadealue liikkuu. Sen eteen merkityistä kellonajoista voit arvioida, milloin sade saavuttaa reittisi. Vertaa niitä aikaan, jolloin Polku arvioi sinun olevan samassa paikassa.
+
 ## Mitä tapahtuu, jos lähdenkin tuntia myöhemmin?
 Kokeile siirtää tämän Kolin maastopyörälenkin lähtöä. Seuraa yhtä mäkeä ja katso, mitä sen yläpuolella tapahtuu. Sade voi osua juuri nousuun, siirtyä alamäkeen tai ehtiä ohi ennen kuin saavut paikalle.
 

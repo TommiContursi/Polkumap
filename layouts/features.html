@@ -19,10 +19,10 @@
       <div class="shell prose feature-reference" data-feature-reference>
         {{ if eq $lang "fi" }}
         <h2 id="kaikki-ominaisuudet-aiheittain">Kaikki ominaisuudet aiheittain</h2>
-        <p>Polku kehittyy vauhdilla. Luettelo on päivitetty 2026-12-29. Viimeisimmät uudistukset löydät <a href="/fi/muutosloki/">muutoslokista</a>. Alempana on myös <a href="#examples">esimerkkejä siitä, miten ominaisuudet toimivat yhdessä</a>.</p>
+        <p>Polku kehittyy vauhdilla. Luettelo on päivitetty 2027-01-01. Viimeisimmät uudistukset löydät <a href="/fi/muutosloki/">muutoslokista</a>. Alempana on myös <a href="#examples">esimerkkejä siitä, miten ominaisuudet toimivat yhdessä</a>.</p>
         {{ else }}
         <h2 id="all-features-by-topic">All features by topic</h2>
-        <p>Polku is developing rapidly. This list was updated on 2026-12-29. Find the latest additions in <a href="/en/changelog/">What's new</a>, or read <a href="#examples">examples of the features working together</a> further down the page.</p>
+        <p>Polku is developing rapidly. This list was updated on 2027-01-01. Find the latest additions in <a href="/en/changelog/">What's new</a>, or read <a href="#examples">examples of the features working together</a> further down the page.</p>
         {{ end }}
         <div id="topics">{{ partial "topics.html" (dict "page" . "to" "") }}</div>
         {{- range $id := $p.topics }}{{ range where $groups "id" $id }}

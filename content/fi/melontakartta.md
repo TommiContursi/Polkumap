@@ -12,7 +12,7 @@ hero:
   place: "Suomenlinna"
   shot: "way-paddling.webp"
   alt: "Helsingin ja Suomenlinnan edusta Polun 3D-kartalla, jossa näkyvät syvyydet, väylät ja poijut."
-guides: ["/oppaat/melontareitti", "/oppaat/reitin-saa", "/oppaat/offline-kartta"]
+guides: ["/oppaat/melontareitti", "/oppaat/reitin-saa", "/oppaat/offline-kartta", "/oppaat/merikartta", "/oppaat/saakartta", "/oppaat/kartan-tulostus"]
 ---
 
 ## Syvyyskäyrät, väylät ja laivat samalla kartalla
@@ -20,10 +20,14 @@ Kun valitset lajiksi melonnan, kartalle vaihtuvat vesillä tarvittavat tiedot: s
 
 Napauta vettä, niin näet arvion tuulesta ja aallokosta juuri siinä kohdassa. Suomessa näet myös syvyyden, jos se on tiedossa. Samasta kortista voit aloittaa reitin.
 
+[Merikarttaoppaassa](/fi/oppaat/merikartta/) voit verrata Suomenlinnan laivaväyliä, Nauvon syvyyskäyriä ja Ontarion järvien matalikoita. Jos etsit saaresta rantautumispaikkaa, pidä syvyystiedot näkyvissä ja vaihda taustalle maastokartta.
+
+{{< shot src="suomenlinna-maps.webp" alt="Helsingin edusta samasta suunnasta ensin Polkukartalla syvyyksineen ja sitten Traficomin merikartalla." >}}
+
 ## Miten luen syvyysmerkintöjä?
 Lähennä jonkin saaren rantaan. **Syvyysalue** on värillä merkitty alue, jolla syvyys on tietyllä välillä. **Syvyyskäyrä** yhdistää saman syvyiset kohdat. **Luotauspiste** kertoo yhdessä paikassa mitatun syvyyden. Kahden pisteen välissä voi olla kivi, jota kumpikaan lukema ei paljasta.
 
-Kokeile samaa Norjan rannikolla tai Kanadassa Ontarion järvillä. Norjassa Polku käyttää Kartverketin meriaineistoa. Muualla maailmassa syvyystietoja tulee muun muassa Open Watersin Seascapesta ja Euroopassa EMODnetistä. Tarkkuus vaihtelee alueittain.
+Ontarion järvillä väri kertoo syvyyskäyristä pääteltävän vähimmäissyvyyden. Norjassa Polku käyttää Kartverketin meriaineistoa. Muualla maailmassa syvyystietoja tulee muun muassa Open Watersin Seascapesta ja Euroopassa EMODnetistä. Tarkkuus vaihtelee alueittain.
 
 ## Miten Polku löytää reitin vettä pitkin?
 Napauta lähtörantaa ja määränpäätä. Polku etsii reitin saarten lomitse ja ottaa huomioon kartoitetut kivet, matalikot ja tuulelle avoimet selät. Jos laivaväylä on ylitettävä, Polku pyrkii linjaamaan ylityksen mahdollisimman suoraan.
@@ -41,6 +45,8 @@ Kantotaival tarkoittaa osuutta, jolla kajakki tai kanootti kuljetetaan maitse. J
 
 ![Melontareitti Polun kartalla: reitti kulkee vettä pitkin ja ylittää laivaväylän suoraan.](water.webp)
 
+{{< shot src="paddle-route.webp" alt="Melontareitti piirtyy Suomenlinnan eteläpuolelta itään Traficomin merikartalla." >}}
+
 ## Sama tuuli, aivan erilainen aallokko
 Saaren suojassa voi olla mukava meloa samaan aikaan, kun selällä on melkoinen aallokko. Järvillä Polku arvioi aallonkorkeutta sen perusteella, kuinka pitkän matkan tuuli pääsee puhaltamaan avovettä pitkin ja miten kovaa tuulee, kun saavut paikalle. Euroopan avomerillä Polku käyttää meriennusteita, joissa on mukana myös maininki.
 
@@ -57,7 +63,7 @@ Linkit avaavat kartan niin, että taso on jo päällä. Kaikki löytyvät myös 
 - [**Syvyysalueet**](https://polkumap.com/?sport=paddle&layers=depthAreas&lang=fi) värittää matalan ja syvän veden. Syvyystietoja on Suomessa noin {lakes} järvestä ja Kanadan Ontariossa noin {ontario_lakes} järvestä. Valitse **Korosta matalikot**, niin erotat matalimmat kohdat.
 - [**Syvyyskäyrät**](https://polkumap.com/?sport=paddle&layers=depthContours&lang=fi) ja [**Syvyyspisteet**](https://polkumap.com/?sport=paddle&layers=soundings&lang=fi) näyttävät tarkemmin, miten pohja laskee.
 - [**Laivaväylät**](https://polkumap.com/?sport=paddle&layers=fairways&lang=fi) ja [**Merimerkit ja väylät**](https://polkumap.com/?sport=paddle&layers=nautical&lang=fi) kertovat, missä isommat alukset kulkevat ja mitä poijut tarkoittavat.
-- [**Alukset (AIS)**](https://polkumap.com/?sport=paddle&layers=sfShips&lang=fi#9/60.1/24.95) näyttää laivojen sijainnit pohjoisella Itämerellä.
+- [**Alukset (AIS)**](https://polkumap.com/?sport=paddle&layers=sfShips&lang=fi#9/60.1/24.95) näyttää laivat, joiden sijainti on saatavilla.
 - [**Laavut, tuvat, nuotio- ja rantautumispaikat (LIPAS)**](https://polkumap.com/?sport=paddle&layers=lipasPoints&lang=fi) auttaa löytämään tauko- ja yöpaikan rannalta Suomessa.
 - [**Merijää**](https://polkumap.com/?sport=paddle&layers=seaIce&lang=fi) näyttää jäätilanteen merellä.
 - [**Eläinten takia suljetut alueet**](https://polkumap.com/?sport=paddle&layers=closedAreas&lang=fi) näyttää esimerkiksi lintujen pesintäsaaret Ruotsissa.

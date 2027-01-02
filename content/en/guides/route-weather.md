@@ -54,6 +54,10 @@ guides: ["/guides/plan-a-route", "/guides/offline-maps", "/guides/paddling-route
 end: "See when it’s worth leaving"
 ---
 
+## Rain radar and arrival times
+
+Open the [weather map](/en/guides/weather-map/) to see which way the rain is moving. Compare the times on the lines ahead of the rain with the time you expect to reach the same stretch of your route.
+
 ## What if I set off an hour later?
 Move the start time of this mountain bike ride in Koli, Finland. Keep an eye on one hill and watch the sky above it. The shower might catch you on the climb, on the descent or be long gone by the time you get there.
 

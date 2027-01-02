@@ -12,7 +12,7 @@ hero:
   place: "Suomenlinna"
   shot: "way-paddling.webp"
   alt: "The sea off Helsinki and Suomenlinna on Polku’s 3D map, with its depths, fairways and buoys."
-guides: ["/guides/paddling-route", "/guides/route-weather", "/guides/offline-maps"]
+guides: ["/guides/paddling-route", "/guides/route-weather", "/guides/offline-maps", "/guides/nautical-charts", "/guides/weather-map", "/guides/print-a-map"]
 ---
 
 ## See depths, shipping lanes and ships on one map
@@ -20,10 +20,14 @@ Choose paddling as your sport and the map switches to what you need on the water
 
 Tap the water to check the wind and estimated wave height at that spot. In Finland, you’ll also see the depth where it’s been mapped. You can start a route from the same card.
 
+The [guide to nautical charts](/en/guides/nautical-charts/) shows shipping lanes off Helsinki, depth contours in the archipelago and shallows in Ontario. When you’re looking for a place to land, keep the depths on and switch to a topographic map to see the shore.
+
+{{< shot src="suomenlinna-maps.webp" alt="The sea off Helsinki from the same angle, first on Polku Topo with its depths and then on Traficom’s nautical chart." >}}
+
 ## How do I read the depth markings?
 Zoom in on an island. A **depth area** uses colour to show a range of depths. A **depth contour** joins places of equal depth. A **sounding** is a measurement at one spot. Two deep soundings can still have a rock between them.
 
-Try this on the Norwegian coast or on a lake in Ontario, Canada. Polku uses marine data from Kartverket in Norway. Other sources include Open Waters’ Seascape around the world and EMODnet in Europe. The detail varies from place to place.
+On lakes in Ontario, Canada, the shading shows the minimum depth you can infer from the contours. Polku uses marine data from Kartverket in Norway. Other sources include Open Waters’ Seascape around the world and EMODnet in Europe. The detail varies from place to place.
 
 ## How does Polku find a way over the water?
 Pick your launch point and destination. Polku looks for a way between the islands, taking account of mapped rocks, shallows and stretches exposed to the wind. Where the route crosses a shipping lane, Polku aims for a direct crossing.
@@ -41,6 +45,8 @@ A portage is a stretch where you carry your boat over land. If the route goes ar
 
 ![A paddling route on Polku’s map, keeping to the water and crossing the fairway straight.](water.webp)
 
+{{< shot src="paddle-route.webp" alt="A paddling route is drawn eastwards past the south of Suomenlinna on Traficom’s nautical chart." >}}
+
 ## The same wind, very different waves
 You can be paddling in flat water behind an island while waves are breaking on the other side. On lakes, Polku estimates wave height from the wind forecast for the time you’ll reach each crossing and the distance the wind can blow across open water. On the open sea around Europe it uses marine forecasts that also account for swell.
 
@@ -57,7 +63,7 @@ Each link opens the map with that layer already on. They’re all in **Layers** 
 - [**Depth areas**](https://polkumap.com/?sport=paddle&layers=depthAreas&lang=en) colours shallow and deep water. The most detailed lake data covers about {lakes} lakes in Finland and {ontario_lakes} in Ontario.
 - [**Depth contours**](https://polkumap.com/?sport=paddle&layers=depthContours&lang=en) and [**Depth soundings**](https://polkumap.com/?sport=paddle&layers=soundings&lang=en) show more closely how the bottom falls away.
 - [**Nautical marks & fairways**](https://polkumap.com/?sport=paddle&layers=nautical&lang=en) tells you where the bigger boats go and what the buoys mean.
-- [**Ships (live AIS)**](https://polkumap.com/?sport=paddle&layers=sfShips&lang=en#9/60.1/24.95) shows where ships are on the northern Baltic Sea.
+- [**Ships (live AIS)**](https://polkumap.com/?sport=paddle&layers=sfShips&lang=en#9/60.1/24.95) shows ships whose position is available.
 - [**Sea ice**](https://polkumap.com/?sport=paddle&layers=seaIce&lang=en) shows ice conditions at sea.
 - [**Areas closed for wildlife**](https://polkumap.com/?sport=paddle&layers=closedAreas&lang=en) shows, for example, the islands in Sweden closed for nesting birds.
 - [**River gauges (US)**](https://polkumap.com/?sport=paddle&layers=flowUs&lang=en) shows the flow and the level at a gauge, and how they’ve changed over the last week.
