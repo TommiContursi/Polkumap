@@ -1,11 +1,11 @@
 ---
-title: "Polkukartta ja maastokartat Suomessa ja ulkomailla | Polku"
-description: "Ilmainen polkukartta koko maailmaan ja eri maiden viralliset maastokartat. Katso polut, korkeuskäyrät ja merkityt reitit ja tallenna kartta puhelimeen."
+title: "Maastokartat Suomessa ja ulkomailla | Polku"
+description: "Vertaa Maanmittauslaitoksen maastokarttaa, Norjan Norgeskartia ja muiden maiden karttoja. Tarkista, mitkä kartat saat puhelimeen ilman verkkoyhteyttä."
 translationKey: "guide-topo"
 layout: "guide"
 open: "/?sport=hike#11.4/35.365/138.735/-10/62"
-kind: "Polku- ja maastokartat"
-h1: "Polkukartta ja maastokartat eri maissa"
+kind: "Maastokartat"
+h1: "Suomen ja muiden maiden maastokartat"
 short: "Vertaa virallisia maastokarttoja ja tarkista, mitkä kartat saat mukaan ilman nettiä."
 lede: "Alpeilla vaellusreitti voi ylittää valtakunnanrajan monta kertaa saman päivän aikana. Polku näyttää Ranskan ja Sveitsin maastokartat vierekkäin, joten voit seurata polkua rajan yli vaihtamatta karttaa."
 hero:
@@ -31,11 +31,11 @@ guides: ["/oppaat/offline-kartta", "/oppaat/kartan-tulostus", "/oppaat/elava-maa
 end: "Tutki Fujin rinteitä"
 ---
 
-## Mitä polkukartalla näkyy?
+## Suomen maastokartta ja Norjan Norgeskart
 
-Polkukartta on Polun oma maastokartta, ja se toimii samanlaisena kaikkialla maailmassa. Polut tulevat OpenStreetMapista, ja niistä näkyy myös vaikeus, jos joku on merkinnyt sen. Alla erottuvat rinteiden varjot, korkeuskäyrät ja metsätyypit. Suomessa mukana ovat lisäksi Maanmittauslaitoksen suot, kalliot, jyrkänteet, rakennukset ja polut.
+Suomessa saat **Maan oma kartta** -valinnalla näkyviin Maanmittauslaitoksen maastokartan. Jos suunnittelet vaellusta Kilpisjärveltä Norjaan, voit seurata reittiä rajan yli suoraan Kartverketin Norgeskartilla. Molemmat kartat voi myös tallentaa puhelimeen.
 
-Napauta polkua, niin näet sen alustan ja vaikeuden sen mukaan, mitä siitä on kartoitettu. Voit tehdä samasta polusta reitin [maastopyörälle](/fi/maastopyoraily/), [juosten](/fi/polkujuoksu/) tai [vaeltaen](/fi/vaelluskartta/). Jos polku puuttuu kartalta, sen voi lisätä OpenStreetMapiin kuka tahansa.
+[Polkukartalla](/fi/polkukartta/) merkinnät pysyvät samoina rajan molemmin puolin. Voit tarkistaa esimerkiksi yksittäisen polun leveyden ja pinnan, jos ne on merkitty OpenStreetMapiin.
 
 ## Maan oma kartta ja Polkukartta
 

@@ -1,11 +1,11 @@
 ---
-title: "Trail map and topographic maps by country, free | Polku"
-description: "A free trail map of the whole world and the official topographic maps of each country. See trails, contours and marked routes, and save a map for offline use."
+title: "Free topographic maps by country | Polku"
+description: "Compare official topographic maps including USGS Topo, swisstopo and Plan IGN. Check which maps you can use offline and how to switch maps at a border."
 translationKey: "guide-topo"
 layout: "guide"
 open: "/?sport=hike#11.4/35.365/138.735/-10/62"
 kind: "Base maps"
-h1: "Trail map and topographic maps by country"
+h1: "Topographic maps by country"
 short: "Compare national maps and check which ones you can take offline."
 lede: "On a hike along the French and Swiss border, the trail can cross into the other country several times in a day. Polku puts the two national maps side by side so you can follow the trail without switching maps each time you cross the border."
 hero:
@@ -31,11 +31,9 @@ guides: ["/guides/offline-maps", "/guides/print-a-map", "/guides/living-earth"]
 end: "Explore Mount Fuji"
 ---
 
-## What does the trail map show?
+## Comparing trail details with a national map
 
-Polku Topo is Polku’s own topographic map and it looks the same all over the world. The trails come from OpenStreetMap, with their difficulty where someone has recorded it. Underneath you’ll see hillshading, contours and forest types. In Finland it also has the National Land Survey’s bogs, rock, cliffs, buildings and paths.
-
-Tap a trail to see its surface and difficulty, as far as they’ve been mapped. You can plan a route along the same trail for [mountain biking](/en/mtb-map/), [running](/en/trail-running/) or [hiking](/en/hiking-map/). If a trail is missing, anyone can add it to OpenStreetMap.
+On a hike across the border between Finland and Norway, **National map** puts the National Land Survey of Finland's topographic map alongside Kartverket's Norgeskart. You can save both for offline use. For the same symbols on either side of the border, switch to [Polku's trail map](/en/trail-map/). Tap a path to check its width, surface and difficulty where mapped.
 
 ## National map coverage
 

@@ -1,13 +1,13 @@
 ---
-title: "Mountain bike trail map and MTB route planning | Polku"
+title: "Mountain bike trail map and MTB route planner | Polku"
 description: "Plan a mountain bike ride for free. Check MTB trail grades and uphill difficulty, compare three suggested rides and save your trail map offline."
 translationKey: "sport-mtb"
 layout: "sport"
 open: "/?sport=mtb"
-kind: "Mountain bike trail map & route planner"
+kind: "MTB route planner"
 field: true
-h1: "How difficult is that mountain bike trail?"
-lede: "It might be the best descent of the whole ride. Coming back, you could be pushing by the first bend. Polku’s mountain bike map shows trail difficulty and the grade of the climb separately."
+h1: "Mountain bike trails by difficulty"
+lede: "Check the technical grade of a trail and how hard it is to ride uphill. When you compare rides, Polku shows how much of each ride is on the hardest grade and where those stretches are on the map."
 end: "Where will you ride today?"
 guides: ["/guides/route-generator", "/guides/plan-a-route", "/guides/offline-maps"]
 ---
@@ -34,7 +34,7 @@ The S grade doesn’t tell you whether the same trail can be ridden uphill. Uphi
 
 If someone has graded the climb in OpenStreetMap, Polku uses that grade. Otherwise it estimates the gradient along short sections of the trail. Loose ground and technical features can make two equally steep climbs quite different to ride.
 
-Here are the trails above Finale Ligure in Italy, coloured first by technical difficulty and then by how hard they are to climb. Plenty of trails that are easy on the way down turn into a push on the way up.
+Watch the trails above Finale Ligure as the colours change. The first view shows technical grades. The second shows how hard each trail is to ride uphill. You can also [compare MTB trails in Tampere, Finland](/en/tampere/).
 
 {{< shot src="mtb-colours.webp" alt="Mountain bike trails at Finale Ligure on the 3D map, coloured first by technical difficulty and then by uphill difficulty." >}}
 
@@ -47,7 +47,7 @@ Open the elevation profile of a finished route, tap **Colour by** and choose **G
 
 ![The descent from Kronplatz to Bruneck on Polku’s elevation profile, its steepness in shades of blue.](descent.webp)
 
-This ride starts at the top of Kronplatz in the Dolomites and ends in Bruneck. It’s {descent_km} km long and drops {descent_m} metres. Below the profile you can see how far you’d ride at each gradient. Tap **On map** to give the route line the same colours.
+This ride starts at the top of Kronplatz in the Dolomites and ends in Bruneck. It’s {descent_km} km long and drops {descent_m} metres. For {steep_descent_m} metres of that ride, the gradient is at least {descent_steepest_pct}% downhill. The key below the profile gives the distance in each gradient band. Tap **On map** to give the route line the same colours.
 
 ## Flowing singletrack or a rock garden?
 Tap **Draw route** and pick a start and finish on the map. Open **Route style** and switch between **Flowy trails** and **Technical** for the same two points. You’ll see the route change straight away, along with the distance and total ascent. Polku weighs up trail grades, surfaces and climbing as it picks a way between the points.

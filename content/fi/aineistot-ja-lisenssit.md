@@ -1,5 +1,5 @@
 ---
-title: "Polun aineistot, lähteet ja lisenssit"
+title: "Aineistot, tekijänoikeudet ja lisenssit | Polku"
 description: "Katso, mistä Polun kartat, sää ja reitit ovat peräisin ja millä lisensseillä, ja mitä Polun sovelluksen oma lisenssi sallii."
 translationKey: "credits"
 layout: "plain"

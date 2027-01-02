@@ -1,12 +1,12 @@
 ---
-title: "Road cycling map and route planner | Polku"
+title: "Cycle route planner for road bikes | Polku"
 description: "Plan a road ride for free. Compare climbs, road surfaces and traffic, check the headwind on the way home and find the best time to set off."
 translationKey: "sport-road"
 layout: "sport"
 open: "/?sport=road"
-kind: "Road cycling map and route planner"
-h1: "Flat or hilly routes for road cycling?"
-lede: "Would you rather ride a little further on the flat or head straight for the hills? Ask Polku for three rides and you can see how much climbing each one involves and where the hardest climb starts."
+kind: "Bike route planner"
+h1: "Road cycling routes and elevation profiles"
+lede: "Compare rides from the same starting point. The elevation profiles share a scale, so you can see which ride has the most climbing and where the steepest parts are."
 end: "Where would you start?"
 hero:
   place: "Passo dello Stelvio"
@@ -49,12 +49,12 @@ If a stretch of gravel sneaks in, you’ll see it in the elevation profile and t
 
 For the ride to work, [choose Bike](https://polkumap.com/?sport=citybike&lang=en) instead. Polku then favours cycle paths and quiet roads. It takes a reasonable detour to avoid a busy road and shows you how much of the ride is still on one.
 
-## Where’s the coffee stop?
+## Cafés open when you ride past
 Open **Along the way** on your finished route and choose **Places to eat**. Cafés and restaurants are listed in the order you’ll ride past them, each with the time you’d be there.
 
 ![Cafés and restaurants on a road ride round Lake Annecy, listed and on the map in Polku.](along-eat.webp)
 
-This ride goes round Lake Annecy in France. Where the opening hours are known, you can see whether a place will be open when you arrive. In a town centre the places are grouped together, with the open ones first. Tap **To route** to make a café one of your stops.
+On this ride around Lake Annecy, you'd pass Le Cinquième Set before it opens. Polku checks opening hours against your estimated arrival time and flags places where the hours are unknown. In a town centre the places are grouped together, with the open ones first. Tap **To route** to make a café one of your stops.
 
 ## Map layers that help on the road
 Each link opens the map with that layer already on. Later you’ll find them all in **Layers**.

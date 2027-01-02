@@ -2981,10 +2981,11 @@
     "alt": "Warnings of avalanche danger, slippery roads and flooding in the French Alps on Polku’s 3D map, the warned areas in orange and yellow."
    },
    "fi": {
-    "place": "Ranskan Alpit",
+    "place": "Pohjois-Pohjanmaa",
+    "shot": "tulva.webp",
     "name": "{warning_countries} maan viralliset säävaroitukset",
     "line": "Varoitukset tulevat Suomen, Ruotsin, Norjan, Saksan, Itävallan, Ranskan, Irlannin, Yhdysvaltain ja Kanadan omilta sääpalveluilta. Kun avaat sään, näet ne kartalla. Polku vertaa niitä reittiisi ja niihin tunteihin, joina olet liikkeellä, ja kertoo senkin, jos varoituksia ei saada tarkistettua.",
-    "alt": "Lumivyöryvaaran, liukkauden ja tulvan varoitukset Ranskan Alpeilla Polun 3D-kartalla, varoitusalueet oranssina ja keltaisena."
+    "alt": "Esimerkki tulvavaroituksesta Oulun eteläpuolella. Kartalla näkyvät varoitusalue ja varoituksen päättymisaika."
    }
   },
   {

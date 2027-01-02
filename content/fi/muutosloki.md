@@ -1,5 +1,5 @@
 ---
-title: "Polun muutosloki | Uusimmat ominaisuudet ja kartta-aineistot"
+title: "Muutosloki ja uudet ominaisuudet | Polku"
 description: "Polun uusimmat uudistukset: kartta-aineistot, reittisuunnittelu, sääennusteet ja offline-kartat. Poimintoja viime aikojen kehityksestä."
 translationKey: "changelog"
 layout: "whats-new"

@@ -1,12 +1,12 @@
 ---
-title: "Vaelluskartta ja monipäiväisten retkien suunnittelu | Polku"
+title: "Vaelluskartta ja merkityt vaellusreitit | Polku"
 description: "Ilmainen vaelluskartta: merkityt vaellusreitit, maastokartat, tuvat ja laavut, rinteiden jyrkkyys, monipäiväisen vaelluksen suunnittelu ja offline-kartat."
 translationKey: "sport-hike"
 layout: "sport"
 open: "/?sport=hike"
-kind: "Vaelluskartta ja retken suunnittelu"
-h1: "Mihin vaellusreitin varrella jäisit yöksi?"
-lede: "Kartalla seuraava tupa näyttää olevan ihan lähellä. Väliin mahtuu silti melkoinen nousu. Polussa näet, paljonko kullekin vaelluspäivälle kertyy nousua, mihin aikaan olet perillä ja missä kohtaa matkaa aurinko laskee."
+kind: "Vaellus ja retkeily"
+h1: "Vaellusreitit ja retkeilykartat"
+lede: "Vertaa Nuuksion merkittyjä reittejä tai suunnittele usean päivän vaellus tuntureille. Kun lisäät yöpymispaikat reitille, näet kunkin päivän matkan ja nousumetrit sekä sen, missä kohtaa matkaa aurinko laskee."
 end: "Mille polulle lähdet?"
 hero:
   place: "Tre Cime"
@@ -15,14 +15,15 @@ hero:
 guides: ["/oppaat/reitin-suunnittelu", "/oppaat/offline-kartta", "/oppaat/reitin-saa"]
 ---
 
-## Maastokartta ja merkityt reitit yhdessä
-Polun oma kartta kattaa koko maailman. Valitse **Tasot** ja **Maan oma kartta**, niin näet esimerkiksi Ranskan ja Sveitsin rajalla kummankin maan maastokartan vierekkäin. Voit myös vaihtaa pohjakartaksi esimerkiksi Suomen, Norjan, Sveitsin, Ranskan, Saksan, Itävallan, Japanin, Kanadan tai Yhdysvaltain virallisen maastokartan. Saat merkityt vaellusreitit näkyviin sen päälle.
+## Maanmittauslaitoksen maastokartta ja merkityt vaellusreitit
 
-Avaa **Tasot** ja vaihda pohjakarttaa. Pohjakartta on se, jonka päälle reitti ja muut tiedot piirretään. Kokeile samaa paikkaa ensin maastokartalla ja sitten ilmakuvassa. Maastokartan korkeuskäyrä yhdistää samalla korkeudella olevat paikat. Mitä lähempänä viivat ovat toisiaan, sitä jyrkempi rinne.
+Valitse **Tasot** ja **Maan oma kartta**, niin näet Suomessa Maanmittauslaitoksen maastokartan. Saat samalle kartalle [merkityt retkeilyreitit ja taukopaikat Nuuksiossa](https://polkumap.com/?sport=hike&layers=lipasRoutes,pois&lang=fi#13/60.305/24.53). Kun vaihdat pohjakartaksi [Polkukartan](/fi/polkukartta/), voit verrata reitin vieressä kulkevia pienempiä polkuja.
+
+Norjassa voit käyttää Kartverketin Norgeskartia myös Huippuvuorilla. Ranskan ja Sveitsin rajalla näet kummankin maan maastokartan samalla kertaa. [Vertaa eri maiden maastokarttoja ja katso, mitkä niistä voit ladata puhelimeen](/fi/oppaat/maastokartat/).
 
 {{< shot src="hiking-maps.webp" alt="Alppien maastokartta, merkityt vaellusreitit, reitti Matterhornille ja tuvat vaihtuvat vuorotellen." >}}
 
-## Mitä merkittyjä vaellusreittejä lähistöllä on?
+## Nuuksion merkityt retkeilyreitit kartalla
 Avaa **Merkityt reitit**, niin näet kartan alueen reitit luettelona. Nuuksion kansallispuistosta löytyvät esimerkiksi Punarinnankierros, Nahkiaispolku, Haukankierros ja Korpinkierros. Reitin nimen vieressä on sama merkki, jota seuraat maastossa, jos se on kartoitettu.
 
 ![Nuuksion merkityt vaellusreitit luettelona Polussa: merkki, pituus, nousu, kesto ja korkeusprofiili.](marked-nuuksio.webp)
@@ -89,12 +90,15 @@ Laaksossa voi hyvin tarjeta t-paidassa, vaikka ylhäällä olisi jo kylmä. Polk
 
 **Huomiot** kertoo kahluupaikoista, jyrkistä osuuksista, suljetuista alueista, sotilasalueista ja virallisista säävaroituksista siinä kohdassa, jossa ne tulevat vastaan. Usein samassa kortissa on nappi, joka suunnittelee kiertotien.
 
-## Missä voi kävellä, kun maassa on lunta?
-Vaihda kartaksi **Talvikartta**. Siitä näet, mitkä väylät aurataan, mitkä polut aukeavat todennäköisesti ensimmäisinä ja missä kulkevat ladut, luistelureitit ja moottorikelkkareitit. Niin et suunnittele kävelyretkeä ladulle.
+## Talvikävelyreitit ja ladut Ylläksellä
 
-{{< shot src="winter-map.webp" alt="Ylläksen ladut ja talvireitit Polun talvikartalla ja sen jälkeen lumen syvyys Euroopassa." >}}
+Avaa kuvasta Äkäslompolon talvireitit. Näet, missä ladut kulkevat kylältä tunturiin ja missä ne risteävät muiden reittien kanssa. Valitse **Tasot** ja **Talvikartta**, kun haluat tarkastella myös teiden talvikunnossapitoa. Tarkista kävelyyn tarkoitetut reitit maastossa opasteista.
 
-Ennen pidempää matkaa voit katsoa [sääkartalta, paljonko lunta eri puolilla Eurooppaa on](/fi/oppaat/saakartta/). Polku ottaa reitillä olevan lumen huomioon myös kävelyajassa.
+![Äkäslompolon ja Ylläksen talvireitit Varkaankurun suuntaan.](yllas.webp)
+
+## Lumensyvyys vaellusreitillä
+
+[Sääkartan lumensyvyydestä](/fi/oppaat/saakartta/#step-4) näet, paljonko lunta retkikohteessa on jo maassa. Polku ottaa lumen huomioon kävelyajan arviossa.
 
 ## Kartat ja reititys mukaan ilman verkkoa
 Paina valmiin reitin kortista **Offline**. Jos haluat päättää vasta rannalla, kummalta puolelta kierrät järven, lataa kartta molemmilta rannoilta. Valitse asetuksista **Offline-kartat**, sitten **Lataa alue** ja tarkista, että **Reititystiedot** on valittu. [Tarkista ennen lähtöä, mitä voit käyttää ilman nettiä](/fi/ominaisuudet/#offline).

@@ -1,5 +1,5 @@
 ---
-title: "Polku | Free outdoor maps and route planner"
+title: "Free outdoor maps and route planner | Polku"
 description: "Plan cycling, running, hiking and paddling routes worldwide. Compare routes, check the weather along the way and download offline maps for free. No account needed."
 translationKey: "front"
 layout: "front"
@@ -129,7 +129,7 @@ highlights:
 world:
   heading: "Topographic maps, nautical charts and local data"
   lede: "Polku combines roads and trails from OpenStreetMap with national maps and local data. Check hiking trail closures and diversions in Switzerland, seasonal access rules on US Forest Service trails or the next train you can catch at the end of a hike in Norway."
-  note: "Each picture opens the area shown. Choose your base map and overlays in Layers."
+  note: "Explore the [trail map](/en/trail-map/) or try the [walking and mountain bike trails in Tampere, Finland](/en/tampere/). Each picture opens the area shown. Choose your base map in Layers."
   credit: "Kartverket · GSI · © swisstopo, Suisse Rando · © FEDRO, SwitzerlandMobility · © FOEN · USGS The National Map · USGS PAD-US · U.S. Geological Survey · NOAA National Weather Service · National Interagency Fire Center · Government of Ontario · Entur · EAWS · Open-Meteo"
 ways:
   heading: "Maps and route planning by sport"

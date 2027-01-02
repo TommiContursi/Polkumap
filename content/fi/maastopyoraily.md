@@ -1,18 +1,18 @@
 ---
-title: "Maastopyöräilykartta: polut vaikeusluokittain | Polku"
+title: "Maastopyöräilyreitit ja MTB-kartta | Polku"
 description: "Ilmainen maastopyöräilykartta: polut väritettynä S-luokan ja ylämäen vaikeuden mukaan, MTB-reititys, lenkkigeneraattori, reitin sää ja offline-kartat."
 translationKey: "sport-mtb"
 layout: "sport"
 open: "/?sport=mtb"
-kind: "Maastopyöräilykartta ja MTB-reitit"
+kind: "Maastopyöräily"
 field: true
-h1: "Kuinka vaikea tuo maastopyöräpolku on?"
-lede: "Alamäkeen se voi olla koko lenkin paras pätkä. Toiseen suuntaan talutat pyörää jo ensimmäisessä mutkassa. Polun maastopyöräilykartalta näet erikseen polun teknisen vaikeuden ja sen, kuinka hankala mäki on ajaa ylös."
+h1: "Maasto­pyöräily­reitit kartalla"
+lede: "Polun maastopyöräilykartalla näet erikseen, kuinka tekninen polku on ja kuinka vaikea se on ajaa ylämäkeen. Kun vertailet lenkkejä, voit katsoa myös, onko vaikeinta polkua muutama metri vai puolet matkasta."
 end: "Mistä tänään ajetaan?"
 guides: ["/oppaat/reittigeneraattori", "/oppaat/reitin-suunnittelu", "/oppaat/offline-kartta"]
 ---
 
-## Mitä polkujen värit tarkoittavat?
+## Maastopyöräpolkujen värit ja vaikeusluokat
 Avaa **Valitse laji** ja valitse **MTB**. Lähennä karttaa, kunnes näet polkujen vieressä myös niiden vaikeusluokat. Turkoosi S0− on hyvin helppo polku, ja siitä asteikko jatkuu teknisimpiin S6-polkuihin asti. Valkoinen reuna kertoo, että vaikeusluokka puuttuu. Valkoreunainen polku voi siis olla ihan mitä tahansa.
 
 Napauta polkua, niin näet koko polun korkeusprofiilin, pinnan ja leveyden sekä sen, miten jyrkkä se on juuri siinä kohdassa ja kuinka hyvin polku erottuu maastosta. Vaikeusluokat ja muut polkujen tiedot tulevat OpenStreetMapista. Jos jokin tieto puuttuu, kortista pääsee myös lisäämään sen.
@@ -34,7 +34,7 @@ S-luokasta ei vielä näe, onko samaa polkua mahdollista ajaa ylämäkeen. Siksi
 
 Jos nousun vaikeus on merkitty OpenStreetMapiin, Polku näyttää sen. Muuten se arvioi nousua lyhyissä pätkissä korkeusmallin perusteella. Samalla jyrkkyydellä irtosora tai tekninen polku voi nostaa vaikeusluokkaa.
 
-Videossa Finale Liguren polut ovat ensin teknisen vaikeuden ja sitten nousun vaikeuden värein. Moni alamäkeen helppo polku on ylöspäin melkoista taluttamista.
+Finale Liguren kartalla väri kertoo aluksi polun teknisen vaikeuden. Kun väritys vaihtuu, katso samoja polkuja uudelleen. Nyt väri kertoo, kuinka vaikea polku on ajaa ylöspäin. Voit [kokeilla samaa Tampereen Kaupissa](/fi/tampere/).
 
 {{< shot src="mtb-colours.webp" alt="Finale Liguren maastopyöräpolut 3D-kartalla, ensin teknisen vaikeuden ja sitten nousun vaikeuden mukaan väritettyinä." >}}
 
@@ -47,7 +47,7 @@ Avaa valmiin reitin korkeusprofiili, paina **Väritys** ja valitse **Jyrkkyys**.
 
 ![Alamäki Kronplatzin huipulta Bruneckiin Polun korkeusprofiilissa, jyrkkyys sinisen sävyinä.](descent.webp)
 
-Kuvan reitti lähtee Kronplatzin huipulta Dolomiiteilla ja päättyy Bruneckiin. Matkaa on {descent_km} kilometriä ja korkeutta laskeudutaan {descent_m} metriä. Profiilin alta näet, montako kilometriä kutakin jyrkkyyttä on. Paina **Kartalla**, niin samat värit tulevat myös reittiviivaan.
+Kuvan reitti lähtee Kronplatzin huipulta Dolomiiteilla ja päättyy Bruneckiin. Matkaa on {descent_km} kilometriä ja korkeutta laskeudutaan {descent_m} metriä. Tästä matkasta {steep_descent_m} metriä on vähintään {descent_steepest_pct} prosentin alamäkeä. Profiilin alla näkyy jokaisen jyrkkyysluokan pituus. Paina **Kartalla**, niin samat värit tulevat myös reittiviivaan.
 
 ## Sujuvaa polkua vai kunnon kivikkoa?
 Valitse **Piirrä reitti** ja napauta kartalta lähtöpaikkaa ja määränpäätä. Avaa **Reittityyli** ja kokeile vuorotellen, mitä **Sujuvat polut** ja **Tekninen** ehdottavat samalle välille. Näet heti, mitä kautta ajaisit ja paljonko matka ja nousumetrit muuttuisivat. Polku ottaa huomioon myös polkujen pinnan ja vaikeusluokan.

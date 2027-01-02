@@ -1,12 +1,12 @@
 ---
-title: "Maantiepyöräilyn kartta ja reittisuunnittelu | Polku"
+title: "Maantiepyöräilyreitit ja reittisuunnittelu | Polku"
 description: "Ilmainen maantiepyöräilykartta: asfalttia suosiva reititys, nousut profiilina, vasta- ja myötätuuli reitillä, vilkkaat tiet, tietyöt ja lenkkigeneraattori."
 translationKey: "sport-road"
 layout: "sport"
 open: "/?sport=road"
-kind: "Maantiepyöräilykartta ja reittisuunnittelu"
-h1: "Tasainen vai mäkinen maantielenkki?"
-lede: "Ajaisitko mieluummin pitkän lenkin tasamaalla vai vähän lyhyemmän vuorilla? Kun pyydät Polulta kolmea reittiehdotusta, näet yhdellä silmäyksellä, miten paljon nousua kullakin lenkillä on ja missä kohtaa alkaa päivän kovin mäki."
+kind: "Maantiepyöräily"
+h1: "Maantie­pyöräily­reitit ja nousuprofiilit"
+lede: "Samasta paikasta voi lähteä tasaiselle maantielenkille tai kerätä lyhyemmällä matkalla moninkertaisesti nousumetrejä. Polku näyttää reittien korkeusprofiilit rinnakkain ja kertoo, mistä pisimmät nousut alkavat."
 end: "Mistä lähtisit ajamaan?"
 hero:
   place: "Passo dello Stelvio"
@@ -49,12 +49,12 @@ Jos reitille osuu sorapätkä, näet sen korkeusprofiilissa ja reitin huomioissa
 
 [Valitse tavallinen pyöräily](https://polkumap.com/?sport=citybike&lang=fi), jos haluat ajaa mieluummin pyöräteitä ja rauhallisia katuja pitkin, esimerkiksi töihin. Polku kiertää silloin vilkkaat tiet, kun kiertomatka on kohtuullinen, ja näyttää, paljonko niitä jäi reitille.
 
-## Missä pidetään kahvitauko?
-Avaa valmiista reitistä **Reitin varrella** ja valitse **Ruokapaikat**. Kahvilat ja ravintolat ovat siinä järjestyksessä, jossa ajat niiden ohi. Jokaisen kohdalla on kellonaika, jolloin olisit siellä.
+## Pyöräreitin kahvilat ja aukioloajat
+Avaa valmiista reitistä **Reitin varrella** ja valitse **Ruokapaikat**. Polku vertaa arvioitua saapumisaikaasi kahviloiden ja ravintoloiden aukioloaikoihin. Näet matkan varrella olevat paikat ajojärjestyksessä ja kunkin kohdalla myös sen, kuinka kaukana se on reitiltä.
 
 ![Annecyjärven ympäri ajettavan maantielenkin kahvilat ja ravintolat luettelona ja kartalla Polussa.](along-eat.webp)
 
-Kuvan lenkki kiertää Annecyjärven Ranskassa. Jos paikan aukioloajat ovat tiedossa, näet saman tien, onko se auki, kun tulet. Kaupungin keskustan paikat on koottu yhteen, ja avoinna olevat ovat ensimmäisinä. Paina **Reitille**, niin kahvila tulee reitin välietapiksi.
+Annecyjärven kierroksella ehtisit Le Cinquième Setin kohdalle jo ennen kuin ravintola aukeaa. Jos aukioloaikoja ei ole tiedossa, Polku kertoo senkin. Kaupungin keskustan paikat on koottu yhteen, ja avoinna olevat ovat ensimmäisinä. Paina **Reitille**, niin kahvila tulee reitin välietapiksi.
 
 ## Karttatasot, joista on apua maantiellä
 Linkit avaavat kartan niin, että taso on jo päällä. Myöhemmin samat löytyvät kohdasta **Tasot**.

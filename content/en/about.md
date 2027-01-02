@@ -1,5 +1,5 @@
 ---
-title: "About Polku | Free Outdoor Map and Route Planner"
+title: "About the map and its creator | Polku"
 description: "Explore the features of Polku, a free worldwide outdoor map and route planner, and learn why Tommi Contursi is building it."
 translationKey: "about"
 layout: "plain"

@@ -1,5 +1,5 @@
 ---
-title: "Polku features | Route generator, offline maps and route weather"
+title: "Features, maps and route planning | Polku"
 description: "Explore Polku's route generator, elevation profiles and offline maps. Find new trails with Strava or Garmin and check wind and waves along a paddling route."
 translationKey: "features"
 layout: "features"
@@ -69,7 +69,7 @@ In Finland your device compares trails on the National Land Survey map with Open
 
 ## National topographic maps
 
-Polku has {base_maps} base maps. Choose **National map** along the French and Swiss border to see both countries’ maps side by side. [Check coverage and offline availability.](/en/guides/topographic-maps/)
+Polku has {base_maps} base maps. Use the [trail map](/en/trail-map/) to check the surface, width and difficulty of individual paths. Choose **National map** along the French and Swiss border to see both countries’ maps side by side. [Check coverage and offline availability.](/en/guides/topographic-maps/)
 
 {{< shot src="country-maps.webp" alt="Four official topographic maps in 3D, one after another: France, Norway, the United States and Finland." >}}
 

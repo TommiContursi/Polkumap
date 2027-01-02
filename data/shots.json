@@ -1,5 +1,11 @@
 {
  "_note": "Each screenshot's map: the link that opens the map as the picture shows it, from every page the picture is on (an entry link with its view, or a shared route); the one step a visitor takes there to see what the picture shows, if any; and the hour the sun is at (at) and the map's settings (look: 3D, the hills' shadows, trail colours, base map), which the link doesn't carry yet; and its frame: a phone's screen (390 × 844), else a computer's (1440 × 900), or only a part of it (part, in the screen's pixels). The pictures are retaken from these entries by a script, so a picture and its link stay the same map: change an entry and take its picture again. A picture not listed here is no link into the map. One with a clip in assets/_p/clips/ is the clip's first frame and isn't retaken.",
+ "kauppi-run.webp": {"open": "/?v=1&r=walvJg%7EipCygAmyJ&m=a&a=trailrun", "part": {"x": 120, "y": 8, "width": 1100, "height": 620}},
+ "kauppi-trails.webp": {"open": "/?sport=mtb#16.1/61.514/23.819", "part": {"x": 100, "y": 70, "width": 1240, "height": 760}},
+ "kauppi.webp": {"open": "/?sport=mtb&layers=pois#13.6/61.515/23.831/0/40", "part": {"x": 100, "y": 70, "width": 1240, "height": 760}},
+ "niihama.webp": {"open": "/?sport=hike&layers=lipasRoutes,pois#14/61.519/23.87", "part": {"x": 100, "y": 70, "width": 1240, "height": 760}},
+ "yllas.webp": {"open": "/?sport=hike&layers=winterWays,lipasWinter,pistes#13/67.596/24.178", "part": {"x": 100, "y": 70, "width": 1240, "height": 760}},
+ "tulva.webp": {"open": "/?sport=hike#6/64/25", "step": "weather", "part": {"x": 337, "y": 202, "width": 765, "height": 496}},
  "earth-flight.webp": {"open": "/?sport=hike#11/45.995/7.7/-135/60", "look": {"base": "earth", "terrain3d": true}},
  "earth-night.webp": {"open": "/?sport=hike#2.9/49.65/17.61", "look": {"base": "earth"}},
  "earth-layers.webp": {"open": "/?sport=hike#2.3/40/0", "look": {"base": "earth"}},

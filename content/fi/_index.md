@@ -1,10 +1,10 @@
 ---
-title: "Polkukartta, ulkoilukartta ja reittisuunnittelu | Polku"
-description: "Ilmainen polkukartta pyöräilyyn, juoksuun, vaellukseen ja melontaan. Suunnittele reitti, tarkista sää matkan varrelta ja lataa kartat puhelimeen ilman tiliä."
+title: "Ilmainen ulkoilukartta ja reittisuunnittelu | Polku"
+description: "Ilmainen ulkoilukartta pyöräilyyn, juoksuun, vaellukseen ja melontaan. Suunnittele reitti, tarkista sää matkan varrelta ja lataa kartat puhelimeen ilman tiliä."
 translationKey: "front"
 layout: "front"
 h1: "Yksi kartta kaikkeen ulkoiluun"
-lede: "Polku on maksuton polku- ja ulkoilukartta sekä reittisuunnittelija pyöräilyyn, kävelyyn, vaellukseen, juoksuun ja melontaan. Voit yhdistää useita lajeja samalle reitille, tarkistaa sään matkan varrelta ja ottaa kartan mukaan ilman nettiyhteyttä. Polku toimii selaimessa ympäri maailmaa ilman käyttäjätiliä."
+lede: "Polku on maksuton ulkoilukartta sekä reittisuunnittelija pyöräilyyn, kävelyyn, vaellukseen, juoksuun ja melontaan. Voit yhdistää useita lajeja samalle reitille, tarkistaa sään matkan varrelta ja ottaa kartan mukaan ilman nettiyhteyttä. Polku toimii selaimessa ympäri maailmaa ilman käyttäjätiliä."
 whyLink: "Miksi Polku on ilmainen?"
 faq:
   heading: "Usein kysyttyä"
@@ -129,7 +129,7 @@ highlights:
 world:
   heading: "Maastokartat, merikartat ja paikalliset kartta-aineistot"
   lede: "Polku yhdistää OpenStreetMapin teihin ja polkuihin eri maiden virallisia karttoja ja ajantasaisia tietoja. Sveitsissä näet vaellusreittien sulut ja kiertotiet, Yhdysvalloissa metsäpolkujen käyttörajoitukset ja Norjassa junan, johon ehdit vaelluksen päätteeksi."
-  note: "Kuvat avaavat kartan samalta alueelta. Valitse karttapohja ja karttatasot Tasot-valikosta."
+  note: "[Polkukartasta](/fi/polkukartta/) näet polkujen leveydet, alustat ja vaikeusluokat. Kokeile sitä [Tampereen Kaupissa ja Niihamassa](/fi/tampere/). Kuvista pääset suoraan kartalle. Karttapohjan voit vaihtaa kohdasta Tasot."
   credit: "Kartverket · GSI · © swisstopo, Suisse Rando · © FEDRO, SwitzerlandMobility · © FOEN · USGS The National Map · USGS PAD-US · U.S. Geological Survey · NOAA National Weather Service · National Interagency Fire Center · Government of Ontario · Entur · EAWS · Open-Meteo"
 ways:
   heading: "Kartat ja reittisuunnittelu eri lajeihin"

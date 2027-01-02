@@ -1,12 +1,12 @@
 ---
-title: "Gravel-kartta ja reittisuunnittelu | Polku"
+title: "Gravel-reitit ja soratiet kartalla | Polku"
 description: "Ilmainen gravel-kartta: hiekkatiet ja päällysteet kartalla, sorateitä suosiva reititys, lenkkigeneraattori, reitin sää ja tuuli sekä offline-kartat."
 translationKey: "sport-gravel"
 layout: "sport"
 open: "/?sport=gravel"
-kind: "Gravel-kartta ja reittisuunnittelu"
-h1: "Paljonko gravel-lenkillä on oikeasti soraa?"
-lede: "Mökin ohi kulkee hieno hiekkatie. Mihin se vie ja pääsisikö toista kautta takaisin? Valitse lähtöpaikaksi mökin piha ja kerro, kauanko haluat ajaa. Polku etsii lähiseudun sorateistä sinulle lenkin ja näyttää, paljonko matkalla on asfalttia."
+kind: "Gravelpyöräily"
+h1: "Gravel-reitit ja soratiet kartalla"
+lede: "Valitse lähtöpaikka ja kerro, kuinka pitkän lenkin haluat ajaa. Polku etsii lähiseudun sorateitä ja näyttää, paljonko kullakin reitillä on soraa ja asfalttia. Näet myös osuudet, joiden pinnasta ei ole tietoa."
 end: "Mihin tuo hiekkatie vie?"
 hero:
   place: "Crete Senesi"
@@ -64,7 +64,7 @@ Ilmakuvasta voi vielä tarkistaa, miltä tie näyttää, ja Suomessa Maanmittaus
 ## Kumpaan suuntaan lenkki kannattaa ajaa?
 Reitin sää lasketaan sen mukaan, missä olet milloinkin. Profiilista näet vasta- ja myötätuulen, sateen ja lämpötilan, ja **Käännä reitti** kertoo, mitä lenkin ajaminen toisin päin muuttaisi. **Paras lähtöaika** vertaa päivän tunteja puolestasi.
 
-**Reitin varrella** luettelee juomaveden, kaupat, kahvilat, laavut ja vessat siinä järjestyksessä, jossa ajat niiden ohi. Siitä näkee myös, mikä on pisin väli ilman vettä tai kauppaa. **Huomiot** kertoo suljetuista porteista, tietöistä, kahluupaikoista ja vilkkaista tieosuuksista ennen kuin seisot niiden edessä.
+**Reitin varrella** luettelee juomaveden, kaupat, kahvilat, laavut ja vessat siinä järjestyksessä, jossa ajat niiden ohi. Näet myös pisimmän välin ilman vettä tai kauppaa. [Tarkista, onko kahvila auki, kun saavut sinne](/fi/maantiepyoraily/#pyöräreitin-kahvilat-ja-aukioloajat). **Huomiot** kertoo suljetuista porteista, tietöistä, kahluupaikoista ja vilkkaista tieosuuksista ennen kuin seisot niiden edessä.
 
 [Katso, miten reitin sää muuttuu, kun siirrät lähtöä](/fi/oppaat/reitin-saa/).
 

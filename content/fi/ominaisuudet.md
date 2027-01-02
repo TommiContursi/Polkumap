@@ -1,5 +1,5 @@
 ---
-title: "Polun ominaisuudet | Reittigeneraattori, kartat ja reittisää"
+title: "Ominaisuudet, kartat ja reittisuunnittelu | Polku"
 description: "Löydä uusia polkuja Stravan ja Garminin avulla, vertaa korkeusprofiileja ja suunnittele melontareitti aallokon mukaan. Katso kartat, reittisää ja offline-reititys."
 translationKey: "features"
 layout: "features"
@@ -69,7 +69,7 @@ Suomessa laitteesi vertaa Maanmittauslaitoksen polkuja OpenStreetMapiin. Kun lä
 
 ## Maastokartat Suomessa ja ulkomailla
 
-Polussa on {base_maps} karttapohjaa. Valitse **Maan oma kartta**, niin näet esimerkiksi Ranskan ja Sveitsin maastokartat vierekkäin. [Katso maat ja offline-kartat.](/fi/oppaat/maastokartat/)
+Polussa on {base_maps} karttapohjaa. [Polkukartalta](/fi/polkukartta/) näet myös pienet metsäpolut ja niiden vaikeusluokat. Suomessa voit valita pohjakartaksi Maanmittauslaitoksen maastokartan ja Norjassa Norgeskartin. Valitse **Maan oma kartta**, niin näet esimerkiksi Ranskan ja Sveitsin maastokartat vierekkäin. [Katso maat ja offline-kartat.](/fi/oppaat/maastokartat/)
 
 {{< shot src="country-maps.webp" alt="Neljä virallista maastokarttaa 3D:nä peräkkäin: Ranska, Norja, Yhdysvallat ja Suomi." >}}
 
