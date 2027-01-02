@@ -1,12 +1,12 @@
 ---
-title: "Polkujuoksukartta ja lenkkigeneraattori | Polku"
+title: "Polkujuoksureitit ja lenkkigeneraattori | Polku"
 description: "Suunnittele polkujuoksulenkki ajan tai matkan mukaan. Katso, mille poluille ehdit omalla vauhdillasi ja löydä uutta juostavaa Stravan tai Garminin avulla."
 translationKey: "sport-trailrun"
 layout: "sport"
 open: "/?sport=trailrun"
-kind: "Polkujuoksukartta ja lenkkigeneraattori"
-h1: "Kuinka pitkän polkujuoksulenkin ehdit juosta?"
-lede: "Töiden jälkeen olisi tunti aikaa juosta. Ehtisikö järven kiertää vai menisikö viimeinen mäki jo pimeässä? Polku näyttää, mille poluille ehdit omalla vauhdillasi ja mistä ehdit vielä takaisin."
+kind: "Polkujuoksu"
+h1: "Polkujuoksureitit ajan tai matkan mukaan"
+lede: "Valitse lähtöpaikka ja lenkin kesto. Polku näyttää kartalla, mille poluille ehdit, kun aikaa pitää jäädä myös paluumatkaan. Arvio ottaa huomioon vauhtisi, korkeuserot ja polun pinnan."
 end: "Minne ehdit tänään?"
 hero:
   place: "Chamonix"
@@ -66,8 +66,13 @@ Polku laskee, missä kohdassa olet auringon laskiessa, ja kertoo, kuinka iso osa
 
 Avaa **Milloin lähteä** ja valitse **Valoisaa**. Jos lenkki päättyisi pimeässä, katso kartalta, osuisiko pimeä viimeiselle metsäpolulle vai valaistulle kotikadulle. [Katso, miten lähtöaikoja verrataan](/fi/oppaat/reitin-saa/).
 
-## Voiko lenkkiä lyhentää kesken juoksun?
-Jalat eivät aina ole samaa mieltä kuin aamulla tehty suunnitelma. Paina seurattavan reitin kortista saapumisaikaa ja valitse, milloin haluat olla takaisin. Polku näyttää, missä kohtaa kannattaa oikaista ja mikä osa reitistä jää väliin. [Katso, miltä lyhennetty reitti näyttää kartalla](/fi/oppaat/reitin-suunnittelu/).
+## Polkujuoksulenkin lyhentäminen kesken matkan
+
+Napauta reitin saapumisaikaa ja valitse, milloin haluat olla takaisin. Polku etsii oikoreitin ja näyttää, missä kohtaa sinun kannattaa poiketa alkuperäiseltä reitiltä. Voit kokeilla eri paluuaikoja ja katsoa, mistä poluista joutuisit luopumaan.
+
+![Esimerkki Kolin kävelyreitiltä. Uusi paluureitti näkyy kartalla ja pois jäävä osuus katkoviivalla.](fit-time.webp)
+
+Kuvassa on kävelyreitti Kolilla. [Sovita aikaan](/fi/oppaat/reitin-suunnittelu/#reitin-lyhentäminen-paluuajan-mukaan) toimii samalla tavalla juostessa.
 
 ## Polkujuoksureitin kartta ja huoltopisteet paperille
 

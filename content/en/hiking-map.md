@@ -1,12 +1,12 @@
 ---
-title: "Hiking maps and multi-day route planning | Polku"
+title: "Hiking maps and walking route planner | Polku"
 description: "Plan a day hike or a multi-day trek with free topographic maps. Find marked trails, huts and water, check daylight for each stage and save maps offline."
 translationKey: "sport-hike"
 layout: "sport"
 open: "/?sport=hike"
-kind: "Hiking maps and multi-day route planning"
-h1: "Where would you spend the night on your hike?"
-lede: "The next hut looks close on the map. Then you spot the ridge in between. Plan your overnight stops in Polku to see how much climbing you’ll do each day, when you’re likely to arrive and where you’ll be at sunset."
+kind: "Hiking route planner"
+h1: "Hiking trails and topographic maps"
+lede: "Compare waymarked trails on a day hike or plan a multi-day trek across the Alps. Add your overnight stops to see how far you’ll walk each day, how much you’ll climb and where you’ll be at sunset."
 end: "Choose a trail to explore"
 hero:
   place: "Tre Cime"
@@ -22,12 +22,12 @@ Open **Layers** and change the base map. That’s the map underneath your route 
 
 {{< shot src="hiking-maps.webp" alt="The topographic map of the Alps, marked hiking trails, a route up towards the Matterhorn and mountain huts, one after another." >}}
 
-## Which marked trails are nearby?
-Open **Marked routes** for a list of the trails on the part of the map you’re looking at. In Jotunheimen, Norway, you’ll find the climb from Spiterstulen to Galdhøpiggen, the country’s highest mountain. Where the sign has been mapped, the list shows the same mark you’ll be following on the ground.
+## Compare marked hiking trails near you
+Open **Marked routes** to compare walks in the area on screen. In Nuuksio National Park near Helsinki, you can match the red diamond beside Punarinnankierros to the signs on the trail. The elevation profiles share a scale, so you can compare climbs as well as distances.
 
-![Marked hiking routes in Jotunheimen listed in Polku, with their signs, lengths, climbs, times and elevation profiles.](marked-jotunheimen.webp)
+![Marked trails in Nuuksio, Finland. The crescent moon beside each return time means you would finish after dark.](marked-nuuksio.webp)
 
-Each trail has its length, its climb, how long it should take you and when you’d be there or back. The elevation profiles share one scale, so the longest and hilliest trails stand out straight away. If the sun would set before you’re back, you’ll see that too.
+Choose a departure time to see when you'd finish each walk. In this example, even the shortest walk would finish after dark. For a mountain hike, try [Jotunheimen in Norway](https://polkumap.com/?sport=hike&lang=en#10.8/61.615/8.36) and compare the climbs on the trails around Spiterstulen.
 
 Tap a trail and press **Follow this route**. If you’ve already drawn a route of your own, you can join the marked trail to it. The list covers Finland, Sweden, Norway and Estonia. Elsewhere, waymarked trails show on the map.
 
@@ -81,7 +81,11 @@ Some of these are on from the start when hiking is your sport. Each link opens t
 
 Contour lines and hillshade can be turned on separately, and the 3D map shows clearly which ridge a route goes over.
 
-## How do I find hiking trails in the US?
+## Hiking maps in Norway and Finland
+
+Choose **National map** in Norway to see Kartverket's Norgeskart. Across the Finnish border you'll see the National Land Survey of Finland's topographic map. Both are available offline. You can also [compare official maps by country](/en/guides/topographic-maps/) or use [Polku's trail map](/en/trail-map/) for the same symbols worldwide.
+
+## USGS maps and US Forest Service trails
 Choose USGS Topo as your base map and look for US Forest Service trails. Check the season of use and whether bikes are allowed on a trail you’re planning to walk. You can also see trailheads and campsites, plus the surface and typical gradient where those details are available.
 
 ## What’s the forecast up on the ridge?
@@ -89,12 +93,15 @@ It can be warm enough for a T-shirt in the valley and cold up on the pass. Polku
 
 **Alerts** tells you about fords, steep stretches, closed areas, military areas and official weather warnings, each at the point where you’d meet it. Many of them come with a button that plans a way round.
 
-## Where can you walk when there’s snow?
-Switch to the **Winter map**. It shows which ways are ploughed, which trails are likely to open first and where the ski tracks, skating routes and snowmobile routes run. That way you won’t plan a walk along a ski track.
+## Winter walking routes and ski tracks
 
-{{< shot src="winter-map.webp" alt="Ski tracks and winter routes round Ylläs in Finnish Lapland on Polku’s winter map, then snow depth across Europe." >}}
+Open the map of Äkäslompolo in Finnish Lapland to see where ski tracks cross other trails on the way to the fells. Under **Layers**, choose **Winter map** to check which roads are ploughed. Follow local signs for winter walking routes.
 
-Before a longer trip, check [how much snow there is in different parts of Europe](/en/guides/weather-map/). Polku allows for the snow on your route in your walking time as well.
+![Winter trails and ski tracks between Äkäslompolo and Varkaankuru in Ylläs, Finland.](yllas.webp)
+
+## Snow depth on a hiking route
+
+[Check snow depth on the weather map](/en/guides/weather-map/#step-4) to see how much snow is already on the ground. Polku takes snow along the route into account when estimating your walking time.
 
 ## Maps and routing without a signal
 Tap **Offline** on the finished route to save the map along the way. Want to decide which side of the lake to walk along when you get there? Download both shores. In **Settings**, open **Offline maps**, choose **Download an area** and make sure **Routing data** is selected. [Check what will work without a signal](/en/features/#offline).

@@ -86,6 +86,11 @@ name = "Topo maps"
 pageRef = "/guides/topographic-maps"
 weight = 12
 [[languages.en.menus.main]]
+parent = "maps"
+name = "Trail map"
+pageRef = "/trail-map"
+weight = 13
+[[languages.en.menus.main]]
 identifier = "guides"
 name = "Guides"
 weight = 3
@@ -261,6 +266,11 @@ parent = "maps"
 name = "Maastokartat"
 pageRef = "/oppaat/maastokartat"
 weight = 12
+[[languages.fi.menus.main]]
+parent = "maps"
+name = "Polkukartta"
+pageRef = "/polkukartta"
+weight = 13
 [[languages.fi.menus.main]]
 identifier = "guides"
 name = "Oppaat"

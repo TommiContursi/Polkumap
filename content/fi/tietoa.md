@@ -1,5 +1,5 @@
 ---
-title: "Tietoa Polusta | Maksuton ulkoilukartta ja reittisuunnittelija"
+title: "Tietoa Polusta ja sen kehittämisestä | Polku"
 description: "Tutustu maksuttoman ulkoilukartan ja reittisuunnittelijan ominaisuuksiin, Polun syntytarinaan ja Tommi Contursin ajatuksiin sen kehittämisestä."
 translationKey: "about"
 layout: "plain"

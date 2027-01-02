@@ -1,5 +1,5 @@
 ---
-title: "Polku Data, Credits and Licences"
+title: "Map data, credits and licences | Polku"
 description: "See where Polku’s maps, weather and routes come from and under which licences, and what the Polku application licence allows."
 translationKey: "credits"
 layout: "plain"

@@ -4,7 +4,7 @@
 <ul class="map-cards">
   {{- range .items }}{{ $w := index . $lang }}{{ $to := index (.page | default dict) $lang }}
   <li>
-    <div class="shot">{{ partial "shot.html" (dict "page" $page "src" .shot "alt" $w.alt "words" $w.map "widths" (slice 480 720 960) "sizes" "(max-width: 640px) calc(100vw - 2.5rem), (max-width: 900px) 45vw, 23rem") }}{{ with $w.place }}<span class="place">{{ . }}</span>{{ end }}</div>
+    <div class="shot">{{ partial "shot.html" (dict "page" $page "src" ($w.shot | default .shot) "alt" $w.alt "words" $w.map "widths" (slice 480 720 960) "sizes" "(max-width: 640px) calc(100vw - 2.5rem), (max-width: 900px) 45vw, 23rem") }}{{ with $w.place }}<span class="place">{{ . }}</span>{{ end }}</div>
     <h3>{{ partial "facts.html" (dict "s" $w.name) }}</h3>
     <p>{{ partial "facts.html" (dict "s" $w.line) }}</p>
     {{- with $to }}

@@ -1,12 +1,12 @@
 ---
-title: "Trail running map and route generator | Polku"
+title: "Trail running routes and route planner | Polku"
 description: "Plan a trail run by time or distance. See how far you can run and get back, compare climbs and find new trails using your Strava or Garmin history."
 translationKey: "sport-trailrun"
 layout: "sport"
 open: "/?sport=trailrun"
-kind: "Trail running map and route generator"
-h1: "How far can you go on a one-hour trail run?"
-lede: "An hour to spare after work. Could you make it round the lake before dark? Polku shows which trails you can reach at your pace and still get back in time, taking the climbs into account."
+kind: "Trail running"
+h1: "Trail running routes by time or distance"
+lede: "Choose a start and set the time you have for a run. Polku highlights the trails you can reach and still get back in time, taking your pace, the climbs and the trail surface into account."
 end: "How far could you go today?"
 hero:
   place: "Chamonix"
@@ -66,8 +66,13 @@ Polku works out where you’ll be when the sun sets and how much of the dark str
 
 Open **When to leave** and choose **Daylight**. If the run finishes after dark, check whether you’d still be on the last woodland trail or already under the streetlights near home. [Compare start times for a run](/en/guides/route-weather/).
 
-## Can I cut a run short while I’m out?
-Your legs don’t always agree with the plan you made that morning. Tap the arrival time on the card you’re following and choose when you want to be back. Polku shows where to turn off and which part of the run you’d leave out. [See what a shortened route looks like on the map](/en/guides/plan-a-route/).
+## Shorten a trail run on the way back
+
+Tap the arrival time on the route you're following and choose when you need to be back. Polku shows where to turn off and which part of the original route you'd skip. Try a later return time to see how much of the trail you could keep.
+
+![A shortcut on a walking route at Koli, Finland. A dashed line marks the part of the route the shortcut leaves out.](fit-time.webp)
+
+This example shows a walk in Koli. [Fit to your time](/en/guides/plan-a-route/#shorten-a-route-to-get-back-by-a-certain-time) works the same way on a run.
 
 ## Print a trail running route with aid stations
 

@@ -1,5 +1,5 @@
 ---
-title: "What's new in Polku | Recent map, routing and outdoor planning updates"
+title: "Changelog and new features | Polku"
 description: "The latest highlights from Polku: new maps, route planning features, weather forecasts, offline maps and more. Selected updates from recent releases."
 translationKey: "changelog"
 layout: "whats-new"

@@ -1,12 +1,12 @@
 ---
-title: "Gravel map and route planning | Polku"
+title: "Gravel routes and gravel road map | Polku"
 description: "Plan a gravel ride for free. Compare unpaved roads, climbs and wind along three suggested routes, then save an offline map for the ride."
 translationKey: "sport-gravel"
 layout: "sport"
 open: "/?sport=gravel"
-kind: "Gravel map and route planner"
-h1: "How much of your gravel ride is actually on gravel?"
-lede: "That gravel road outside your door looks promising. Where does it go, and can you get back a different way? Pick a start and say how long you’d like to ride. Polku finds routes along local gravel roads and shows you how much tarmac each one involves."
+kind: "Gravel route planner"
+h1: "Find gravel routes near you"
+lede: "Pick a starting point and a ride length. Compare the distance on gravel and tarmac for each suggested ride, then check the map for stretches where the surface is still unknown."
 end: "Where does that gravel road go?"
 hero:
   place: "Crete Senesi"
@@ -63,7 +63,7 @@ The aerial photos are good for a last check of what a road looks like, and many 
 ## Which way round would you ride it?
 Check the wind, rain and temperature along the elevation profile. Polku uses the forecast for the time you’re due at each point. Tap **Reverse** to see how much headwind you’d face in the other direction, or **Best time to leave** to compare departure times.
 
-**Along the way** lists drinking water, shops, cafés, shelters and toilets in the order you’ll pass them, and shows the longest stretch without water or a shop. **Alerts** tells you about locked gates, road works, fords and busy stretches before you’re standing in front of them.
+**Along the way** lists drinking water, shops, cafés, shelters and toilets in the order you’ll pass them, and shows the longest stretch without water or a shop. [Check which cafés will be open when you arrive](/en/road-cycling/#cafés-open-when-you-ride-past). **Alerts** tells you about locked gates, road works, fords and busy stretches before you’re standing in front of them.
 
 [See how a later start changes the forecast along the ride](/en/guides/route-weather/).
 
