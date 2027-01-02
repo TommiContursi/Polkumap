@@ -100,6 +100,9 @@ Sport pages open with the terrain spread, guides with an example and numbered st
 - **The film shows Polku itself too.** It's captured from the app a frame at a time, a view after another, and joined in
   bands (`assets/_p/film/`). Its still is there at once; the film is fetched when the page is up, a smaller one on a phone, plays without sound and has a
   Pause. With reduced motion or data saving on it's fetched only when someone asks for it. The words and names are HTML.
+- **Clips move a picture among the text.** A picture `assets/_p/shots/<name>.webp` with `assets/_p/clips/<name>.mp4` and `<name>-av1.mp4`
+  beside it is the clip's first frame, and `shot.html` plays the clip over it once it's in view, by the film's rules. One lasts under ten
+  seconds, loops without a jump, is 1280 × 800 and weighs about a megabyte or two. It still opens the map. Don't put two beside each other.
 - **A bench replays what was measured and says so.** Its data loads when someone reaches for it; Play and a time slider
   drive it by touch, mouse and keyboard; with reduced motion it shows the end, still; the result is said once, at the end.
   Its lines differ by pattern and width, never by colour alone, and each has a halo so it reads over the map.

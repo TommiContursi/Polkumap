@@ -199,7 +199,7 @@ Explore nautical charts, depth contours and soundings along your paddling route.
 - **Lake wave estimates and ice conditions.** Tap a lake and you see how high the waves are there and which way it’s calmer. In the cold months it also tells you whether the lake may be frozen. Polku doesn’t know whether the ice will hold.
 - **Kayak, canoe and SUP routing profiles.** You can ask for a route that keeps near the shore, stays sheltered from the wind or goes straight across open water.
 - **Nautical marks and fairways.** Fairways, buoys and lights are on the map, and in Finland a tap tells you more about each of them.
-- **Live AIS vessel positions.** In the northern Baltic you see the ships where they are right now, and a tap tells you a ship’s name, speed and destination.
+- **Live AIS vessel positions.** You see ships where they are right now, and a tap tells you a ship’s name, speed and destination. Reception varies by area, so the map may not show every ship.
 - **Portage routing and locks.** The route takes you ashore to carry your boat round dams and rapids, along paths and quiet roads, keeping clear of houses. It goes through locks by water.
 - **Wave estimates along paddling routes.** On Europe’s open sea the waves come from a sea forecast, swell included. On lakes and among islands Polku estimates them from the wind and the length of open water. Alerts tells you where they may be too rough for your kayak, canoe or SUP.
 - **Shallow water and rock avoidance.** On Finland’s surveyed lakes and along the Norwegian coast, the route keeps off water less than half a metre deep when the way round is short. In Finland it goes round rocks under the surface in the same way. A swimming route doesn’t avoid shallow water or rocks under the surface.

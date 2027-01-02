@@ -1,16 +1,16 @@
 ---
-title: "Maastokartat Suomessa ja ulkomailla | Polku"
-description: "Vertaa Suomen, Norjan, Ranskan ja Sveitsin maastokarttoja. Katso karttoja 3D-näkymässä, lisää merkityt reitit ja tallenna kartta ilman nettiyhteyttä."
+title: "Polkukartta ja maastokartat Suomessa ja ulkomailla | Polku"
+description: "Ilmainen polkukartta koko maailmaan ja eri maiden viralliset maastokartat. Katso polut, korkeuskäyrät ja merkityt reitit ja tallenna kartta puhelimeen."
 translationKey: "guide-topo"
 layout: "guide"
 open: "/?sport=hike#11.4/35.365/138.735/-10/62"
-kind: "Karttapohjat"
-h1: "Maastokartat eri maissa"
+kind: "Polku- ja maastokartat"
+h1: "Polkukartta ja maastokartat eri maissa"
 short: "Vertaa virallisia maastokarttoja ja tarkista, mitkä kartat saat mukaan ilman nettiä."
 lede: "Alpeilla vaellusreitti voi ylittää valtakunnanrajan monta kertaa saman päivän aikana. Polku näyttää Ranskan ja Sveitsin maastokartat vierekkäin, joten voit seurata polkua rajan yli vaihtamatta karttaa."
 hero:
-  shot: "world-fuji.webp"
-  alt: "Fuji Japanin virallisella maastokartalla. Polut mutkittelevat vuoren rinnettä ylös."
+  shot: "country-maps.webp"
+  alt: "Neljä virallista maastokarttaa 3D:nä peräkkäin: Ranska, Norja, Yhdysvallat ja Suomi."
 steps:
   heading: "Näin vaihdat maastokarttaa"
   lede: "Valitse Tasot ja sieltä Maan oma kartta. Polku näyttää virallisia maastokarttoja eri puolilla maailmaa. Alueilla, joilta maan omaa karttaa ei ole, näkyy Polkukartta."
@@ -31,6 +31,12 @@ guides: ["/oppaat/offline-kartta", "/oppaat/kartan-tulostus", "/oppaat/elava-maa
 end: "Tutki Fujin rinteitä"
 ---
 
+## Mitä polkukartalla näkyy?
+
+Polkukartta on Polun oma maastokartta, ja se toimii samanlaisena kaikkialla maailmassa. Polut tulevat OpenStreetMapista, ja niistä näkyy myös vaikeus, jos joku on merkinnyt sen. Alla erottuvat rinteiden varjot, korkeuskäyrät ja metsätyypit. Suomessa mukana ovat lisäksi Maanmittauslaitoksen suot, kalliot, jyrkänteet, rakennukset ja polut.
+
+Napauta polkua, niin näet sen alustan ja vaikeuden sen mukaan, mitä siitä on kartoitettu. Voit tehdä samasta polusta reitin [maastopyörälle](/fi/maastopyoraily/), [juosten](/fi/polkujuoksu/) tai [vaeltaen](/fi/vaelluskartta/). Jos polku puuttuu kartalta, sen voi lisätä OpenStreetMapiin kuka tahansa.
+
 ## Maan oma kartta ja Polkukartta
 
 Maan oma kartta kattaa {national_maps} maata. Euroopassa mukana ovat Suomi, Norja Huippuvuorineen, Viro, Saksa, Itävalta, Tšekki, Ranska, Sveitsi, Liechtenstein ja Espanja. Euroopan ulkopuolella mukana ovat Kanada, Yhdysvallat, Japani ja Taiwan. Australiassa voit tutkia Queenslandin ja Tasmanian karttoja.
@@ -43,4 +49,4 @@ Voit tallentaa esimerkiksi Suomen maastokartan, Norjan Norgeskartin ja Sjøkarti
 
 Voit [ladata kartan reitin ympäriltä](/fi/oppaat/offline-kartta/) tai [tulostaa maastokartan paperille](/fi/oppaat/kartan-tulostus/). Ennen lähtöä kannattaa avata tallennettu alue puhelimen lentotilassa ja tarkistaa, että kartta näkyy myös riittävän läheltä.
 
-Kuvat ja kartat © GSI, USGS The National Map, © swisstopo, Suisse Rando, © FEDRO, SwitzerlandMobility, Maanmittauslaitos ja [muut aineistolähteet](/fi/aineistot-ja-lisenssit/).
+Kuvat ja kartat © GSI, USGS The National Map, © swisstopo, Suisse Rando, © FEDRO, SwitzerlandMobility, IGN, Kartverket, Maanmittauslaitos ja [muut aineistolähteet](/fi/aineistot-ja-lisenssit/).

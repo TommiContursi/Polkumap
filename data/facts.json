@@ -15,7 +15,7 @@
  "mtb_s3_b": {"value": 93, "counted": "2026-12-27", "source": "Tampere MTB example, loops-compare.webp in both languages, Hardest trail, route B, metres graded S3"},
  "mtb_s3_c": {"value": 36, "counted": "2026-12-27", "source": "Tampere MTB example, loops-compare.webp in both languages, Hardest trail, route C, metres graded S3"},
  "sports": {"value": 9, "counted": "2026-12-27", "source": "Polku's sports: cycling (an ordinary bike or an e-bike), mountain biking, gravel, road, walking and hiking, trail running, running, paddling and swimming"},
- "base_maps": {"value": 20, "counted": "2027-01-01", "source": "Base map choices in Layers, including Living Earth and Weather map, counted in the published map"},
+ "base_maps": {"value": 21, "counted": "2027-01-02", "source": "Base map choices in Layers, including Living Earth, Nautical chart, Traficom chart and Weather map, counted in Polku's js/base-maps.js and js/layers-view.js without the one that needs your own key"},
  "shallows_m": {"value": 1.5, "counted": "2027-01-01", "source": "Water routes, Highlight shallows: striped band, metres."},
  "shallow_limit_m": {"value": 3, "counted": "2027-01-01", "source": "Water routes, Highlight shallows: dotted band, metres."},
  "lakes": {"value": 1900, "counted": "2026-12-09", "source": "Polku's README, Water routes: Syke's soundings, about 1,900 lakes"},

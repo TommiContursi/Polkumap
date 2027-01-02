@@ -254,27 +254,27 @@
 
   /* A pull: frames of Polku's own map, moved by a slider or by a finger on the picture. The frames load as it comes near, or with
      data saving on when you take hold of it; it runs once by itself in view, but not with reduced motion. */
-  // The front page's film: fetched once the page is up, never by itself with reduced motion or a saved connection. What's in the picture is named beside Pause.
-  function film(doc, win) {
-    const box = doc.querySelector('[data-film]');
-    if (!box) return;
-    const src = JSON.parse(box.dataset.film), v = doc.createElement('video'), bar = box.querySelector('.film-bar'), play = bar.querySelector('.film-play'), names = [...bar.querySelectorAll('[data-at]')];
+  // The front page's film, and the clips a picture has of its own (shot.html): fetched once the page is up and they're in view, never by itself with reduced motion or a saved connection. What's in the film is named beside Pause.
+  function films(doc, win) {
     const quiet = win.matchMedia('(prefers-reduced-motion: reduce)').matches || win.navigator.connection?.saveData;
-    let mine = false;
-    v.muted = v.loop = v.playsInline = true; v.tabIndex = -1; v.setAttribute('aria-hidden', 'true');
-    const load = () => { if (!v.src) { const [av1, h264] = win.matchMedia('(max-width: 900px)').matches ? src.small : src.big; v.src = v.canPlayType('video/mp4; codecs="av01.0.08M.10"') === 'probably' ? av1 : h264; box.querySelector('picture').after(v); } };
-    const go = () => { load(); v.play().catch(() => {}); };
-    const says = () => { // the last one's picture is also the first
-      const now = names.findLast((b) => v.currentTime >= b.dataset.at) ?? names.at(-1);
-      for (const b of names) b.classList.toggle('is-on', b === now);
-    };
-    v.addEventListener('playing', () => v.classList.add('is-on')); v.addEventListener('timeupdate', says); v.addEventListener('seeked', says);
-    for (const type of ['play', 'pause']) v.addEventListener(type, () => { box.classList.toggle('is-playing', !v.paused); play.ariaLabel = v.paused ? play.dataset.play : play.dataset.pause; });
-    play.addEventListener('click', () => { mine = true; if (v.paused) go(); else v.pause(); });
-    bar.hidden = false;
-    if (quiet) return;
-    const start = () => new win.IntersectionObserver(([e]) => { if (mine) return; if (e.isIntersecting) go(); else v.pause(); }).observe(box);
-    if (doc.readyState === 'complete') start(); else win.addEventListener('load', start, { once: true });
+    for (const box of doc.querySelectorAll('[data-film]')) {
+      const src = JSON.parse(box.dataset.film), v = doc.createElement('video'), bar = box.querySelector('.film-bar'), play = bar.querySelector('.film-play'), names = [...bar.querySelectorAll('[data-at]')];
+      let mine = false;
+      v.muted = v.loop = v.playsInline = true; v.tabIndex = -1; v.setAttribute('aria-hidden', 'true');
+      const load = () => { if (!v.src) { const [av1, h264] = src.small && win.matchMedia('(max-width: 900px)').matches ? src.small : src.big; v.src = v.canPlayType('video/mp4; codecs="av01.0.08M.10"') === 'probably' ? av1 : h264; box.querySelector('picture, img').after(v); } };
+      const go = () => { load(); v.play().catch(() => {}); };
+      const says = () => { // the last one's picture is also the first
+        const now = names.findLast((b) => v.currentTime >= b.dataset.at) ?? names.at(-1);
+        for (const b of names) b.classList.toggle('is-on', b === now);
+      };
+      v.addEventListener('playing', () => v.classList.add('is-on')); v.addEventListener('timeupdate', says); v.addEventListener('seeked', says);
+      for (const type of ['play', 'pause']) v.addEventListener(type, () => { box.classList.toggle('is-playing', !v.paused); play.ariaLabel = v.paused ? play.dataset.play : play.dataset.pause; });
+      play.addEventListener('click', () => { mine = true; if (v.paused) go(); else v.pause(); });
+      bar.hidden = false;
+      if (quiet) continue;
+      const start = () => new win.IntersectionObserver(([e]) => { if (mine) return; if (e.isIntersecting) go(); else v.pause(); }, { threshold: .2 }).observe(box);
+      if (doc.readyState === 'complete') start(); else win.addEventListener('load', start, { once: true });
+    }
   }
 
   function pulls(doc, win) {
@@ -431,7 +431,7 @@
     scenes(doc, root); // first, so a guide's device can't keep the scenes from playing
     device(doc, root, poju(doc, root));
     bench(doc, root);
-    film(doc, root);
+    films(doc, root);
     pulls(doc, root);
     menus(doc);
     for (const group of doc.querySelectorAll('[data-views]')) {

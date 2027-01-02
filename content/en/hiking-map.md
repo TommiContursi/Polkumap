@@ -20,6 +20,8 @@ Polku’s own map covers the world. Under **Layers**, choose **National map** an
 
 Open **Layers** and change the base map. That’s the map underneath your route and the other information you’ve switched on. Compare a topographic map with an aerial photo of the same hillside. A contour line joins places at the same height. Close lines mean a steep slope.
 
+{{< shot src="hiking-maps.webp" alt="The topographic map of the Alps, marked hiking trails, a route up towards the Matterhorn and mountain huts, one after another." >}}
+
 ## What do T1, T2 and T3 mean on a hiking map?
 Tap a trail to see how easy it is to follow on the ground and whether it has a difficulty grade. In the Alps in particular you’ll come across the Swiss Alpine Club (SAC) hiking scale.
 

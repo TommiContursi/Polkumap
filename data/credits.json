@@ -667,11 +667,20 @@
      "name": "Contains nautical chart data from the Finnish Transport and Communications Agency Traficom, downloaded on 31 December 2026",
      "fi": "Sisältää Liikenne- ja viestintävirasto Traficomin merikartta-aineistoa, joka on ladattu 31.12.2026",
      "note": {
-      "en": "Depth contours in Finnish coastal waters and on charted lakes. Depth areas and soundings come directly from Traficom. Not for navigational purposes. This is not an official nautical chart.",
-      "fi": "Suomen merialueiden ja kartoitettujen järvien syvyyskäyrät. Polku hakee syvyysalueet ja syvyyspisteet suoraan Traficomilta. Aineistoa ei ole tarkoitettu navigointiin, eikä se ole virallinen merikartta."
+      "en": "Depth contours in Finnish coastal waters and on charted lakes. Depth areas and soundings come directly from Traficom. Traficom has granted Polku permission to use its depth data for water route planning. Polku is not a substitute for an official nautical chart.",
+      "fi": "Suomen merialueiden ja kartoitettujen järvien syvyyskäyrät. Polku hakee syvyysalueet ja syvyyspisteet suoraan Traficomilta. Traficom on antanut Polulle luvan hyödyntää syvyysaineistoaan vesireittien suunnittelussa. Polku ei korvaa virallista merikarttaa."
      },
      "url": "https://www.traficom.fi/en/hydrography",
      "licence": "Hydrographic Data Licence"
+    },
+    {
+     "name": "© Traficom",
+     "url": "https://www.traficom.fi",
+     "licence": "CC BY 4.0",
+     "note": {
+      "en": "**Traficom chart** in Layers: its chart series, special charts and harbour charts. They don’t meet the requirements for official nautical charts.",
+      "fi": "Tasojen **Traficomin merikartta**: rannikko- ja järvikarttasarjat, erikoiskartat ja satamakartat. Ne eivät täytä virallisen merikartan vaatimuksia."
+     }
     },
     {
      "name": "© Kartverket, Sjøkart – Dybdedata",
@@ -730,6 +739,26 @@
      "note": {
       "en": "Traffic, road conditions and weather cameras in Finland, and ships in the northern Baltic.",
       "fi": "Suomen liikennetilanne, ajokelit ja kelikamerat sekä pohjoisen Itämeren laivat."
+     }
+    },
+    {
+     "name": "Contains information from the Open Waters AIS volunteer database",
+     "lang": "en",
+     "url": "https://openwaters.io/ais/faq/license/",
+     "licence": "ODbL 1.0",
+     "note": {
+      "en": "Ships outside the northern Baltic, filtered by area and age.",
+      "fi": "Laivat pohjoisen Itämeren ulkopuolella alueen ja tietojen iän mukaan rajattuina."
+     }
+    },
+    {
+     "name": "Norwegian AIS data from the Norwegian Coastal Administration",
+     "lang": "en",
+     "url": "https://www.kystverket.no/",
+     "licence": "NLOD 2.0",
+     "note": {
+      "en": "Ships in Norwegian waters, including data delivered by [BarentsWatch](https://www.barentswatch.no/).",
+      "fi": "Norjan vesien laivat. Osan tiedoista välittää [BarentsWatch](https://www.barentswatch.no/)."
      }
     },
     {
@@ -880,6 +909,15 @@
      "note": {
       "en": "The currents in Europe’s seas outside the Baltic, and the Baltic’s sea ice from FMI’s ice charts. The products’ DOIs are [10.48670/moi-00054](https://doi.org/10.48670/moi-00054), [10.48670/moi-00027](https://doi.org/10.48670/moi-00027), [10.48670/mds-00359](https://doi.org/10.48670/mds-00359), [10.48670/moi-00005](https://doi.org/10.48670/moi-00005), [10.48670/moi-00132](https://doi.org/10.48670/moi-00132).",
       "fi": "Euroopan merten virtaukset Itämeren ulkopuolella ja Itämeren jää Ilmatieteen laitoksen jääkartoista. Tuotteiden DOI-tunnukset ovat [10.48670/moi-00054](https://doi.org/10.48670/moi-00054), [10.48670/moi-00027](https://doi.org/10.48670/moi-00027), [10.48670/mds-00359](https://doi.org/10.48670/mds-00359), [10.48670/moi-00005](https://doi.org/10.48670/moi-00005), [10.48670/moi-00132](https://doi.org/10.48670/moi-00132)."
+     }
+    },
+    {
+     "name": "Generated using E.U. Copernicus Marine Service Information, through Open-Meteo",
+     "lang": "en",
+     "url": "https://doi.org/10.48670/moi-00016",
+     "note": {
+      "en": "Sea currents and water temperature on the weather map. The product’s DOI is [10.48670/moi-00016](https://doi.org/10.48670/moi-00016).",
+      "fi": "Sääkartan merivirrat ja veden lämpötila. Tuotteen DOI-tunnus on [10.48670/moi-00016](https://doi.org/10.48670/moi-00016)."
      }
     },
     {

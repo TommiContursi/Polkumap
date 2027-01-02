@@ -1,16 +1,16 @@
 ---
-title: "Free topographic maps by country and offline coverage | Polku"
-description: "Compare national topographic maps, see marked trails in 3D and check which maps you can download for hiking without mobile coverage."
+title: "Trail map and topographic maps by country, free | Polku"
+description: "A free trail map of the whole world and the official topographic maps of each country. See trails, contours and marked routes, and save a map for offline use."
 translationKey: "guide-topo"
 layout: "guide"
 open: "/?sport=hike#11.4/35.365/138.735/-10/62"
 kind: "Base maps"
-h1: "Topographic maps by country"
+h1: "Trail map and topographic maps by country"
 short: "Compare national maps and check which ones you can take offline."
 lede: "On a hike along the French and Swiss border, the trail can cross into the other country several times in a day. Polku puts the two national maps side by side so you can follow the trail without switching maps each time you cross the border."
 hero:
-  shot: "world-fuji.webp"
-  alt: "Trails zigzag up Mount Fuji on Japan’s national topographic map."
+  shot: "country-maps.webp"
+  alt: "Four official topographic maps in 3D, one after another: France, Norway, the United States and Finland."
 steps:
   heading: "How to change the base map"
   lede: "Open Layers and choose National map. Polku displays the official topographic map where one is available and fills in the rest of the world with Polku Topo."
@@ -31,6 +31,12 @@ guides: ["/guides/offline-maps", "/guides/print-a-map", "/guides/living-earth"]
 end: "Explore Mount Fuji"
 ---
 
+## What does the trail map show?
+
+Polku Topo is Polku’s own topographic map and it looks the same all over the world. The trails come from OpenStreetMap, with their difficulty where someone has recorded it. Underneath you’ll see hillshading, contours and forest types. In Finland it also has the National Land Survey’s bogs, rock, cliffs, buildings and paths.
+
+Tap a trail to see its surface and difficulty, as far as they’ve been mapped. You can plan a route along the same trail for [mountain biking](/en/mtb-map/), [running](/en/trail-running/) or [hiking](/en/hiking-map/). If a trail is missing, anyone can add it to OpenStreetMap.
+
 ## National map coverage
 
 National map covers {national_maps} countries. In Europe you can use the national maps of Austria, Czechia, Estonia, Finland, France, Germany, Liechtenstein, Norway including Svalbard, Spain and Switzerland. Elsewhere you’ll find Canada, Japan, Taiwan and the United States, plus Queensland and Tasmania in Australia.
@@ -43,4 +49,4 @@ You can download Finland’s terrain map, Norway’s Norgeskart and Sjøkart, Fr
 
 You can also [download a strip along your route](/en/guides/offline-maps/) or [print a topographic map](/en/guides/print-a-map/). Before you set off, try opening the area in flight mode and zoom in to check the detail you’ll need on the trail.
 
-Map imagery © GSI, USGS The National Map, © swisstopo, Suisse Rando, © FEDRO, SwitzerlandMobility, National Land Survey of Finland and [other sources](/en/credits/).
+Map imagery © GSI, USGS The National Map, © swisstopo, Suisse Rando, © FEDRO, SwitzerlandMobility, IGN, Kartverket, National Land Survey of Finland and [other sources](/en/credits/).

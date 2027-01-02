@@ -1,7 +1,7 @@
 {{- $story := index .page.Params.highlights .id }}
 {{- $guide := site.GetPage $story.guide }}
-<section id="{{ .id }}" class="band {{ if eq .id "earth" }}band-green{{ else }}band-paper{{ end }}" aria-labelledby="{{ .id }}-h">
-  <div class="shell story{{ if ne .id "depths" }} story-left{{ end }}">
+<section id="{{ .id }}" class="band {{ if eq .id "earth" }}band-green{{ else if ne .id "weather" }}band-paper{{ end }}" aria-labelledby="{{ .id }}-h">
+  <div class="shell story{{ if in (slice "earth" "print") .id }} story-left{{ end }}">
     <div class="head"><h2 id="{{ .id }}-h">{{ $story.heading }}</h2>
       <div class="story-words"><p>{{ partial "facts.html" (dict "s" $story.text) }}</p></div>
     </div>

@@ -20,6 +20,8 @@ Polun oma kartta kattaa koko maailman. Valitse **Tasot** ja **Maan oma kartta**,
 
 Avaa **Tasot** ja vaihda pohjakarttaa. Pohjakartta on se, jonka päälle reitti ja muut tiedot piirretään. Kokeile samaa paikkaa ensin maastokartalla ja sitten ilmakuvassa. Maastokartan korkeuskäyrä yhdistää samalla korkeudella olevat paikat. Mitä lähempänä viivat ovat toisiaan, sitä jyrkempi rinne.
 
+{{< shot src="hiking-maps.webp" alt="Alppien maastokartta, merkityt vaellusreitit, reitti Matterhornille ja tuvat vaihtuvat vuorotellen." >}}
+
 ## Mitä vaellusreitin T1, T2 tai T3 tarkoittaa?
 Napauta polkua ja katso, miten hyvin se erottuu maastosta ja onko sille merkitty vaativuusluokka. Etenkin Alpeilla vastaan tulee Sveitsin alppikerhon eli SAC:n asteikko.
 

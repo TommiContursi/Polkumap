@@ -72,7 +72,7 @@ pageRef = "/guides/living-earth"
 weight = 9
 [[languages.en.menus.main]]
 parent = "maps"
-name = "Sea chart"
+name = "Nautical charts"
 pageRef = "/guides/nautical-charts"
 weight = 10
 [[languages.en.menus.main]]

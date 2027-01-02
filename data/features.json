@@ -1487,11 +1487,11 @@
     {
      "en": {
       "sell": "Live AIS vessel positions",
-      "exact": "In the northern Baltic you see the ships where they are right now, and a tap tells you a ship’s name, speed and destination."
+      "exact": "You see ships where they are right now, and a tap tells you a ship’s name, speed and destination. Reception varies by area, so the map may not show every ship."
      },
      "fi": {
       "sell": "Laivojen reaaliaikaiset AIS-sijainnit",
-      "exact": "Pohjoisella Itämerellä näet, missä laivat juuri nyt kulkevat, ja napauttamalla saat selville laivan nimen, nopeuden ja määränpään."
+      "exact": "Näet, missä laivat juuri nyt kulkevat, ja napauttamalla saat selville laivan nimen, nopeuden ja määränpään. Vastaanotto vaihtelee alueittain, joten kaikki laivat eivät välttämättä näy."
      },
      "proof": {
       "readme": "Water routes",
@@ -2755,14 +2755,14 @@
    "en": {
     "place": "The British Isles",
     "name": "Worldwide weather map",
-    "line": "Explore wind, rain, thunderstorms, cloud cover, temperature and snow worldwide over the next two days. Forecasts along a planned route extend up to {forecast_days} days ahead.",
+    "line": "Explore wind, rain, thunderstorms, cloud cover, temperature, snow and ocean waves worldwide over the next two days. Forecasts along a planned route extend up to {forecast_days} days ahead.",
     "alt": "The wind over the North Atlantic, the British Isles and the North Sea on Polku’s map, in colours by its speed and with streaks that show its direction.",
     "more": "Rain radar and wind map"
    },
    "fi": {
     "place": "Brittein saaret",
     "name": "Maailmanlaajuinen sääkartta",
-    "line": "Sääkartalla näet tuulen, sateen, ukkosen, pilvet, lämpötilan ja lumen eri puolilla maailmaa kahden vuorokauden ajalta. Reitille saat paikallisen ennusteen jopa {forecast_days} päivän päähän.",
+    "line": "Sääkartalla näet tuulen, sateen, ukkosen, pilvet, lämpötilan, lumen ja merten aallot eri puolilla maailmaa kahden vuorokauden ajalta. Reitille saat paikallisen ennusteen jopa {forecast_days} päivän päähän.",
     "alt": "Pohjois-Atlantin, Brittein saarten ja Pohjanmeren tuuli Polun kartalla, väreinä nopeuden mukaan ja viivoina, jotka näyttävät tuulen suunnan.",
     "more": "Sadetutka ja tuulikartta"
    },
@@ -2805,14 +2805,14 @@
    "en": {
     "place": "Svolvær, Lofoten",
     "name": "Nautical charts and live ship tracking",
-    "line": "The nautical chart shows fairways, buoys and light sectors. In the northern Baltic Sea you can also follow ships on the map. Tap one to see which ship it is, where it's heading and how fast it's travelling.",
+    "line": "The nautical chart shows fairways, buoys and light sectors. You can also follow ships on the map. Tap one to see which ship it is, where it's heading and how fast it's travelling.",
     "alt": "The islets and mountains of Svolvær in Lofoten on Polku’s 3D map, with the depth contours, the buoys and the sectors of the lights.",
     "more": "How to read the chart"
    },
    "fi": {
     "place": "Svolvær, Lofootit",
     "name": "Merikartat ja laivaliikenne reaaliajassa",
-    "line": "Merikartalla näet väylät, poijut ja loistojen sektorit. Pohjoisella Itämerellä voit seurata myös laivaliikennettä. Kun napautat laivaa, näet, mikä alus on kyseessä, minne se on matkalla ja millä nopeudella se kulkee.",
+    "line": "Merikartalla näet väylät, poijut ja loistojen sektorit. Voit seurata myös laivaliikennettä. Kun napautat laivaa, näet, mikä alus on kyseessä, minne se on matkalla ja millä nopeudella se kulkee.",
     "alt": "Svolværin luodot ja vuoret Lofooteilla Polun 3D-kartalla, ja vedessä syvyyskäyrät, poijut ja loistojen sektorit.",
     "more": "Merikartan käyttö"
    },
@@ -3201,7 +3201,7 @@
   "items": [
    {
     "fact": "base_maps",
-    "en": "base maps including Living Earth, Weather map and Sea chart",
+    "en": "base maps including Living Earth, Weather map and Nautical chart",
     "fi": "karttapohjaa, mukana Elävä maa, Sääkartta ja Merikartta"
    },
    {
