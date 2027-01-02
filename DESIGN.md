@@ -47,8 +47,8 @@ Sport pages open with the terrain spread, guides with an example and numbered st
 
 ## Structure
 
-- **The front page** opens with Polku's map, moving: a film of what Polku shows and plans, several views in sight at once at its start and
-  end and each alone in between, its name beside Pause. Up to 900 px wide the film is above the words, in full, down to an edge that leans. The film's sources are on the credits page, which the footer links to. Every feature below reads in one order at every width: the words, the picture with its slider, then the button to the map. A link below the two actions leads to the founder’s story. The route generator, activity history, route weather and wave estimates follow the film, followed by the map grid,
+- **The front page** opens with Polku's map, moving: a film in which maps and weather roll over one mountain in
+  the same flight, and then over other places, each named beside Pause. Up to 900 px wide the film is above the words, in full, down to an edge that leans. The film's sources are on the credits page, which the footer links to. Every feature below reads in one order at every width: the words, the picture with its slider, then the button to the map. A link below the two actions leads to the founder’s story. The route generator, activity history, route weather and wave estimates follow the film, followed by the map grid,
   sport pages and the remaining interactive examples. The Alpine relay links to a real route and labels the simulated weather
   upfront. The founder’s heading and byline sit above two balanced columns of complete paragraphs, stacked on small screens. An About link follows the story, then the frequently asked questions (`.faq`): what somebody new asks before using Polku, each opening to a short answer that says plainly what doesn't work. They are in the front page's own text (`faq`). Topics and the final map action close the page.
   The departure time stays put until the reader changes it. The stories use the interactive frames or a linked map image, with the text and picture alternating sides on desktop.

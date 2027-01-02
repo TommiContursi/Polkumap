@@ -51,31 +51,31 @@ seeFeatures: "See all features"
 catalogPage: "/features"
 more: "Read more"
 film:
-  alt: "Views of Polku's map side by side in slanted bands: northern lights over snowy mountains, a hiking route up towards the Matterhorn, a paddling route on a nautical chart off Helsinki and three suggested rides from Riva del Garda."
+  alt: "A hiking route runs up towards the Matterhorn at sunset. Across a slanting line the same mountain goes on as a map of trails and steep slopes."
   play: "Play the film"
   pause: "Pause the film"
   open: "/?v=1&r=scb%7CGgjro%40fgCbkLnoQsoAju%40kmIksFgvM&m=waaa&a=hike&s=pgmh"
   shows:
-    - name: "Routes in 3D"
-      at: 2.4
-    - name: "Nautical charts"
-      at: 4.3
-    - name: "Route suggestions"
-      at: 6.1
-    - name: "Clouds and rain"
-      at: 7.9
-    - name: "Bike routes"
-      at: 9.7
-    - name: "Weather map"
-      at: 11.5
-    - name: "Ski slopes"
-      at: 13.3
-    - name: "Ships live"
-      at: 15.1
-    - name: "Lit routes"
-      at: 16.9
+    - name: "Slope angle"
+      at: 0.35
+    - name: "Trails"
+      at: 1.2
+    - name: "Snowfall"
+      at: 2.0
+    - name: "Aerial photos"
+      at: 2.8
+    - name: "Suggested routes"
+      at: 3.7
+    - name: "Nautical chart"
+      at: 5.5
+    - name: "Temperature"
+      at: 6.9
+    - name: "Rain"
+      at: 7.8
     - name: "Northern lights"
-      at: 18.7
+      at: 8.7
+    - name: "3D terrain"
+      at: 11.1
 trip:
   heading: "A multi-sport route through the Swiss Alps"
   lede: "This example route planned in Polku starts with a paddle from Iseltwald on Lake Brienz. A gravel ride and a mountain bike ride follow, with the final stretch to Grindelwald on foot. The route covers {trip_km} km with {trip_up} metres of climbing. Polku calculates travel time for each sport and shows where you'd be throughout the day with an eight o'clock start."

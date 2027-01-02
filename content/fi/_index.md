@@ -51,31 +51,31 @@ seeFeatures: "Kaikki ominaisuudet"
 catalogPage: "/ominaisuudet"
 more: "Lue lisää"
 film:
-  alt: "Näkymiä Polun kartasta rinnakkain vinoina kaistoina: revontulet lumisten vuorten yllä, vaellusreitti kohti Matterhornia, melontareitti merikartalla Helsingin edustalla ja kolme pyöräilyehdotusta Riva del Gardasta."
+  alt: "Vaellusreitti nousee kohti Matterhornia auringonlaskussa. Vinon rajan toisella puolella sama vuori jatkuu karttana, jossa näkyvät polut ja jyrkät rinteet."
   play: "Käynnistä video"
   pause: "Pysäytä video"
   open: "/?v=1&r=scb%7CGgjro%40fgCbkLnoQsoAju%40kmIksFgvM&m=waaa&a=hike&s=pgmh"
   shows:
-    - name: "Reitit 3D:nä"
-      at: 2.4
-    - name: "Merikartat"
-      at: 4.3
+    - name: "Jyrkkyys"
+      at: 0.35
+    - name: "Polut"
+      at: 1.2
+    - name: "Lumisade"
+      at: 2.0
+    - name: "Ilmakuva"
+      at: 2.8
     - name: "Reittiehdotukset"
-      at: 6.1
-    - name: "Pilvet ja sade"
-      at: 7.9
-    - name: "Pyöräreitit"
-      at: 9.7
-    - name: "Sääkartta"
-      at: 11.5
-    - name: "Laskettelurinteet"
-      at: 13.3
-    - name: "Laivat reaaliajassa"
-      at: 15.1
-    - name: "Valaistut reitit"
-      at: 16.9
+      at: 3.7
+    - name: "Merikartta"
+      at: 5.5
+    - name: "Lämpötila"
+      at: 6.9
+    - name: "Sade"
+      at: 7.8
     - name: "Revontulet"
-      at: 18.7
+      at: 8.7
+    - name: "3D-maasto"
+      at: 11.1
 trip:
   heading: "Monilajireitti Sveitsin Alpeilla"
   lede: "Polulla suunniteltu esimerkkireitti Iseltwaldista Grindelwaldiin alkaa melonnalla Brienzinjärvellä ja jatkuu gravelpyörällä, maastopyörällä ja lopuksi jalan. Matkaa kertyy {trip_km} km ja nousua {trip_up} metriä. Polku laskee kullekin osuudelle oman matka-ajan ja näyttää, missä olet päivän mittaan, kun lähdet liikkeelle aamukahdeksalta."

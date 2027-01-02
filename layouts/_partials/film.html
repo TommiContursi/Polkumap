@@ -1,6 +1,6 @@
-{{- /* The front page's film: what Polku shows and plans, one view after another, all filmed from its own map (DESIGN.md, Film). The still is there at once and
+{{- /* The front page's film: what Polku shows and plans, maps and weather rolling over one mountain and then other places, all filmed from its own map (DESIGN.md, Film). The still is there at once and
   is all that comes with reduced motion or a saved connection until Play is pressed; pages.js fetches the film once the page is up.
-  Takes page, film (alt, play, pause, shows: name and the second it has the picture to itself). */ -}}
+  Takes page, film (alt, play, pause, shows: name and the second it takes the picture). */ -}}
 {{- $f := .film }}{{ $image := resources.Get "_p/film/alps.webp" }}{{ $still := $image | fingerprint }}
 {{- $phone := $image.Resize "768x webp q64" }}
 {{- $files := dict }}{{ range slice "alps" "alps-small" }}{{ $files = merge $files (dict . (slice ((resources.Get (printf "_p/film/%s-av1.mp4" .) | fingerprint).RelPermalink) ((resources.Get (printf "_p/film/%s.mp4" .) | fingerprint).RelPermalink))) }}{{ end }}
