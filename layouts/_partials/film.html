@@ -1,6 +1,6 @@
-{{- /* The front page's film: one trip flown over in Polku's own map, one map after another (DESIGN.md, Film). The still is there at once and
+{{- /* The front page's film: what Polku shows and plans, maps and weather rolling over one mountain and then other places, all filmed from its own map (DESIGN.md, Film). The still is there at once and
   is all that comes with reduced motion or a saved connection until Play is pressed; pages.js fetches the film once the page is up.
-  Takes page, film (alt, play, pause, maps: name and the second it has the picture to itself, open: the trip on the map). */ -}}
+  Takes page, film (alt, play, pause, shows: name and the second it takes the picture). */ -}}
 {{- $f := .film }}{{ $image := resources.Get "_p/film/alps.webp" }}{{ $still := $image | fingerprint }}
 {{- $phone := $image.Resize "768x webp q64" }}
 {{- $files := dict }}{{ range slice "alps" "alps-small" }}{{ $files = merge $files (dict . (slice ((resources.Get (printf "_p/film/%s-av1.mp4" .) | fingerprint).RelPermalink) ((resources.Get (printf "_p/film/%s.mp4" .) | fingerprint).RelPermalink))) }}{{ end }}
@@ -9,11 +9,8 @@
     <source media="(min-width: 601px)" srcset="{{ $still.RelPermalink }}">
     <img src="{{ $phone.RelPermalink }}" width="{{ $phone.Width }}" height="{{ $phone.Height }}" alt="{{ $f.alt }}" fetchpriority="high">
   </picture>
-  <figcaption class="film-bar">
-    <div class="film-maps" hidden>
-      <button class="film-play" type="button" aria-label="{{ $f.play }}" data-pause="{{ $f.pause }}" data-play="{{ $f.play }}"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-play" d="M4.5 2.5v11l9-5.5z"/><path class="i-pause" d="M3.5 2.5h3v11h-3zm6 0h3v11h-3z"/></svg></button>
-      {{- range $f.maps }}<button type="button" data-at="{{ .at }}">{{ .name }}</button>{{ end }}
-    </div>
-    <p class="film-note"><a href="{{ partial "map-link.html" (dict "page" .page "open" $f.open) }}">{{ $f.openWords }}</a></p>
+  <figcaption class="film-bar" hidden>
+    <span class="film-name" aria-hidden="true">{{ range $f.shows }}<span data-at="{{ .at }}">{{ .name }}</span>{{ end }}</span>
+    <button class="film-play" type="button" aria-label="{{ $f.play }}" data-pause="{{ $f.pause }}" data-play="{{ $f.play }}"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-play" d="M4.5 2.5v11l9-5.5z"/><path class="i-pause" d="M3.5 2.5h3v11h-3zm6 0h3v11h-3z"/></svg></button>
   </figcaption>
 </figure>

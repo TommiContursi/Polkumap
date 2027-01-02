@@ -51,22 +51,31 @@ seeFeatures: "Kaikki ominaisuudet"
 catalogPage: "/ominaisuudet"
 more: "Lue lisää"
 film:
-  alt: "Bernin Alpit Polun 3D-näkymässä ja yksi reitti, joka kuljetaan meloen, pyörällä ja jalan. Vinot kaistat näyttävät samat vuoret viidellä kartalla: polkukartalla, yökartalla, ilmakuvassa, talvikartalla ja rinteiden jyrkkyyskartalla."
-  play: "Käynnistä lento"
-  pause: "Pysäytä lento"
+  alt: "Vaellusreitti nousee kohti Matterhornia auringonlaskussa. Vinon rajan toisella puolella sama vuori jatkuu karttana, jossa näkyvät polut ja jyrkät rinteet."
+  play: "Käynnistä video"
+  pause: "Pysäytä video"
   open: "/?v=1&r=scb%7CGgjro%40fgCbkLnoQsoAju%40kmIksFgvM&m=waaa&a=hike&s=pgmh"
-  openWords: "Avaa esimerkkireitti Polussa"
-  maps:
-    - name: "Ilmakuva"
-      at: 3.9
-    - name: "Talvikartta"
-      at: 7.3
+  shows:
     - name: "Jyrkkyys"
-      at: 10.7
-    - name: "Polkukartta"
-      at: 14.1
-    - name: "Yökartta"
-      at: 17.5
+      at: 0.35
+    - name: "Polut"
+      at: 1.2
+    - name: "Lumisade"
+      at: 2.0
+    - name: "Ilmakuva"
+      at: 2.8
+    - name: "Reittiehdotukset"
+      at: 3.7
+    - name: "Merikartta"
+      at: 5.5
+    - name: "Lämpötila"
+      at: 6.9
+    - name: "Sade"
+      at: 7.8
+    - name: "Revontulet"
+      at: 8.7
+    - name: "3D-maasto"
+      at: 11.1
 trip:
   heading: "Monilajireitti Sveitsin Alpeilla"
   lede: "Polulla suunniteltu esimerkkireitti Iseltwaldista Grindelwaldiin alkaa melonnalla Brienzinjärvellä ja jatkuu gravelpyörällä, maastopyörällä ja lopuksi jalan. Matkaa kertyy {trip_km} km ja nousua {trip_up} metriä. Polku laskee kullekin osuudelle oman matka-ajan ja näyttää, missä olet päivän mittaan, kun lähdet liikkeelle aamukahdeksalta."
