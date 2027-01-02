@@ -85,6 +85,9 @@ Katso ensin, mikä mäki tulee juuri ennen määränpäätä. Liu’uta sormea k
 
 Kokeile vetää reitti kulkemaan mäen vierestä. Matkaa voi tulla lisää ja aikaa kulua silti vähemmän. Jos muutos ei kannata, paina **Kumoa**. [Katso esimerkki kolmesta lähes samanpituisesta maantielenkistä](/fi/maantiepyoraily/#manual).
 
+## Paljonko nousua on kahden paikan välillä?
+Ehkä haluat tietää, millainen pätkä on vielä edessä kahvitauon jälkeen. Paina korkeusprofiilin alta **Valitse väli** ja vedä kahvat haluamiisi kohtiin. Näet osuuden pituuden, nousun ja vaikeimman kohdan sekä sen, kuinka kauan olet liikkeellä ja mihin aikaan olet osuuden lopussa. Jos haluat vaihtaa vain sen osuuden reittiä, paina **Muokkaa tätä väliä**.
+
 ## Miksi reitti vaihtuu, kun vaihdan lajia?
 Kuvittele, että järven toiselle puolelle pääsee rantapolkua, soratietä ja asfalttitietä. Maastopyörällä rantapolku voi olla koko lenkin paras osuus. Maantiepyörällä haluat todennäköisesti pysyä asfaltilla, vaikka matkaa tulisi vähän enemmän.
 
@@ -109,5 +112,9 @@ Jos taas tiedät vain lähtöpaikan, jätä määränpää avoimeksi ja kokeile 
 ## Reitin lyhentäminen paluuajan mukaan
 
 Paina valmiin reitin kortista saapumisaikaa ja valitse **Sovita aikaan** -näkymässä, milloin haluat olla takaisin. Polku etsii reitiltäsi kohdan, josta voit oikaista. Katkoviiva näyttää kartalla, mikä osuus jää pois. Näet myös, mitkä reittipisteet jäisivät väliin. Voit kokeilla eri paluuaikoja ja palauttaa alkuperäisen reitin painamalla **Kumoa**.
+
+![Kolin kävelyreitti Sovita aikaan -näkymässä: uusi paluuaika ja katkoviivalla osuus, joka jää pois.](fit-time.webp)
+
+Sama onnistuu myös matkalla. Jos taukopaikalla vierähti odotettua pidempään, paina saapumisaikaa seurattavan reitin kortista ja valitse uusi paluuaika.
 
 Kun reitti on valmis, [tulosta kartta ja käännösohjeet](/fi/oppaat/kartan-tulostus/) tai tallenna ne PDF-tiedostoksi.

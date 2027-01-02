@@ -61,6 +61,10 @@ On land, Polku can try hundreds or thousands of ways to connect the paths and ro
 
 Polku ranks the remaining routes against your preferences and your sport. Trails score highly for running and mountain biking, gravel roads for gravel rides and good tarmac for road cycling. If the two highest scores go to almost identical rides round the same lake, Polku looks for a different ride to put alongside the first.
 
+{{< shot src="loops-garda.webp" alt="Three mountain bike rides from Riva del Garda drawn on the 3D map, each heading a different way." >}}
+
+From Riva del Garda, one ride climbs west above the lake, another heads north and the third goes round to the east. All three start from the same spot.
+
 Your device usually does the work. If it can’t, Polku’s server can suggest routes instead. Download the routing data for the area in advance to get suggestions without a signal.
 
 ## What if there aren’t three good options?

@@ -353,5 +353,14 @@
  "print-sheet.webp": {
   "open": "/?sport=hike#13.65/61.185/26.87",
   "step": "print-sheet"
- }
+ },
+  "marked-nuuksio.webp": {"open": "/?sport=hike#12.6/60.305/24.53", "at": "2026-07-10T10:00+03:00", "step": "marked", "part": {"x": 12, "y": 80, "width": 800, "height": 500}},
+  "marked-jotunheimen.webp": {"open": "/?sport=hike#10.8/61.615/8.36", "at": "2026-07-10T08:00+02:00", "step": "marked", "part": {"x": 12, "y": 80, "width": 864, "height": 540}},
+  "along-eat.webp": {"open": "/?v=1&r=%7BvcwGgald%40rlJweOnbKo%7D%40wdHvdHkjMn~G&m=aaaa&a=road", "at": "2026-07-10T10:00+02:00", "step": "eat", "look": {"livingWater": false}, "part": {"x": 12, "y": 80, "width": 1088, "height": 680}},
+  "descent.webp": {"open": "/?v=1&r=srg%7CGop~gAwvIfbC&m=a&a=mtb", "at": "2026-07-10T11:00+02:00", "step": "gradient", "look": {"livingWater": false}},
+  "fit-time.webp": {"open": "/?v=1&r=sqe%60K%7Ba%7DtDrmBf%40nZcxCciCzvC&m=aaa&a=hike", "at": "2026-07-10T14:00+03:00", "step": "fit-time", "look": {"livingWater": false}, "part": {"x": 12, "y": 80, "width": 1088, "height": 680}},
+  "hiking-layers.webp": {"open": "/?sport=hike&layers=slope#12.2/45.998/7.69/-100/58", "look": {"terrain3d": true}},
+  "winter-map.webp": {"open": "/?sport=hike#11.7/67.58/24.2/-10/45", "look": {"base": "winter", "terrain3d": true}},
+  "mtb-colours.webp": {"open": "/?sport=mtb#13.4/44.187/8.345/-11/54", "look": {"terrain3d": true}},
+  "loops-garda.webp": {"open": "/?sport=mtb#11.9/45.905/10.86/-6/58", "look": {"terrain3d": true}}
 }

@@ -1879,6 +1879,20 @@
     },
     {
      "en": {
+      "sell": "Cafés and restaurants along a route",
+      "exact": "Cafés, restaurants and pubs near your route are listed in the order you come to them, with the time you’ll be there. Where the opening hours are known, you see whether a place is open when you arrive."
+     },
+     "fi": {
+      "sell": "Kahvilat ja ravintolat reitin varrella",
+      "exact": "Reitin lähellä olevat kahvilat, ravintolat ja pubit ovat luettelossa siinä järjestyksessä, jossa tulet niiden luo, ja näet, mihin aikaan olet kohdalla. Jos aukioloajat ovat tiedossa, näet myös, onko paikka auki, kun tulet."
+     },
+     "proof": {
+      "readme": "Offline and sharing",
+      "anchor": "with the cafés, restaurants, fast food, pubs and bars"
+     }
+    },
+    {
+     "en": {
       "sell": "Shop opening hours at arrival",
       "exact": "If a shop’s opening hours are on the map, you see whether it’s open when you arrive, except on public holidays. This works in Finland and ten other countries in Europe."
      },
@@ -1965,11 +1979,11 @@
     {
      "en": {
       "sell": "Nearby marked trails and route networks",
-      "exact": "In Finland, browse nearby marked routes by sport, including official routes from the national LIPAS database."
+      "exact": "Browse marked routes by sport in Finland, Sweden, Norway and Estonia. You see each route’s sign where it’s mapped, its length, climb and elevation profile, how long it takes you and when you’d be back. In Finland the official routes from the national LIPAS database are included."
      },
      "fi": {
       "sell": "Lähialueen merkityt reitit ja reittiverkostot",
-      "exact": "Suomessa voit etsiä lähistön merkittyjä reittejä lajin mukaan. Mukana ovat myös liikuntapaikkatietokanta LIPASin viralliset reitit."
+      "exact": "Voit selata merkittyjä reittejä lajin mukaan Suomessa, Ruotsissa, Norjassa ja Virossa. Näet reitin maastomerkin, jos se on kartoitettu, sekä pituuden, nousun, korkeusprofiilin, keston ja paluuajan. Suomessa mukana ovat myös liikuntapaikkatietokanta LIPASin viralliset reitit."
      },
      "proof": {
       "readme": "Maps and trails",

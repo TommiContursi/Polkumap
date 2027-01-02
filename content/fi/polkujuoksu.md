@@ -66,6 +66,9 @@ Polku laskee, missä kohdassa olet auringon laskiessa, ja kertoo, kuinka iso osa
 
 Avaa **Milloin lähteä** ja valitse **Valoisaa**. Jos lenkki päättyisi pimeässä, katso kartalta, osuisiko pimeä viimeiselle metsäpolulle vai valaistulle kotikadulle. [Katso, miten lähtöaikoja verrataan](/fi/oppaat/reitin-saa/).
 
+## Voiko lenkkiä lyhentää kesken juoksun?
+Jalat eivät aina ole samaa mieltä kuin aamulla tehty suunnitelma. Paina seurattavan reitin kortista saapumisaikaa ja valitse, milloin haluat olla takaisin. Polku näyttää, missä kohtaa kannattaa oikaista ja mikä osa reitistä jää väliin. [Katso, miltä lyhennetty reitti näyttää kartalla](/fi/oppaat/reitin-suunnittelu/).
+
 ## Polkujuoksureitin kartta ja huoltopisteet paperille
 
 Merkitse huoltopisteet reitille ja lisää muistiinpanoihin, mitä saat kustakin paikasta. [Tulosta reitti korkeusprofiileineen](/fi/oppaat/kartan-tulostus/), niin näet, millaisia nousuja huoltopisteiden välillä on. Voit tulostaa vaikeasti hahmotettavan risteysalueen erikseen suuremmassa mittakaavassa.

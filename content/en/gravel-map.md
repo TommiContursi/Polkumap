@@ -63,7 +63,7 @@ The aerial photos are good for a last check of what a road looks like, and many 
 ## Which way round would you ride it?
 Check the wind, rain and temperature along the elevation profile. Polku uses the forecast for the time you’re due at each point. Tap **Reverse** to see how much headwind you’d face in the other direction, or **Best time to leave** to compare departure times.
 
-**Along the way** lists drinking water, shops, shelters and toilets in the order you’ll pass them, and shows the longest stretch without water or a shop. **Alerts** tells you about locked gates, road works, fords and busy stretches before you’re standing in front of them.
+**Along the way** lists drinking water, shops, cafés, shelters and toilets in the order you’ll pass them, and shows the longest stretch without water or a shop. **Alerts** tells you about locked gates, road works, fords and busy stretches before you’re standing in front of them.
 
 [See how a later start changes the forecast along the ride](/en/guides/route-weather/).
 

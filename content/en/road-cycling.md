@@ -49,6 +49,13 @@ If a stretch of gravel sneaks in, you’ll see it in the elevation profile and t
 
 For the ride to work, [choose Bike](https://polkumap.com/?sport=citybike&lang=en) instead. Polku then favours cycle paths and quiet roads. It takes a reasonable detour to avoid a busy road and shows you how much of the ride is still on one.
 
+## Where’s the coffee stop?
+Open **Along the way** on your finished route and choose **Places to eat**. Cafés and restaurants are listed in the order you’ll ride past them, each with the time you’d be there.
+
+![Cafés and restaurants on a road ride round Lake Annecy, listed and on the map in Polku.](along-eat.webp)
+
+This ride goes round Lake Annecy in France. Where the opening hours are known, you can see whether a place will be open when you arrive. In a town centre the places are grouped together, with the open ones first. Tap **To route** to make a café one of your stops.
+
 ## Map layers that help on the road
 Each link opens the map with that layer already on. Later you’ll find them all in **Layers**.
 

@@ -34,7 +34,20 @@ The S grade doesn’t tell you whether the same trail can be ridden uphill. Uphi
 
 If someone has graded the climb in OpenStreetMap, Polku uses that grade. Otherwise it estimates the gradient along short sections of the trail. Loose ground and technical features can make two equally steep climbs quite different to ride.
 
+Here are the trails above Finale Ligure in Italy, coloured first by technical difficulty and then by how hard they are to climb. Plenty of trails that are easy on the way down turn into a push on the way up.
+
+{{< shot src="mtb-colours.webp" alt="Mountain bike trails at Finale Ligure on the 3D map, coloured first by technical difficulty and then by uphill difficulty." >}}
+
+At Laajavuori in Finland you can also see the arrows that point uphill.
+
 ![Arrows and climbing grades on Laajavuori in Jyväskylä, Finland.](uphill.webp)
+
+## How steep is the descent?
+Open the elevation profile of a finished route, tap **Colour by** and choose **Gradient**. Descents come in four shades of blue, and the darker the blue, the steeper the trail drops. The darkest means a gradient of {descent_steepest_pct}% or more.
+
+![The descent from Kronplatz to Bruneck on Polku’s elevation profile, its steepness in shades of blue.](descent.webp)
+
+This ride starts at the top of Kronplatz in the Dolomites and ends in Bruneck. It’s {descent_km} km long and drops {descent_m} metres. Below the profile you can see how far you’d ride at each gradient. Tap **On map** to give the route line the same colours.
 
 ## Flowing singletrack or a rock garden?
 Tap **Draw route** and pick a start and finish on the map. Open **Route style** and switch between **Flowy trails** and **Technical** for the same two points. You’ll see the route change straight away, along with the distance and total ascent. Polku weighs up trail grades, surfaces and climbing as it picks a way between the points.

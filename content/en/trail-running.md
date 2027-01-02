@@ -66,6 +66,9 @@ Polku works out where you’ll be when the sun sets and how much of the dark str
 
 Open **When to leave** and choose **Daylight**. If the run finishes after dark, check whether you’d still be on the last woodland trail or already under the streetlights near home. [Compare start times for a run](/en/guides/route-weather/).
 
+## Can I cut a run short while I’m out?
+Your legs don’t always agree with the plan you made that morning. Tap the arrival time on the card you’re following and choose when you want to be back. Polku shows where to turn off and which part of the run you’d leave out. [See what a shortened route looks like on the map](/en/guides/plan-a-route/).
+
 ## Print a trail running route with aid stations
 
 Mark the aid stations on your route and note what each one offers. [Print the route with its elevation profile](/en/guides/print-a-map/) to see the climbs between stops. You can also print a separate, more detailed map of a confusing set of junctions.
