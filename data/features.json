@@ -2975,16 +2975,16 @@
     "anchor": "National Weather Service alerts that cover your route when you expect to be there"
    },
    "en": {
-    "place": "Mono Lake, California",
+    "place": "French Alps",
     "name": "Official weather warnings from {warning_countries} countries",
-    "line": "The warnings come from the weather services of Finland, Sweden, Norway, Germany, Austria, France, Ireland, the United States and Canada. Polku compares them with your route and the hours you’ll be out, and it also tells you if the warnings couldn’t be checked.",
-    "alt": "A winter storm watch from the US National Weather Service round Mono Lake and Yosemite on Polku’s 3D map, with the area in orange."
+    "line": "The warnings come from the weather services of Finland, Sweden, Norway, Germany, Austria, France, Ireland, the United States and Canada. Open Weather to see them on the map. Polku compares them with your route and the hours you’ll be out, and it also tells you if the warnings couldn’t be checked.",
+    "alt": "Warnings of avalanche danger, slippery roads and flooding in the French Alps on Polku’s 3D map, the warned areas in orange and yellow."
    },
    "fi": {
-    "place": "Mono Lake, Kalifornia",
+    "place": "Ranskan Alpit",
     "name": "{warning_countries} maan viralliset säävaroitukset",
-    "line": "Varoitukset tulevat Suomen, Ruotsin, Norjan, Saksan, Itävallan, Ranskan, Irlannin, Yhdysvaltain ja Kanadan omilta sääpalveluilta. Polku vertaa niitä reittiisi ja niihin tunteihin, joina olet liikkeellä, ja kertoo senkin, jos varoituksia ei saada tarkistettua.",
-    "alt": "Yhdysvaltain sääpalvelun lumimyrskyvaroitus Mono Laken ja Yosemiten ympärillä Polun 3D-kartalla, varoitusalue oranssina."
+    "line": "Varoitukset tulevat Suomen, Ruotsin, Norjan, Saksan, Itävallan, Ranskan, Irlannin, Yhdysvaltain ja Kanadan omilta sääpalveluilta. Kun avaat sään, näet ne kartalla. Polku vertaa niitä reittiisi ja niihin tunteihin, joina olet liikkeellä, ja kertoo senkin, jos varoituksia ei saada tarkistettua.",
+    "alt": "Lumivyöryvaaran, liukkauden ja tulvan varoitukset Ranskan Alpeilla Polun 3D-kartalla, varoitusalueet oranssina ja keltaisena."
    }
   },
   {

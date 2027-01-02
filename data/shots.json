@@ -181,7 +181,7 @@
  "world-repovesi.webp": {"open": "/?sport=hike&layers=lipasRoutes,lipasPoints,depthAreas#12.7/61.185/26.87/20/54", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}},
  "world-canyon.webp": {"open": "/?sport=hike#12.6/36.095/-112.10/15/60", "at": "2026-12-27T23:55+02:00", "look": {"terrain3d": true, "hillShadows": true, "base": "national"}},
  "world-closed.webp": {"open": "/?sport=hike&layers=closedAreas#11.6/46.47/9.87/20/52", "at": "2026-12-27T14:00+01:00", "look": {"terrain3d": true, "hillShadows": true, "base": "winter"}},
- "world-alerts.webp": {"open": "/?sport=hike&layers=alertsUs#9.1/37.93/-119.08/0/42", "at": "2026-12-29T22:00+02:00", "look": {"terrain3d": true, "hillShadows": true}},
+ "world-alerts.webp": {"open": "/?sport=hike#7.7/46/6.9/0/40", "look": {"terrain3d": true}},
  "world-live.webp": {"open": "/?sport=hike&layers=firesUs,flowUs#10.9/44.36/-71.0/10/52", "at": "2026-12-27T23:50+02:00", "look": {"terrain3d": true, "hillShadows": true}},
  "world-fuji.webp": {"open": "/?sport=hike#11.4/35.365/138.735/-10/62", "at": "2026-07-11T10:00+02:00", "look": {"terrain3d": true, "hillShadows": true, "base": "national"}},
  "world-lofoten.webp": {"open": "/?sport=paddle&layers=depthAreas,depthContours,nautical#12.1/68.226/14.585/-35/58", "at": "2026-07-10T17:00+03:00", "look": {"terrain3d": true, "hillShadows": true}},
