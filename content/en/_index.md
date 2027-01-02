@@ -68,14 +68,20 @@ film:
       at: 3.7
     - name: "Nautical chart"
       at: 5.5
-    - name: "Temperature"
+    - name: "Living Earth"
       at: 6.9
+    - name: "Topographic map"
+      at: 9.1
+    - name: "Temperature"
+      at: 9.65
+    - name: "Wind"
+      at: 10.2
     - name: "Rain"
-      at: 7.8
+      at: 10.75
     - name: "Northern lights"
-      at: 8.7
+      at: 11.5
     - name: "3D terrain"
-      at: 11.1
+      at: 13.9
 trip:
   heading: "A multi-sport route through the Swiss Alps"
   lede: "This example route planned in Polku starts with a paddle from Iseltwald on Lake Brienz. A gravel ride and a mountain bike ride follow, with the final stretch to Grindelwald on foot. The route covers {trip_km} km with {trip_up} metres of climbing. Polku calculates travel time for each sport and shows where you'd be throughout the day with an eight o'clock start."
