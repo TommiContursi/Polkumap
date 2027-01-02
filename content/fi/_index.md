@@ -68,14 +68,20 @@ film:
       at: 3.7
     - name: "Merikartta"
       at: 5.5
-    - name: "Lämpötila"
+    - name: "Living Earth"
       at: 6.9
+    - name: "Maastokartta"
+      at: 9.1
+    - name: "Lämpötila"
+      at: 9.65
+    - name: "Tuuli"
+      at: 10.2
     - name: "Sade"
-      at: 7.8
+      at: 10.75
     - name: "Revontulet"
-      at: 8.7
+      at: 11.5
     - name: "3D-maasto"
-      at: 11.1
+      at: 13.9
 trip:
   heading: "Monilajireitti Sveitsin Alpeilla"
   lede: "Polulla suunniteltu esimerkkireitti Iseltwaldista Grindelwaldiin alkaa melonnalla Brienzinjärvellä ja jatkuu gravelpyörällä, maastopyörällä ja lopuksi jalan. Matkaa kertyy {trip_km} km ja nousua {trip_up} metriä. Polku laskee kullekin osuudelle oman matka-ajan ja näyttää, missä olet päivän mittaan, kun lähdet liikkeelle aamukahdeksalta."
