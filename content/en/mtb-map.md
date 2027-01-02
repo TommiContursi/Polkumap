@@ -43,7 +43,7 @@ At Laajavuori in Finland you can also see the arrows that point uphill.
 ![Arrows and climbing grades on Laajavuori in Jyväskylä, Finland.](uphill.webp)
 
 ## How steep is the descent?
-Open the elevation profile of a finished route, tap **Colour by** and choose **Gradient**. Descents come in four shades of blue, and the darker the blue, the steeper the trail drops. The darkest means a gradient of 30% or more.
+Open the elevation profile of a finished route, tap **Colour by** and choose **Gradient**. Descents come in four shades of blue, and the darker the blue, the steeper the trail drops. The darkest means a gradient of {descent_steepest_pct}% or more.
 
 ![The descent from Kronplatz to Bruneck on Polku’s elevation profile, its steepness in shades of blue.](descent.webp)
 

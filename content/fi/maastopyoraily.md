@@ -43,7 +43,7 @@ Laajavuoressa näkyvät myös nuolet, jotka osoittavat ylämäen suuntaan.
 ![Nousun vaikeus ja ajosuunta Laajavuoren poluilla Jyväskylässä.](uphill.webp)
 
 ## Kuinka jyrkkä alamäki on?
-Avaa valmiin reitin korkeusprofiili, paina **Väritys** ja valitse **Jyrkkyys**. Alamäet näkyvät neljänä sinisen sävynä. Mitä tummempi sininen, sitä jyrkemmin polku laskee. Tummimmassa kohdassa jyrkkyyttä on vähintään 30 prosenttia.
+Avaa valmiin reitin korkeusprofiili, paina **Väritys** ja valitse **Jyrkkyys**. Alamäet näkyvät neljänä sinisen sävynä. Mitä tummempi sininen, sitä jyrkemmin polku laskee. Tummimmassa kohdassa jyrkkyyttä on vähintään {descent_steepest_pct} prosenttia.
 
 ![Alamäki Kronplatzin huipulta Bruneckiin Polun korkeusprofiilissa, jyrkkyys sinisen sävyinä.](descent.webp)
 
