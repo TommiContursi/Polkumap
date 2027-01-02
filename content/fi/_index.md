@@ -51,22 +51,31 @@ seeFeatures: "Kaikki ominaisuudet"
 catalogPage: "/ominaisuudet"
 more: "Lue lisää"
 film:
-  alt: "Bernin Alpit Polun 3D-näkymässä ja yksi reitti, joka kuljetaan meloen, pyörällä ja jalan. Vinot kaistat näyttävät samat vuoret viidellä kartalla: polkukartalla, yökartalla, ilmakuvassa, talvikartalla ja rinteiden jyrkkyyskartalla."
-  play: "Käynnistä lento"
-  pause: "Pysäytä lento"
+  alt: "Näkymiä Polun kartasta rinnakkain vinoina kaistoina: revontulet lumisten vuorten yllä, vaellusreitti kohti Matterhornia, melontareitti merikartalla Helsingin edustalla ja kolme pyöräilyehdotusta Riva del Gardasta."
+  play: "Käynnistä video"
+  pause: "Pysäytä video"
   open: "/?v=1&r=scb%7CGgjro%40fgCbkLnoQsoAju%40kmIksFgvM&m=waaa&a=hike&s=pgmh"
-  openWords: "Avaa esimerkkireitti Polussa"
-  maps:
-    - name: "Ilmakuva"
-      at: 3.9
-    - name: "Talvikartta"
-      at: 7.3
-    - name: "Jyrkkyys"
-      at: 10.7
-    - name: "Polkukartta"
-      at: 14.1
-    - name: "Yökartta"
-      at: 17.5
+  shows:
+    - name: "Reitit 3D:nä"
+      at: 2.4
+    - name: "Merikartat"
+      at: 4.3
+    - name: "Reittiehdotukset"
+      at: 6.1
+    - name: "Pilvet ja sade"
+      at: 7.9
+    - name: "Pyöräreitit"
+      at: 9.7
+    - name: "Sääkartta"
+      at: 11.5
+    - name: "Laskettelurinteet"
+      at: 13.3
+    - name: "Laivat reaaliajassa"
+      at: 15.1
+    - name: "Valaistut reitit"
+      at: 16.9
+    - name: "Revontulet"
+      at: 18.7
 trip:
   heading: "Monilajireitti Sveitsin Alpeilla"
   lede: "Polulla suunniteltu esimerkkireitti Iseltwaldista Grindelwaldiin alkaa melonnalla Brienzinjärvellä ja jatkuu gravelpyörällä, maastopyörällä ja lopuksi jalan. Matkaa kertyy {trip_km} km ja nousua {trip_up} metriä. Polku laskee kullekin osuudelle oman matka-ajan ja näyttää, missä olet päivän mittaan, kun lähdet liikkeelle aamukahdeksalta."

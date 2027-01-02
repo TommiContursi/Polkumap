@@ -21,7 +21,7 @@ from the map's. They share the map's two typefaces and the brand's colours. Ever
 | Band | `.band`, `.band-green` (Kuusi with contour lines), `.band-paper` | every section |
 | Section head | `.head` (h2 beside its `.lede`) | a section's opening |
 | Hero | `.hero`, `.hero-shot`, `.screen`, `.phone`, `.crumbs` (the page's kind) | a page's first band |
-| Film | `.film-hero` (`.film-words`, `.film` with `.film-bar`), `partials/film.html` | the front page's first view: a flight over Polku's own map that fills the screen, with the words on a band that leans as the film's bands do |
+| Film | `.film-hero` (`.film-words`, `.film` with `.film-bar`), `partials/film.html` | the front page's first view: a film of Polku's own map that fills the screen, with the words on a band that leans as the film's bands do |
 | Buttons | `.button-lakka` (the one action), `.button-line` (secondary action, light fill on green, dark outline on paper), `.button-small` | actions |
 | Feature | `.feature` (`.feature-phone`), `.shot` (`.shot-phone`, `.shot-card`), `.ticks` | a feature with its picture and list; `.shot-card` (a guide step's `card: true`) is one card of the map, as wide as the phone, so its words stay as big as on the map |
 | Picture link | `.shot-open` with its `.open-tag` (`.open-word`) | a screenshot that opens the map in the state it shows |
@@ -47,9 +47,8 @@ Sport pages open with the terrain spread, guides with an example and numbered st
 
 ## Structure
 
-- **The front page** opens with Polku's map, moving: a film of one trip flown over in 3D while the map under it changes, every
-  map in sight at once at its start and end. Up to 900 px wide the film is above the words, in full, down to an edge that leans: only Play and the link to the trip are on it, and its maps' names are under it. The film's sources are on the credits page, which the footer links to. Every feature below reads in one order at every width: the words, the picture with its slider, then the button to the map. A link below the two actions leads to the founder’s story. A map's name takes the film to
-  that map. The route generator, activity history, route weather and wave estimates follow the film, followed by the map grid,
+- **The front page** opens with Polku's map, moving: a film of what Polku shows and plans, several views in sight at once at its start and
+  end and each alone in between, its name beside Pause. Up to 900 px wide the film is above the words, in full, down to an edge that leans. The film's sources are on the credits page, which the footer links to. Every feature below reads in one order at every width: the words, the picture with its slider, then the button to the map. A link below the two actions leads to the founder’s story. The route generator, activity history, route weather and wave estimates follow the film, followed by the map grid,
   sport pages and the remaining interactive examples. The Alpine relay links to a real route and labels the simulated weather
   upfront. The founder’s heading and byline sit above two balanced columns of complete paragraphs, stacked on small screens. An About link follows the story, then the frequently asked questions (`.faq`): what somebody new asks before using Polku, each opening to a short answer that says plainly what doesn't work. They are in the front page's own text (`faq`). Topics and the final map action close the page.
   The departure time stays put until the reader changes it. The stories use the interactive frames or a linked map image, with the text and picture alternating sides on desktop.
@@ -98,7 +97,7 @@ Sport pages open with the terrain spread, guides with an example and numbered st
   values in `data/pulls.json`, and a note says when the weather or the history in it is made up. The first picture is there without
   JavaScript. The frames load when it comes near, and with data saving on only when someone takes hold of it. It moves once by
   itself when it's in view, for under five seconds, and not at all with reduced motion.
-- **The film shows Polku itself too.** It's captured from the app a frame at a time, the same camera path on each map, and joined in
+- **The film shows Polku itself too.** It's captured from the app a frame at a time, a view after another, and joined in
   bands (`assets/_p/film/`). Its still is there at once; the film is fetched when the page is up, a smaller one on a phone, plays without sound and has a
   Pause. With reduced motion or data saving on it's fetched only when someone asks for it. The words and names are HTML.
 - **A bench replays what was measured and says so.** Its data loads when someone reaches for it; Play and a time slider
